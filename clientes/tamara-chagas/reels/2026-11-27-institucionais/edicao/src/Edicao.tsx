@@ -1,6 +1,6 @@
 // Tamara Chagas · 2 vídeos institucionais gravados no escritório (27/11/2026).
 // v1 "Recepção": bom dia, horário, localização e chamada pro carrossel do golpe da falsa central (publicado 27/11).
-// v2 "Coluna": dor na coluna e benefício por incapacidade (curadoria: frase solta "que persiste na manutenção da sua renda" fora,
+// v2 "Coluna": dor na coluna e benefício por incapacidade (30/11: frase "que persiste na manutenção da sua renda, tá?" reposta inteira;
 //    pausas entre frases cortadas no silêncio, nenhuma emenda dentro de frase). Cortes e palavras em dados.json (gerado por ../prep.py).
 // Fontes dos cartões: Agência Gov / Ministério da Previdência Social, "Novo Atestmed acelera a decisão de análise de benefícios
 // por incapacidade temporária" (24/03/2026; Portaria Conjunta MPS/INSS nº 13/2026: até 90 dias); EC nº 103/2019 (nomes atuais).

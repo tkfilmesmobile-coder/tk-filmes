@@ -19,9 +19,17 @@ def fix(W,trocas):
 out={}
 for v,clips,trocas in [
  ("v1",[(0,22.20)],[(["inicia","mais"],"Iniciamos às")]),
- ("v2",[(0,5.68),(6.42,8.52),(9.06,16.04),(17.36,22.34),(23.92,37.50),(38.10,48.82),(53.86,68.90),(69.54,101.34),(102.14,132.90)],
+ ("v2",[(0,5.68),(6.42,8.52),(9.06,16.04),(17.36,22.34),(23.92,37.50),(38.10,53.35),(53.86,68.90),(69.54,101.34),(102.14,132.90)],
   [(["inchada,"],"enxada,"),(["exames"],"exames,"),(["lá","os"],"laudos"),(["quiniz,"],"CNIS,"),(["formado","a","teste","média,"],"formato Atestmed,"),(["ateste","médio."],"Atestmed.")])]:
     db=rms(v);W=fix([list(w) for w in json.load(open(f"{v}-palavras.json",encoding="utf-8"))],trocas)
+    if v=="v2":  # conferido em 30/11 trecho a trecho (medium): frase inteira de volta, com o "tá?", e palavras que faltavam
+        for x in W:
+            t=x[2].strip()
+            if t=="renda." : x[2]="renda,"
+            if t=="isso." and 95<x[0]<97: x[2]="isso,"
+            if 80<x[0]<82.5 and t in ("para","que","isso","possa"): x[0],x[1]={"para":(81.72,81.94),"que":(81.94,82.10),"isso":(82.10,82.32),"possa":(82.32,82.58)}[t]
+        W+=[[53.10,53.35,"tá?",1],[80.60,81.25,"específica,",1],[96.54,96.68,"tá",1],[96.68,96.90,"bom?",1]]
+        W.sort(key=lambda x:x[0])
     C=[];T=0
     for k,(a,b) in enumerate(clips):
         prev=clips[k-1][1] if k else 0; nxt=clips[k+1][0] if k+1<len(clips) else len(db)*0.05
@@ -30,4 +38,7 @@ for v,clips,trocas in [
         C.append({"de":round(ia,3),"ate":round(ib,3),"ini":round(T,3),"palavras":ws});T+=ib-ia
     out[v]={"clips":C,"dur":round(T,3)}
     print(v,round(T,2),[(c["de"],c["ate"]) for c in C])
+# v1 foi ajustado à mão (palavras finais): preservar
+import os
+if os.path.exists("edicao/src/dados.json"): out["v1"]=json.load(open("edicao/src/dados.json",encoding="utf-8"))["v1"]
 json.dump(out,open("edicao/src/dados.json","w",encoding="utf-8"),ensure_ascii=False,indent=0)
