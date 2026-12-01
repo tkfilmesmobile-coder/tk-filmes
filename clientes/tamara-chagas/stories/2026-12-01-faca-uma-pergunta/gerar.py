@@ -57,6 +57,18 @@ S = [
    "✓ Por outro lado, não é preciso ter contribuído com o INSS para receber",
    "⚠️ Desconfie de quem cobra para “liberar o 13º do BPC”."], "Decreto nº 6.214/2007, arts. 22 e 23 · gov.br (12/08/2026)"),
 ]
+LEG = {  # frase de cada story, na arte (Talyta, 01/12/2026: "adicione uma legenda que faça sentido em cada um")
+ "01": "Parar de contribuir nem sempre encerra a proteção.",
+ "02": "Quem chega por adoção também precisa de cuidado.",
+ "03": "Mãe ou bebê internado: existe regra própria.",
+ "04": "Prazo e requisito são coisas diferentes.",
+ "05": "Esse tempo é pra cuidar da criança.",
+ "06": "Assistência social não é aposentadoria.",
+ "07": "A deficiência é avaliada além do papel.",
+ "08": "Cada pedido é analisado com a renda da casa.",
+ "09": "Suspender não é o mesmo que perder pra sempre.",
+ "10": "Informação também protege de golpe.",
+}
 CSS = """*{margin:0;padding:0;box-sizing:border-box}body{width:1080px;height:1920px;overflow:hidden;background:#0b0b0b;color:#fff;font-family:Urbanist,sans-serif;font-variant-numeric:lining-nums}
 .bg{position:absolute;inset:0;background-repeat:no-repeat;filter:grayscale(.5) brightness(.75)}.veu{position:absolute;inset:0;background:rgba(8,8,8,.74)}
 .c{position:absolute;left:84px;right:84px;top:250px;display:flex;flex-direction:column;align-items:center;text-align:center}
@@ -64,6 +76,7 @@ CSS = """*{margin:0;padding:0;box-sizing:border-box}body{width:1080px;height:192
 .q{background:#fff;color:#15181c;font-size:49px;line-height:1.2;font-weight:500;padding:46px 46px 50px}
 h1{margin-top:60px;font-weight:300;font-size:82px;line-height:1.08}h1.fx{background:#fff;color:#0b0b0b;font-family:Anton,sans-serif;font-weight:400;font-size:74px;line-height:1.15;padding:14px 34px 18px}
 .o{font-family:Inter,Arial,sans-serif}.q,h1,.r p{text-wrap:balance}.r{margin-top:44px;font-size:40px;line-height:1.33;font-weight:400}.r p+p{margin-top:32px}.r b{font-weight:700}
+.l{position:absolute;left:84px;right:84px;top:1506px;text-align:center;font-size:37px;line-height:1.2;font-weight:600;color:#E6D3B8}
 .f{position:absolute;left:84px;right:84px;bottom:250px;text-align:center;font-size:24px;line-height:1.45;color:rgba(255,255,255,.7)}"""
 LINK = '<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600&family=Urbanist:wght@300;400;500;600;700&display=swap" rel="stylesheet">'
 
@@ -76,12 +89,13 @@ with sync_playwright() as p:
         h.write_text(f"""<!doctype html><html><head><meta charset="utf-8">{LINK}<style>{CSS}</style></head><body>
 <div class="bg" style="background-image:url('{FOTOS}/{foto}');background-position:{pos};background-size:{tam}"></div><div class="veu"></div>
 <div class="c"><div class="box"><div class="h">Faça uma pergunta</div><div class="q">{q}</div></div><h1 class="{'fx' if fx else ''}">{t}</h1><div class="r">{corpo}</div></div>
+<div class="l">{LEG[id_[:2]]}</div>
 <div class="f">{fonte}<br>Pergunta ilustrativa · conteúdo informativo, cada caso é único</div></body></html>""", encoding="utf-8")
         h.write_text(h.read_text(encoding="utf-8").replace("º", "<span class=o>º</span>"), encoding="utf-8")
         pg.goto(h.as_uri()); pg.wait_for_load_state("networkidle"); pg.evaluate("document.fonts.ready"); pg.wait_for_timeout(250)
         fim = pg.evaluate("document.querySelector('.r').getBoundingClientRect().bottom")
-        rod = pg.evaluate("document.querySelector('.f').getBoundingClientRect().top")
-        print(id_, round(fim), round(rod), "ESTOUROU" if fim > rod - 20 else "ok")
+        rod = pg.evaluate("document.querySelector('.l').getBoundingClientRect().top")
+        print(id_, round(fim), round(rod), "ESTOUROU" if fim > rod - 20 or pg.evaluate("document.querySelector('.l').getBoundingClientRect().height") > 60 else "ok")
         png = AQUI / f"{id_}.png"
         pg.screenshot(path=str(png)); Image.open(png).convert("RGB").save(AQUI / f"{id_}.jpg", quality=94)
         png.unlink(); h.unlink()
