@@ -1,0 +1,90 @@
+{
+ "total": 30.0,
+ "fps": 30,
+ "trechos": [
+  {
+   "id": "truque",
+   "de": 0.0,
+   "ate": 9.4,
+   "txt": "",
+   "imagens": [
+    {
+     "de": 0.0,
+     "ate": 9.4,
+     "fonte": "IMG_2188",
+     "ini": 1.4
+    }
+   ],
+   "som": null
+  },
+  {
+   "id": "lanches",
+   "de": 9.4,
+   "ate": 23.4,
+   "txt": "",
+   "imagens": [
+    {
+     "de": 9.4,
+     "ate": 12.4,
+     "fonte": "IMG_2180",
+     "ini": 0.2
+    },
+    {
+     "de": 12.4,
+     "ate": 15.0,
+     "fonte": "IMG_2181",
+     "ini": 6.0
+    },
+    {
+     "de": 15.0,
+     "ate": 17.4,
+     "fonte": "IMG_2181",
+     "ini": 11.0
+    },
+    {
+     "de": 17.4,
+     "ate": 19.8,
+     "fonte": "IMG_2191",
+     "ini": 2.2
+    },
+    {
+     "de": 19.8,
+     "ate": 23.4,
+     "fonte": "IMG_2192",
+     "ini": 98.6
+    }
+   ],
+   "som": null
+  },
+  {
+   "id": "cardapio",
+   "de": 23.4,
+   "ate": 26.4,
+   "txt": "",
+   "imagens": [
+    {
+     "de": 23.4,
+     "ate": 26.4,
+     "fonte": "IMG_2186",
+     "ini": 6.5
+    }
+   ],
+   "som": null
+  },
+  {
+   "id": "fecho",
+   "de": 26.4,
+   "ate": 30.0,
+   "txt": "",
+   "imagens": [
+    {
+     "de": 26.4,
+     "ate": 30.0,
+     "fonte": "IMG_2185",
+     "ini": 0.2
+    }
+   ],
+   "som": null
+  }
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "total": 95.6,
+ "fps": 30,
+ "trechos": [
+  {
+   "id": "pergunta",
+   "de": 0.0,
+   "ate": 5.4,
+   "txt": "Parece que o lanche fica mais gostoso ainda quando... Rapaz, qual o segredo pra um hambúrguer tão perfeito?",
+   "imagens": [
+    {
+     "de": 0.0,
+     "ate": 5.4,
+     "fonte": "IMG_2201",
+     "ini": 15.7
+    }
+   ],
+   "som": [
+    "IMG_2201",
+    15.7,
+    21.1
+   ]
+  },
+  {
+   "id": "resposta1",
+   "de": 5.4,
+   "ate": 12.9,
+   "txt": "Fernanda, não sei se é difícil ou é fácil de responder. Porque...",
+   "imagens": [
+    {
+     "de": 5.4,
+     "ate": 12.9,
+     "fonte": "IMG_2201",
+     "ini": 24.85
+    }
+   ],
+   "som": [
+    "IMG_2201",
+    24.85,
+    32.35
+   ]
+  },
+  {
+   "id": "resposta2",
+   "de": 12.9,
+   "ate": 92.0,
+   "txt": "Só pra você ter noção, cada lanche desse aqui parece ser simples pros olhos de muitos, mas pra eu que criei, inclusive esse aí é o The Noite, esse aí que eu desenvolvi com a minha esposa, então cada lanche desse, Fernanda, acho que ele foi produzido em média aí umas 20 vezes. Eu tô colocando em média. Teve lanche, acho que o Smash mesmo foi produzido mais de 20 vezes. Tipo de queijo, tipo de cebola, em que posição a cebola ia ficar, o ponto da carne, o pão chapeado, pão não chapeado, a textura do pão, quantos dias o pão tá bom. Enfim, cada lanche desse aqui, é por isso que você consegue identificar o nível de qualidade na primeira mordida que você dá. É justamente por isso, a preocupação da gente em desenvolver um lanche. E aí vai a técnica quando chega na cozinha, do chapeiro aplicar cada técnica que eu aperfeiçoei em casa. Eu passei pra ele, a gente treinou junto e ele aplica isso aqui. É justamente que consegue passar esse nível de qualidade pra vocês. Então, cara, é isso, seja feliz.",
+   "imagens": [
+    {
+     "de": 12.9,
+     "ate": 14.7,
+     "fonte": "IMG_2181",
+     "ini": 5.5
+    },
+    {
+     "de": 14.7,
+     "ate": 39.1,
+     "fonte": "IMG_2201",
+     "ini": 36.6
+    },
+    {
+     "de": 39.1,
+     "ate": 42.3,
+     "fonte": "IMG_2180",
+     "ini": 8.0
+    },
+    {
+     "de": 42.3,
+     "ate": 45.9,
+     "fonte": "IMG_2201",
+     "ini": 64.2
+    },
+    {
+     "de": 45.9,
+     "ate": 48.9,
+     "fonte": "IMG_2181",
+     "ini": 12.5
+    },
+    {
+     "de": 48.9,
+     "ate": 92.0,
+     "fonte": "IMG_2201",
+     "ini": 70.8
+    }
+   ],
+   "som": [
+    "IMG_2201",
+    34.8,
+    113.9
+   ]
+  },
+  {
+   "id": "fecho",
+   "de": 92.0,
+   "ate": 95.6,
+   "txt": "",
+   "imagens": [
+    {
+     "de": 92.0,
+     "ate": 95.6,
+     "fonte": "IMG_2185",
+     "ini": 0.2
+    }
+   ],
+   "som": null
+  }
+ ]
+}

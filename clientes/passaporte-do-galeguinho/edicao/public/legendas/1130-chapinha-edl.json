@@ -1,0 +1,139 @@
+{
+ "total": 76.14,
+ "fps": 30,
+ "trechos": [
+  {
+   "id": "chapinha1",
+   "de": 0.0,
+   "ate": 10.58,
+   "txt": "Eu tinha uma chapinha pequenininha em casa. E aí acaba aquela questão: às vezes você espera fazer a coisa certa só quando você tiver o material bom.",
+   "imagens": [
+    {
+     "de": 0.0,
+     "ate": 10.58,
+     "fonte": "IMG_2202",
+     "ini": 1.62
+    }
+   ],
+   "som": [
+    "IMG_2202",
+    1.62,
+    12.2
+   ]
+  },
+  {
+   "id": "chapinha2",
+   "de": 10.58,
+   "ate": 19.28,
+   "txt": "Uma chapinha pequena, acho que 30 por 25. Bem fininha ali, mas eu fui testando. Testando, testando, testando. Eu juro a você.",
+   "imagens": [
+    {
+     "de": 10.58,
+     "ate": 12.18,
+     "fonte": "IMG_2180",
+     "ini": 1.0
+    },
+    {
+     "de": 12.18,
+     "ate": 19.28,
+     "fonte": "IMG_2202",
+     "ini": 17.02
+    }
+   ],
+   "som": [
+    "IMG_2202",
+    15.42,
+    24.12
+   ]
+  },
+  {
+   "id": "testes",
+   "de": 19.28,
+   "ate": 54.87,
+   "txt": "Esse galegão aqui, ele parece ser simples, mas esse lanche aqui eu fiz ele, acho que umas 12 ou 14 vezes, porque aí eu testei altura de carne, diâmetro de carne, se ia casar com pão, qual era a hora certa de eu virar essa carne lá em cima da chapa, maionese na base, maionese não, maionese na parte superior do pão, não. Enfim, eu saí testando de todas as formas. E aí quando eu mordia, eu dizia não, aí eu mudava. Aí teve uma vez que eu mordi, eu disse: cara, é isso aqui.",
+   "imagens": [
+    {
+     "de": 19.28,
+     "ate": 21.08,
+     "fonte": "IMG_2181",
+     "ini": 7.0
+    },
+    {
+     "de": 21.08,
+     "ate": 40.08,
+     "fonte": "IMG_2202",
+     "ini": 29.65
+    },
+    {
+     "de": 40.08,
+     "ate": 43.08,
+     "fonte": "IMG_2180",
+     "ini": 10.0
+    },
+    {
+     "de": 43.08,
+     "ate": 54.87,
+     "fonte": "IMG_2202",
+     "ini": 51.65
+    }
+   ],
+   "som": [
+    "IMG_2202",
+    27.85,
+    63.44
+   ]
+  },
+  {
+   "id": "receita",
+   "de": 54.87,
+   "ate": 72.54,
+   "txt": "O que foi que eu fiz? Ah, eu selei o pão, eu deixei a carne nesse ponto aqui, eu botei esse queijo, eu botei essa maionese. Então é isso aqui. Aí fui lá pro papel, escrevi tudo e pronto, o Galeguinho, ele tá montado. Agora vamos pro outro. E aí eu fui fazendo isso com todos os lanches que a gente tem no cardápio.",
+   "imagens": [
+    {
+     "de": 54.87,
+     "ate": 56.47,
+     "fonte": "IMG_2181",
+     "ini": 13.5
+    },
+    {
+     "de": 56.47,
+     "ate": 67.47,
+     "fonte": "IMG_2202",
+     "ini": 66.88
+    },
+    {
+     "de": 67.47,
+     "ate": 70.27,
+     "fonte": "IMG_2186",
+     "ini": 7.0
+    },
+    {
+     "de": 70.27,
+     "ate": 72.54,
+     "fonte": "IMG_2202",
+     "ini": 80.68
+    }
+   ],
+   "som": [
+    "IMG_2202",
+    65.28,
+    82.95
+   ]
+  },
+  {
+   "id": "fecho",
+   "de": 72.54,
+   "ate": 76.14,
+   "txt": "",
+   "imagens": [
+    {
+     "de": 72.54,
+     "ate": 76.14,
+     "fonte": "IMG_2181",
+     "ini": 0.5
+    }
+   ],
+   "som": null
+  }
+ ]
+}

@@ -57,6 +57,14 @@
   pediu tal carne, vai tal carne" e o padrão de higiene de todo dia). 2 min 35 s, em
   `edicao/out/2026-11-05-visita-acougue-diniz-v3.mp4`. **Esperando a aprovação da Talyta** pra ir pro Drive (`VIDEO EDITADO`).
 
+**Diária de 2026-11-24, noite na casa (editada em 2026-12-05)**
+- 11 brutos (IMG_2180 a IMG_2202) subidos na raiz da pasta do cliente no Drive em 30/11. Viraram 6 vídeos: "lanche
+  simples" (o Burguer Galeguinho, 1 min 9 s), "cliente mais difícil" (1 min 27 s), "segredo do hambúrguer" (1 min 36 s,
+  a Fernanda pergunta), "comecei numa chapinha" (1 min 16 s), chamada da série de dúvidas (24 s) e uma montagem sem fala
+  com o truque do cardápio (30 s). Finais em `edicao/out/1130-final/`; escolhas e conferência em `edicao/scripts/1130/`
+  (`trechos.py`, `REVISAR.md`). **Esperando a aprovação da Talyta.** Aprovados, vão pro Drive (`VIDEO EDITADO`), o
+  B-roll aproveitável vai pra `BRUTO/B-ROLL/2026-11-24 · noite na casa/` e o resto dos brutos sai (pedido dela).
+
 **Capas de destaque (2026-09-30)**
 - 7 capas novas (Clientes, Carnaval2026, Melhores do Ano, Em Ação, Carnalaje, Molhos, Equipe), lettering
   manuscrito + Anton dourado com aro fino, em `IDENTIDADE VISUAL/PERFIL/CAPAS DE DESTAQUE` no Drive do cliente.
