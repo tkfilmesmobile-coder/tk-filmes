@@ -1,0 +1,44 @@
+[
+ {"id": "2026-12-carrossel-lanche-simples", "paginas": [
+  {"tipo": "capa", "foto": "posts/2026-12/_fotos/IMG_2181-012.0.jpg", "foco": "50% 55%", "chamada": "PARECE SIMPLES?", "apoio": "maionese, blend e queijo", "titulo": "Mas não é", "tamanho": 150},
+  {"tipo": "texto", "foto": "posts/2026-12/_fotos/IMG_2190-002.2.jpg", "foco": "50% 22%", "chamada": "SÓ TRÊS COISAS", "titulo": "Maionese base, blend de 160 e o queijo", "tamanho": 74, "texto": "Um lanche <b>bem montado</b>, estratégico, que traz muita identidade e transmite muito sabor."},
+  {"tipo": "texto", "foto": "posts/2026-12/_fotos/IMG_2192-119.7.jpg", "foco": "50% 16%", "chamada": "NA MORDIDA", "titulo": "O que tu sente", "tamanho": 84, "lista": ["a maionese na base", "a cor da carne por dentro", "a suculência e a crostazinha embaixo", "o queijo coberto pela maionese"]},
+  {"tipo": "texto", "foto": "posts/2026-12/_fotos/IMG_2192-140.6.jpg", "foco": "50% 14%", "chamada": "E NÃO PODE FALTAR", "titulo": "A maionese de cenoura", "tamanho": 84, "texto": "“Você não vai encontrar em lugar nenhum essa maionese de cenoura.”"},
+  {"tipo": "fim", "foto": "posts/2026-12/_fotos/IMG_2180-002.0.jpg", "foco": "50% 60%"}
+ ]},
+ {"id": "2026-12-carrossel-cliente-dificil", "paginas": [
+  {"tipo": "capa", "foto": "posts/2026-12/_fotos/IMG_2192-020.8.jpg", "foco": "50% 30%", "chamada": "PERGUNTA DIFÍCIL", "apoio": "quem é mais difícil de atender?", "titulo": "Quem já sabe ou quem tá na dúvida", "tamanho": 92},
+  {"tipo": "texto", "foto": "posts/2026-12/_fotos/IMG_2181-004.0.jpg", "foco": "50% 55%", "chamada": "PRA ELE, É ESSE", "titulo": "Quem já sabe", "tamanho": 90, "texto": "Conhece cada item do lanche. Sente se a carne foi mal passada, se tem sal a mais, se o <b>bacon tá crocante</b>, se a cebola caramelizada veio a mais."},
+  {"tipo": "texto", "foto": "posts/2026-12/_fotos/IMG_2192-099.0.jpg", "foco": "50% 18%", "chamada": "SEM MARGEM", "titulo": "Com esse, não dá pra errar", "tamanho": 84, "texto": "“A gente não pode errar de maneira alguma com esse cliente.”"},
+  {"tipo": "texto", "foto": "posts/2026-12/_fotos/IMG_2186-006.5.jpg", "foco": "50% 40%", "chamada": "E QUEM TÁ NA DÚVIDA?", "titulo": "A gente indica", "tamanho": 90, "texto": "O lanche em que a gente mais tem confiança, até tu voltar e dizer: “Galeguinho, eu quero <b>aquele lá</b> que você me indicou.”"},
+  {"tipo": "fim", "foto": "posts/2026-12/_fotos/IMG_2185-000.5.jpg", "foco": "50% 40%"}
+ ]},
+ {"id": "2026-12-carrossel-segredo", "paginas": [
+  {"tipo": "capa", "foto": "posts/2026-12/_fotos/IMG_2201-016.5.jpg", "foco": "50% 35%", "chamada": "A FERNANDA PERGUNTOU", "apoio": "qual o segredo pra um", "titulo": "Hambúrguer tão perfeito?", "tamanho": 104},
+  {"tipo": "texto", "foto": "posts/2026-12/_fotos/IMG_2181-012.0.jpg", "foco": "50% 55%", "chamada": "O SEGREDO", "titulo": "Umas 20 vezes", "tamanho": 110, "texto": "Cada lanche do cardápio foi produzido, em média, <b>umas 20 vezes</b> até ficar do jeito certo. O Smash passou disso."},
+  {"tipo": "texto", "foto": "posts/2026-12/_fotos/IMG_2180-009.0.jpg", "foco": "50% 60%", "chamada": "TUDO TESTADO", "titulo": "Até o pão", "tamanho": 90, "lista": ["tipo de queijo e de cebola", "em que posição a cebola fica", "o ponto da carne", "pão chapeado ou não", "quantos dias o pão fica bom"]},
+  {"tipo": "texto", "foto": "posts/2026-12/_fotos/IMG_2201-091.0.jpg", "foco": "50% 18%", "chamada": "DA CASA PRA COZINHA", "titulo": "Treinado junto", "tamanho": 90, "texto": "Cada técnica foi passada pro chapeiro e treinada junto. É por isso que tu sente a qualidade <b>na primeira mordida</b>."},
+  {"tipo": "fim", "foto": "posts/2026-12/_fotos/IMG_2192-119.7.jpg", "foco": "50% 40%"}
+ ]},
+ {"id": "2026-12-carrossel-chapinha", "paginas": [
+  {"tipo": "capa", "foto": "posts/2026-12/_fotos/IMG_2202-028.4.jpg", "foco": "50% 24%", "chamada": "COMO TUDO COMEÇOU", "apoio": "numa chapinha de", "titulo": "30 por 25", "tamanho": 150},
+  {"tipo": "texto", "foto": "posts/2026-12/_fotos/IMG_2202-008.5.jpg", "foco": "50% 20%", "chamada": "SEM ESPERAR", "titulo": "O equipamento bom", "tamanho": 84, "texto": "“Às vezes você espera fazer a coisa certa só quando tiver o material bom.” Ele começou com uma <b>chapinha pequenininha</b> em casa e foi testando."},
+  {"tipo": "texto", "foto": "posts/2026-12/_fotos/IMG_2181-008.5.jpg", "foco": "50% 55%", "chamada": "O GALEGUINHO", "titulo": "12 ou 14 vezes", "tamanho": 100, "lista": ["a altura da carne", "o diâmetro da carne", "se casava com o pão", "a hora certa de virar na chapa", "maionese na base ou em cima"]},
+  {"tipo": "texto", "foto": "posts/2026-12/_fotos/IMG_2190-022.0.jpg", "foco": "50% 16%", "chamada": "ATÉ A MORDIDA CERTA", "titulo": "“Cara, é isso aqui”", "tamanho": 90, "texto": "Aí foi tudo pro papel: o pão, o ponto da carne, o queijo e a maionese. E foi assim com <b>cada lanche</b> do cardápio."},
+  {"tipo": "fim", "foto": "posts/2026-12/_fotos/IMG_2188-000.3.jpg", "foco": "50% 55%"}
+ ]},
+ {"id": "2026-12-carrossel-duvidas", "paginas": [
+  {"tipo": "capa", "foto": "posts/2026-12/_fotos/IMG_2189-018.0.jpg", "foco": "50% 30%", "chamada": "PERGUNTA E RESPOSTA", "apoio": "o Galeguinho", "titulo": "Tira tuas dúvidas", "tamanho": 120},
+  {"tipo": "texto", "foto": "posts/2026-12/_fotos/IMG_2185-000.5.jpg", "foco": "50% 40%", "chamada": "VOCÊS PERGUNTARAM", "titulo": "De onde vem a carne?", "tamanho": 84, "texto": "Do <b>Açougue Diniz</b>, aqui de São José da Laje. A carne é buscada todo dia."},
+  {"tipo": "texto", "foto": "posts/2026-12/_fotos/IMG_2201-120.0.jpg", "foco": "50% 22%", "chamada": "VOCÊS PERGUNTARAM", "titulo": "Qual o segredo?", "tamanho": 90, "texto": "Cada lanche foi testado <b>umas 20 vezes</b> antes de entrar no cardápio."},
+  {"tipo": "texto", "foto": "posts/2026-12/_fotos/IMG_2191-003.0.jpg", "foco": "50% 22%", "chamada": "VOCÊS PERGUNTARAM", "titulo": "Quem é mais difícil de atender?", "tamanho": 80, "texto": "Quem já sabe o pedido de cor. <b>Com esse, não dá pra errar.</b>"},
+  {"tipo": "capa", "foto": "posts/2026-12/_fotos/IMG_2180-009.0.jpg", "foco": "50% 60%", "chamada": "E TU?", "apoio": "manda tua pergunta", "titulo": "Nos comentários", "tamanho": 120}
+ ]},
+ {"id": "2026-12-carrossel-pedido-chegou", "paginas": [
+  {"tipo": "capa", "foto": "posts/2026-12/_fotos/IMG_2188-011.2.jpg", "foco": "50% 55%", "chamada": "CONTA COMIGO", "apoio": "a mesa tá", "titulo": "Vazia?", "tamanho": 170},
+  {"tipo": "capa", "foto": "posts/2026-12/_fotos/IMG_2188-000.3.jpg", "foco": "50% 50%", "chamada": "1, 2, 3...", "apoio": "o pedido", "titulo": "Chegou", "tamanho": 170},
+  {"tipo": "capa", "foto": "posts/2026-12/_fotos/IMG_2181-012.0.jpg", "foco": "50% 55%", "chamada": "OLHA ISSO", "apoio": "o queijo", "titulo": "Derretendo", "tamanho": 150},
+  {"tipo": "capa", "foto": "posts/2026-12/_fotos/IMG_2186-006.5.jpg", "foco": "50% 40%", "chamada": "TÁ NO CARDÁPIO", "apoio": "e o teu,", "titulo": "Qual vai ser?", "tamanho": 130},
+  {"tipo": "fim", "foto": "posts/2026-12/_fotos/IMG_2180-002.0.jpg", "foco": "50% 60%"}
+ ]}
+]

@@ -64,6 +64,7 @@
   com o truque do cardápio (30 s). Finais em `edicao/out/1130-final/`; escolhas e conferência em `edicao/scripts/1130/`
   (`trechos.py`, `REVISAR.md`). **Esperando a aprovação da Talyta.** Aprovados, vão pro Drive (`VIDEO EDITADO`), o
   B-roll aproveitável vai pra `BRUTO/B-ROLL/2026-11-24 · noite na casa/` e o resto dos brutos sai (pedido dela).
+- 2026-12-05: a Talyta pediu pra postar já o vídeo do segredo (a Fernanda pergunta) e um carrossel de cada vídeo. Prontos em `posts/2026-12/`: o reels (`2026-12-05-video-segredo-do-hamburguer`, com legenda e 3 stories) e 6 carrosséis de 5 páginas (`2026-12-carrossel-*`, gerador `modelos/carrossel.py`). **Nada publicado:** o token do Instagram do Galeguinho não está no `.env` deste computador e a conta dele não está na Post for Me.
 
 **Capas de destaque (2026-09-30)**
 - 7 capas novas (Clientes, Carnaval2026, Melhores do Ano, Em Ação, Carnalaje, Molhos, Equipe), lettering
