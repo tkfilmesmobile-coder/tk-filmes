@@ -62,7 +62,7 @@
   simples" (o Burguer Galeguinho, 1 min 9 s), "cliente mais difícil" (1 min 27 s), "segredo do hambúrguer" (1 min 36 s,
   a Fernanda pergunta), "comecei numa chapinha" (1 min 16 s), chamada da série de dúvidas (24 s) e uma montagem sem fala
   com o truque do cardápio (30 s). Finais em `edicao/out/1130-final/`; escolhas e conferência em `edicao/scripts/1130/`
-  (`trechos.py`, `REVISAR.md`). **Esperando a aprovação da Talyta.** Aprovados, vão pro Drive (`VIDEO EDITADO`), o
+  (`trechos.py`, `REVISAR.md`). **No Drive desde 2026-12-05** (`VIDEO EDITADO/2026-11-24 · <título>`, um por pasta; carrosséis em `POSTS/2026-12`). Falta a Talyta aprovar a separação: o
   B-roll aproveitável vai pra `BRUTO/B-ROLL/2026-11-24 · noite na casa/` e o resto dos brutos sai (pedido dela).
 - 2026-12-05: a Talyta pediu pra postar já o vídeo do segredo (a Fernanda pergunta) e um carrossel de cada vídeo. Prontos em `posts/2026-12/`: o reels (`2026-12-05-video-segredo-do-hamburguer`, com legenda e 3 stories) e 6 carrosséis de 5 páginas (`2026-12-carrossel-*`, gerador `modelos/carrossel.py`). **Nada publicado:** o token do Instagram do Galeguinho não está no `.env` deste computador e a conta dele não está na Post for Me.
 
