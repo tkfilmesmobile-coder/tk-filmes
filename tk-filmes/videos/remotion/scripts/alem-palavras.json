@@ -1,0 +1,892 @@
+[
+{
+"texto": "O",
+"ini": 0.03,
+"fim": 0.43
+},
+{
+"texto": "marketing",
+"ini": 0.43,
+"fim": 0.95
+},
+{
+"texto": "vai",
+"ini": 0.95,
+"fim": 1.43
+},
+{
+"texto": "muito",
+"ini": 1.43,
+"fim": 1.95
+},
+{
+"texto": "além",
+"ini": 1.95,
+"fim": 2.21
+},
+{
+"texto": "da",
+"ini": 2.21,
+"fim": 2.39
+},
+{
+"texto": "internet",
+"ini": 2.39,
+"fim": 2.89
+},
+{
+"texto": "e",
+"ini": 2.89,
+"fim": 3.12
+},
+{
+"texto": "muita",
+"ini": 3.12,
+"fim": 3.68
+},
+{
+"texto": "empresa",
+"ini": 3.68,
+"fim": 4.26
+},
+{
+"texto": "precisa",
+"ini": 4.26,
+"fim": 5.2
+},
+{
+"texto": "entender",
+"ini": 5.2,
+"fim": 5.74
+},
+{
+"texto": "isso.",
+"ini": 5.74,
+"fim": 6.08
+},
+{
+"texto": "A",
+"ini": 6.11,
+"fim": 6.59
+},
+{
+"texto": "experiência",
+"ini": 6.59,
+"fim": 7.17
+},
+{
+"texto": "física",
+"ini": 7.17,
+"fim": 7.89
+},
+{
+"texto": "da",
+"ini": 7.89,
+"fim": 8.09
+},
+{
+"texto": "sua",
+"ini": 8.09,
+"fim": 8.27
+},
+{
+"texto": "marca",
+"ini": 8.27,
+"fim": 8.59
+},
+{
+"texto": "também",
+"ini": 8.59,
+"fim": 9.01
+},
+{
+"texto": "comunica.",
+"ini": 9.01,
+"fim": 9.69
+},
+{
+"texto": "E",
+"ini": 9.83,
+"fim": 10.11
+},
+{
+"texto": "isso",
+"ini": 10.11,
+"fim": 10.35
+},
+{
+"texto": "também",
+"ini": 10.35,
+"fim": 11.03
+},
+{
+"texto": "é",
+"ini": 11.03,
+"fim": 11.29
+},
+{
+"texto": "marketing.",
+"ini": 11.29,
+"fim": 11.65
+},
+{
+"texto": "A",
+"ini": 11.93,
+"fim": 12.05
+},
+{
+"texto": "forma",
+"ini": 12.05,
+"fim": 12.29
+},
+{
+"texto": "como",
+"ini": 12.29,
+"fim": 12.51
+},
+{
+"texto": "você",
+"ini": 12.51,
+"fim": 12.81
+},
+{
+"texto": "recebe",
+"ini": 12.81,
+"fim": 13.19
+},
+{
+"texto": "alguém,",
+"ini": 13.19,
+"fim": 13.49
+},
+{
+"texto": "personaliza",
+"ini": 13.67,
+"fim": 14.31
+},
+{
+"texto": "materiais",
+"ini": 14.31,
+"fim": 15.15
+},
+{
+"texto": "físicos,",
+"ini": 15.15,
+"fim": 15.79
+},
+{
+"texto": "apresenta",
+"ini": 16.23,
+"fim": 16.79
+},
+{
+"texto": "a",
+"ini": 16.79,
+"fim": 16.95
+},
+{
+"texto": "sua",
+"ini": 16.95,
+"fim": 17.11
+},
+{
+"texto": "empresa,",
+"ini": 17.11,
+"fim": 17.69
+},
+{
+"texto": "tudo",
+"ini": 17.88,
+"fim": 18.14
+},
+{
+"texto": "isso",
+"ini": 18.14,
+"fim": 18.54
+},
+{
+"texto": "comunica.",
+"ini": 18.54,
+"fim": 19.13
+},
+{
+"texto": "Nesse",
+"ini": 19.16,
+"fim": 19.71
+},
+{
+"texto": "projeto,",
+"ini": 19.71,
+"fim": 20.21
+},
+{
+"texto": "por",
+"ini": 20.39,
+"fim": 20.47
+},
+{
+"texto": "exemplo,",
+"ini": 20.47,
+"fim": 20.75
+},
+{
+"texto": "eu",
+"ini": 20.95,
+"fim": 21.05
+},
+{
+"texto": "produzi",
+"ini": 21.05,
+"fim": 21.39
+},
+{
+"texto": "manualmente",
+"ini": 21.39,
+"fim": 22.29
+},
+{
+"texto": "cada",
+"ini": 22.29,
+"fim": 22.75
+},
+{
+"texto": "card",
+"ini": 22.75,
+"fim": 23.17
+},
+{
+"texto": "com",
+"ini": 23.17,
+"fim": 23.45
+},
+{
+"texto": "a",
+"ini": 23.45,
+"fim": 23.55
+},
+{
+"texto": "identidade",
+"ini": 23.55,
+"fim": 24.23
+},
+{
+"texto": "visual",
+"ini": 24.23,
+"fim": 24.91
+},
+{
+"texto": "da",
+"ini": 24.91,
+"fim": 25.15
+},
+{
+"texto": "empresa",
+"ini": 25.15,
+"fim": 25.67
+},
+{
+"texto": "Como",
+"ini": 25.67,
+"fim": 26.25
+},
+{
+"texto": "apoio",
+"ini": 26.25,
+"fim": 26.95
+},
+{
+"texto": "para",
+"ini": 26.95,
+"fim": 27.11
+},
+{
+"texto": "as",
+"ini": 27.11,
+"fim": 27.23
+},
+{
+"texto": "meninas",
+"ini": 27.23,
+"fim": 27.55
+},
+{
+"texto": "que",
+"ini": 27.55,
+"fim": 27.77
+},
+{
+"texto": "iriam",
+"ini": 27.77,
+"fim": 28.15
+},
+{
+"texto": "apresentar",
+"ini": 28.15,
+"fim": 28.93
+},
+{
+"texto": "Já",
+"ini": 28.93,
+"fim": 29.31
+},
+{
+"texto": "com",
+"ini": 29.31,
+"fim": 29.59
+},
+{
+"texto": "todo",
+"ini": 29.59,
+"fim": 29.97
+},
+{
+"texto": "o",
+"ini": 29.97,
+"fim": 30.11
+},
+{
+"texto": "roteiro",
+"ini": 30.11,
+"fim": 30.53
+},
+{
+"texto": "pré",
+"ini": 30.53,
+"fim": 30.87
+},
+{
+"texto": "-pronto,",
+"ini": 30.87,
+"fim": 31.55
+},
+{
+"texto": "com",
+"ini": 31.69,
+"fim": 31.81
+},
+{
+"texto": "todas",
+"ini": 31.81,
+"fim": 32.01
+},
+{
+"texto": "as",
+"ini": 32.01,
+"fim": 32.67
+},
+{
+"texto": "perguntas",
+"ini": 32.67,
+"fim": 33.31
+},
+{
+"texto": "estrategicamente",
+"ini": 33.31,
+"fim": 34.27
+},
+{
+"texto": "pensadas",
+"ini": 34.27,
+"fim": 34.95
+},
+{
+"texto": "Para",
+"ini": 34.95,
+"fim": 35.43
+},
+{
+"texto": "convidados,",
+"ini": 35.43,
+"fim": 36.23
+},
+{
+"texto": "donos",
+"ini": 36.47,
+"fim": 36.95
+},
+{
+"texto": "e",
+"ini": 36.95,
+"fim": 37.11
+},
+{
+"texto": "etc",
+"ini": 37.11,
+"fim": 37.49
+},
+{
+"texto": "Também",
+"ini": 37.49,
+"fim": 38.19
+},
+{
+"texto": "produzimos",
+"ini": 38.19,
+"fim": 38.69
+},
+{
+"texto": "um",
+"ini": 38.69,
+"fim": 39.11
+},
+{
+"texto": "microfone",
+"ini": 39.11,
+"fim": 40.23
+},
+{
+"texto": "personalizado",
+"ini": 40.23,
+"fim": 41.51
+},
+{
+"texto": "com",
+"ini": 41.51,
+"fim": 41.71
+},
+{
+"texto": "a",
+"ini": 41.71,
+"fim": 41.79
+},
+{
+"texto": "identidade",
+"ini": 41.79,
+"fim": 42.13
+},
+{
+"texto": "da",
+"ini": 42.13,
+"fim": 42.31
+},
+{
+"texto": "empresa",
+"ini": 42.31,
+"fim": 42.75
+},
+{
+"texto": "E",
+"ini": 42.75,
+"fim": 43.25
+},
+{
+"texto": "fora",
+"ini": 43.25,
+"fim": 43.73
+},
+{
+"texto": "também",
+"ini": 43.73,
+"fim": 44.19
+},
+{
+"texto": "a",
+"ini": 44.19,
+"fim": 44.57
+},
+{
+"texto": "identidade",
+"ini": 44.57,
+"fim": 45.09
+},
+{
+"texto": "visual",
+"ini": 45.09,
+"fim": 45.61
+},
+{
+"texto": "digital",
+"ini": 45.61,
+"fim": 46.93
+},
+{
+"texto": "Com",
+"ini": 46.93,
+"fim": 47.65
+},
+{
+"texto": "stories",
+"ini": 47.65,
+"fim": 48.37
+},
+{
+"texto": "personalizados,",
+"ini": 48.37,
+"fim": 49.75
+},
+{
+"texto": "figurinhas",
+"ini": 49.91,
+"fim": 50.65
+},
+{
+"texto": "Com",
+"ini": 50.65,
+"fim": 50.97
+},
+{
+"texto": "tudo",
+"ini": 50.97,
+"fim": 51.25
+},
+{
+"texto": "combinando",
+"ini": 51.25,
+"fim": 51.85
+},
+{
+"texto": "com",
+"ini": 51.85,
+"fim": 52.33
+},
+{
+"texto": "o",
+"ini": 52.33,
+"fim": 52.65
+},
+{
+"texto": "nosso",
+"ini": 52.65,
+"fim": 52.99
+},
+{
+"texto": "objetivo",
+"ini": 52.99,
+"fim": 53.83
+},
+{
+"texto": "para",
+"ini": 53.83,
+"fim": 54.19
+},
+{
+"texto": "aquele",
+"ini": 54.19,
+"fim": 54.43
+},
+{
+"texto": "evento",
+"ini": 54.43,
+"fim": 54.71
+},
+{
+"texto": "Aqui",
+"ini": 54.74,
+"fim": 55.23
+},
+{
+"texto": "a",
+"ini": 55.23,
+"fim": 55.39
+},
+{
+"texto": "gente",
+"ini": 55.39,
+"fim": 55.61
+},
+{
+"texto": "não",
+"ini": 55.61,
+"fim": 56.01
+},
+{
+"texto": "está",
+"ini": 56.01,
+"fim": 56.23
+},
+{
+"texto": "falando",
+"ini": 56.23,
+"fim": 56.61
+},
+{
+"texto": "Sobre",
+"ini": 56.61,
+"fim": 56.95
+},
+{
+"texto": "um",
+"ini": 56.95,
+"fim": 57.11
+},
+{
+"texto": "evento",
+"ini": 57.11,
+"fim": 57.55
+},
+{
+"texto": "mais",
+"ini": 57.55,
+"fim": 57.89
+},
+{
+"texto": "grandioso",
+"ini": 57.89,
+"fim": 58.45
+},
+{
+"texto": "Ou",
+"ini": 58.45,
+"fim": 58.59
+},
+{
+"texto": "gastar",
+"ini": 58.59,
+"fim": 59.07
+},
+{
+"texto": "mais",
+"ini": 59.07,
+"fim": 59.31
+},
+{
+"texto": "dinheiro",
+"ini": 59.31,
+"fim": 59.65
+},
+{
+"texto": "Na",
+"ini": 59.65,
+"fim": 60.19
+},
+{
+"texto": "verdade",
+"ini": 60.19,
+"fim": 60.65
+},
+{
+"texto": "é",
+"ini": 60.65,
+"fim": 61.03
+},
+{
+"texto": "sobre",
+"ini": 61.03,
+"fim": 61.31
+},
+{
+"texto": "entender",
+"ini": 61.31,
+"fim": 61.71
+},
+{
+"texto": "Que",
+"ini": 61.71,
+"fim": 61.95
+},
+{
+"texto": "cada",
+"ini": 61.95,
+"fim": 62.31
+},
+{
+"texto": "ponto",
+"ini": 62.31,
+"fim": 62.77
+},
+{
+"texto": "de",
+"ini": 62.77,
+"fim": 62.95
+},
+{
+"texto": "contato",
+"ini": 62.95,
+"fim": 63.43
+},
+{
+"texto": "com",
+"ini": 63.43,
+"fim": 63.65
+},
+{
+"texto": "o",
+"ini": 63.65,
+"fim": 63.87
+},
+{
+"texto": "seu",
+"ini": 63.87,
+"fim": 64.05
+},
+{
+"texto": "cliente",
+"ini": 64.05,
+"fim": 64.47
+},
+{
+"texto": "É",
+"ini": 64.47,
+"fim": 64.57
+},
+{
+"texto": "uma",
+"ini": 64.57,
+"fim": 64.69
+},
+{
+"texto": "oportunidade",
+"ini": 64.69,
+"fim": 65.45
+},
+{
+"texto": "De",
+"ini": 65.45,
+"fim": 66.01
+},
+{
+"texto": "construir",
+"ini": 66.01,
+"fim": 66.69
+},
+{
+"texto": "valor",
+"ini": 66.69,
+"fim": 67.33
+},
+{
+"texto": "Gerar",
+"ini": 67.33,
+"fim": 68.31
+},
+{
+"texto": "percepção",
+"ini": 68.31,
+"fim": 69.11
+},
+{
+"texto": "E",
+"ini": 69.11,
+"fim": 69.55
+},
+{
+"texto": "fortalecer",
+"ini": 69.55,
+"fim": 70.71
+},
+{
+"texto": "a",
+"ini": 70.71,
+"fim": 70.85
+},
+{
+"texto": "sua",
+"ini": 70.85,
+"fim": 71.03
+},
+{
+"texto": "marca",
+"ini": 71.03,
+"fim": 71.39
+},
+{
+"texto": "E",
+"ini": 71.42,
+"fim": 71.85
+},
+{
+"texto": "é",
+"ini": 71.85,
+"fim": 71.99
+},
+{
+"texto": "justamente",
+"ini": 71.99,
+"fim": 72.67
+},
+{
+"texto": "Esse",
+"ini": 72.67,
+"fim": 73.55
+},
+{
+"texto": "tipo",
+"ini": 73.55,
+"fim": 73.83
+},
+{
+"texto": "de",
+"ini": 73.83,
+"fim": 73.97
+},
+{
+"texto": "cuidado",
+"ini": 73.97,
+"fim": 74.43
+},
+{
+"texto": "Que",
+"ini": 74.43,
+"fim": 74.89
+},
+{
+"texto": "vai",
+"ini": 74.89,
+"fim": 75.23
+},
+{
+"texto": "diferenciar",
+"ini": 75.23,
+"fim": 76.39
+},
+{
+"texto": "uma",
+"ini": 76.39,
+"fim": 76.87
+},
+{
+"texto": "ação",
+"ini": 76.87,
+"fim": 77.35
+},
+{
+"texto": "qualquer",
+"ini": 77.35,
+"fim": 77.81
+},
+{
+"texto": "e",
+"ini": 77.81,
+"fim": 78.33
+},
+{
+"texto": "uma",
+"ini": 78.33,
+"fim": 78.49
+},
+{
+"texto": "ação",
+"ini": 78.49,
+"fim": 78.95
+},
+{
+"texto": "estratégica",
+"ini": 78.95,
+"fim": 80.11
+},
+{
+"texto": "pensada",
+"ini": 80.11,
+"fim": 80.89
+},
+{
+"texto": "com",
+"ini": 80.89,
+"fim": 81.31
+},
+{
+"texto": "marketing",
+"ini": 81.31,
+"fim": 81.81
+},
+{
+"texto": "de",
+"ini": 81.81,
+"fim": 82.21
+},
+{
+"texto": "verdade",
+"ini": 82.21,
+"fim": 82.63
+}
+]

@@ -1,0 +1,2512 @@
+{
+ "arquivo": "IMG_2630",
+ "duracao": 142.68,
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 3.68,
+   "texto": "Recebi um paciente aqui no consultório com dor de dente e queria fazer a extração.",
+   "palavras": [
+    {
+     "p": "Recebi",
+     "ini": 0.12,
+     "fim": 0.34,
+     "conf": 0.95,
+     "ini_w": 0.0
+    },
+    {
+     "p": "um",
+     "ini": 0.34,
+     "fim": 0.46,
+     "conf": 0.92,
+     "ini_w": 0.34
+    },
+    {
+     "p": "paciente",
+     "ini": 0.46,
+     "fim": 0.96,
+     "conf": 1.0,
+     "ini_w": 0.46
+    },
+    {
+     "p": "aqui",
+     "ini": 0.96,
+     "fim": 1.18,
+     "conf": 0.98,
+     "ini_w": 0.96
+    },
+    {
+     "p": "no",
+     "ini": 1.23,
+     "fim": 1.3,
+     "conf": 0.99,
+     "ini_w": 1.18
+    },
+    {
+     "p": "consultório",
+     "ini": 1.3,
+     "fim": 1.86,
+     "conf": 1.0,
+     "ini_w": 1.3
+    },
+    {
+     "p": "com",
+     "ini": 1.86,
+     "fim": 2.0,
+     "conf": 0.97,
+     "ini_w": 1.86
+    },
+    {
+     "p": "dor",
+     "ini": 2.01,
+     "fim": 2.16,
+     "conf": 1.0,
+     "ini_w": 2.0
+    },
+    {
+     "p": "de",
+     "ini": 2.16,
+     "fim": 2.32,
+     "conf": 1.0,
+     "ini_w": 2.16
+    },
+    {
+     "p": "dente",
+     "ini": 2.32,
+     "fim": 2.56,
+     "conf": 1.0,
+     "ini_w": 2.32
+    },
+    {
+     "p": "e",
+     "ini": 2.56,
+     "fim": 2.68,
+     "conf": 0.9,
+     "ini_w": 2.56
+    },
+    {
+     "p": "queria",
+     "ini": 2.68,
+     "fim": 2.9,
+     "conf": 0.99,
+     "ini_w": 2.68
+    },
+    {
+     "p": "fazer",
+     "ini": 2.9,
+     "fim": 3.16,
+     "conf": 1.0,
+     "ini_w": 2.9
+    },
+    {
+     "p": "a",
+     "ini": 3.16,
+     "fim": 3.26,
+     "conf": 0.74,
+     "ini_w": 3.16
+    },
+    {
+     "p": "extração.",
+     "ini": 3.26,
+     "fim": 3.68,
+     "conf": 1.0,
+     "ini_w": 3.26
+    }
+   ]
+  },
+  {
+   "ini": 4.62,
+   "fim": 8.34,
+   "texto": "Porém, conversei com ela que a extração não era a única solução,",
+   "palavras": [
+    {
+     "p": "Porém,",
+     "ini": 4.6,
+     "fim": 5.1,
+     "conf": 1.0,
+     "ini_w": 4.62
+    },
+    {
+     "p": "conversei",
+     "ini": 5.25,
+     "fim": 5.58,
+     "conf": 1.0,
+     "ini_w": 5.1
+    },
+    {
+     "p": "com",
+     "ini": 5.58,
+     "fim": 5.7,
+     "conf": 1.0,
+     "ini_w": 5.58
+    },
+    {
+     "p": "ela",
+     "ini": 5.72,
+     "fim": 5.92,
+     "conf": 1.0,
+     "ini_w": 5.7
+    },
+    {
+     "p": "que",
+     "ini": 5.92,
+     "fim": 6.08,
+     "conf": 0.96,
+     "ini_w": 5.92
+    },
+    {
+     "p": "a",
+     "ini": 6.13,
+     "fim": 6.48,
+     "conf": 1.0,
+     "ini_w": 6.08
+    },
+    {
+     "p": "extração",
+     "ini": 6.48,
+     "fim": 7.12,
+     "conf": 1.0,
+     "ini_w": 6.48
+    },
+    {
+     "p": "não",
+     "ini": 7.15,
+     "fim": 7.24,
+     "conf": 1.0,
+     "ini_w": 7.12
+    },
+    {
+     "p": "era",
+     "ini": 7.29,
+     "fim": 7.44,
+     "conf": 1.0,
+     "ini_w": 7.24
+    },
+    {
+     "p": "a",
+     "ini": 7.48,
+     "fim": 7.52,
+     "conf": 1.0,
+     "ini_w": 7.44
+    },
+    {
+     "p": "única",
+     "ini": 7.52,
+     "fim": 7.76,
+     "conf": 1.0,
+     "ini_w": 7.52
+    },
+    {
+     "p": "solução,",
+     "ini": 7.76,
+     "fim": 8.34,
+     "conf": 1.0,
+     "ini_w": 7.76
+    }
+   ]
+  },
+  {
+   "ini": 8.34,
+   "fim": 11.82,
+   "texto": "que a gente tinha um canal como uma solução pra manter o dente dela na boca.",
+   "palavras": [
+    {
+     "p": "que",
+     "ini": 8.34,
+     "fim": 8.46,
+     "conf": 0.98,
+     "ini_w": 8.34
+    },
+    {
+     "p": "a",
+     "ini": 8.52,
+     "fim": 8.58,
+     "conf": 1.0,
+     "ini_w": 8.46
+    },
+    {
+     "p": "gente",
+     "ini": 8.58,
+     "fim": 8.72,
+     "conf": 1.0,
+     "ini_w": 8.58
+    },
+    {
+     "p": "tinha",
+     "ini": 8.72,
+     "fim": 8.96,
+     "conf": 0.99,
+     "ini_w": 8.72
+    },
+    {
+     "p": "um",
+     "ini": 8.96,
+     "fim": 9.04,
+     "conf": 0.56,
+     "ini_w": 8.96
+    },
+    {
+     "p": "canal",
+     "ini": 9.04,
+     "fim": 9.44,
+     "conf": 1.0,
+     "ini_w": 9.04
+    },
+    {
+     "p": "como",
+     "ini": 9.44,
+     "fim": 9.86,
+     "conf": 0.98,
+     "ini_w": 9.44
+    },
+    {
+     "p": "uma",
+     "ini": 9.86,
+     "fim": 10.0,
+     "conf": 0.99,
+     "ini_w": 9.86
+    },
+    {
+     "p": "solução",
+     "ini": 10.0,
+     "fim": 10.44,
+     "conf": 1.0,
+     "ini_w": 10.0
+    },
+    {
+     "p": "pra",
+     "ini": 10.44,
+     "fim": 10.56,
+     "conf": 0.28,
+     "ini_w": 10.44
+    },
+    {
+     "p": "manter",
+     "ini": 10.6,
+     "fim": 10.86,
+     "conf": 1.0,
+     "ini_w": 10.56
+    },
+    {
+     "p": "o",
+     "ini": 10.89,
+     "fim": 10.98,
+     "conf": 1.0,
+     "ini_w": 10.86
+    },
+    {
+     "p": "dente",
+     "ini": 10.98,
+     "fim": 11.22,
+     "conf": 1.0,
+     "ini_w": 10.98
+    },
+    {
+     "p": "dela",
+     "ini": 11.29,
+     "fim": 11.38,
+     "conf": 1.0,
+     "ini_w": 11.22
+    },
+    {
+     "p": "na",
+     "ini": 11.38,
+     "fim": 11.58,
+     "conf": 1.0,
+     "ini_w": 11.38
+    },
+    {
+     "p": "boca.",
+     "ini": 11.58,
+     "fim": 11.82,
+     "conf": 1.0,
+     "ini_w": 11.58
+    }
+   ]
+  },
+  {
+   "ini": 12.7,
+   "fim": 14.08,
+   "texto": "Não, não, não.",
+   "palavras": [
+    {
+     "p": "Não,",
+     "ini": 12.7,
+     "fim": 13.18,
+     "conf": 0.06,
+     "ini_w": 12.7
+    },
+    {
+     "p": "não,",
+     "ini": 13.18,
+     "fim": 13.8,
+     "conf": 0.98,
+     "ini_w": 13.46
+    },
+    {
+     "p": "não.",
+     "ini": 13.8,
+     "fim": 14.08,
+     "conf": 0.99,
+     "ini_w": 14.08
+    }
+   ]
+  },
+  {
+   "ini": 14.3,
+   "fim": 14.68,
+   "texto": "Isso.",
+   "palavras": [
+    {
+     "p": "Isso.",
+     "ini": 14.08,
+     "fim": 14.68,
+     "conf": 0.07,
+     "ini_w": 14.3
+    }
+   ]
+  },
+  {
+   "ini": 16.78,
+   "fim": 18.24,
+   "texto": "A gente sabe que...",
+   "palavras": [
+    {
+     "p": "A",
+     "ini": 16.86,
+     "fim": 17.26,
+     "conf": 0.99,
+     "ini_w": 16.78
+    },
+    {
+     "p": "gente",
+     "ini": 17.3,
+     "fim": 17.44,
+     "conf": 1.0,
+     "ini_w": 17.26
+    },
+    {
+     "p": "sabe",
+     "ini": 17.44,
+     "fim": 17.76,
+     "conf": 1.0,
+     "ini_w": 17.44
+    },
+    {
+     "p": "que...",
+     "ini": 17.76,
+     "fim": 18.24,
+     "conf": 0.69,
+     "ini_w": 17.76
+    }
+   ]
+  },
+  {
+   "ini": 18.24,
+   "fim": 21.2,
+   "texto": "Ah, eu gostei da carta de desesperador, de desesperador.",
+   "palavras": [
+    {
+     "p": "Ah,",
+     "ini": 18.4,
+     "fim": 18.64,
+     "conf": 0.35,
+     "ini_w": 18.24
+    },
+    {
+     "p": "eu",
+     "ini": 18.65,
+     "fim": 18.88,
+     "conf": 0.84,
+     "ini_w": 18.74
+    },
+    {
+     "p": "gostei",
+     "ini": 18.9,
+     "fim": 19.5,
+     "conf": 0.99,
+     "ini_w": 18.88
+    },
+    {
+     "p": "da",
+     "ini": 19.5,
+     "fim": 19.62,
+     "conf": 0.99,
+     "ini_w": 19.5
+    },
+    {
+     "p": "carta",
+     "ini": 19.62,
+     "fim": 19.82,
+     "conf": 0.62,
+     "ini_w": 19.62
+    },
+    {
+     "p": "de",
+     "ini": 19.82,
+     "fim": 20.06,
+     "conf": 0.33,
+     "ini_w": 19.82
+    },
+    {
+     "p": "desesperador,",
+     "ini": 20.17,
+     "fim": 20.62,
+     "conf": 0.71,
+     "ini_w": 20.06
+    },
+    {
+     "p": "de",
+     "ini": 20.62,
+     "fim": 20.84,
+     "conf": 0.23,
+     "ini_w": 20.72
+    },
+    {
+     "p": "desesperador.",
+     "ini": 21.04,
+     "fim": 21.2,
+     "conf": 0.81,
+     "ini_w": 20.84
+    }
+   ]
+  },
+  {
+   "ini": 21.28,
+   "fim": 25.58,
+   "texto": "A gente sabe que a dor de dente, ela é desesperadora pra algumas pessoas.",
+   "palavras": [
+    {
+     "p": "A",
+     "ini": 21.2,
+     "fim": 21.64,
+     "conf": 1.0,
+     "ini_w": 21.28
+    },
+    {
+     "p": "gente",
+     "ini": 21.67,
+     "fim": 21.78,
+     "conf": 1.0,
+     "ini_w": 21.64
+    },
+    {
+     "p": "sabe",
+     "ini": 21.78,
+     "fim": 22.08,
+     "conf": 1.0,
+     "ini_w": 21.78
+    },
+    {
+     "p": "que",
+     "ini": 22.08,
+     "fim": 22.22,
+     "conf": 1.0,
+     "ini_w": 22.08
+    },
+    {
+     "p": "a",
+     "ini": 22.26,
+     "fim": 22.3,
+     "conf": 1.0,
+     "ini_w": 22.22
+    },
+    {
+     "p": "dor",
+     "ini": 22.3,
+     "fim": 22.42,
+     "conf": 0.98,
+     "ini_w": 22.3
+    },
+    {
+     "p": "de",
+     "ini": 22.42,
+     "fim": 22.6,
+     "conf": 1.0,
+     "ini_w": 22.42
+    },
+    {
+     "p": "dente,",
+     "ini": 22.67,
+     "fim": 22.94,
+     "conf": 1.0,
+     "ini_w": 22.6
+    },
+    {
+     "p": "ela",
+     "ini": 23.22,
+     "fim": 23.28,
+     "conf": 1.0,
+     "ini_w": 22.94
+    },
+    {
+     "p": "é",
+     "ini": 23.28,
+     "fim": 23.4,
+     "conf": 0.97,
+     "ini_w": 23.28
+    },
+    {
+     "p": "desesperadora",
+     "ini": 23.4,
+     "fim": 24.12,
+     "conf": 1.0,
+     "ini_w": 23.4
+    },
+    {
+     "p": "pra",
+     "ini": 24.12,
+     "fim": 24.52,
+     "conf": 0.54,
+     "ini_w": 24.12
+    },
+    {
+     "p": "algumas",
+     "ini": 24.73,
+     "fim": 25.22,
+     "conf": 0.99,
+     "ini_w": 24.52
+    },
+    {
+     "p": "pessoas.",
+     "ini": 25.22,
+     "fim": 25.58,
+     "conf": 1.0,
+     "ini_w": 25.22
+    }
+   ]
+  },
+  {
+   "ini": 33.06,
+   "fim": 39.58,
+   "texto": "A gente sabe que a dor de dente é desesperadora.",
+   "palavras": [
+    {
+     "p": "A",
+     "ini": 32.76,
+     "fim": 33.58,
+     "conf": 0.41,
+     "ini_w": 33.06
+    },
+    {
+     "p": "gente",
+     "ini": 33.68,
+     "fim": 34.1,
+     "conf": 0.97,
+     "ini_w": 33.58
+    },
+    {
+     "p": "sabe",
+     "ini": 34.1,
+     "fim": 34.34,
+     "conf": 0.99,
+     "ini_w": 34.1
+    },
+    {
+     "p": "que",
+     "ini": 34.34,
+     "fim": 34.54,
+     "conf": 0.99,
+     "ini_w": 34.34
+    },
+    {
+     "p": "a",
+     "ini": 34.55,
+     "fim": 34.58,
+     "conf": 0.48,
+     "ini_w": 34.54
+    },
+    {
+     "p": "dor",
+     "ini": 34.58,
+     "fim": 34.98,
+     "conf": 0.95,
+     "ini_w": 34.58
+    },
+    {
+     "p": "de",
+     "ini": 34.98,
+     "fim": 38.52,
+     "conf": 0.89,
+     "ini_w": 34.98
+    },
+    {
+     "p": "dente",
+     "ini": 38.52,
+     "fim": 38.74,
+     "conf": 1.0,
+     "ini_w": 38.52
+    },
+    {
+     "p": "é",
+     "ini": 38.74,
+     "fim": 38.9,
+     "conf": 0.8,
+     "ini_w": 38.74
+    },
+    {
+     "p": "desesperadora.",
+     "ini": 38.9,
+     "fim": 39.58,
+     "conf": 0.91,
+     "ini_w": 38.9
+    }
+   ]
+  },
+  {
+   "ini": 39.82,
+   "fim": 43.74,
+   "texto": "Mas arrancar o dente hoje em dia não é a melhor opção para você.",
+   "palavras": [
+    {
+     "p": "Mas",
+     "ini": 39.58,
+     "fim": 40.16,
+     "conf": 0.99,
+     "ini_w": 39.82
+    },
+    {
+     "p": "arrancar",
+     "ini": 40.16,
+     "fim": 40.6,
+     "conf": 0.96,
+     "ini_w": 40.16
+    },
+    {
+     "p": "o",
+     "ini": 40.61,
+     "fim": 40.7,
+     "conf": 0.99,
+     "ini_w": 40.6
+    },
+    {
+     "p": "dente",
+     "ini": 40.7,
+     "fim": 40.9,
+     "conf": 1.0,
+     "ini_w": 40.7
+    },
+    {
+     "p": "hoje",
+     "ini": 40.9,
+     "fim": 41.32,
+     "conf": 0.65,
+     "ini_w": 40.9
+    },
+    {
+     "p": "em",
+     "ini": 41.32,
+     "fim": 41.84,
+     "conf": 0.99,
+     "ini_w": 41.32
+    },
+    {
+     "p": "dia",
+     "ini": 42.07,
+     "fim": 42.22,
+     "conf": 1.0,
+     "ini_w": 41.84
+    },
+    {
+     "p": "não",
+     "ini": 42.22,
+     "fim": 42.4,
+     "conf": 0.99,
+     "ini_w": 42.22
+    },
+    {
+     "p": "é",
+     "ini": 42.4,
+     "fim": 42.54,
+     "conf": 1.0,
+     "ini_w": 42.4
+    },
+    {
+     "p": "a",
+     "ini": 42.54,
+     "fim": 42.68,
+     "conf": 1.0,
+     "ini_w": 42.54
+    },
+    {
+     "p": "melhor",
+     "ini": 42.68,
+     "fim": 42.84,
+     "conf": 1.0,
+     "ini_w": 42.68
+    },
+    {
+     "p": "opção",
+     "ini": 42.84,
+     "fim": 43.26,
+     "conf": 1.0,
+     "ini_w": 42.84
+    },
+    {
+     "p": "para",
+     "ini": 43.27,
+     "fim": 43.46,
+     "conf": 0.6,
+     "ini_w": 43.26
+    },
+    {
+     "p": "você.",
+     "ini": 43.48,
+     "fim": 43.74,
+     "conf": 1.0,
+     "ini_w": 43.46
+    }
+   ]
+  },
+  {
+   "ini": 45.34,
+   "fim": 46.36,
+   "texto": "Não, gostei.",
+   "palavras": [
+    {
+     "p": "Não,",
+     "ini": 45.17,
+     "fim": 45.86,
+     "conf": 0.36,
+     "ini_w": 45.34
+    },
+    {
+     "p": "gostei.",
+     "ini": 45.86,
+     "fim": 46.36,
+     "conf": 0.97,
+     "ini_w": 45.86
+    }
+   ]
+  },
+  {
+   "ini": 46.68,
+   "fim": 49.38,
+   "texto": "É porque a gente sabe que só tem a nossa solução.",
+   "palavras": [
+    {
+     "p": "É",
+     "ini": 46.38,
+     "fim": 47.12,
+     "conf": 0.78,
+     "ini_w": 46.68
+    },
+    {
+     "p": "porque",
+     "ini": 47.12,
+     "fim": 47.26,
+     "conf": 0.88,
+     "ini_w": 47.12
+    },
+    {
+     "p": "a",
+     "ini": 47.26,
+     "fim": 47.44,
+     "conf": 0.46,
+     "ini_w": 47.26
+    },
+    {
+     "p": "gente",
+     "ini": 47.44,
+     "fim": 47.88,
+     "conf": 0.99,
+     "ini_w": 47.44
+    },
+    {
+     "p": "sabe",
+     "ini": 47.96,
+     "fim": 48.02,
+     "conf": 0.69,
+     "ini_w": 47.88
+    },
+    {
+     "p": "que",
+     "ini": 48.02,
+     "fim": 48.18,
+     "conf": 0.98,
+     "ini_w": 48.02
+    },
+    {
+     "p": "só",
+     "ini": 48.52,
+     "fim": 48.46,
+     "conf": 0.3,
+     "ini_w": 48.18
+    },
+    {
+     "p": "tem",
+     "ini": 48.53,
+     "fim": 48.7,
+     "conf": 0.77,
+     "ini_w": 48.46
+    },
+    {
+     "p": "a",
+     "ini": 48.71,
+     "fim": 48.82,
+     "conf": 0.11,
+     "ini_w": 48.7
+    },
+    {
+     "p": "nossa",
+     "ini": 48.84,
+     "fim": 49.0,
+     "conf": 0.61,
+     "ini_w": 48.82
+    },
+    {
+     "p": "solução.",
+     "ini": 49.18,
+     "fim": 49.38,
+     "conf": 0.95,
+     "ini_w": 49.0
+    }
+   ]
+  },
+  {
+   "ini": 49.94,
+   "fim": 52.38,
+   "texto": "Não, a gente sabe que não é só por isso.",
+   "palavras": [
+    {
+     "p": "Não,",
+     "ini": 49.88,
+     "fim": 50.46,
+     "conf": 0.32,
+     "ini_w": 49.94
+    },
+    {
+     "p": "a",
+     "ini": 50.77,
+     "fim": 51.0,
+     "conf": 0.27,
+     "ini_w": 50.84
+    },
+    {
+     "p": "gente",
+     "ini": 51.07,
+     "fim": 51.26,
+     "conf": 0.98,
+     "ini_w": 51.0
+    },
+    {
+     "p": "sabe",
+     "ini": 51.3,
+     "fim": 51.58,
+     "conf": 0.2,
+     "ini_w": 51.26
+    },
+    {
+     "p": "que",
+     "ini": 51.58,
+     "fim": 51.58,
+     "conf": 0.9,
+     "ini_w": 51.58
+    },
+    {
+     "p": "não",
+     "ini": 51.58,
+     "fim": 51.58,
+     "conf": 0.26,
+     "ini_w": 51.58
+    },
+    {
+     "p": "é",
+     "ini": 51.58,
+     "fim": 51.72,
+     "conf": 0.26,
+     "ini_w": 51.58
+    },
+    {
+     "p": "só",
+     "ini": 51.72,
+     "fim": 51.74,
+     "conf": 0.53,
+     "ini_w": 51.72
+    },
+    {
+     "p": "por",
+     "ini": 51.74,
+     "fim": 52.0,
+     "conf": 0.39,
+     "ini_w": 51.74
+    },
+    {
+     "p": "isso.",
+     "ini": 52.0,
+     "fim": 52.38,
+     "conf": 1.0,
+     "ini_w": 52.0
+    }
+   ]
+  },
+  {
+   "ini": 52.38,
+   "fim": 60.6,
+   "texto": "Tem casos que realmente chega a ser a única solução viável, mas na maioria dos casos a gente tem a única opção.",
+   "palavras": [
+    {
+     "p": "Tem",
+     "ini": 52.38,
+     "fim": 52.84,
+     "conf": 0.83,
+     "ini_w": 52.38
+    },
+    {
+     "p": "casos",
+     "ini": 52.84,
+     "fim": 53.14,
+     "conf": 1.0,
+     "ini_w": 52.84
+    },
+    {
+     "p": "que",
+     "ini": 53.14,
+     "fim": 53.36,
+     "conf": 1.0,
+     "ini_w": 53.14
+    },
+    {
+     "p": "realmente",
+     "ini": 53.6,
+     "fim": 53.82,
+     "conf": 0.97,
+     "ini_w": 53.36
+    },
+    {
+     "p": "chega",
+     "ini": 53.85,
+     "fim": 54.9,
+     "conf": 0.83,
+     "ini_w": 53.82
+    },
+    {
+     "p": "a",
+     "ini": 54.9,
+     "fim": 55.24,
+     "conf": 1.0,
+     "ini_w": 54.9
+    },
+    {
+     "p": "ser",
+     "ini": 55.41,
+     "fim": 55.74,
+     "conf": 1.0,
+     "ini_w": 55.24
+    },
+    {
+     "p": "a",
+     "ini": 55.74,
+     "fim": 56.0,
+     "conf": 1.0,
+     "ini_w": 55.74
+    },
+    {
+     "p": "única",
+     "ini": 56.02,
+     "fim": 56.28,
+     "conf": 1.0,
+     "ini_w": 56.0
+    },
+    {
+     "p": "solução",
+     "ini": 56.37,
+     "fim": 56.74,
+     "conf": 1.0,
+     "ini_w": 56.28
+    },
+    {
+     "p": "viável,",
+     "ini": 56.74,
+     "fim": 57.24,
+     "conf": 0.79,
+     "ini_w": 56.74
+    },
+    {
+     "p": "mas",
+     "ini": 57.26,
+     "fim": 57.44,
+     "conf": 1.0,
+     "ini_w": 57.26
+    },
+    {
+     "p": "na",
+     "ini": 57.44,
+     "fim": 57.56,
+     "conf": 1.0,
+     "ini_w": 57.44
+    },
+    {
+     "p": "maioria",
+     "ini": 57.88,
+     "fim": 58.04,
+     "conf": 1.0,
+     "ini_w": 57.56
+    },
+    {
+     "p": "dos",
+     "ini": 58.29,
+     "fim": 58.4,
+     "conf": 1.0,
+     "ini_w": 58.04
+    },
+    {
+     "p": "casos",
+     "ini": 58.4,
+     "fim": 58.74,
+     "conf": 1.0,
+     "ini_w": 58.4
+    },
+    {
+     "p": "a",
+     "ini": 58.74,
+     "fim": 59.14,
+     "conf": 0.69,
+     "ini_w": 58.74
+    },
+    {
+     "p": "gente",
+     "ini": 59.14,
+     "fim": 59.92,
+     "conf": 1.0,
+     "ini_w": 59.14
+    },
+    {
+     "p": "tem",
+     "ini": 59.92,
+     "fim": 60.16,
+     "conf": 0.99,
+     "ini_w": 59.92
+    },
+    {
+     "p": "a",
+     "ini": 60.16,
+     "fim": 60.26,
+     "conf": 0.98,
+     "ini_w": 60.16
+    },
+    {
+     "p": "única",
+     "ini": 60.26,
+     "fim": 60.44,
+     "conf": 0.28,
+     "ini_w": 60.26
+    },
+    {
+     "p": "opção.",
+     "ini": 60.5,
+     "fim": 60.6,
+     "conf": 0.94,
+     "ini_w": 60.44
+    }
+   ]
+  },
+  {
+   "ini": 60.6,
+   "fim": 65.26,
+   "texto": "Eu falo aqui, aqui na Diana, os malos dias, o que você faz realmente?",
+   "palavras": [
+    {
+     "p": "Eu",
+     "ini": 60.67,
+     "fim": 60.6,
+     "conf": 0.37,
+     "ini_w": 60.6
+    },
+    {
+     "p": "falo",
+     "ini": 60.67,
+     "fim": 60.76,
+     "conf": 0.74,
+     "ini_w": 60.6
+    },
+    {
+     "p": "aqui,",
+     "ini": 60.76,
+     "fim": 61.0,
+     "conf": 0.96,
+     "ini_w": 60.76
+    },
+    {
+     "p": "aqui",
+     "ini": 61.0,
+     "fim": 61.22,
+     "conf": 0.31,
+     "ini_w": 61.0
+    },
+    {
+     "p": "na",
+     "ini": 61.22,
+     "fim": 61.32,
+     "conf": 0.37,
+     "ini_w": 61.22
+    },
+    {
+     "p": "Diana,",
+     "ini": 61.32,
+     "fim": 61.6,
+     "conf": 0.73,
+     "ini_w": 61.32
+    },
+    {
+     "p": "os",
+     "ini": 61.88,
+     "fim": 61.78,
+     "conf": 0.3,
+     "ini_w": 61.6
+    },
+    {
+     "p": "malos",
+     "ini": 61.88,
+     "fim": 62.12,
+     "conf": 0.66,
+     "ini_w": 61.78
+    },
+    {
+     "p": "dias,",
+     "ini": 62.26,
+     "fim": 62.34,
+     "conf": 0.76,
+     "ini_w": 62.12
+    },
+    {
+     "p": "o",
+     "ini": 62.34,
+     "fim": 62.9,
+     "conf": 0.15,
+     "ini_w": 62.62
+    },
+    {
+     "p": "que",
+     "ini": 62.96,
+     "fim": 64.4,
+     "conf": 0.44,
+     "ini_w": 62.9
+    },
+    {
+     "p": "você",
+     "ini": 64.4,
+     "fim": 64.56,
+     "conf": 0.87,
+     "ini_w": 64.4
+    },
+    {
+     "p": "faz",
+     "ini": 64.56,
+     "fim": 64.88,
+     "conf": 0.53,
+     "ini_w": 64.56
+    },
+    {
+     "p": "realmente?",
+     "ini": 64.91,
+     "fim": 65.26,
+     "conf": 0.98,
+     "ini_w": 64.88
+    }
+   ]
+  },
+  {
+   "ini": 65.68,
+   "fim": 74.94,
+   "texto": "Tem casos que realmente extrair o dente é a única solução, mas a maioria dos casos a gente consegue resolver com o canal.",
+   "palavras": [
+    {
+     "p": "Tem",
+     "ini": 65.38,
+     "fim": 66.24,
+     "conf": 0.67,
+     "ini_w": 65.68
+    },
+    {
+     "p": "casos",
+     "ini": 66.24,
+     "fim": 68.22,
+     "conf": 0.99,
+     "ini_w": 66.24
+    },
+    {
+     "p": "que",
+     "ini": 68.22,
+     "fim": 68.7,
+     "conf": 1.0,
+     "ini_w": 68.22
+    },
+    {
+     "p": "realmente",
+     "ini": 68.73,
+     "fim": 69.04,
+     "conf": 1.0,
+     "ini_w": 68.7
+    },
+    {
+     "p": "extrair",
+     "ini": 69.04,
+     "fim": 70.1,
+     "conf": 0.99,
+     "ini_w": 69.04
+    },
+    {
+     "p": "o",
+     "ini": 70.1,
+     "fim": 70.2,
+     "conf": 1.0,
+     "ini_w": 70.1
+    },
+    {
+     "p": "dente",
+     "ini": 70.2,
+     "fim": 70.46,
+     "conf": 1.0,
+     "ini_w": 70.2
+    },
+    {
+     "p": "é",
+     "ini": 70.46,
+     "fim": 70.94,
+     "conf": 1.0,
+     "ini_w": 70.46
+    },
+    {
+     "p": "a",
+     "ini": 70.96,
+     "fim": 71.1,
+     "conf": 1.0,
+     "ini_w": 70.94
+    },
+    {
+     "p": "única",
+     "ini": 71.1,
+     "fim": 71.4,
+     "conf": 1.0,
+     "ini_w": 71.1
+    },
+    {
+     "p": "solução,",
+     "ini": 71.4,
+     "fim": 71.98,
+     "conf": 1.0,
+     "ini_w": 71.4
+    },
+    {
+     "p": "mas",
+     "ini": 71.98,
+     "fim": 72.22,
+     "conf": 1.0,
+     "ini_w": 72.04
+    },
+    {
+     "p": "a",
+     "ini": 72.22,
+     "fim": 72.36,
+     "conf": 0.68,
+     "ini_w": 72.22
+    },
+    {
+     "p": "maioria",
+     "ini": 72.36,
+     "fim": 72.68,
+     "conf": 1.0,
+     "ini_w": 72.36
+    },
+    {
+     "p": "dos",
+     "ini": 72.83,
+     "fim": 72.96,
+     "conf": 1.0,
+     "ini_w": 72.68
+    },
+    {
+     "p": "casos",
+     "ini": 72.96,
+     "fim": 73.26,
+     "conf": 1.0,
+     "ini_w": 72.96
+    },
+    {
+     "p": "a",
+     "ini": 73.26,
+     "fim": 73.56,
+     "conf": 1.0,
+     "ini_w": 73.26
+    },
+    {
+     "p": "gente",
+     "ini": 73.56,
+     "fim": 73.7,
+     "conf": 1.0,
+     "ini_w": 73.56
+    },
+    {
+     "p": "consegue",
+     "ini": 73.7,
+     "fim": 74.02,
+     "conf": 1.0,
+     "ini_w": 73.7
+    },
+    {
+     "p": "resolver",
+     "ini": 74.02,
+     "fim": 74.38,
+     "conf": 1.0,
+     "ini_w": 74.02
+    },
+    {
+     "p": "com",
+     "ini": 74.38,
+     "fim": 74.62,
+     "conf": 1.0,
+     "ini_w": 74.38
+    },
+    {
+     "p": "o",
+     "ini": 74.63,
+     "fim": 74.68,
+     "conf": 1.0,
+     "ini_w": 74.62
+    },
+    {
+     "p": "canal.",
+     "ini": 74.68,
+     "fim": 74.94,
+     "conf": 1.0,
+     "ini_w": 74.68
+    }
+   ]
+  },
+  {
+   "ini": 75.1,
+   "fim": 81.92,
+   "texto": "Aqui no consultório a gente faz o exame de radiografia pra gente ver e indicar qual é a melhor opção pra você.",
+   "palavras": [
+    {
+     "p": "Aqui",
+     "ini": 74.94,
+     "fim": 75.66,
+     "conf": 1.0,
+     "ini_w": 75.1
+    },
+    {
+     "p": "no",
+     "ini": 75.66,
+     "fim": 75.84,
+     "conf": 1.0,
+     "ini_w": 75.66
+    },
+    {
+     "p": "consultório",
+     "ini": 75.84,
+     "fim": 76.32,
+     "conf": 1.0,
+     "ini_w": 75.84
+    },
+    {
+     "p": "a",
+     "ini": 76.32,
+     "fim": 76.42,
+     "conf": 0.97,
+     "ini_w": 76.32
+    },
+    {
+     "p": "gente",
+     "ini": 76.42,
+     "fim": 76.54,
+     "conf": 1.0,
+     "ini_w": 76.42
+    },
+    {
+     "p": "faz",
+     "ini": 76.54,
+     "fim": 76.82,
+     "conf": 1.0,
+     "ini_w": 76.54
+    },
+    {
+     "p": "o",
+     "ini": 76.82,
+     "fim": 76.92,
+     "conf": 0.92,
+     "ini_w": 76.82
+    },
+    {
+     "p": "exame",
+     "ini": 76.92,
+     "fim": 77.18,
+     "conf": 1.0,
+     "ini_w": 76.92
+    },
+    {
+     "p": "de",
+     "ini": 77.18,
+     "fim": 77.3,
+     "conf": 1.0,
+     "ini_w": 77.18
+    },
+    {
+     "p": "radiografia",
+     "ini": 77.3,
+     "fim": 78.12,
+     "conf": 1.0,
+     "ini_w": 77.3
+    },
+    {
+     "p": "pra",
+     "ini": 78.12,
+     "fim": 78.64,
+     "conf": 0.59,
+     "ini_w": 78.12
+    },
+    {
+     "p": "gente",
+     "ini": 78.67,
+     "fim": 78.86,
+     "conf": 1.0,
+     "ini_w": 78.64
+    },
+    {
+     "p": "ver",
+     "ini": 78.86,
+     "fim": 79.24,
+     "conf": 1.0,
+     "ini_w": 78.86
+    },
+    {
+     "p": "e",
+     "ini": 79.24,
+     "fim": 79.56,
+     "conf": 0.99,
+     "ini_w": 79.24
+    },
+    {
+     "p": "indicar",
+     "ini": 79.68,
+     "fim": 80.16,
+     "conf": 1.0,
+     "ini_w": 79.56
+    },
+    {
+     "p": "qual",
+     "ini": 80.16,
+     "fim": 80.48,
+     "conf": 1.0,
+     "ini_w": 80.16
+    },
+    {
+     "p": "é",
+     "ini": 80.48,
+     "fim": 80.7,
+     "conf": 1.0,
+     "ini_w": 80.48
+    },
+    {
+     "p": "a",
+     "ini": 80.7,
+     "fim": 80.86,
+     "conf": 1.0,
+     "ini_w": 80.7
+    },
+    {
+     "p": "melhor",
+     "ini": 80.86,
+     "fim": 81.06,
+     "conf": 1.0,
+     "ini_w": 80.86
+    },
+    {
+     "p": "opção",
+     "ini": 81.06,
+     "fim": 81.46,
+     "conf": 1.0,
+     "ini_w": 81.06
+    },
+    {
+     "p": "pra",
+     "ini": 81.48,
+     "fim": 81.66,
+     "conf": 1.0,
+     "ini_w": 81.46
+    },
+    {
+     "p": "você.",
+     "ini": 81.66,
+     "fim": 81.92,
+     "conf": 1.0,
+     "ini_w": 81.66
+    }
+   ]
+  },
+  {
+   "ini": 82.38,
+   "fim": 88.84,
+   "texto": "Se o dente tiver jeito, vai ser tratado o canal e você vai conseguir manter o dente na boca sem precisar fazer a extração.",
+   "palavras": [
+    {
+     "p": "Se",
+     "ini": 82.08,
+     "fim": 82.74,
+     "conf": 0.94,
+     "ini_w": 82.38
+    },
+    {
+     "p": "o",
+     "ini": 82.74,
+     "fim": 82.9,
+     "conf": 1.0,
+     "ini_w": 82.74
+    },
+    {
+     "p": "dente",
+     "ini": 82.9,
+     "fim": 83.04,
+     "conf": 1.0,
+     "ini_w": 82.9
+    },
+    {
+     "p": "tiver",
+     "ini": 83.04,
+     "fim": 83.28,
+     "conf": 0.92,
+     "ini_w": 83.04
+    },
+    {
+     "p": "jeito,",
+     "ini": 83.35,
+     "fim": 83.76,
+     "conf": 1.0,
+     "ini_w": 83.28
+    },
+    {
+     "p": "vai",
+     "ini": 83.76,
+     "fim": 84.64,
+     "conf": 1.0,
+     "ini_w": 83.96
+    },
+    {
+     "p": "ser",
+     "ini": 84.64,
+     "fim": 84.78,
+     "conf": 1.0,
+     "ini_w": 84.64
+    },
+    {
+     "p": "tratado",
+     "ini": 84.78,
+     "fim": 85.18,
+     "conf": 1.0,
+     "ini_w": 84.78
+    },
+    {
+     "p": "o",
+     "ini": 85.18,
+     "fim": 85.26,
+     "conf": 0.88,
+     "ini_w": 85.18
+    },
+    {
+     "p": "canal",
+     "ini": 85.38,
+     "fim": 85.5,
+     "conf": 0.99,
+     "ini_w": 85.26
+    },
+    {
+     "p": "e",
+     "ini": 85.62,
+     "fim": 85.7,
+     "conf": 0.93,
+     "ini_w": 85.5
+    },
+    {
+     "p": "você",
+     "ini": 85.7,
+     "fim": 85.86,
+     "conf": 1.0,
+     "ini_w": 85.7
+    },
+    {
+     "p": "vai",
+     "ini": 85.95,
+     "fim": 86.0,
+     "conf": 1.0,
+     "ini_w": 85.86
+    },
+    {
+     "p": "conseguir",
+     "ini": 86.0,
+     "fim": 86.3,
+     "conf": 1.0,
+     "ini_w": 86.0
+    },
+    {
+     "p": "manter",
+     "ini": 86.31,
+     "fim": 86.64,
+     "conf": 1.0,
+     "ini_w": 86.3
+    },
+    {
+     "p": "o",
+     "ini": 86.73,
+     "fim": 86.82,
+     "conf": 1.0,
+     "ini_w": 86.64
+    },
+    {
+     "p": "dente",
+     "ini": 86.82,
+     "fim": 87.04,
+     "conf": 1.0,
+     "ini_w": 86.82
+    },
+    {
+     "p": "na",
+     "ini": 87.38,
+     "fim": 87.18,
+     "conf": 1.0,
+     "ini_w": 87.04
+    },
+    {
+     "p": "boca",
+     "ini": 87.38,
+     "fim": 87.44,
+     "conf": 1.0,
+     "ini_w": 87.18
+    },
+    {
+     "p": "sem",
+     "ini": 87.44,
+     "fim": 87.7,
+     "conf": 0.96,
+     "ini_w": 87.44
+    },
+    {
+     "p": "precisar",
+     "ini": 87.73,
+     "fim": 88.14,
+     "conf": 1.0,
+     "ini_w": 87.7
+    },
+    {
+     "p": "fazer",
+     "ini": 88.14,
+     "fim": 88.34,
+     "conf": 1.0,
+     "ini_w": 88.14
+    },
+    {
+     "p": "a",
+     "ini": 88.34,
+     "fim": 88.44,
+     "conf": 0.46,
+     "ini_w": 88.34
+    },
+    {
+     "p": "extração.",
+     "ini": 88.44,
+     "fim": 88.84,
+     "conf": 0.98,
+     "ini_w": 88.44
+    }
+   ]
+  },
+  {
+   "ini": 89.02,
+   "fim": 94.14,
+   "texto": "A perda de um dente, ela é muito prejudicial, porque ela prejudica na fala, ela prejudica na mastigação.",
+   "palavras": [
+    {
+     "p": "A",
+     "ini": 88.84,
+     "fim": 89.46,
+     "conf": 1.0,
+     "ini_w": 89.02
+    },
+    {
+     "p": "perda",
+     "ini": 89.47,
+     "fim": 89.8,
+     "conf": 1.0,
+     "ini_w": 89.46
+    },
+    {
+     "p": "de",
+     "ini": 89.8,
+     "fim": 89.98,
+     "conf": 1.0,
+     "ini_w": 89.8
+    },
+    {
+     "p": "um",
+     "ini": 89.98,
+     "fim": 90.04,
+     "conf": 1.0,
+     "ini_w": 89.98
+    },
+    {
+     "p": "dente,",
+     "ini": 90.04,
+     "fim": 90.36,
+     "conf": 1.0,
+     "ini_w": 90.04
+    },
+    {
+     "p": "ela",
+     "ini": 90.61,
+     "fim": 90.5,
+     "conf": 1.0,
+     "ini_w": 90.4
+    },
+    {
+     "p": "é",
+     "ini": 90.5,
+     "fim": 90.58,
+     "conf": 1.0,
+     "ini_w": 90.5
+    },
+    {
+     "p": "muito",
+     "ini": 90.58,
+     "fim": 90.7,
+     "conf": 1.0,
+     "ini_w": 90.58
+    },
+    {
+     "p": "prejudicial,",
+     "ini": 90.7,
+     "fim": 91.42,
+     "conf": 1.0,
+     "ini_w": 90.7
+    },
+    {
+     "p": "porque",
+     "ini": 91.42,
+     "fim": 91.62,
+     "conf": 1.0,
+     "ini_w": 91.44
+    },
+    {
+     "p": "ela",
+     "ini": 91.74,
+     "fim": 91.8,
+     "conf": 1.0,
+     "ini_w": 91.62
+    },
+    {
+     "p": "prejudica",
+     "ini": 91.8,
+     "fim": 92.26,
+     "conf": 1.0,
+     "ini_w": 91.8
+    },
+    {
+     "p": "na",
+     "ini": 92.31,
+     "fim": 92.4,
+     "conf": 1.0,
+     "ini_w": 92.26
+    },
+    {
+     "p": "fala,",
+     "ini": 92.4,
+     "fim": 92.68,
+     "conf": 0.98,
+     "ini_w": 92.4
+    },
+    {
+     "p": "ela",
+     "ini": 92.68,
+     "fim": 92.96,
+     "conf": 1.0,
+     "ini_w": 92.86
+    },
+    {
+     "p": "prejudica",
+     "ini": 92.96,
+     "fim": 93.4,
+     "conf": 1.0,
+     "ini_w": 92.96
+    },
+    {
+     "p": "na",
+     "ini": 93.5,
+     "fim": 93.56,
+     "conf": 1.0,
+     "ini_w": 93.4
+    },
+    {
+     "p": "mastigação.",
+     "ini": 93.56,
+     "fim": 94.14,
+     "conf": 1.0,
+     "ini_w": 93.56
+    }
+   ]
+  },
+  {
+   "ini": 94.42,
+   "fim": 100.14,
+   "texto": "E pra você colocar um dente no lugar, ele exige um tratamento muito mais complexo, que seria um implante.",
+   "palavras": [
+    {
+     "p": "E",
+     "ini": 94.14,
+     "fim": 94.86,
+     "conf": 1.0,
+     "ini_w": 94.42
+    },
+    {
+     "p": "pra",
+     "ini": 94.86,
+     "fim": 95.04,
+     "conf": 0.78,
+     "ini_w": 94.86
+    },
+    {
+     "p": "você",
+     "ini": 95.04,
+     "fim": 95.32,
+     "conf": 1.0,
+     "ini_w": 95.04
+    },
+    {
+     "p": "colocar",
+     "ini": 95.4,
+     "fim": 95.66,
+     "conf": 1.0,
+     "ini_w": 95.32
+    },
+    {
+     "p": "um",
+     "ini": 95.66,
+     "fim": 95.9,
+     "conf": 0.92,
+     "ini_w": 95.66
+    },
+    {
+     "p": "dente",
+     "ini": 95.94,
+     "fim": 96.16,
+     "conf": 1.0,
+     "ini_w": 95.9
+    },
+    {
+     "p": "no",
+     "ini": 96.27,
+     "fim": 96.26,
+     "conf": 0.65,
+     "ini_w": 96.16
+    },
+    {
+     "p": "lugar,",
+     "ini": 96.4,
+     "fim": 96.6,
+     "conf": 1.0,
+     "ini_w": 96.26
+    },
+    {
+     "p": "ele",
+     "ini": 96.6,
+     "fim": 97.36,
+     "conf": 1.0,
+     "ini_w": 96.9
+    },
+    {
+     "p": "exige",
+     "ini": 97.36,
+     "fim": 97.64,
+     "conf": 1.0,
+     "ini_w": 97.36
+    },
+    {
+     "p": "um",
+     "ini": 97.64,
+     "fim": 97.76,
+     "conf": 1.0,
+     "ini_w": 97.64
+    },
+    {
+     "p": "tratamento",
+     "ini": 97.76,
+     "fim": 98.16,
+     "conf": 1.0,
+     "ini_w": 97.76
+    },
+    {
+     "p": "muito",
+     "ini": 98.16,
+     "fim": 98.44,
+     "conf": 1.0,
+     "ini_w": 98.16
+    },
+    {
+     "p": "mais",
+     "ini": 98.44,
+     "fim": 98.66,
+     "conf": 1.0,
+     "ini_w": 98.44
+    },
+    {
+     "p": "complexo,",
+     "ini": 98.66,
+     "fim": 99.24,
+     "conf": 1.0,
+     "ini_w": 98.66
+    },
+    {
+     "p": "que",
+     "ini": 99.29,
+     "fim": 99.38,
+     "conf": 1.0,
+     "ini_w": 99.24
+    },
+    {
+     "p": "seria",
+     "ini": 99.49,
+     "fim": 99.56,
+     "conf": 1.0,
+     "ini_w": 99.38
+    },
+    {
+     "p": "um",
+     "ini": 99.56,
+     "fim": 99.72,
+     "conf": 0.97,
+     "ini_w": 99.56
+    },
+    {
+     "p": "implante.",
+     "ini": 99.72,
+     "fim": 100.14,
+     "conf": 1.0,
+     "ini_w": 99.72
+    }
+   ]
+  },
+  {
+   "ini": 117.3,
+   "fim": 123.82,
+   "texto": "Se você está sentindo algum incômodo, alguma dor de dente, procura uma avaliação com o dentista,",
+   "palavras": [
+    {
+     "p": "Se",
+     "ini": 117.29999999999998,
+     "fim": 117.98,
+     "conf": 0.36,
+     "ini_w": 117.3
+    },
+    {
+     "p": "você",
+     "ini": 117.98,
+     "fim": 118.66,
+     "conf": 0.99,
+     "ini_w": 117.98
+    },
+    {
+     "p": "está",
+     "ini": 118.66,
+     "fim": 118.88,
+     "conf": 0.82,
+     "ini_w": 118.66
+    },
+    {
+     "p": "sentindo",
+     "ini": 118.88,
+     "fim": 119.36,
+     "conf": 0.98,
+     "ini_w": 118.88
+    },
+    {
+     "p": "algum",
+     "ini": 119.36,
+     "fim": 119.56,
+     "conf": 0.98,
+     "ini_w": 119.36
+    },
+    {
+     "p": "incômodo,",
+     "ini": 119.57,
+     "fim": 120.14,
+     "conf": 0.95,
+     "ini_w": 119.56
+    },
+    {
+     "p": "alguma",
+     "ini": 120.18,
+     "fim": 120.32,
+     "conf": 0.98,
+     "ini_w": 120.14
+    },
+    {
+     "p": "dor",
+     "ini": 120.46,
+     "fim": 120.7,
+     "conf": 1.0,
+     "ini_w": 120.32
+    },
+    {
+     "p": "de",
+     "ini": 120.7,
+     "fim": 120.88,
+     "conf": 1.0,
+     "ini_w": 120.7
+    },
+    {
+     "p": "dente,",
+     "ini": 121.06,
+     "fim": 121.2,
+     "conf": 1.0,
+     "ini_w": 120.88
+    },
+    {
+     "p": "procura",
+     "ini": 121.2,
+     "fim": 122.06,
+     "conf": 0.79,
+     "ini_w": 121.36
+    },
+    {
+     "p": "uma",
+     "ini": 122.06,
+     "fim": 122.2,
+     "conf": 0.99,
+     "ini_w": 122.06
+    },
+    {
+     "p": "avaliação",
+     "ini": 122.2,
+     "fim": 122.8,
+     "conf": 1.0,
+     "ini_w": 122.2
+    },
+    {
+     "p": "com",
+     "ini": 122.8,
+     "fim": 123.16,
+     "conf": 0.97,
+     "ini_w": 122.8
+    },
+    {
+     "p": "o",
+     "ini": 123.19,
+     "fim": 123.22,
+     "conf": 0.54,
+     "ini_w": 123.16
+    },
+    {
+     "p": "dentista,",
+     "ini": 123.22,
+     "fim": 123.82,
+     "conf": 1.0,
+     "ini_w": 123.22
+    }
+   ]
+  },
+  {
+   "ini": 123.82,
+   "fim": 130.68,
+   "texto": "que a gente conversa, a gente explica, a gente mostra qual é o melhor tipo de tratamento",
+   "palavras": [
+    {
+     "p": "que",
+     "ini": 123.82,
+     "fim": 124.78,
+     "conf": 0.49,
+     "ini_w": 123.82
+    },
+    {
+     "p": "a",
+     "ini": 124.82,
+     "fim": 125.12,
+     "conf": 0.99,
+     "ini_w": 124.78
+    },
+    {
+     "p": "gente",
+     "ini": 125.12,
+     "fim": 125.58,
+     "conf": 1.0,
+     "ini_w": 125.12
+    },
+    {
+     "p": "conversa,",
+     "ini": 125.58,
+     "fim": 126.26,
+     "conf": 1.0,
+     "ini_w": 125.58
+    },
+    {
+     "p": "a",
+     "ini": 126.26,
+     "fim": 126.34,
+     "conf": 0.98,
+     "ini_w": 126.26
+    },
+    {
+     "p": "gente",
+     "ini": 126.34,
+     "fim": 126.42,
+     "conf": 1.0,
+     "ini_w": 126.34
+    },
+    {
+     "p": "explica,",
+     "ini": 126.42,
+     "fim": 127.1,
+     "conf": 1.0,
+     "ini_w": 126.42
+    },
+    {
+     "p": "a",
+     "ini": 127.1,
+     "fim": 127.74,
+     "conf": 1.0,
+     "ini_w": 127.16
+    },
+    {
+     "p": "gente",
+     "ini": 127.76,
+     "fim": 128.02,
+     "conf": 1.0,
+     "ini_w": 127.74
+    },
+    {
+     "p": "mostra",
+     "ini": 128.02,
+     "fim": 128.52,
+     "conf": 1.0,
+     "ini_w": 128.02
+    },
+    {
+     "p": "qual",
+     "ini": 128.52,
+     "fim": 129.28,
+     "conf": 0.97,
+     "ini_w": 128.52
+    },
+    {
+     "p": "é",
+     "ini": 129.28,
+     "fim": 129.42,
+     "conf": 1.0,
+     "ini_w": 129.28
+    },
+    {
+     "p": "o",
+     "ini": 129.42,
+     "fim": 129.52,
+     "conf": 1.0,
+     "ini_w": 129.42
+    },
+    {
+     "p": "melhor",
+     "ini": 129.52,
+     "fim": 129.76,
+     "conf": 1.0,
+     "ini_w": 129.52
+    },
+    {
+     "p": "tipo",
+     "ini": 129.76,
+     "fim": 129.96,
+     "conf": 1.0,
+     "ini_w": 129.76
+    },
+    {
+     "p": "de",
+     "ini": 129.96,
+     "fim": 130.16,
+     "conf": 1.0,
+     "ini_w": 129.96
+    },
+    {
+     "p": "tratamento",
+     "ini": 130.16,
+     "fim": 130.68,
+     "conf": 1.0,
+     "ini_w": 130.16
+    }
+   ]
+  },
+  {
+   "ini": 130.68,
+   "fim": 132.52,
+   "texto": "e em conjunto a gente resolve.",
+   "palavras": [
+    {
+     "p": "e",
+     "ini": 130.68,
+     "fim": 130.84,
+     "conf": 0.79,
+     "ini_w": 130.68
+    },
+    {
+     "p": "em",
+     "ini": 130.84,
+     "fim": 130.98,
+     "conf": 0.88,
+     "ini_w": 130.84
+    },
+    {
+     "p": "conjunto",
+     "ini": 130.98,
+     "fim": 131.38,
+     "conf": 1.0,
+     "ini_w": 130.98
+    },
+    {
+     "p": "a",
+     "ini": 131.38,
+     "fim": 131.9,
+     "conf": 0.99,
+     "ini_w": 131.38
+    },
+    {
+     "p": "gente",
+     "ini": 131.94,
+     "fim": 132.14,
+     "conf": 1.0,
+     "ini_w": 131.9
+    },
+    {
+     "p": "resolve.",
+     "ini": 132.14,
+     "fim": 132.52,
+     "conf": 1.0,
+     "ini_w": 132.14
+    }
+   ]
+  },
+  {
+   "ini": 132.76,
+   "fim": 135.88,
+   "texto": "Não tome a decisão desesperada de arrancar um dente,",
+   "palavras": [
+    {
+     "p": "Não",
+     "ini": 132.52,
+     "fim": 133.2,
+     "conf": 0.99,
+     "ini_w": 132.76
+    },
+    {
+     "p": "tome",
+     "ini": 133.2,
+     "fim": 133.68,
+     "conf": 1.0,
+     "ini_w": 133.2
+    },
+    {
+     "p": "a",
+     "ini": 133.68,
+     "fim": 133.84,
+     "conf": 1.0,
+     "ini_w": 133.68
+    },
+    {
+     "p": "decisão",
+     "ini": 133.97,
+     "fim": 134.48,
+     "conf": 1.0,
+     "ini_w": 133.84
+    },
+    {
+     "p": "desesperada",
+     "ini": 134.48,
+     "fim": 135.08,
+     "conf": 1.0,
+     "ini_w": 134.48
+    },
+    {
+     "p": "de",
+     "ini": 135.08,
+     "fim": 135.2,
+     "conf": 1.0,
+     "ini_w": 135.08
+    },
+    {
+     "p": "arrancar",
+     "ini": 135.2,
+     "fim": 135.56,
+     "conf": 1.0,
+     "ini_w": 135.2
+    },
+    {
+     "p": "um",
+     "ini": 135.58,
+     "fim": 135.64,
+     "conf": 0.75,
+     "ini_w": 135.56
+    },
+    {
+     "p": "dente,",
+     "ini": 135.64,
+     "fim": 135.88,
+     "conf": 1.0,
+     "ini_w": 135.64
+    }
+   ]
+  },
+  {
+   "ini": 135.92,
+   "fim": 139.34,
+   "texto": "porque no final vai prejudicar muito mais você arrancar um dente",
+   "palavras": [
+    {
+     "p": "porque",
+     "ini": 135.88,
+     "fim": 136.06,
+     "conf": 1.0,
+     "ini_w": 135.92
+    },
+    {
+     "p": "no",
+     "ini": 136.14,
+     "fim": 136.24,
+     "conf": 0.99,
+     "ini_w": 136.06
+    },
+    {
+     "p": "final",
+     "ini": 136.24,
+     "fim": 136.7,
+     "conf": 1.0,
+     "ini_w": 136.24
+    },
+    {
+     "p": "vai",
+     "ini": 136.7,
+     "fim": 137.26,
+     "conf": 0.73,
+     "ini_w": 136.7
+    },
+    {
+     "p": "prejudicar",
+     "ini": 137.26,
+     "fim": 137.76,
+     "conf": 1.0,
+     "ini_w": 137.26
+    },
+    {
+     "p": "muito",
+     "ini": 137.79,
+     "fim": 138.0,
+     "conf": 1.0,
+     "ini_w": 137.76
+    },
+    {
+     "p": "mais",
+     "ini": 138.0,
+     "fim": 138.28,
+     "conf": 1.0,
+     "ini_w": 138.0
+    },
+    {
+     "p": "você",
+     "ini": 138.28,
+     "fim": 138.42,
+     "conf": 0.97,
+     "ini_w": 138.28
+    },
+    {
+     "p": "arrancar",
+     "ini": 138.53,
+     "fim": 138.84,
+     "conf": 1.0,
+     "ini_w": 138.42
+    },
+    {
+     "p": "um",
+     "ini": 138.86,
+     "fim": 138.92,
+     "conf": 0.98,
+     "ini_w": 138.84
+    },
+    {
+     "p": "dente",
+     "ini": 138.92,
+     "fim": 139.34,
+     "conf": 1.0,
+     "ini_w": 138.92
+    }
+   ]
+  },
+  {
+   "ini": 139.34,
+   "fim": 141.6,
+   "texto": "do que você tratar aquela dor que você estava sentindo.",
+   "palavras": [
+    {
+     "p": "do",
+     "ini": 139.34,
+     "fim": 139.76,
+     "conf": 0.96,
+     "ini_w": 139.34
+    },
+    {
+     "p": "que",
+     "ini": 139.76,
+     "fim": 139.82,
+     "conf": 1.0,
+     "ini_w": 139.76
+    },
+    {
+     "p": "você",
+     "ini": 139.82,
+     "fim": 140.0,
+     "conf": 1.0,
+     "ini_w": 139.82
+    },
+    {
+     "p": "tratar",
+     "ini": 140.0,
+     "fim": 140.28,
+     "conf": 1.0,
+     "ini_w": 140.0
+    },
+    {
+     "p": "aquela",
+     "ini": 140.37,
+     "fim": 140.54,
+     "conf": 1.0,
+     "ini_w": 140.28
+    },
+    {
+     "p": "dor",
+     "ini": 140.58,
+     "fim": 140.8,
+     "conf": 1.0,
+     "ini_w": 140.54
+    },
+    {
+     "p": "que",
+     "ini": 140.8,
+     "fim": 140.92,
+     "conf": 1.0,
+     "ini_w": 140.8
+    },
+    {
+     "p": "você",
+     "ini": 141.02,
+     "fim": 141.02,
+     "conf": 1.0,
+     "ini_w": 140.92
+    },
+    {
+     "p": "estava",
+     "ini": 141.02,
+     "fim": 141.16,
+     "conf": 0.82,
+     "ini_w": 141.02
+    },
+    {
+     "p": "sentindo.",
+     "ini": 141.16,
+     "fim": 141.6,
+     "conf": 1.0,
+     "ini_w": 141.16
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,300 @@
+{
+ "arquivo": "IMG_2584",
+ "duracao": 54.27,
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 4.58,
+   "texto": "Deu outro, tá? Deu outro aqui. Esse é o sapinho.",
+   "palavras": [
+    {
+     "p": "Deu",
+     "ini": 0.0,
+     "fim": 0.04,
+     "conf": 0.35,
+     "ini_w": 0.0
+    },
+    {
+     "p": "outro,",
+     "ini": 0.04,
+     "fim": 0.04,
+     "conf": 0.38,
+     "ini_w": 0.04
+    },
+    {
+     "p": "tá?",
+     "ini": 0.04,
+     "fim": 0.26,
+     "conf": 0.99,
+     "ini_w": 0.12
+    },
+    {
+     "p": "Deu",
+     "ini": 0.76,
+     "fim": 1.46,
+     "conf": 0.89,
+     "ini_w": 1.06
+    },
+    {
+     "p": "outro",
+     "ini": 1.46,
+     "fim": 1.58,
+     "conf": 0.99,
+     "ini_w": 1.46
+    },
+    {
+     "p": "aqui.",
+     "ini": 1.58,
+     "fim": 1.8,
+     "conf": 0.5,
+     "ini_w": 1.58
+    },
+    {
+     "p": "Esse",
+     "ini": 3.32,
+     "fim": 4.02,
+     "conf": 0.98,
+     "ini_w": 3.62
+    },
+    {
+     "p": "é",
+     "ini": 4.02,
+     "fim": 4.16,
+     "conf": 0.99,
+     "ini_w": 4.02
+    },
+    {
+     "p": "o",
+     "ini": 4.16,
+     "fim": 4.2,
+     "conf": 0.41,
+     "ini_w": 4.16
+    },
+    {
+     "p": "sapinho.",
+     "ini": 4.27,
+     "fim": 4.58,
+     "conf": 0.56,
+     "ini_w": 4.2
+    }
+   ]
+  },
+  {
+   "ini": 7.94,
+   "fim": 13.24,
+   "texto": "Deu aqui? Debrou, não foi? Consegue? Bota no um, tá?",
+   "palavras": [
+    {
+     "p": "Deu",
+     "ini": 8.01,
+     "fim": 8.34,
+     "conf": 0.4,
+     "ini_w": 7.94
+    },
+    {
+     "p": "aqui?",
+     "ini": 8.34,
+     "fim": 8.5,
+     "conf": 0.49,
+     "ini_w": 8.34
+    },
+    {
+     "p": "Debrou,",
+     "ini": 9.05,
+     "fim": 9.68,
+     "conf": 0.77,
+     "ini_w": 9.28
+    },
+    {
+     "p": "não",
+     "ini": 9.68,
+     "fim": 9.8,
+     "conf": 1.0,
+     "ini_w": 9.7
+    },
+    {
+     "p": "foi?",
+     "ini": 9.8,
+     "fim": 10.0,
+     "conf": 1.0,
+     "ini_w": 9.8
+    },
+    {
+     "p": "Consegue?",
+     "ini": 10.1,
+     "fim": 10.8,
+     "conf": 1.0,
+     "ini_w": 10.4
+    },
+    {
+     "p": "Bota",
+     "ini": 12.25,
+     "fim": 12.58,
+     "conf": 0.98,
+     "ini_w": 12.18
+    },
+    {
+     "p": "no",
+     "ini": 12.58,
+     "fim": 12.74,
+     "conf": 1.0,
+     "ini_w": 12.58
+    },
+    {
+     "p": "um,",
+     "ini": 12.74,
+     "fim": 12.94,
+     "conf": 0.33,
+     "ini_w": 12.74
+    },
+    {
+     "p": "tá?",
+     "ini": 12.94,
+     "fim": 13.24,
+     "conf": 0.57,
+     "ini_w": 13.1
+    }
+   ]
+  },
+  {
+   "ini": 19.16,
+   "fim": 19.56,
+   "texto": "Melhorou?",
+   "palavras": [
+    {
+     "p": "Melhorou?",
+     "ini": 18.86,
+     "fim": 19.56,
+     "conf": 0.96,
+     "ini_w": 19.16
+    }
+   ]
+  },
+  {
+   "ini": 38.4,
+   "fim": 39.62,
+   "texto": "Esse é o outro",
+   "palavras": [
+    {
+     "p": "Esse",
+     "ini": 38.47,
+     "fim": 39.08,
+     "conf": 0.64,
+     "ini_w": 38.4
+    },
+    {
+     "p": "é",
+     "ini": 39.08,
+     "fim": 39.22,
+     "conf": 0.29,
+     "ini_w": 39.08
+    },
+    {
+     "p": "o",
+     "ini": 39.22,
+     "fim": 39.34,
+     "conf": 0.88,
+     "ini_w": 39.22
+    },
+    {
+     "p": "outro",
+     "ini": 39.34,
+     "fim": 39.62,
+     "conf": 0.99,
+     "ini_w": 39.34
+    }
+   ]
+  },
+  {
+   "ini": 39.62,
+   "fim": 41.68,
+   "texto": "O outro é mais rápido",
+   "palavras": [
+    {
+     "p": "O",
+     "ini": 39.62,
+     "fim": 40.58,
+     "conf": 0.06,
+     "ini_w": 39.62
+    },
+    {
+     "p": "outro",
+     "ini": 40.85,
+     "fim": 41.04,
+     "conf": 1.0,
+     "ini_w": 40.58
+    },
+    {
+     "p": "é",
+     "ini": 41.04,
+     "fim": 41.12,
+     "conf": 0.99,
+     "ini_w": 41.04
+    },
+    {
+     "p": "mais",
+     "ini": 41.12,
+     "fim": 41.28,
+     "conf": 0.99,
+     "ini_w": 41.12
+    },
+    {
+     "p": "rápido",
+     "ini": 41.28,
+     "fim": 41.68,
+     "conf": 1.0,
+     "ini_w": 41.28
+    }
+   ]
+  },
+  {
+   "ini": 47.06,
+   "fim": 50.2,
+   "texto": "Não precisa chorar, tá terminando já",
+   "palavras": [
+    {
+     "p": "Não",
+     "ini": 46.85,
+     "fim": 47.74,
+     "conf": 0.78,
+     "ini_w": 47.06
+    },
+    {
+     "p": "precisa",
+     "ini": 47.74,
+     "fim": 48.42,
+     "conf": 1.0,
+     "ini_w": 47.74
+    },
+    {
+     "p": "chorar,",
+     "ini": 48.5,
+     "fim": 49.04,
+     "conf": 1.0,
+     "ini_w": 48.42
+    },
+    {
+     "p": "tá",
+     "ini": 49.04,
+     "fim": 49.32,
+     "conf": 0.58,
+     "ini_w": 49.12
+    },
+    {
+     "p": "terminando",
+     "ini": 49.38,
+     "fim": 49.94,
+     "conf": 1.0,
+     "ini_w": 49.32
+    },
+    {
+     "p": "já",
+     "ini": 49.94,
+     "fim": 50.2,
+     "conf": 0.98,
+     "ini_w": 49.94
+    }
+   ]
+  }
+ ]
+}

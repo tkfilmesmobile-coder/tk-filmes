@@ -17,6 +17,7 @@ import { ancoraDoBloco, useRastreio } from "./Rastreio";
 import { SomDaCasa } from "./Sons";
 import { DURACAO_6498, Edicao6498, FPS_6498 } from "./Edicao6498";
 import { DURACAO_1105, Edicao1105, FPS_1105 } from "./Edicao1105";
+import { EDLS_1130, Edicao1130, FPS_1130, duracao1130 } from "./Edicao1130";
 
 const FPS = 30;
 
@@ -193,6 +194,19 @@ export const MyComposition = () => {
         height={1920}
         defaultProps={{ video: "midia/1105.mp4", legendas: "legendas/1105.json" }}
       />
+      {/* Diária de 2026-11-24 (6 vídeos do mesmo material, scripts/1130/trechos.py) */}
+      {Object.keys(EDLS_1130).map((vid) => (
+        <Composition
+          key={vid}
+          id={`Diaria1130-${vid}`}
+          component={Edicao1130}
+          durationInFrames={duracao1130(vid)}
+          fps={FPS_1130}
+          width={1080}
+          height={1920}
+          defaultProps={{ vid }}
+        />
+      ))}
       {/* Prévia de 9 s (abertura), pra conferir ajuste rápido sem renderizar tudo */}
       <Composition
         id="Previa0930"

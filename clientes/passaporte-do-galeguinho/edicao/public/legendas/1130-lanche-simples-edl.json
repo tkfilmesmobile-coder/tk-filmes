@@ -1,0 +1,105 @@
+{
+ "total": 69.09,
+ "fps": 30,
+ "trechos": [
+  {
+   "id": "apresenta",
+   "de": 0.0,
+   "ate": 31.27,
+   "txt": "Aqui no Passaporte Galeguinho, a gente tem um lanche que parece ser simples, mas na verdade não é. É um lanche que é apenas a maionese base, o blend de 160 e o queijo. Mas é um lanche que traz muita identidade, sabe? Porque é um lanche que com ele traz um sabor que, cara, é incomparável, sabe? Ele é simples, mas é um lanche bem montado, é um lanche estratégico e que transmite muito sabor.",
+   "imagens": [
+    {
+     "de": 0.0,
+     "ate": 9.0,
+     "fonte": "IMG_2190",
+     "ini": 2.35
+    },
+    {
+     "de": 9.0,
+     "ate": 11.6,
+     "fonte": "IMG_2181",
+     "ini": 9.0
+    },
+    {
+     "de": 11.6,
+     "ate": 31.27,
+     "fonte": "IMG_2190",
+     "ini": 13.95
+    }
+   ],
+   "som": [
+    "IMG_2190",
+    2.35,
+    33.62
+   ]
+  },
+  {
+   "id": "mordida",
+   "de": 31.27,
+   "ate": 34.47,
+   "txt": "",
+   "imagens": [
+    {
+     "de": 31.27,
+     "ate": 34.47,
+     "fonte": "IMG_2192",
+     "ini": 98.3
+    }
+   ],
+   "som": null
+  },
+  {
+   "id": "prova",
+   "de": 34.47,
+   "ate": 59.35,
+   "txt": "É um lanche simples, mas aqui eu consigo identificar o quê? O sabor da maionese na base. A carne, ó lá, olha a cor dessa carne por dentro, olha a cor disso, ou seja, suculência, a crostazinha embaixo, né, e o sabor do queijo mais a base da maionese cobrindo o queijo. Ou seja, um lanche simples, mas que transmite muito sabor, cara.",
+   "imagens": [
+    {
+     "de": 34.47,
+     "ate": 59.35,
+     "fonte": "IMG_2192",
+     "ini": 110.7
+    }
+   ],
+   "som": [
+    "IMG_2192",
+    110.7,
+    135.58
+   ]
+  },
+  {
+   "id": "cenoura",
+   "de": 59.35,
+   "ate": 65.49,
+   "txt": "Aqui, ó, que não pode faltar essa maionese, cara. Você não vai encontrar em lugar nenhum essa maionese de cenoura, pô.",
+   "imagens": [
+    {
+     "de": 59.35,
+     "ate": 65.49,
+     "fonte": "IMG_2192",
+     "ini": 141.44
+    }
+   ],
+   "som": [
+    "IMG_2192",
+    141.44,
+    147.58
+   ]
+  },
+  {
+   "id": "fecho",
+   "de": 65.49,
+   "ate": 69.09,
+   "txt": "",
+   "imagens": [
+    {
+     "de": 65.49,
+     "ate": 69.09,
+     "fonte": "IMG_2180",
+     "ini": 4.0
+    }
+   ],
+   "som": null
+  }
+ ]
+}

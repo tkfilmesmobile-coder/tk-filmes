@@ -1,3 +1,69 @@
 ﻿[2026-10-28 08:28:04] início (teste, não publica)
 [2026-10-28 08:28:04] acesso do Instagram renovado (vale mais 60 dias)
 [2026-10-28 08:28:04] teste ok: foto, legenda 375 bytes, node v24.22.1
+[2026-11-19 12:00:02] início
+[2026-11-19 12:00:03] não renovei o acesso agora (O servidor remoto retornou um erro: (400) Solicitação Incorreta.); sigo com o atual
+[2026-11-19 12:00:03] publicando foto (tentativa 1 de 6)...
+Fazendo upload da imagem pro catbox...
+  OK: 01.jpg
+
+Criando container...
+node.exe : Container: Error validating access token: The session has been invalidated because the user changed their 
+password or Facebook has changed the session for security reasons.
+No C:\Users\kumyt\Documents\Projeto TK FILMES\TK 
+FILMES\clientes\ary-magalhaes\modelos\publicar-agendado-pc-kumyt.ps1:56 caractere:13
++   $saida = (& $node --env-file=.env $js --conta $conta @args1 --capti ...
++             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Container: Erro...curity reasons.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+[2026-11-19 12:00:07] não saiu; nova tentativa em 2 min
+[2026-11-19 12:01:37] publicando foto (tentativa 2 de 6)...
+Fazendo upload da imagem pro catbox...
+  OK: 01.jpg
+
+Criando container...
+node.exe : Container: Error validating access token: The session has been invalidated because the user changed their 
+password or Facebook has changed the session for security reasons.
+No C:\Users\kumyt\Documents\Projeto TK FILMES\TK 
+FILMES\clientes\ary-magalhaes\modelos\publicar-agendado-pc-kumyt.ps1:56 caractere:13
++   $saida = (& $node --env-file=.env $js --conta $conta @args1 --capti ...
++             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Container: Erro...curity reasons.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+[2026-11-19 12:01:40] não saiu; nova tentativa em 10 min
+[2026-11-19 12:11:40] publicando foto (tentativa 3 de 6)...
+Fazendo upload da imagem pro catbox...
+  OK: 01.jpg
+
+Criando container...
+node.exe : Container: Error validating access token: The session has been invalidated because the user changed their 
+password or Facebook has changed the session for security reasons.
+No C:\Users\kumyt\Documents\Projeto TK FILMES\TK 
+FILMES\clientes\ary-magalhaes\modelos\publicar-agendado-pc-kumyt.ps1:56 caractere:13
++   $saida = (& $node --env-file=.env $js --conta $conta @args1 --capti ...
++             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Container: Erro...curity reasons.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+[2026-11-19 12:11:44] não saiu; nova tentativa em 30 min
+[2026-11-19 12:41:44] publicando foto (tentativa 4 de 6)...
+Fazendo upload da imagem pro catbox...
+  OK: 01.jpg
+
+Criando container...
+node.exe : Container: Error validating access token: The session has been invalidated because the user changed their 
+password or Facebook has changed the session for security reasons.
+No C:\Users\kumyt\Documents\Projeto TK FILMES\TK 
+FILMES\clientes\ary-magalhaes\modelos\publicar-agendado-pc-kumyt.ps1:56 caractere:13
++   $saida = (& $node --env-file=.env $js --conta $conta @args1 --capti ...
++             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Container: Erro...curity reasons.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+[2026-11-19 12:41:48] não saiu; nova tentativa em 60 min

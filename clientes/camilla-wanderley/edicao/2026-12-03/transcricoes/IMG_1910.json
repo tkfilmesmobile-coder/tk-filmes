@@ -1,0 +1,212 @@
+{
+ "arquivo": "IMG_1910",
+ "duracao": 12.88,
+ "segmentos": [
+  {
+   "ini": 2.45,
+   "fim": 5.07,
+   "texto": "É, tem coisas que eu tenho, tem que estar querendo.",
+   "palavras": [
+    {
+     "p": "É,",
+     "ini": 2.45,
+     "fim": 2.67,
+     "conf": 0.08
+    },
+    {
+     "p": "tem",
+     "ini": 2.75,
+     "fim": 2.95,
+     "conf": 0.32
+    },
+    {
+     "p": "coisas",
+     "ini": 2.95,
+     "fim": 3.13,
+     "conf": 0.07
+    },
+    {
+     "p": "que",
+     "ini": 3.13,
+     "fim": 3.29,
+     "conf": 0.9
+    },
+    {
+     "p": "eu",
+     "ini": 3.29,
+     "fim": 3.37,
+     "conf": 0.82
+    },
+    {
+     "p": "tenho,",
+     "ini": 3.37,
+     "fim": 3.49,
+     "conf": 0.9
+    },
+    {
+     "p": "tem",
+     "ini": 4.07,
+     "fim": 4.45,
+     "conf": 0.58
+    },
+    {
+     "p": "que",
+     "ini": 4.45,
+     "fim": 4.55,
+     "conf": 0.8
+    },
+    {
+     "p": "estar",
+     "ini": 4.55,
+     "fim": 4.71,
+     "conf": 0.21
+    },
+    {
+     "p": "querendo.",
+     "ini": 4.71,
+     "fim": 5.07,
+     "conf": 0.65
+    }
+   ]
+  },
+  {
+   "ini": 5.31,
+   "fim": 9.25,
+   "texto": "Eu tenho que estar com você, como você diz que eu tenho que ficar mais, mas eu tenho que estar com você.",
+   "palavras": [
+    {
+     "p": "Eu",
+     "ini": 5.31,
+     "fim": 5.51,
+     "conf": 0.15
+    },
+    {
+     "p": "tenho",
+     "ini": 5.51,
+     "fim": 5.63,
+     "conf": 0.7
+    },
+    {
+     "p": "que",
+     "ini": 5.63,
+     "fim": 5.89,
+     "conf": 0.36
+    },
+    {
+     "p": "estar",
+     "ini": 5.89,
+     "fim": 6.25,
+     "conf": 0.31
+    },
+    {
+     "p": "com",
+     "ini": 6.25,
+     "fim": 6.31,
+     "conf": 0.17
+    },
+    {
+     "p": "você,",
+     "ini": 6.31,
+     "fim": 6.73,
+     "conf": 0.62
+    },
+    {
+     "p": "como",
+     "ini": 6.95,
+     "fim": 7.15,
+     "conf": 0.55
+    },
+    {
+     "p": "você",
+     "ini": 7.15,
+     "fim": 7.41,
+     "conf": 0.8
+    },
+    {
+     "p": "diz",
+     "ini": 7.41,
+     "fim": 7.57,
+     "conf": 0.27
+    },
+    {
+     "p": "que",
+     "ini": 7.57,
+     "fim": 7.65,
+     "conf": 0.67
+    },
+    {
+     "p": "eu",
+     "ini": 7.65,
+     "fim": 7.73,
+     "conf": 0.31
+    },
+    {
+     "p": "tenho",
+     "ini": 7.73,
+     "fim": 7.83,
+     "conf": 0.37
+    },
+    {
+     "p": "que",
+     "ini": 7.83,
+     "fim": 7.83,
+     "conf": 0.31
+    },
+    {
+     "p": "ficar",
+     "ini": 7.83,
+     "fim": 8.01,
+     "conf": 0.56
+    },
+    {
+     "p": "mais,",
+     "ini": 8.01,
+     "fim": 8.27,
+     "conf": 0.2
+    },
+    {
+     "p": "mas",
+     "ini": 8.37,
+     "fim": 8.47,
+     "conf": 0.33
+    },
+    {
+     "p": "eu",
+     "ini": 8.47,
+     "fim": 8.71,
+     "conf": 0.53
+    },
+    {
+     "p": "tenho",
+     "ini": 8.71,
+     "fim": 8.71,
+     "conf": 0.48
+    },
+    {
+     "p": "que",
+     "ini": 8.71,
+     "fim": 8.87,
+     "conf": 0.8
+    },
+    {
+     "p": "estar",
+     "ini": 8.87,
+     "fim": 9.03,
+     "conf": 0.62
+    },
+    {
+     "p": "com",
+     "ini": 9.03,
+     "fim": 9.11,
+     "conf": 0.43
+    },
+    {
+     "p": "você.",
+     "ini": 9.11,
+     "fim": 9.25,
+     "conf": 0.17
+    }
+   ]
+  }
+ ]
+}

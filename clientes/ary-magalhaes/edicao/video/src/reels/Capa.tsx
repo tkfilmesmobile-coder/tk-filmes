@@ -23,6 +23,9 @@ export const CAPAS: CapaDef[] = [
   { id: "meu-corpo", foto: "midia/fotos/IMG_6712.jpg", titulo: "Não foi a cirurgia", linha: "foram *14 anos* de treino", pos: "center 22%" },
   // vlog da tatuagem (2026-11-05): quadro da revelação
   { id: "vlog-tatuagem", foto: "midia/fotos/quadro-IMG_1366-10s.jpg", caps: "VLOG · DIA DE TATUAGEM", titulo: "A maior tatuagem", linha: "que eu já fiz *na vida*", pos: "center 30%" },
+  // consulta com a nutricionista (2026-11-16) e looks da Legbox (diária de 2026-11-03)
+  { id: "consulta-nutricionista", foto: "midia/fotos/quadro-IMG_2080-109s.jpg", caps: "A PRIMEIRA DEPOIS DA CIRURGIA", titulo: "Consulta com a nutri", linha: "1,1 kg a menos e *muita negociação*", pos: "center 25%" },
+  { id: "looks-legbox", foto: "midia/fotos/quadro-IMG_6708-4s.jpg", caps: "RECEBIDOS PAGOS", titulo: "Provei os looks", linha: "da *Legbox* · realidade nua e crua", pos: "center 25%" },
 ];
 
 export const Capa: React.FC<{ id: string }> = ({ id }) => {

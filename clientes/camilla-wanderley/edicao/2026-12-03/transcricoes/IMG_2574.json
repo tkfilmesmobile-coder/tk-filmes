@@ -1,0 +1,1766 @@
+{
+ "arquivo": "IMG_2574",
+ "duracao": 108.18,
+ "segmentos": [
+  {
+   "ini": 0.21,
+   "fim": 2.29,
+   "texto": "Mas ela tem ausência de dente.",
+   "palavras": [
+    {
+     "p": "Mas",
+     "ini": 0.21,
+     "fim": 0.73,
+     "conf": 0.43
+    },
+    {
+     "p": "ela",
+     "ini": 0.73,
+     "fim": 0.89,
+     "conf": 0.99
+    },
+    {
+     "p": "tem",
+     "ini": 0.89,
+     "fim": 1.07,
+     "conf": 1.0
+    },
+    {
+     "p": "ausência",
+     "ini": 1.07,
+     "fim": 1.75,
+     "conf": 0.98
+    },
+    {
+     "p": "de",
+     "ini": 1.75,
+     "fim": 1.91,
+     "conf": 1.0
+    },
+    {
+     "p": "dente.",
+     "ini": 1.91,
+     "fim": 2.29,
+     "conf": 0.95
+    }
+   ]
+  },
+  {
+   "ini": 2.49,
+   "fim": 4.97,
+   "texto": "Por exemplo, ela não tem um canino superior aqui.",
+   "palavras": [
+    {
+     "p": "Por",
+     "ini": 2.49,
+     "fim": 2.69,
+     "conf": 0.99
+    },
+    {
+     "p": "exemplo,",
+     "ini": 2.69,
+     "fim": 2.85,
+     "conf": 1.0
+    },
+    {
+     "p": "ela",
+     "ini": 3.01,
+     "fim": 3.09,
+     "conf": 1.0
+    },
+    {
+     "p": "não",
+     "ini": 3.09,
+     "fim": 3.31,
+     "conf": 1.0
+    },
+    {
+     "p": "tem",
+     "ini": 3.31,
+     "fim": 3.53,
+     "conf": 1.0
+    },
+    {
+     "p": "um",
+     "ini": 3.53,
+     "fim": 3.67,
+     "conf": 0.99
+    },
+    {
+     "p": "canino",
+     "ini": 3.67,
+     "fim": 4.11,
+     "conf": 1.0
+    },
+    {
+     "p": "superior",
+     "ini": 4.11,
+     "fim": 4.59,
+     "conf": 1.0
+    },
+    {
+     "p": "aqui.",
+     "ini": 4.59,
+     "fim": 4.97,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 6.29,
+   "fim": 8.27,
+   "texto": "Ela tem central, ela tem lateral.",
+   "palavras": [
+    {
+     "p": "Ela",
+     "ini": 6.29,
+     "fim": 6.43,
+     "conf": 1.0
+    },
+    {
+     "p": "tem",
+     "ini": 6.43,
+     "fim": 6.67,
+     "conf": 1.0
+    },
+    {
+     "p": "central,",
+     "ini": 6.67,
+     "fim": 7.49,
+     "conf": 1.0
+    },
+    {
+     "p": "ela",
+     "ini": 7.65,
+     "fim": 7.71,
+     "conf": 0.99
+    },
+    {
+     "p": "tem",
+     "ini": 7.71,
+     "fim": 7.85,
+     "conf": 1.0
+    },
+    {
+     "p": "lateral.",
+     "ini": 7.85,
+     "fim": 8.27,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 9.25,
+   "fim": 13.43,
+   "texto": "Aí ela já vem para dois pré-molares que aqui vão vir permanentes.",
+   "palavras": [
+    {
+     "p": "Aí",
+     "ini": 9.25,
+     "fim": 9.39,
+     "conf": 0.98
+    },
+    {
+     "p": "ela",
+     "ini": 9.39,
+     "fim": 9.57,
+     "conf": 0.97
+    },
+    {
+     "p": "já",
+     "ini": 9.57,
+     "fim": 9.73,
+     "conf": 1.0
+    },
+    {
+     "p": "vem",
+     "ini": 9.73,
+     "fim": 10.03,
+     "conf": 1.0
+    },
+    {
+     "p": "para",
+     "ini": 10.03,
+     "fim": 10.33,
+     "conf": 0.89
+    },
+    {
+     "p": "dois",
+     "ini": 10.33,
+     "fim": 11.17,
+     "conf": 0.98
+    },
+    {
+     "p": "pré",
+     "ini": 11.17,
+     "fim": 11.39,
+     "conf": 0.51
+    },
+    {
+     "p": "-molares",
+     "ini": 11.39,
+     "fim": 11.87,
+     "conf": 1.0
+    },
+    {
+     "p": "que",
+     "ini": 11.87,
+     "fim": 11.99,
+     "conf": 0.8
+    },
+    {
+     "p": "aqui",
+     "ini": 11.99,
+     "fim": 12.15,
+     "conf": 0.55
+    },
+    {
+     "p": "vão",
+     "ini": 12.15,
+     "fim": 12.33,
+     "conf": 1.0
+    },
+    {
+     "p": "vir",
+     "ini": 12.33,
+     "fim": 12.59,
+     "conf": 0.99
+    },
+    {
+     "p": "permanentes.",
+     "ini": 12.59,
+     "fim": 13.43,
+     "conf": 0.82
+    }
+   ]
+  },
+  {
+   "ini": 13.61,
+   "fim": 19.25,
+   "texto": "Ou seja, o canino, que é aquele dente mais da pontinha, ela não tem desse lado.",
+   "palavras": [
+    {
+     "p": "Ou",
+     "ini": 13.61,
+     "fim": 13.77,
+     "conf": 1.0
+    },
+    {
+     "p": "seja,",
+     "ini": 13.77,
+     "fim": 13.95,
+     "conf": 1.0
+    },
+    {
+     "p": "o",
+     "ini": 14.23,
+     "fim": 14.39,
+     "conf": 1.0
+    },
+    {
+     "p": "canino,",
+     "ini": 14.39,
+     "fim": 14.91,
+     "conf": 1.0
+    },
+    {
+     "p": "que",
+     "ini": 14.99,
+     "fim": 15.03,
+     "conf": 1.0
+    },
+    {
+     "p": "é",
+     "ini": 15.03,
+     "fim": 15.07,
+     "conf": 1.0
+    },
+    {
+     "p": "aquele",
+     "ini": 15.07,
+     "fim": 15.27,
+     "conf": 1.0
+    },
+    {
+     "p": "dente",
+     "ini": 15.27,
+     "fim": 15.53,
+     "conf": 0.99
+    },
+    {
+     "p": "mais",
+     "ini": 15.53,
+     "fim": 15.81,
+     "conf": 0.95
+    },
+    {
+     "p": "da",
+     "ini": 15.81,
+     "fim": 16.01,
+     "conf": 0.94
+    },
+    {
+     "p": "pontinha,",
+     "ini": 16.01,
+     "fim": 17.37,
+     "conf": 1.0
+    },
+    {
+     "p": "ela",
+     "ini": 17.87,
+     "fim": 18.05,
+     "conf": 1.0
+    },
+    {
+     "p": "não",
+     "ini": 18.05,
+     "fim": 18.51,
+     "conf": 1.0
+    },
+    {
+     "p": "tem",
+     "ini": 18.51,
+     "fim": 18.71,
+     "conf": 1.0
+    },
+    {
+     "p": "desse",
+     "ini": 18.71,
+     "fim": 18.95,
+     "conf": 1.0
+    },
+    {
+     "p": "lado.",
+     "ini": 18.95,
+     "fim": 19.25,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 19.93,
+   "fim": 22.63,
+   "texto": "Desse lado ela já tem um canino de leite.",
+   "palavras": [
+    {
+     "p": "Desse",
+     "ini": 19.93,
+     "fim": 20.33,
+     "conf": 0.97
+    },
+    {
+     "p": "lado",
+     "ini": 20.33,
+     "fim": 20.55,
+     "conf": 1.0
+    },
+    {
+     "p": "ela",
+     "ini": 20.55,
+     "fim": 20.69,
+     "conf": 0.67
+    },
+    {
+     "p": "já",
+     "ini": 20.69,
+     "fim": 20.85,
+     "conf": 1.0
+    },
+    {
+     "p": "tem",
+     "ini": 20.85,
+     "fim": 21.05,
+     "conf": 1.0
+    },
+    {
+     "p": "um",
+     "ini": 21.05,
+     "fim": 21.15,
+     "conf": 0.88
+    },
+    {
+     "p": "canino",
+     "ini": 21.15,
+     "fim": 21.59,
+     "conf": 1.0
+    },
+    {
+     "p": "de",
+     "ini": 21.59,
+     "fim": 22.21,
+     "conf": 1.0
+    },
+    {
+     "p": "leite.",
+     "ini": 22.21,
+     "fim": 22.63,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 23.51,
+   "fim": 25.27,
+   "texto": "Provavelmente deve ter um canino permanente aqui.",
+   "palavras": [
+    {
+     "p": "Provavelmente",
+     "ini": 23.51,
+     "fim": 23.91,
+     "conf": 1.0
+    },
+    {
+     "p": "deve",
+     "ini": 23.91,
+     "fim": 24.13,
+     "conf": 0.98
+    },
+    {
+     "p": "ter",
+     "ini": 24.13,
+     "fim": 24.25,
+     "conf": 1.0
+    },
+    {
+     "p": "um",
+     "ini": 24.25,
+     "fim": 24.35,
+     "conf": 1.0
+    },
+    {
+     "p": "canino",
+     "ini": 24.35,
+     "fim": 24.61,
+     "conf": 1.0
+    },
+    {
+     "p": "permanente",
+     "ini": 24.61,
+     "fim": 25.09,
+     "conf": 1.0
+    },
+    {
+     "p": "aqui.",
+     "ini": 25.09,
+     "fim": 25.27,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 25.35,
+   "fim": 26.63,
+   "texto": "A gente só vai saber com raio-x.",
+   "palavras": [
+    {
+     "p": "A",
+     "ini": 25.35,
+     "fim": 25.41,
+     "conf": 1.0
+    },
+    {
+     "p": "gente",
+     "ini": 25.41,
+     "fim": 25.49,
+     "conf": 1.0
+    },
+    {
+     "p": "só",
+     "ini": 25.49,
+     "fim": 25.67,
+     "conf": 1.0
+    },
+    {
+     "p": "vai",
+     "ini": 25.67,
+     "fim": 25.77,
+     "conf": 1.0
+    },
+    {
+     "p": "saber",
+     "ini": 25.77,
+     "fim": 25.99,
+     "conf": 1.0
+    },
+    {
+     "p": "com",
+     "ini": 25.99,
+     "fim": 26.15,
+     "conf": 0.99
+    },
+    {
+     "p": "raio",
+     "ini": 26.15,
+     "fim": 26.47,
+     "conf": 0.94
+    },
+    {
+     "p": "-x.",
+     "ini": 26.47,
+     "fim": 26.63,
+     "conf": 0.87
+    }
+   ]
+  },
+  {
+   "ini": 27.41,
+   "fim": 29.19,
+   "texto": "Aí esse lado de cá para cá está completo.",
+   "palavras": [
+    {
+     "p": "Aí",
+     "ini": 27.41,
+     "fim": 27.59,
+     "conf": 0.96
+    },
+    {
+     "p": "esse",
+     "ini": 27.59,
+     "fim": 27.81,
+     "conf": 0.99
+    },
+    {
+     "p": "lado",
+     "ini": 27.81,
+     "fim": 28.11,
+     "conf": 1.0
+    },
+    {
+     "p": "de",
+     "ini": 28.11,
+     "fim": 28.27,
+     "conf": 0.77
+    },
+    {
+     "p": "cá",
+     "ini": 28.27,
+     "fim": 28.45,
+     "conf": 1.0
+    },
+    {
+     "p": "para",
+     "ini": 28.45,
+     "fim": 28.57,
+     "conf": 0.92
+    },
+    {
+     "p": "cá",
+     "ini": 28.57,
+     "fim": 28.73,
+     "conf": 1.0
+    },
+    {
+     "p": "está",
+     "ini": 28.73,
+     "fim": 28.81,
+     "conf": 0.98
+    },
+    {
+     "p": "completo.",
+     "ini": 28.81,
+     "fim": 29.19,
+     "conf": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 29.19,
+   "fim": 32.35,
+   "texto": "Eu só preciso saber se ela tem o dente permanente.",
+   "palavras": [
+    {
+     "p": "Eu",
+     "ini": 29.19,
+     "fim": 29.77,
+     "conf": 0.84
+    },
+    {
+     "p": "só",
+     "ini": 29.77,
+     "fim": 29.89,
+     "conf": 1.0
+    },
+    {
+     "p": "preciso",
+     "ini": 29.89,
+     "fim": 30.23,
+     "conf": 1.0
+    },
+    {
+     "p": "saber",
+     "ini": 30.23,
+     "fim": 30.61,
+     "conf": 1.0
+    },
+    {
+     "p": "se",
+     "ini": 30.61,
+     "fim": 30.81,
+     "conf": 0.98
+    },
+    {
+     "p": "ela",
+     "ini": 30.81,
+     "fim": 30.95,
+     "conf": 1.0
+    },
+    {
+     "p": "tem",
+     "ini": 30.95,
+     "fim": 31.19,
+     "conf": 1.0
+    },
+    {
+     "p": "o",
+     "ini": 31.19,
+     "fim": 31.31,
+     "conf": 0.99
+    },
+    {
+     "p": "dente",
+     "ini": 31.31,
+     "fim": 31.57,
+     "conf": 1.0
+    },
+    {
+     "p": "permanente.",
+     "ini": 31.57,
+     "fim": 32.35,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 32.39,
+   "fim": 33.81,
+   "texto": "Agora eu só consigo ver com raio-x.",
+   "palavras": [
+    {
+     "p": "Agora",
+     "ini": 32.39,
+     "fim": 32.53,
+     "conf": 0.99
+    },
+    {
+     "p": "eu",
+     "ini": 32.53,
+     "fim": 32.67,
+     "conf": 0.96
+    },
+    {
+     "p": "só",
+     "ini": 32.67,
+     "fim": 32.79,
+     "conf": 1.0
+    },
+    {
+     "p": "consigo",
+     "ini": 32.79,
+     "fim": 33.09,
+     "conf": 1.0
+    },
+    {
+     "p": "ver",
+     "ini": 33.09,
+     "fim": 33.25,
+     "conf": 1.0
+    },
+    {
+     "p": "com",
+     "ini": 33.25,
+     "fim": 33.37,
+     "conf": 1.0
+    },
+    {
+     "p": "raio",
+     "ini": 33.37,
+     "fim": 33.67,
+     "conf": 0.82
+    },
+    {
+     "p": "-x.",
+     "ini": 33.67,
+     "fim": 33.81,
+     "conf": 0.78
+    }
+   ]
+  },
+  {
+   "ini": 34.91,
+   "fim": 36.29,
+   "texto": "Esse aqui não parece.",
+   "palavras": [
+    {
+     "p": "Esse",
+     "ini": 34.91,
+     "fim": 35.17,
+     "conf": 0.98
+    },
+    {
+     "p": "aqui",
+     "ini": 35.17,
+     "fim": 35.37,
+     "conf": 1.0
+    },
+    {
+     "p": "não",
+     "ini": 35.37,
+     "fim": 35.59,
+     "conf": 1.0
+    },
+    {
+     "p": "parece.",
+     "ini": 35.59,
+     "fim": 36.29,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 36.45,
+   "fim": 40.37,
+   "texto": "Só se ele também estiver incluso lá em cima, que aqui não dá pra ver, tá?",
+   "palavras": [
+    {
+     "p": "Só",
+     "ini": 36.45,
+     "fim": 36.53,
+     "conf": 1.0
+    },
+    {
+     "p": "se",
+     "ini": 36.53,
+     "fim": 36.73,
+     "conf": 1.0
+    },
+    {
+     "p": "ele",
+     "ini": 36.73,
+     "fim": 36.89,
+     "conf": 1.0
+    },
+    {
+     "p": "também",
+     "ini": 36.89,
+     "fim": 37.15,
+     "conf": 1.0
+    },
+    {
+     "p": "estiver",
+     "ini": 37.15,
+     "fim": 37.63,
+     "conf": 0.63
+    },
+    {
+     "p": "incluso",
+     "ini": 37.63,
+     "fim": 38.45,
+     "conf": 0.63
+    },
+    {
+     "p": "lá",
+     "ini": 38.45,
+     "fim": 38.77,
+     "conf": 0.92
+    },
+    {
+     "p": "em",
+     "ini": 38.77,
+     "fim": 38.95,
+     "conf": 1.0
+    },
+    {
+     "p": "cima,",
+     "ini": 38.95,
+     "fim": 39.17,
+     "conf": 1.0
+    },
+    {
+     "p": "que",
+     "ini": 39.25,
+     "fim": 39.33,
+     "conf": 0.65
+    },
+    {
+     "p": "aqui",
+     "ini": 39.33,
+     "fim": 39.49,
+     "conf": 1.0
+    },
+    {
+     "p": "não",
+     "ini": 39.49,
+     "fim": 39.63,
+     "conf": 1.0
+    },
+    {
+     "p": "dá",
+     "ini": 39.63,
+     "fim": 39.77,
+     "conf": 1.0
+    },
+    {
+     "p": "pra",
+     "ini": 39.77,
+     "fim": 39.87,
+     "conf": 0.56
+    },
+    {
+     "p": "ver,",
+     "ini": 39.87,
+     "fim": 40.11,
+     "conf": 0.99
+    },
+    {
+     "p": "tá?",
+     "ini": 40.27,
+     "fim": 40.37,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 41.03,
+   "fim": 42.15,
+   "texto": "Tem que fazer um panorama.",
+   "palavras": [
+    {
+     "p": "Tem",
+     "ini": 41.03,
+     "fim": 41.27,
+     "conf": 0.29
+    },
+    {
+     "p": "que",
+     "ini": 41.27,
+     "fim": 41.33,
+     "conf": 0.96
+    },
+    {
+     "p": "fazer",
+     "ini": 41.33,
+     "fim": 41.61,
+     "conf": 0.96
+    },
+    {
+     "p": "um",
+     "ini": 41.61,
+     "fim": 41.73,
+     "conf": 0.99
+    },
+    {
+     "p": "panorama.",
+     "ini": 41.73,
+     "fim": 42.15,
+     "conf": 0.86
+    }
+   ]
+  },
+  {
+   "ini": 43.73,
+   "fim": 49.87,
+   "texto": "Desse lado de baixo, do lado de cá, também tá correto.",
+   "palavras": [
+    {
+     "p": "Desse",
+     "ini": 43.73,
+     "fim": 44.21,
+     "conf": 1.0
+    },
+    {
+     "p": "lado",
+     "ini": 44.21,
+     "fim": 44.51,
+     "conf": 1.0
+    },
+    {
+     "p": "de",
+     "ini": 44.51,
+     "fim": 44.71,
+     "conf": 1.0
+    },
+    {
+     "p": "baixo,",
+     "ini": 44.71,
+     "fim": 45.31,
+     "conf": 1.0
+    },
+    {
+     "p": "do",
+     "ini": 45.77,
+     "fim": 46.05,
+     "conf": 1.0
+    },
+    {
+     "p": "lado",
+     "ini": 46.05,
+     "fim": 46.33,
+     "conf": 1.0
+    },
+    {
+     "p": "de",
+     "ini": 46.33,
+     "fim": 46.53,
+     "conf": 1.0
+    },
+    {
+     "p": "cá,",
+     "ini": 46.53,
+     "fim": 46.91,
+     "conf": 1.0
+    },
+    {
+     "p": "também",
+     "ini": 47.59,
+     "fim": 48.33,
+     "conf": 1.0
+    },
+    {
+     "p": "tá",
+     "ini": 48.33,
+     "fim": 48.71,
+     "conf": 0.46
+    },
+    {
+     "p": "correto.",
+     "ini": 48.71,
+     "fim": 49.87,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 50.17,
+   "fim": 52.69,
+   "texto": "Mas do lado de cá também falta um.",
+   "palavras": [
+    {
+     "p": "Mas",
+     "ini": 50.17,
+     "fim": 50.65,
+     "conf": 1.0
+    },
+    {
+     "p": "do",
+     "ini": 50.65,
+     "fim": 50.83,
+     "conf": 0.92
+    },
+    {
+     "p": "lado",
+     "ini": 50.83,
+     "fim": 51.07,
+     "conf": 1.0
+    },
+    {
+     "p": "de",
+     "ini": 51.07,
+     "fim": 51.27,
+     "conf": 1.0
+    },
+    {
+     "p": "cá",
+     "ini": 51.27,
+     "fim": 51.57,
+     "conf": 1.0
+    },
+    {
+     "p": "também",
+     "ini": 51.57,
+     "fim": 51.99,
+     "conf": 0.81
+    },
+    {
+     "p": "falta",
+     "ini": 51.99,
+     "fim": 52.39,
+     "conf": 1.0
+    },
+    {
+     "p": "um.",
+     "ini": 52.39,
+     "fim": 52.69,
+     "conf": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 53.11,
+   "fim": 55.65,
+   "texto": "E parece-me que é o canino também.",
+   "palavras": [
+    {
+     "p": "E",
+     "ini": 53.11,
+     "fim": 53.53,
+     "conf": 1.0
+    },
+    {
+     "p": "parece",
+     "ini": 53.53,
+     "fim": 54.05,
+     "conf": 1.0
+    },
+    {
+     "p": "-me",
+     "ini": 54.05,
+     "fim": 54.23,
+     "conf": 1.0
+    },
+    {
+     "p": "que",
+     "ini": 54.23,
+     "fim": 54.39,
+     "conf": 1.0
+    },
+    {
+     "p": "é",
+     "ini": 54.39,
+     "fim": 54.51,
+     "conf": 1.0
+    },
+    {
+     "p": "o",
+     "ini": 54.51,
+     "fim": 54.61,
+     "conf": 1.0
+    },
+    {
+     "p": "canino",
+     "ini": 54.61,
+     "fim": 55.09,
+     "conf": 0.91
+    },
+    {
+     "p": "também.",
+     "ini": 55.09,
+     "fim": 55.65,
+     "conf": 0.71
+    }
+   ]
+  },
+  {
+   "ini": 59.42,
+   "fim": 61.64,
+   "texto": "Mas eu vejo um inchaço aqui embaixo.",
+   "palavras": [
+    {
+     "p": "Mas",
+     "ini": 59.42,
+     "fim": 59.86,
+     "conf": 1.0
+    },
+    {
+     "p": "eu",
+     "ini": 59.86,
+     "fim": 59.98,
+     "conf": 1.0
+    },
+    {
+     "p": "vejo",
+     "ini": 59.98,
+     "fim": 60.26,
+     "conf": 1.0
+    },
+    {
+     "p": "um",
+     "ini": 60.26,
+     "fim": 60.4,
+     "conf": 1.0
+    },
+    {
+     "p": "inchaço",
+     "ini": 60.4,
+     "fim": 60.94,
+     "conf": 1.0
+    },
+    {
+     "p": "aqui",
+     "ini": 60.94,
+     "fim": 61.12,
+     "conf": 1.0
+    },
+    {
+     "p": "embaixo.",
+     "ini": 61.12,
+     "fim": 61.64,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 62.36,
+   "fim": 64.24,
+   "texto": "E pode ser ele incluso aqui embaixo.",
+   "palavras": [
+    {
+     "p": "E",
+     "ini": 62.36,
+     "fim": 62.52,
+     "conf": 0.37
+    },
+    {
+     "p": "pode",
+     "ini": 62.52,
+     "fim": 62.78,
+     "conf": 1.0
+    },
+    {
+     "p": "ser",
+     "ini": 62.78,
+     "fim": 63.02,
+     "conf": 1.0
+    },
+    {
+     "p": "ele",
+     "ini": 63.02,
+     "fim": 63.2,
+     "conf": 0.93
+    },
+    {
+     "p": "incluso",
+     "ini": 63.2,
+     "fim": 63.54,
+     "conf": 0.97
+    },
+    {
+     "p": "aqui",
+     "ini": 63.54,
+     "fim": 63.8,
+     "conf": 1.0
+    },
+    {
+     "p": "embaixo.",
+     "ini": 63.8,
+     "fim": 64.24,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 65.2,
+   "fim": 65.58,
+   "texto": "Certo?",
+   "palavras": [
+    {
+     "p": "Certo?",
+     "ini": 65.2,
+     "fim": 65.58,
+     "conf": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 68.77,
+   "fim": 71.57,
+   "texto": "Porque ela não teve o de leite e está tendo o permanente.",
+   "palavras": [
+    {
+     "p": "Porque",
+     "ini": 68.77,
+     "fim": 69.15,
+     "conf": 0.4
+    },
+    {
+     "p": "ela",
+     "ini": 69.15,
+     "fim": 69.27,
+     "conf": 1.0
+    },
+    {
+     "p": "não",
+     "ini": 69.27,
+     "fim": 69.47,
+     "conf": 1.0
+    },
+    {
+     "p": "teve",
+     "ini": 69.47,
+     "fim": 70.09,
+     "conf": 1.0
+    },
+    {
+     "p": "o",
+     "ini": 70.09,
+     "fim": 70.23,
+     "conf": 0.96
+    },
+    {
+     "p": "de",
+     "ini": 70.23,
+     "fim": 70.27,
+     "conf": 0.33
+    },
+    {
+     "p": "leite",
+     "ini": 70.27,
+     "fim": 70.63,
+     "conf": 0.98
+    },
+    {
+     "p": "e",
+     "ini": 70.63,
+     "fim": 70.77,
+     "conf": 0.66
+    },
+    {
+     "p": "está",
+     "ini": 70.77,
+     "fim": 70.85,
+     "conf": 0.74
+    },
+    {
+     "p": "tendo",
+     "ini": 70.85,
+     "fim": 71.09,
+     "conf": 1.0
+    },
+    {
+     "p": "o",
+     "ini": 71.09,
+     "fim": 71.19,
+     "conf": 0.17
+    },
+    {
+     "p": "permanente.",
+     "ini": 71.19,
+     "fim": 71.57,
+     "conf": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 71.63,
+   "fim": 73.05,
+   "texto": "Mas isso eu não consigo confirmar.",
+   "palavras": [
+    {
+     "p": "Mas",
+     "ini": 71.63,
+     "fim": 71.73,
+     "conf": 1.0
+    },
+    {
+     "p": "isso",
+     "ini": 71.73,
+     "fim": 71.89,
+     "conf": 0.92
+    },
+    {
+     "p": "eu",
+     "ini": 71.89,
+     "fim": 71.93,
+     "conf": 0.99
+    },
+    {
+     "p": "não",
+     "ini": 71.93,
+     "fim": 72.05,
+     "conf": 1.0
+    },
+    {
+     "p": "consigo",
+     "ini": 72.05,
+     "fim": 72.39,
+     "conf": 0.97
+    },
+    {
+     "p": "confirmar.",
+     "ini": 72.39,
+     "fim": 73.05,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 73.37,
+   "fim": 75.19,
+   "texto": "Só consigo confirmar com raio-x, tá?",
+   "palavras": [
+    {
+     "p": "Só",
+     "ini": 73.37,
+     "fim": 73.67,
+     "conf": 0.98
+    },
+    {
+     "p": "consigo",
+     "ini": 73.67,
+     "fim": 73.93,
+     "conf": 1.0
+    },
+    {
+     "p": "confirmar",
+     "ini": 73.93,
+     "fim": 74.35,
+     "conf": 1.0
+    },
+    {
+     "p": "com",
+     "ini": 74.35,
+     "fim": 74.49,
+     "conf": 1.0
+    },
+    {
+     "p": "raio",
+     "ini": 74.49,
+     "fim": 74.73,
+     "conf": 0.86
+    },
+    {
+     "p": "-x,",
+     "ini": 74.73,
+     "fim": 74.89,
+     "conf": 0.94
+    },
+    {
+     "p": "tá?",
+     "ini": 75.05,
+     "fim": 75.19,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 79.12,
+   "fim": 79.88,
+   "texto": "Então, assim...",
+   "palavras": [
+    {
+     "p": "Então,",
+     "ini": 79.12,
+     "fim": 79.5,
+     "conf": 0.94
+    },
+    {
+     "p": "assim...",
+     "ini": 79.5,
+     "fim": 79.88,
+     "conf": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 80.46,
+   "fim": 84.94,
+   "texto": "É, você fala isso com ela com seis anos, né?",
+   "palavras": [
+    {
+     "p": "É,",
+     "ini": 80.46,
+     "fim": 80.84,
+     "conf": 0.67
+    },
+    {
+     "p": "você",
+     "ini": 83.34,
+     "fim": 83.46,
+     "conf": 0.99
+    },
+    {
+     "p": "fala",
+     "ini": 83.46,
+     "fim": 83.68,
+     "conf": 0.99
+    },
+    {
+     "p": "isso",
+     "ini": 83.68,
+     "fim": 83.82,
+     "conf": 1.0
+    },
+    {
+     "p": "com",
+     "ini": 83.82,
+     "fim": 83.94,
+     "conf": 1.0
+    },
+    {
+     "p": "ela",
+     "ini": 83.94,
+     "fim": 84.06,
+     "conf": 1.0
+    },
+    {
+     "p": "com",
+     "ini": 84.06,
+     "fim": 84.2,
+     "conf": 1.0
+    },
+    {
+     "p": "seis",
+     "ini": 84.2,
+     "fim": 84.44,
+     "conf": 0.45
+    },
+    {
+     "p": "anos,",
+     "ini": 84.44,
+     "fim": 84.74,
+     "conf": 1.0
+    },
+    {
+     "p": "né?",
+     "ini": 84.86,
+     "fim": 84.94,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 85.06,
+   "fim": 85.88,
+   "texto": "Que é o normal.",
+   "palavras": [
+    {
+     "p": "Que",
+     "ini": 85.06,
+     "fim": 85.34,
+     "conf": 0.98
+    },
+    {
+     "p": "é",
+     "ini": 85.34,
+     "fim": 85.44,
+     "conf": 1.0
+    },
+    {
+     "p": "o",
+     "ini": 85.44,
+     "fim": 85.52,
+     "conf": 1.0
+    },
+    {
+     "p": "normal.",
+     "ini": 85.52,
+     "fim": 85.88,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 86.06,
+   "fim": 87.94,
+   "texto": "É normal começar a cair com seis anos,",
+   "palavras": [
+    {
+     "p": "É",
+     "ini": 86.06,
+     "fim": 86.12,
+     "conf": 1.0
+    },
+    {
+     "p": "normal",
+     "ini": 86.12,
+     "fim": 86.4,
+     "conf": 1.0
+    },
+    {
+     "p": "começar",
+     "ini": 86.4,
+     "fim": 86.96,
+     "conf": 0.98
+    },
+    {
+     "p": "a",
+     "ini": 86.96,
+     "fim": 87.1,
+     "conf": 1.0
+    },
+    {
+     "p": "cair",
+     "ini": 87.1,
+     "fim": 87.24,
+     "conf": 1.0
+    },
+    {
+     "p": "com",
+     "ini": 87.24,
+     "fim": 87.38,
+     "conf": 1.0
+    },
+    {
+     "p": "seis",
+     "ini": 87.38,
+     "fim": 87.62,
+     "conf": 1.0
+    },
+    {
+     "p": "anos,",
+     "ini": 87.62,
+     "fim": 87.94,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 88.08,
+   "fim": 89.88,
+   "texto": "cair o de leite e nasce o permanente.",
+   "palavras": [
+    {
+     "p": "cair",
+     "ini": 88.08,
+     "fim": 88.22,
+     "conf": 0.67
+    },
+    {
+     "p": "o",
+     "ini": 88.22,
+     "fim": 88.36,
+     "conf": 0.78
+    },
+    {
+     "p": "de",
+     "ini": 88.36,
+     "fim": 88.38,
+     "conf": 0.99
+    },
+    {
+     "p": "leite",
+     "ini": 88.38,
+     "fim": 88.64,
+     "conf": 1.0
+    },
+    {
+     "p": "e",
+     "ini": 88.64,
+     "fim": 88.9,
+     "conf": 0.95
+    },
+    {
+     "p": "nasce",
+     "ini": 88.9,
+     "fim": 89.2,
+     "conf": 0.92
+    },
+    {
+     "p": "o",
+     "ini": 89.2,
+     "fim": 89.26,
+     "conf": 0.88
+    },
+    {
+     "p": "permanente.",
+     "ini": 89.26,
+     "fim": 89.88,
+     "conf": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 91.16,
+   "fim": 92.7,
+   "texto": "Porém, aqui, o que eu sinto falta,",
+   "palavras": [
+    {
+     "p": "Porém,",
+     "ini": 91.16,
+     "fim": 91.54,
+     "conf": 1.0
+    },
+    {
+     "p": "aqui,",
+     "ini": 91.64,
+     "fim": 91.8,
+     "conf": 0.96
+    },
+    {
+     "p": "o",
+     "ini": 91.82,
+     "fim": 91.94,
+     "conf": 1.0
+    },
+    {
+     "p": "que",
+     "ini": 91.94,
+     "fim": 92.02,
+     "conf": 1.0
+    },
+    {
+     "p": "eu",
+     "ini": 92.02,
+     "fim": 92.1,
+     "conf": 1.0
+    },
+    {
+     "p": "sinto",
+     "ini": 92.1,
+     "fim": 92.36,
+     "conf": 1.0
+    },
+    {
+     "p": "falta,",
+     "ini": 92.36,
+     "fim": 92.7,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 92.78,
+   "fim": 94.1,
+   "texto": "eu sinto falta de dois dentes aqui.",
+   "palavras": [
+    {
+     "p": "eu",
+     "ini": 92.78,
+     "fim": 92.86,
+     "conf": 0.98
+    },
+    {
+     "p": "sinto",
+     "ini": 92.86,
+     "fim": 92.94,
+     "conf": 1.0
+    },
+    {
+     "p": "falta",
+     "ini": 92.94,
+     "fim": 93.16,
+     "conf": 1.0
+    },
+    {
+     "p": "de",
+     "ini": 93.16,
+     "fim": 93.32,
+     "conf": 1.0
+    },
+    {
+     "p": "dois",
+     "ini": 93.32,
+     "fim": 93.54,
+     "conf": 1.0
+    },
+    {
+     "p": "dentes",
+     "ini": 93.54,
+     "fim": 93.84,
+     "conf": 0.99
+    },
+    {
+     "p": "aqui.",
+     "ini": 93.84,
+     "fim": 94.1,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 94.8,
+   "fim": 96.1,
+   "texto": "Dois de leite, entendeu?",
+   "palavras": [
+    {
+     "p": "Dois",
+     "ini": 94.8,
+     "fim": 95.18,
+     "conf": 0.99
+    },
+    {
+     "p": "de",
+     "ini": 95.18,
+     "fim": 95.3,
+     "conf": 1.0
+    },
+    {
+     "p": "leite,",
+     "ini": 95.3,
+     "fim": 95.68,
+     "conf": 1.0
+    },
+    {
+     "p": "entendeu?",
+     "ini": 95.84,
+     "fim": 96.1,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 99.56,
+   "fim": 107.02,
+   "texto": "Que aí a gente tem que confirmar se eles estão por aqui ainda.",
+   "palavras": [
+    {
+     "p": "Que",
+     "ini": 99.56,
+     "fim": 99.92,
+     "conf": 0.63
+    },
+    {
+     "p": "aí",
+     "ini": 99.92,
+     "fim": 100.04,
+     "conf": 0.99
+    },
+    {
+     "p": "a",
+     "ini": 100.04,
+     "fim": 100.16,
+     "conf": 0.99
+    },
+    {
+     "p": "gente",
+     "ini": 100.16,
+     "fim": 100.3,
+     "conf": 1.0
+    },
+    {
+     "p": "tem",
+     "ini": 100.3,
+     "fim": 100.54,
+     "conf": 1.0
+    },
+    {
+     "p": "que",
+     "ini": 100.54,
+     "fim": 100.66,
+     "conf": 1.0
+    },
+    {
+     "p": "confirmar",
+     "ini": 100.66,
+     "fim": 101.48,
+     "conf": 1.0
+    },
+    {
+     "p": "se",
+     "ini": 101.48,
+     "fim": 102.44,
+     "conf": 0.94
+    },
+    {
+     "p": "eles",
+     "ini": 105.28,
+     "fim": 105.48,
+     "conf": 1.0
+    },
+    {
+     "p": "estão",
+     "ini": 105.48,
+     "fim": 105.74,
+     "conf": 1.0
+    },
+    {
+     "p": "por",
+     "ini": 105.74,
+     "fim": 106.44,
+     "conf": 0.55
+    },
+    {
+     "p": "aqui",
+     "ini": 106.44,
+     "fim": 106.68,
+     "conf": 1.0
+    },
+    {
+     "p": "ainda.",
+     "ini": 106.68,
+     "fim": 107.02,
+     "conf": 1.0
+    }
+   ]
+  }
+ ]
+}

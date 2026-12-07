@@ -48,3 +48,4 @@ Ficha criada em 2026-11-04, a partir do pedido da Talyta no chat e do vídeo no 
 - **B-roll de toda diária (2026-10-23):** [a definir] se os brutos da diária de 04/11 ficam com a TK.
 - **Curadoria de toda edição (2026-10-24):** vale. O vídeo chega cortado; a checagem é legenda = fala e efeito
   sonoro nunca no fim de frase. Imagem de criança: só com autorização dos responsáveis.
+- **Antes de apagar bruto, B-roll pro banco da TK (2026-12-06):** vale quando houver bruto da TK no Drive (`H:\Meu Drive\Pingo de Gente`; destino dos brutos de 04/11 ainda [a definir]). Criança nunca entra no banco da TK sem autorização dos responsáveis; o que costuma servir é espaço, brinquedos e decoração sem crianças. Descartado vai pra lixeira do Drive, com a lista pra Talyta.

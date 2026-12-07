@@ -54,3 +54,4 @@ Cadastrado em 2026-10-11, a partir da conversa com a Talyta.
 
 - **Brand book (2026-10-13):** Brand book v1 já existe: `marca/brand-book-v1.pdf` (com `design-guide.md` e brandboard). Atende a regra. Revisar quando faltar definição de cardápio, dias e entrega (hoje `[a definir]` na ficha).
 - **B-roll de toda diária (2026-10-23):** separar os B-rolls qualificados de cada gravação numa pasta de B-roll por diária. Pasta no Drive: **[a definir]** (não há pasta da Pote Fitness no Drive da TK).
+- **Antes de apagar bruto, B-roll pro banco da TK (2026-12-06):** vale como pros outros: análise de B-roll antes de apagar qualquer bruto; o viável sem cliente identificado (produtos, preparo, embalagem, loja) vai pro banco da TK (BR/FT + catálogo). Pasta de B-roll própria dela no Drive: [a definir] (não há pasta da Pote Fitness no Drive da TK).

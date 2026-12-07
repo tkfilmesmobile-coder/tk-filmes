@@ -1,0 +1,702 @@
+[
+ {
+  "texto": "Hoje",
+  "ini": 0.0,
+  "fim": 0.26
+ },
+ {
+  "texto": "nossa",
+  "ini": 0.26,
+  "fim": 0.5
+ },
+ {
+  "texto": "captação",
+  "ini": 0.5,
+  "fim": 1.1
+ },
+ {
+  "texto": "foi",
+  "ini": 1.1,
+  "fim": 1.26
+ },
+ {
+  "texto": "na",
+  "ini": 1.26,
+  "fim": 1.38
+ },
+ {
+  "texto": "Feira",
+  "ini": 1.38,
+  "fim": 1.66
+ },
+ {
+  "texto": "de",
+  "ini": 1.66,
+  "fim": 1.8
+ },
+ {
+  "texto": "Empreendedorismo",
+  "ini": 1.8,
+  "fim": 2.54
+ },
+ {
+  "texto": "e",
+  "ini": 2.54,
+  "fim": 2.68
+ },
+ {
+  "texto": "Inovação.",
+  "ini": 2.68,
+  "fim": 3.54
+ },
+ {
+  "texto": "Gente,",
+  "ini": 3.86,
+  "fim": 4.12
+ },
+ {
+  "texto": "que",
+  "ini": 4.3,
+  "fim": 4.42
+ },
+ {
+  "texto": "feira",
+  "ini": 4.42,
+  "fim": 5.0
+ },
+ {
+  "texto": "interessante.",
+  "ini": 5.0,
+  "fim": 5.96
+ },
+ {
+  "texto": "Focada",
+  "ini": 6.28,
+  "fim": 6.5
+ },
+ {
+  "texto": "pro",
+  "ini": 6.5,
+  "fim": 6.66
+ },
+ {
+  "texto": "público",
+  "ini": 6.66,
+  "fim": 7.06
+ },
+ {
+  "texto": "de",
+  "ini": 7.06,
+  "fim": 7.24
+ },
+ {
+  "texto": "empreendedorismo.",
+  "ini": 7.24,
+  "fim": 8.18
+ },
+ {
+  "texto": "Teve",
+  "ini": 8.34,
+  "fim": 8.5
+ },
+ {
+  "texto": "até",
+  "ini": 8.5,
+  "fim": 8.76
+ },
+ {
+  "texto": "robô,",
+  "ini": 8.76,
+  "fim": 9.58
+ },
+ {
+  "texto": "gente.",
+  "ini": 9.76,
+  "fim": 9.94
+ },
+ {
+  "texto": "Robô!",
+  "ini": 10.32,
+  "fim": 10.84
+ },
+ {
+  "texto": "Isso",
+  "ini": 11.02,
+  "fim": 11.3
+ },
+ {
+  "texto": "daí",
+  "ini": 11.3,
+  "fim": 11.48
+ },
+ {
+  "texto": "eu",
+  "ini": 11.48,
+  "fim": 11.6
+ },
+ {
+  "texto": "só",
+  "ini": 11.6,
+  "fim": 11.72
+ },
+ {
+  "texto": "tinha",
+  "ini": 11.72,
+  "fim": 11.9
+ },
+ {
+  "texto": "visto",
+  "ini": 11.9,
+  "fim": 12.18
+ },
+ {
+  "texto": "na",
+  "ini": 12.18,
+  "fim": 12.34
+ },
+ {
+  "texto": "internet.",
+  "ini": 12.34,
+  "fim": 12.84
+ },
+ {
+  "texto": "Teve",
+  "ini": 13.12,
+  "fim": 13.3
+ },
+ {
+  "texto": "valorização",
+  "ini": 13.3,
+  "fim": 13.9
+ },
+ {
+  "texto": "das",
+  "ini": 13.9,
+  "fim": 14.16
+ },
+ {
+  "texto": "nossas",
+  "ini": 14.16,
+  "fim": 14.42
+ },
+ {
+  "texto": "raízes,",
+  "ini": 14.42,
+  "fim": 15.06
+ },
+ {
+  "texto": "muito",
+  "ini": 15.2,
+  "fim": 15.34
+ },
+ {
+  "texto": "empreendedorismo",
+  "ini": 15.34,
+  "fim": 16.14
+ },
+ {
+  "texto": "da",
+  "ini": 16.14,
+  "fim": 16.38
+ },
+ {
+  "texto": "terra,",
+  "ini": 16.38,
+  "fim": 16.98
+ },
+ {
+  "texto": "artesanato,",
+  "ini": 17.94,
+  "fim": 18.46
+ },
+ {
+  "texto": "muita",
+  "ini": 18.98,
+  "fim": 19.26
+ },
+ {
+  "texto": "coisa",
+  "ini": 19.26,
+  "fim": 19.76
+ },
+ {
+  "texto": "interessante.",
+  "ini": 19.76,
+  "fim": 20.54
+ },
+ {
+  "texto": "Também",
+  "ini": 21.02,
+  "fim": 21.26
+ },
+ {
+  "texto": "teve",
+  "ini": 21.26,
+  "fim": 21.48
+ },
+ {
+  "texto": "palestras,",
+  "ini": 21.48,
+  "fim": 22.24
+ },
+ {
+  "texto": "conhecimento,",
+  "ini": 22.42,
+  "fim": 23.3
+ },
+ {
+  "texto": "pro",
+  "ini": 23.3,
+  "fim": 23.56
+ },
+ {
+  "texto": "público",
+  "ini": 23.56,
+  "fim": 23.88
+ },
+ {
+  "texto": "MEI,",
+  "ini": 23.88,
+  "fim": 24.42
+ },
+ {
+  "texto": "pro",
+  "ini": 24.52,
+  "fim": 24.64
+ },
+ {
+  "texto": "público",
+  "ini": 24.64,
+  "fim": 24.92
+ },
+ {
+  "texto": "que",
+  "ini": 24.92,
+  "fim": 25.16
+ },
+ {
+  "texto": "quer",
+  "ini": 25.16,
+  "fim": 25.8
+ },
+ {
+  "texto": "empreendedorismo,",
+  "ini": 25.8,
+  "fim": 27.08
+ },
+ {
+  "texto": "sabe?",
+  "ini": 27.22,
+  "fim": 27.54
+ },
+ {
+  "texto": "Foi",
+  "ini": 27.68,
+  "fim": 27.88
+ },
+ {
+  "texto": "muito",
+  "ini": 27.88,
+  "fim": 28.18
+ },
+ {
+  "texto": "legal",
+  "ini": 28.18,
+  "fim": 28.46
+ },
+ {
+  "texto": "participar",
+  "ini": 28.46,
+  "fim": 28.88
+ },
+ {
+  "texto": "de",
+  "ini": 28.88,
+  "fim": 29.28
+ },
+ {
+  "texto": "tudo",
+  "ini": 29.28,
+  "fim": 29.52
+ },
+ {
+  "texto": "isso.",
+  "ini": 29.52,
+  "fim": 29.72
+ },
+ {
+  "texto": "Fizemos",
+  "ini": 29.72,
+  "fim": 30.02
+ },
+ {
+  "texto": "uma",
+  "ini": 30.02,
+  "fim": 30.14
+ },
+ {
+  "texto": "captação",
+  "ini": 30.14,
+  "fim": 30.54
+ },
+ {
+  "texto": "de",
+  "ini": 30.54,
+  "fim": 30.62
+ },
+ {
+  "texto": "mais",
+  "ini": 30.62,
+  "fim": 30.78
+ },
+ {
+  "texto": "ou",
+  "ini": 30.78,
+  "fim": 30.9
+ },
+ {
+  "texto": "menos",
+  "ini": 30.9,
+  "fim": 31.12
+ },
+ {
+  "texto": "uma",
+  "ini": 31.12,
+  "fim": 31.36
+ },
+ {
+  "texto": "horinha,",
+  "ini": 31.36,
+  "fim": 31.94
+ },
+ {
+  "texto": "uma",
+  "ini": 32.08,
+  "fim": 32.2
+ },
+ {
+  "texto": "hora",
+  "ini": 32.2,
+  "fim": 32.44
+ },
+ {
+  "texto": "e",
+  "ini": 32.44,
+  "fim": 32.54
+ },
+ {
+  "texto": "um",
+  "ini": 32.54,
+  "fim": 32.68
+ },
+ {
+  "texto": "pouco,",
+  "ini": 32.68,
+  "fim": 33.08
+ },
+ {
+  "texto": "com",
+  "ini": 33.32,
+  "fim": 33.44
+ },
+ {
+  "texto": "edição",
+  "ini": 33.44,
+  "fim": 33.92
+ },
+ {
+  "texto": "em",
+  "ini": 33.92,
+  "fim": 34.04
+ },
+ {
+  "texto": "tempo",
+  "ini": 34.04,
+  "fim": 34.26
+ },
+ {
+  "texto": "real,",
+  "ini": 34.26,
+  "fim": 34.64
+ },
+ {
+  "texto": "sabe?",
+  "ini": 34.8,
+  "fim": 35.12
+ },
+ {
+  "texto": "A",
+  "ini": 35.34,
+  "fim": 35.6
+ },
+ {
+  "texto": "gente",
+  "ini": 35.6,
+  "fim": 35.7
+ },
+ {
+  "texto": "já",
+  "ini": 35.7,
+  "fim": 35.82
+ },
+ {
+  "texto": "foi",
+  "ini": 35.82,
+  "fim": 35.96
+ },
+ {
+  "texto": "gravando,",
+  "ini": 35.96,
+  "fim": 36.68
+ },
+ {
+  "texto": "captando",
+  "ini": 36.86,
+  "fim": 37.2
+ },
+ {
+  "texto": "todos",
+  "ini": 37.2,
+  "fim": 37.46
+ },
+ {
+  "texto": "esses",
+  "ini": 37.46,
+  "fim": 37.66
+ },
+ {
+  "texto": "momentos",
+  "ini": 37.66,
+  "fim": 37.98
+ },
+ {
+  "texto": "muito",
+  "ini": 37.98,
+  "fim": 38.24
+ },
+ {
+  "texto": "legais",
+  "ini": 38.24,
+  "fim": 38.62
+ },
+ {
+  "texto": "e",
+  "ini": 38.62,
+  "fim": 38.76
+ },
+ {
+  "texto": "eu",
+  "ini": 38.76,
+  "fim": 38.86
+ },
+ {
+  "texto": "editando",
+  "ini": 38.86,
+  "fim": 39.16
+ },
+ {
+  "texto": "ao",
+  "ini": 39.16,
+  "fim": 39.26
+ },
+ {
+  "texto": "mesmo",
+  "ini": 39.26,
+  "fim": 39.44
+ },
+ {
+  "texto": "tempo.",
+  "ini": 39.44,
+  "fim": 39.76
+ },
+ {
+  "texto": "E",
+  "ini": 39.86,
+  "fim": 39.94
+ },
+ {
+  "texto": "teve",
+  "ini": 39.94,
+  "fim": 40.12
+ },
+ {
+  "texto": "empreendedorismo",
+  "ini": 40.12,
+  "fim": 40.82
+ },
+ {
+  "texto": "em",
+  "ini": 40.82,
+  "fim": 40.94
+ },
+ {
+  "texto": "todas",
+  "ini": 40.94,
+  "fim": 41.12
+ },
+ {
+  "texto": "as",
+  "ini": 41.12,
+  "fim": 41.34
+ },
+ {
+  "texto": "áreas,",
+  "ini": 41.34,
+  "fim": 41.54
+ },
+ {
+  "texto": "inclusive",
+  "ini": 41.68,
+  "fim": 41.96
+ },
+ {
+  "texto": "alimentícia.",
+  "ini": 41.96,
+  "fim": 42.64
+ },
+ {
+  "texto": "A",
+  "ini": 42.64,
+  "fim": 42.82
+ },
+ {
+  "texto": "gente",
+  "ini": 42.82,
+  "fim": 42.96
+ },
+ {
+  "texto": "terminou",
+  "ini": 42.96,
+  "fim": 43.68
+ },
+ {
+  "texto": "essa",
+  "ini": 43.68,
+  "fim": 44.3
+ },
+ {
+  "texto": "feira",
+  "ini": 44.3,
+  "fim": 44.58
+ },
+ {
+  "texto": "de",
+  "ini": 44.58,
+  "fim": 44.68
+ },
+ {
+  "texto": "uma",
+  "ini": 44.68,
+  "fim": 44.76
+ },
+ {
+  "texto": "forma",
+  "ini": 44.76,
+  "fim": 44.98
+ },
+ {
+  "texto": "muito",
+  "ini": 44.98,
+  "fim": 45.2
+ },
+ {
+  "texto": "satisfatória",
+  "ini": 45.2,
+  "fim": 45.8
+ },
+ {
+  "texto": "e",
+  "ini": 45.8,
+  "fim": 45.88
+ },
+ {
+  "texto": "o",
+  "ini": 45.88,
+  "fim": 45.96
+ },
+ {
+  "texto": "vídeo",
+  "ini": 45.96,
+  "fim": 46.1
+ },
+ {
+  "texto": "já",
+  "ini": 46.1,
+  "fim": 46.44
+ },
+ {
+  "texto": "tá",
+  "ini": 46.44,
+  "fim": 46.92
+ },
+ {
+  "texto": "no",
+  "ini": 46.92,
+  "fim": 47.26
+ },
+ {
+  "texto": "feed",
+  "ini": 47.26,
+  "fim": 47.54
+ },
+ {
+  "texto": "do",
+  "ini": 47.54,
+  "fim": 47.72
+ },
+ {
+  "texto": "nosso",
+  "ini": 47.72,
+  "fim": 47.98
+ },
+ {
+  "texto": "cliente.",
+  "ini": 47.98,
+  "fim": 48.42
+ },
+ {
+  "texto": "É",
+  "ini": 48.44,
+  "fim": 48.5
+ },
+ {
+  "texto": "só",
+  "ini": 48.5,
+  "fim": 48.6
+ },
+ {
+  "texto": "você",
+  "ini": 48.6,
+  "fim": 48.88
+ },
+ {
+  "texto": "ir",
+  "ini": 48.88,
+  "fim": 49.02
+ },
+ {
+  "texto": "conferir",
+  "ini": 49.02,
+  "fim": 49.48
+ },
+ {
+  "texto": "lá,",
+  "ini": 49.48,
+  "fim": 49.62
+ },
+ {
+  "texto": "porque",
+  "ini": 49.64,
+  "fim": 49.84
+ },
+ {
+  "texto": "ficou",
+  "ini": 49.84,
+  "fim": 50.06
+ },
+ {
+  "texto": "legal.",
+  "ini": 50.06,
+  "fim": 50.36
+ }
+]

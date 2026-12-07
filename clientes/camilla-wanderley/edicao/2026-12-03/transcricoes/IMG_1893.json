@@ -1,0 +1,421 @@
+{
+ "arquivo": "IMG_1893",
+ "duracao": 18.64,
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 1.44,
+   "texto": "Olha no profissional, né?",
+   "palavras": [
+    {
+     "p": "Olha",
+     "ini": 0.0,
+     "fim": 0.4,
+     "conf": 0.13
+    },
+    {
+     "p": "no",
+     "ini": 0.4,
+     "fim": 0.54,
+     "conf": 0.14
+    },
+    {
+     "p": "profissional,",
+     "ini": 0.54,
+     "fim": 1.24,
+     "conf": 0.99
+    },
+    {
+     "p": "né?",
+     "ini": 1.32,
+     "fim": 1.44,
+     "conf": 0.89
+    }
+   ]
+  },
+  {
+   "ini": 1.74,
+   "fim": 5.22,
+   "texto": "Eu vou fazer o seguinte, hoje eu vou, preciso fazer, eu faço uma empresa, tá?",
+   "palavras": [
+    {
+     "p": "Eu",
+     "ini": 1.74,
+     "fim": 1.94,
+     "conf": 0.31
+    },
+    {
+     "p": "vou",
+     "ini": 1.94,
+     "fim": 2.1,
+     "conf": 0.96
+    },
+    {
+     "p": "fazer",
+     "ini": 2.1,
+     "fim": 2.22,
+     "conf": 1.0
+    },
+    {
+     "p": "o",
+     "ini": 2.22,
+     "fim": 2.34,
+     "conf": 0.99
+    },
+    {
+     "p": "seguinte,",
+     "ini": 2.34,
+     "fim": 2.46,
+     "conf": 1.0
+    },
+    {
+     "p": "hoje",
+     "ini": 2.56,
+     "fim": 2.72,
+     "conf": 0.65
+    },
+    {
+     "p": "eu",
+     "ini": 2.72,
+     "fim": 2.86,
+     "conf": 0.99
+    },
+    {
+     "p": "vou,",
+     "ini": 2.86,
+     "fim": 3.0,
+     "conf": 0.64
+    },
+    {
+     "p": "preciso",
+     "ini": 3.2,
+     "fim": 3.3,
+     "conf": 0.43
+    },
+    {
+     "p": "fazer,",
+     "ini": 3.3,
+     "fim": 3.58,
+     "conf": 0.97
+    },
+    {
+     "p": "eu",
+     "ini": 3.84,
+     "fim": 3.92,
+     "conf": 0.37
+    },
+    {
+     "p": "faço",
+     "ini": 3.92,
+     "fim": 4.1,
+     "conf": 0.95
+    },
+    {
+     "p": "uma",
+     "ini": 4.1,
+     "fim": 4.26,
+     "conf": 0.59
+    },
+    {
+     "p": "empresa,",
+     "ini": 4.26,
+     "fim": 4.6,
+     "conf": 0.44
+    },
+    {
+     "p": "tá?",
+     "ini": 5.08,
+     "fim": 5.22,
+     "conf": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 5.8,
+   "fim": 10.5,
+   "texto": "Faço um raio X, vejo o mercado, se tem cara aí na mente, você pode ir, então.",
+   "palavras": [
+    {
+     "p": "Faço",
+     "ini": 5.8,
+     "fim": 6.16,
+     "conf": 0.97
+    },
+    {
+     "p": "um",
+     "ini": 6.16,
+     "fim": 6.26,
+     "conf": 0.99
+    },
+    {
+     "p": "raio",
+     "ini": 6.26,
+     "fim": 6.52,
+     "conf": 0.81
+    },
+    {
+     "p": "X,",
+     "ini": 6.52,
+     "fim": 6.7,
+     "conf": 0.67
+    },
+    {
+     "p": "vejo",
+     "ini": 7.16,
+     "fim": 7.68,
+     "conf": 0.86
+    },
+    {
+     "p": "o",
+     "ini": 7.68,
+     "fim": 8.04,
+     "conf": 0.74
+    },
+    {
+     "p": "mercado,",
+     "ini": 8.04,
+     "fim": 8.32,
+     "conf": 0.98
+    },
+    {
+     "p": "se",
+     "ini": 8.54,
+     "fim": 8.64,
+     "conf": 0.88
+    },
+    {
+     "p": "tem",
+     "ini": 8.64,
+     "fim": 8.82,
+     "conf": 0.94
+    },
+    {
+     "p": "cara",
+     "ini": 8.82,
+     "fim": 9.06,
+     "conf": 0.56
+    },
+    {
+     "p": "aí",
+     "ini": 9.06,
+     "fim": 9.18,
+     "conf": 0.59
+    },
+    {
+     "p": "na",
+     "ini": 9.18,
+     "fim": 9.28,
+     "conf": 0.8
+    },
+    {
+     "p": "mente,",
+     "ini": 9.28,
+     "fim": 9.48,
+     "conf": 0.08
+    },
+    {
+     "p": "você",
+     "ini": 9.58,
+     "fim": 9.72,
+     "conf": 0.91
+    },
+    {
+     "p": "pode",
+     "ini": 9.72,
+     "fim": 10.04,
+     "conf": 0.71
+    },
+    {
+     "p": "ir,",
+     "ini": 10.04,
+     "fim": 10.28,
+     "conf": 0.17
+    },
+    {
+     "p": "então.",
+     "ini": 10.42,
+     "fim": 10.5,
+     "conf": 0.47
+    }
+   ]
+  },
+  {
+   "ini": 11.12,
+   "fim": 14.78,
+   "texto": "E aí a pessoa vai passar aqui na empresa, passa o raio, deixa eu passar tudo.",
+   "palavras": [
+    {
+     "p": "E",
+     "ini": 11.12,
+     "fim": 11.2,
+     "conf": 0.99
+    },
+    {
+     "p": "aí",
+     "ini": 11.2,
+     "fim": 11.34,
+     "conf": 0.98
+    },
+    {
+     "p": "a",
+     "ini": 11.34,
+     "fim": 11.46,
+     "conf": 0.6
+    },
+    {
+     "p": "pessoa",
+     "ini": 11.46,
+     "fim": 11.72,
+     "conf": 0.88
+    },
+    {
+     "p": "vai",
+     "ini": 11.72,
+     "fim": 11.9,
+     "conf": 0.57
+    },
+    {
+     "p": "passar",
+     "ini": 11.9,
+     "fim": 12.16,
+     "conf": 0.18
+    },
+    {
+     "p": "aqui",
+     "ini": 12.16,
+     "fim": 12.46,
+     "conf": 0.47
+    },
+    {
+     "p": "na",
+     "ini": 12.46,
+     "fim": 12.62,
+     "conf": 0.57
+    },
+    {
+     "p": "empresa,",
+     "ini": 12.62,
+     "fim": 12.78,
+     "conf": 0.2
+    },
+    {
+     "p": "passa",
+     "ini": 13.1,
+     "fim": 13.68,
+     "conf": 0.16
+    },
+    {
+     "p": "o",
+     "ini": 13.68,
+     "fim": 13.86,
+     "conf": 0.39
+    },
+    {
+     "p": "raio,",
+     "ini": 13.86,
+     "fim": 14.0,
+     "conf": 0.57
+    },
+    {
+     "p": "deixa",
+     "ini": 14.06,
+     "fim": 14.3,
+     "conf": 0.13
+    },
+    {
+     "p": "eu",
+     "ini": 14.3,
+     "fim": 14.48,
+     "conf": 0.3
+    },
+    {
+     "p": "passar",
+     "ini": 14.48,
+     "fim": 14.54,
+     "conf": 0.86
+    },
+    {
+     "p": "tudo.",
+     "ini": 14.54,
+     "fim": 14.78,
+     "conf": 0.28
+    }
+   ]
+  },
+  {
+   "ini": 15.14,
+   "fim": 16.06,
+   "texto": "Tá pra aguentar tudo, né?",
+   "palavras": [
+    {
+     "p": "Tá",
+     "ini": 15.14,
+     "fim": 15.32,
+     "conf": 0.26
+    },
+    {
+     "p": "pra",
+     "ini": 15.32,
+     "fim": 15.46,
+     "conf": 0.4
+    },
+    {
+     "p": "aguentar",
+     "ini": 15.46,
+     "fim": 15.7,
+     "conf": 0.68
+    },
+    {
+     "p": "tudo,",
+     "ini": 15.7,
+     "fim": 15.86,
+     "conf": 0.48
+    },
+    {
+     "p": "né?",
+     "ini": 15.98,
+     "fim": 16.06,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 16.24,
+   "fim": 16.4,
+   "texto": "Tá.",
+   "palavras": [
+    {
+     "p": "Tá.",
+     "ini": 16.24,
+     "fim": 16.4,
+     "conf": 0.64
+    }
+   ]
+  },
+  {
+   "ini": 17.18,
+   "fim": 17.7,
+   "texto": "Então vamos lá?",
+   "palavras": [
+    {
+     "p": "Então",
+     "ini": 17.18,
+     "fim": 17.44,
+     "conf": 0.97
+    },
+    {
+     "p": "vamos",
+     "ini": 17.44,
+     "fim": 17.56,
+     "conf": 0.65
+    },
+    {
+     "p": "lá?",
+     "ini": 17.56,
+     "fim": 17.7,
+     "conf": 1.0
+    }
+   ]
+  }
+ ]
+}

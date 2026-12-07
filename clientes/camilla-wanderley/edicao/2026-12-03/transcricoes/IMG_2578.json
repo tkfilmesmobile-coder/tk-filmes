@@ -1,0 +1,139 @@
+{
+ "arquivo": "IMG_2578",
+ "duracao": 11.9,
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 10.98,
+   "texto": "para ter uma folga, certo? E aí tentar salvar o máximo de dente que der, porque ela já tem bastante carne.",
+   "palavras": [
+    {
+     "p": "para",
+     "ini": 0.0,
+     "fim": 0.86,
+     "conf": 0.11
+    },
+    {
+     "p": "ter",
+     "ini": 0.86,
+     "fim": 1.04,
+     "conf": 0.81
+    },
+    {
+     "p": "uma",
+     "ini": 1.04,
+     "fim": 1.2,
+     "conf": 0.98
+    },
+    {
+     "p": "folga,",
+     "ini": 1.2,
+     "fim": 1.72,
+     "conf": 1.0
+    },
+    {
+     "p": "certo?",
+     "ini": 1.9,
+     "fim": 2.24,
+     "conf": 0.98
+    },
+    {
+     "p": "E",
+     "ini": 4.6,
+     "fim": 5.16,
+     "conf": 0.63
+    },
+    {
+     "p": "aí",
+     "ini": 5.16,
+     "fim": 5.34,
+     "conf": 0.93
+    },
+    {
+     "p": "tentar",
+     "ini": 5.34,
+     "fim": 5.58,
+     "conf": 0.87
+    },
+    {
+     "p": "salvar",
+     "ini": 5.58,
+     "fim": 6.04,
+     "conf": 1.0
+    },
+    {
+     "p": "o",
+     "ini": 6.04,
+     "fim": 6.22,
+     "conf": 0.99
+    },
+    {
+     "p": "máximo",
+     "ini": 6.22,
+     "fim": 6.42,
+     "conf": 0.98
+    },
+    {
+     "p": "de",
+     "ini": 6.42,
+     "fim": 6.64,
+     "conf": 0.99
+    },
+    {
+     "p": "dente",
+     "ini": 6.64,
+     "fim": 6.88,
+     "conf": 0.95
+    },
+    {
+     "p": "que",
+     "ini": 6.88,
+     "fim": 7.04,
+     "conf": 1.0
+    },
+    {
+     "p": "der,",
+     "ini": 7.04,
+     "fim": 7.34,
+     "conf": 0.98
+    },
+    {
+     "p": "porque",
+     "ini": 8.5,
+     "fim": 9.16,
+     "conf": 0.99
+    },
+    {
+     "p": "ela",
+     "ini": 9.16,
+     "fim": 9.38,
+     "conf": 0.99
+    },
+    {
+     "p": "já",
+     "ini": 9.38,
+     "fim": 9.58,
+     "conf": 0.55
+    },
+    {
+     "p": "tem",
+     "ini": 9.58,
+     "fim": 10.18,
+     "conf": 0.85
+    },
+    {
+     "p": "bastante",
+     "ini": 10.18,
+     "fim": 10.58,
+     "conf": 1.0
+    },
+    {
+     "p": "carne.",
+     "ini": 10.58,
+     "fim": 10.98,
+     "conf": 0.47
+    }
+   ]
+  }
+ ]
+}

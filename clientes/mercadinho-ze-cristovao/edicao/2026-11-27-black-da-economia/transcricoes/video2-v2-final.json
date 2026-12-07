@@ -1,0 +1,293 @@
+{
+ "texto": "E avisa ainda mais que vai ter fígado fresco bovino por apenas R$ 16,99 o quilo. Se eu fosse você, preparava o carrinho e amanhã, dia 28 do 11, não perdia por nada. Porque aqui no Mercadinho do Leclercópolis vai acontecer a maior blefe da economia.",
+ "palavras": [
+  {
+   "p": "E",
+   "ini": 0.0,
+   "fim": 0.2,
+   "prob": 0.84
+  },
+  {
+   "p": "avisa",
+   "ini": 0.2,
+   "fim": 0.74,
+   "prob": 0.99
+  },
+  {
+   "p": "ainda",
+   "ini": 0.74,
+   "fim": 0.9,
+   "prob": 0.99
+  },
+  {
+   "p": "mais",
+   "ini": 0.9,
+   "fim": 1.26,
+   "prob": 1.0
+  },
+  {
+   "p": "que",
+   "ini": 1.26,
+   "fim": 1.52,
+   "prob": 0.94
+  },
+  {
+   "p": "vai",
+   "ini": 1.52,
+   "fim": 1.72,
+   "prob": 0.99
+  },
+  {
+   "p": "ter",
+   "ini": 1.72,
+   "fim": 1.98,
+   "prob": 0.8
+  },
+  {
+   "p": "fígado",
+   "ini": 1.98,
+   "fim": 2.74,
+   "prob": 0.88
+  },
+  {
+   "p": "fresco",
+   "ini": 2.74,
+   "fim": 3.2,
+   "prob": 1.0
+  },
+  {
+   "p": "bovino",
+   "ini": 3.2,
+   "fim": 3.82,
+   "prob": 0.97
+  },
+  {
+   "p": "por",
+   "ini": 3.82,
+   "fim": 3.96,
+   "prob": 0.99
+  },
+  {
+   "p": "apenas",
+   "ini": 3.96,
+   "fim": 4.3,
+   "prob": 1.0
+  },
+  {
+   "p": "R",
+   "ini": 4.3,
+   "fim": 4.46,
+   "prob": 0.85
+  },
+  {
+   "p": "$",
+   "ini": 4.46,
+   "fim": 4.86,
+   "prob": 1.0
+  },
+  {
+   "p": "16",
+   "ini": 4.86,
+   "fim": 5.12,
+   "prob": 0.66
+  },
+  {
+   "p": ",99",
+   "ini": 5.12,
+   "fim": 5.92,
+   "prob": 1.0
+  },
+  {
+   "p": "o",
+   "ini": 5.92,
+   "fim": 6.18,
+   "prob": 0.97
+  },
+  {
+   "p": "quilo.",
+   "ini": 6.18,
+   "fim": 6.48,
+   "prob": 0.99
+  },
+  {
+   "p": "Se",
+   "ini": 6.54,
+   "fim": 6.84,
+   "prob": 1.0
+  },
+  {
+   "p": "eu",
+   "ini": 6.84,
+   "fim": 6.96,
+   "prob": 1.0
+  },
+  {
+   "p": "fosse",
+   "ini": 6.96,
+   "fim": 7.14,
+   "prob": 1.0
+  },
+  {
+   "p": "você,",
+   "ini": 7.14,
+   "fim": 7.5,
+   "prob": 1.0
+  },
+  {
+   "p": "preparava",
+   "ini": 7.68,
+   "fim": 8.52,
+   "prob": 1.0
+  },
+  {
+   "p": "o",
+   "ini": 8.52,
+   "fim": 8.6,
+   "prob": 1.0
+  },
+  {
+   "p": "carrinho",
+   "ini": 8.6,
+   "fim": 9.02,
+   "prob": 1.0
+  },
+  {
+   "p": "e",
+   "ini": 9.02,
+   "fim": 9.14,
+   "prob": 0.99
+  },
+  {
+   "p": "amanhã,",
+   "ini": 9.14,
+   "fim": 9.64,
+   "prob": 1.0
+  },
+  {
+   "p": "dia",
+   "ini": 9.64,
+   "fim": 9.82,
+   "prob": 1.0
+  },
+  {
+   "p": "28",
+   "ini": 9.82,
+   "fim": 10.3,
+   "prob": 1.0
+  },
+  {
+   "p": "do",
+   "ini": 10.3,
+   "fim": 10.5,
+   "prob": 0.73
+  },
+  {
+   "p": "11,",
+   "ini": 10.5,
+   "fim": 10.72,
+   "prob": 0.93
+  },
+  {
+   "p": "não",
+   "ini": 10.94,
+   "fim": 11.18,
+   "prob": 1.0
+  },
+  {
+   "p": "perdia",
+   "ini": 11.18,
+   "fim": 11.82,
+   "prob": 0.99
+  },
+  {
+   "p": "por",
+   "ini": 11.82,
+   "fim": 11.98,
+   "prob": 1.0
+  },
+  {
+   "p": "nada.",
+   "ini": 11.98,
+   "fim": 12.22,
+   "prob": 1.0
+  },
+  {
+   "p": "Porque",
+   "ini": 12.24,
+   "fim": 12.56,
+   "prob": 1.0
+  },
+  {
+   "p": "aqui",
+   "ini": 12.56,
+   "fim": 12.88,
+   "prob": 1.0
+  },
+  {
+   "p": "no",
+   "ini": 12.88,
+   "fim": 13.1,
+   "prob": 0.95
+  },
+  {
+   "p": "Mercadinho",
+   "ini": 13.1,
+   "fim": 13.52,
+   "prob": 0.84
+  },
+  {
+   "p": "do",
+   "ini": 13.52,
+   "fim": 13.6,
+   "prob": 0.42
+  },
+  {
+   "p": "Leclercópolis",
+   "ini": 13.6,
+   "fim": 14.24,
+   "prob": 0.53
+  },
+  {
+   "p": "vai",
+   "ini": 14.24,
+   "fim": 14.56,
+   "prob": 0.93
+  },
+  {
+   "p": "acontecer",
+   "ini": 14.56,
+   "fim": 15.04,
+   "prob": 1.0
+  },
+  {
+   "p": "a",
+   "ini": 15.04,
+   "fim": 15.52,
+   "prob": 1.0
+  },
+  {
+   "p": "maior",
+   "ini": 15.52,
+   "fim": 15.84,
+   "prob": 1.0
+  },
+  {
+   "p": "blefe",
+   "ini": 15.84,
+   "fim": 16.32,
+   "prob": 0.52
+  },
+  {
+   "p": "da",
+   "ini": 16.32,
+   "fim": 16.44,
+   "prob": 1.0
+  },
+  {
+   "p": "economia.",
+   "ini": 16.44,
+   "fim": 17.04,
+   "prob": 1.0
+  }
+ ]
+}

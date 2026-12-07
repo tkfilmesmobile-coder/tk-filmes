@@ -1,0 +1,64 @@
+{
+ "total": 87.32,
+ "fps": 30,
+ "trechos": [
+  {
+   "id": "resposta",
+   "de": 0.0,
+   "ate": 83.72,
+   "txt": "A gente quer saber qual é mais difícil de atender: o cliente que já sabe, já tem seu pedido favorito, ou aquele que está na dúvida do que escolher? Ah, mulher, foi difícil, mas vamos lá, ó. O que já sabe. Pra mim, eu acho que é o mais difícil. O porquê? Quem sabe, ele conhece muito bem o produto que está consumindo. Ou seja, cada mordida ele vai conseguir identificar cada item que tem ali no lanche. Cara, se a carne foi mal passada, se foi sal a mais, se o bacon tá crocante, se não tá, se tem cebola caramelizada a mais, se não tem. Ou seja, é um cara que ele conhece do pão a... enfim, todos os ingredientes. Ou seja, a gente não pode errar de maneira alguma com esse cliente. Aí sim é que cai o mais difícil, que é esse que conhece o lanche. Já o que não conhece, eu não estou falando que não é difícil, mas também a responsabilidade é igual a que eu tenho a entregar com quem já conhece. Só que como você não conhece, a gente vai indicar o melhor lanche, o lanche que a gente mais tem confiança, o lanche mais prático que tem, pra poder atingir o nível de satisfação, assim que você vai chegar: Galeguinho, eu quero aquele lá que você me indicou.",
+   "imagens": [
+    {
+     "de": 0.0,
+     "ate": 35.6,
+     "fonte": "IMG_2192",
+     "ini": 0.55
+    },
+    {
+     "de": 35.6,
+     "ate": 39.0,
+     "fonte": "IMG_2181",
+     "ini": 4.0
+    },
+    {
+     "de": 39.0,
+     "ate": 68.3,
+     "fonte": "IMG_2192",
+     "ini": 39.55
+    },
+    {
+     "de": 68.3,
+     "ate": 71.9,
+     "fonte": "IMG_2186",
+     "ini": 6.0
+    },
+    {
+     "de": 71.9,
+     "ate": 83.72,
+     "fonte": "IMG_2192",
+     "ini": 72.45
+    }
+   ],
+   "som": [
+    "IMG_2192",
+    0.55,
+    84.27
+   ]
+  },
+  {
+   "id": "fecho",
+   "de": 83.72,
+   "ate": 87.32,
+   "txt": "",
+   "imagens": [
+    {
+     "de": 83.72,
+     "ate": 87.32,
+     "fonte": "IMG_2180",
+     "ini": 6.0
+    }
+   ],
+   "som": null
+  }
+ ]
+}

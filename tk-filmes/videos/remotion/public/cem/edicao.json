@@ -1,0 +1,694 @@
+{
+ "fps": 24,
+ "etapa": "completo",
+ "grade": "H",
+ "estilo": "caps",
+ "fonte": "cem/bruto.mp4",
+ "legendaPos": "baixo",
+ "sombraBase": true,
+ "clipes": [
+  {
+   "id": "t01",
+   "trimBefore": 0,
+   "from": 0,
+   "durationInFrames": 38,
+   "zoom": 1.0
+  },
+  {
+   "id": "t02",
+   "trimBefore": 38,
+   "from": 38,
+   "durationInFrames": 209,
+   "zoom": 1.09
+  },
+  {
+   "id": "t03",
+   "trimBefore": 247,
+   "from": 247,
+   "durationInFrames": 234,
+   "zoom": 1.0
+  },
+  {
+   "id": "t04",
+   "trimBefore": 481,
+   "from": 481,
+   "durationInFrames": 36,
+   "zoom": 1.09
+  },
+  {
+   "id": "t05",
+   "trimBefore": 517,
+   "from": 517,
+   "durationInFrames": 3,
+   "zoom": 1.0
+  },
+  {
+   "id": "t06",
+   "trimBefore": 520,
+   "from": 520,
+   "durationInFrames": 31,
+   "zoom": 1.09
+  },
+  {
+   "id": "t07",
+   "trimBefore": 551,
+   "from": 551,
+   "durationInFrames": 121,
+   "zoom": 1.0
+  },
+  {
+   "id": "t08",
+   "trimBefore": 672,
+   "from": 672,
+   "durationInFrames": 122,
+   "zoom": 1.09
+  },
+  {
+   "id": "t09",
+   "trimBefore": 794,
+   "from": 794,
+   "durationInFrames": 3,
+   "zoom": 1.0
+  },
+  {
+   "id": "t10",
+   "trimBefore": 797,
+   "from": 797,
+   "durationInFrames": 35,
+   "zoom": 1.09
+  },
+  {
+   "id": "t11",
+   "trimBefore": 832,
+   "from": 832,
+   "durationInFrames": 58,
+   "zoom": 1.0
+  },
+  {
+   "id": "t12",
+   "trimBefore": 890,
+   "from": 890,
+   "durationInFrames": 3,
+   "zoom": 1.09
+  },
+  {
+   "id": "t13",
+   "trimBefore": 893,
+   "from": 893,
+   "durationInFrames": 29,
+   "zoom": 1.0
+  },
+  {
+   "id": "t14",
+   "trimBefore": 922,
+   "from": 922,
+   "durationInFrames": 50,
+   "zoom": 1.09
+  },
+  {
+   "id": "t15",
+   "trimBefore": 972,
+   "from": 972,
+   "durationInFrames": 66,
+   "zoom": 1.0
+  },
+  {
+   "id": "t16",
+   "trimBefore": 1038,
+   "from": 1038,
+   "durationInFrames": 24,
+   "zoom": 1.09
+  },
+  {
+   "id": "t17",
+   "trimBefore": 1062,
+   "from": 1062,
+   "durationInFrames": 22,
+   "zoom": 1.0
+  },
+  {
+   "id": "t18",
+   "trimBefore": 1084,
+   "from": 1084,
+   "durationInFrames": 3,
+   "zoom": 1.09
+  },
+  {
+   "id": "t19",
+   "trimBefore": 1087,
+   "from": 1087,
+   "durationInFrames": 34,
+   "zoom": 1.0
+  },
+  {
+   "id": "t20",
+   "trimBefore": 1121,
+   "from": 1121,
+   "durationInFrames": 26,
+   "zoom": 1.09
+  },
+  {
+   "id": "t21",
+   "trimBefore": 1147,
+   "from": 1147,
+   "durationInFrames": 39,
+   "zoom": 1.0
+  },
+  {
+   "id": "t22",
+   "trimBefore": 1186,
+   "from": 1186,
+   "durationInFrames": 222,
+   "zoom": 1.09
+  },
+  {
+   "id": "t23",
+   "trimBefore": 1408,
+   "from": 1408,
+   "durationInFrames": 55,
+   "zoom": 1.0
+  },
+  {
+   "id": "t24",
+   "trimBefore": 1463,
+   "from": 1463,
+   "durationInFrames": 173,
+   "zoom": 1.09
+  },
+  {
+   "id": "t25",
+   "trimBefore": 1636,
+   "from": 1636,
+   "durationInFrames": 18,
+   "zoom": 1.0
+  },
+  {
+   "id": "t26",
+   "trimBefore": 1654,
+   "from": 1654,
+   "durationInFrames": 54,
+   "zoom": 1.09
+  },
+  {
+   "id": "t27",
+   "trimBefore": 1708,
+   "from": 1708,
+   "durationInFrames": 32,
+   "zoom": 1.0
+  },
+  {
+   "id": "t28",
+   "trimBefore": 1740,
+   "from": 1740,
+   "durationInFrames": 76,
+   "zoom": 1.09
+  },
+  {
+   "id": "t29",
+   "trimBefore": 1816,
+   "from": 1816,
+   "durationInFrames": 146,
+   "zoom": 1.0
+  },
+  {
+   "id": "t30",
+   "trimBefore": 1962,
+   "from": 1962,
+   "durationInFrames": 39,
+   "zoom": 1.09
+  },
+  {
+   "id": "t31",
+   "trimBefore": 2001,
+   "from": 2001,
+   "durationInFrames": 34,
+   "zoom": 1.0
+  },
+  {
+   "id": "t32",
+   "trimBefore": 2035,
+   "from": 2035,
+   "durationInFrames": 4,
+   "zoom": 1.09
+  },
+  {
+   "id": "t33",
+   "trimBefore": 2039,
+   "from": 2039,
+   "durationInFrames": 29,
+   "zoom": 1.0
+  },
+  {
+   "id": "t34",
+   "trimBefore": 2068,
+   "from": 2068,
+   "durationInFrames": 98,
+   "zoom": 1.09
+  },
+  {
+   "id": "t35",
+   "trimBefore": 2166,
+   "from": 2166,
+   "durationInFrames": 76,
+   "zoom": 1.0
+  }
+ ],
+ "textos": [],
+ "figuras": [
+  {
+   "tipo": "cartao",
+   "pos": "baixo",
+   "linhas": [
+    {
+     "texto": "números",
+     "atraso": 7,
+     "fala": 7,
+     "tom": "neg"
+    },
+    {
+     "texto": "visualizações",
+     "atraso": 25,
+     "fala": 25,
+     "tom": "neg"
+    },
+    {
+     "texto": "viralizar",
+     "atraso": 54,
+     "fala": 54,
+     "tom": "neg"
+    },
+    {
+     "texto": "seguidores",
+     "atraso": 88,
+     "fala": 88,
+     "tom": "neg"
+    }
+   ],
+   "etiqueta": "métrica de vaidade",
+   "from": 370,
+   "durationInFrames": 119
+  },
+  {
+   "tipo": "cartao",
+   "pos": "baixo",
+   "linhas": [
+    {
+     "texto": "curtidas",
+     "atraso": 140,
+     "fala": 140
+    },
+    {
+     "texto": "comentários",
+     "atraso": 155,
+     "fala": 155
+    },
+    {
+     "texto": "0 vendas",
+     "atraso": 301,
+     "fala": 301,
+     "tom": "neg"
+    }
+   ],
+   "titulo": "1 milhão de views",
+   "etiqueta": "vídeo 1",
+   "from": 581,
+   "durationInFrames": 314
+  },
+  {
+   "tipo": "cartao",
+   "pos": "baixo",
+   "linhas": [
+    {
+     "texto": "valor",
+     "atraso": 157,
+     "fala": 157,
+     "tom": "pos"
+    },
+    {
+     "texto": "percepção",
+     "atraso": 184,
+     "fala": 184,
+     "tom": "pos"
+    },
+    {
+     "texto": "entendimento",
+     "atraso": 226,
+     "fala": 226,
+     "tom": "pos"
+    },
+    {
+     "texto": "2 vendas",
+     "atraso": 251,
+     "fala": 251,
+     "tom": "pos"
+    }
+   ],
+   "titulo": "100 views",
+   "etiqueta": "vídeo 2",
+   "from": 901,
+   "durationInFrames": 277
+  },
+  {
+   "tipo": "chips",
+   "pos": "baixo",
+   "linhas": [
+    {
+     "texto": "confiança",
+     "atraso": 14,
+     "fala": 14
+    },
+    {
+     "texto": "valor",
+     "atraso": 46,
+     "fala": 46
+    },
+    {
+     "texto": "orçamento",
+     "atraso": 135,
+     "fala": 135
+    },
+    {
+     "texto": "vendas",
+     "atraso": 158,
+     "fala": 158
+    }
+   ],
+   "from": 1645,
+   "durationInFrames": 186
+  },
+  {
+   "tipo": "capitulo",
+   "from": 131,
+   "durationInFrames": 38,
+   "texto": "100 views podem [[vender mais]].",
+   "rotulo": "a conversa",
+   "tamanho": 150
+  },
+  {
+   "tipo": "capitulo",
+   "from": 1184,
+   "durationInFrames": 41,
+   "texto": "Nem todo conteúdo precisa [[viralizar]].",
+   "rotulo": "parte 2",
+   "tamanho": 140
+  },
+  {
+   "tipo": "capitulo",
+   "from": 1973,
+   "durationInFrames": 41,
+   "texto": "Conversão é [[outra conversa]].",
+   "rotulo": "o que fica",
+   "tamanho": 150
+  },
+  {
+   "tipo": "logo",
+   "from": 2175,
+   "durationInFrames": 67
+  }
+ ],
+ "legendas": [
+  {
+   "from": 1,
+   "durationInFrames": 16,
+   "texto": "Vamos ter uma"
+  },
+  {
+   "from": 18,
+   "durationInFrames": 20,
+   "texto": "conversa séria?"
+  },
+  {
+   "from": 39,
+   "durationInFrames": 27,
+   "texto": "Às vezes,"
+  },
+  {
+   "from": 67,
+   "durationInFrames": 14,
+   "texto": "um vídeo com"
+  },
+  {
+   "from": 82,
+   "durationInFrames": 40,
+   "texto": "cem visualizações vai"
+  },
+  {
+   "from": 123,
+   "durationInFrames": 5,
+   "texto": "ser"
+  },
+  {
+   "from": 172,
+   "durationInFrames": 17,
+   "texto": "do que um"
+  },
+  {
+   "from": 190,
+   "durationInFrames": 19,
+   "texto": "vídeo com um"
+  },
+  {
+   "from": 210,
+   "durationInFrames": 35,
+   "texto": "milhão de visualizações."
+  },
+  {
+   "from": 248,
+   "durationInFrames": 22,
+   "texto": "Pois é,"
+  },
+  {
+   "from": 272,
+   "durationInFrames": 8,
+   "texto": "eu sei que"
+  },
+  {
+   "from": 281,
+   "durationInFrames": 28,
+   "texto": "parece contraditório."
+  },
+  {
+   "from": 312,
+   "durationInFrames": 15,
+   "texto": "A gente ainda"
+  },
+  {
+   "from": 328,
+   "durationInFrames": 29,
+   "texto": "está muito apegado"
+  },
+  {
+   "from": 358,
+   "durationInFrames": 9,
+   "texto": "à"
+  },
+  {
+   "from": 492,
+   "durationInFrames": 12,
+   "texto": "deixa eu te"
+  },
+  {
+   "from": 505,
+   "durationInFrames": 7,
+   "texto": "explicar"
+  },
+  {
+   "from": 513,
+   "durationInFrames": 9,
+   "texto": "Pensa"
+  },
+  {
+   "from": 531,
+   "durationInFrames": 18,
+   "texto": "junto comigo"
+  },
+  {
+   "from": 550,
+   "durationInFrames": 16,
+   "texto": "A gente tem"
+  },
+  {
+   "from": 567,
+   "durationInFrames": 11,
+   "texto": "de um lado"
+  },
+  {
+   "from": 1229,
+   "durationInFrames": 49,
+   "texto": "precisa viralizar"
+  },
+  {
+   "from": 1279,
+   "durationInFrames": 44,
+   "texto": "Nem todo perfil"
+  },
+  {
+   "from": 1324,
+   "durationInFrames": 52,
+   "texto": "precisa alcançar números"
+  },
+  {
+   "from": 1377,
+   "durationInFrames": 30,
+   "texto": "exorbitantes"
+  },
+  {
+   "from": 1408,
+   "durationInFrames": 51,
+   "texto": "Na verdade,"
+  },
+  {
+   "from": 1464,
+   "durationInFrames": 12,
+   "texto": "o que a"
+  },
+  {
+   "from": 1477,
+   "durationInFrames": 42,
+   "texto": "sua empresa precisa"
+  },
+  {
+   "from": 1520,
+   "durationInFrames": 34,
+   "texto": "É alcançar as"
+  },
+  {
+   "from": 1555,
+   "durationInFrames": 23,
+   "texto": "pessoas certas e"
+  },
+  {
+   "from": 1579,
+   "durationInFrames": 23,
+   "texto": "estar pronta para"
+  },
+  {
+   "from": 1603,
+   "durationInFrames": 30,
+   "texto": "recebê -las"
+  },
+  {
+   "from": 1837,
+   "durationInFrames": 24,
+   "texto": "é um número"
+  },
+  {
+   "from": 1862,
+   "durationInFrames": 23,
+   "texto": "que você pode"
+  },
+  {
+   "from": 1886,
+   "durationInFrames": 33,
+   "texto": "ostentar no celular"
+  },
+  {
+   "from": 1920,
+   "durationInFrames": 24,
+   "texto": "Para mostrar para"
+  },
+  {
+   "from": 1945,
+   "durationInFrames": 12,
+   "texto": "as pessoas"
+  },
+  {
+   "from": 1958,
+   "durationInFrames": 12,
+   "texto": "Mas"
+  },
+  {
+   "from": 2015,
+   "durationInFrames": 20,
+   "texto": "tipo de conversa"
+  },
+  {
+   "from": 2036,
+   "durationInFrames": 21,
+   "texto": "E o verdadeiro"
+  },
+  {
+   "from": 2058,
+   "durationInFrames": 21,
+   "texto": "marketing sabe bem"
+  },
+  {
+   "from": 2080,
+   "durationInFrames": 8,
+   "texto": "do que eu"
+  },
+  {
+   "from": 2089,
+   "durationInFrames": 13,
+   "texto": "estou falando e"
+  },
+  {
+   "from": 2103,
+   "durationInFrames": 8,
+   "texto": "tem que estar"
+  },
+  {
+   "from": 2112,
+   "durationInFrames": 41,
+   "texto": "preparado para essa"
+  },
+  {
+   "from": 2154,
+   "durationInFrames": 16,
+   "texto": "conversa."
+  }
+ ],
+ "zooms": [
+  {
+   "from": 26,
+   "durationInFrames": 22,
+   "escala": 1.06
+  },
+  {
+   "from": 208,
+   "durationInFrames": 22,
+   "escala": 1.07
+  },
+  {
+   "from": 286,
+   "durationInFrames": 22,
+   "escala": 1.06
+  },
+  {
+   "from": 1376,
+   "durationInFrames": 22,
+   "escala": 1.06
+  },
+  {
+   "from": 1562,
+   "durationInFrames": 22,
+   "escala": 1.07
+  },
+  {
+   "from": 2044,
+   "durationInFrames": 22,
+   "escala": 1.07
+  },
+  {
+   "from": 2111,
+   "durationInFrames": 24,
+   "escala": 1.07
+  }
+ ],
+ "reenquadramentos": [],
+ "inserts": [
+  {
+   "from": 512,
+   "durationInFrames": 40,
+   "src": "cem/br-pensando.mp4",
+   "modo": "cheio"
+  },
+  {
+   "from": 1881,
+   "durationInFrames": 47,
+   "src": "cem/br-celular.mp4",
+   "modo": "cheio"
+  }
+ ],
+ "trilha": "cem/trilha.wav"
+}

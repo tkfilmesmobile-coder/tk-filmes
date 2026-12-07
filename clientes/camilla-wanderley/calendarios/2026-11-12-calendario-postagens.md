@@ -20,12 +20,12 @@ o resto segue com um dia de espaço. Gerado por `monta_calendario_2026-11-12.py`
 | qua 11/11 | reels | Clareamento caseiro · o erro que zera tudo | repostar o reels |
 | sex 13/11 | carrossel | O erro que zera o clareamento caseiro | 3 (do post) |
 | sáb 14/11 | post de data | Dia Mundial do Diabetes | 3 (do post) |
-| dom 15/11 | reels | Feedback · colaboradora da CIP | repostar o reels |
 | ter 17/11 | post de data | Dia Mundial da Prematuridade (com o pai) | 3 (do post) |
 | qua 18/11 | carrossel | Medo de dentista? Você não está sozinha | 3 (do post) |
 | sex 20/11 | post de data | Dia de Zumbi e da Consciência Negra | 3 (do post) |
-| sáb 21/11 | reels | Espaço entre os dentes · resina | repostar o reels |
-| seg 23/11 | carrossel | Aquele espacinho entre os dentes tem solução | 3 (do post) |
+| sáb 21/11 | reels | Feedback · colaboradora da CIP | repostar o reels |
+| seg 23/11 | reels | Espaço entre os dentes · resina | repostar o reels |
+| qua 25/11 | carrossel | Aquele espacinho entre os dentes tem solução | 3 (do post) |
 | ter 01/12 | reels | Canal dói? (vídeo de setembro) | repostar o reels |
 | qui 03/12 | reels | Sensibilidade ou canal? (vídeo de setembro) | repostar o reels |
 | sáb 05/12 | post de data | 211 anos de Maceió | 3 (do post) |
@@ -238,23 +238,6 @@ Neste Dia Mundial do Diabetes, se você ou alguém da sua casa tem o diagnóstic
 Dra. Camilla Wanderley · Clínica Geral e Endodontia · às quintas na CIP, União dos Palmares
 ```
 
-### dom 15/11 · reels · Feedback · colaboradora da CIP
-
-- Arquivo: Drive: VÍDEOS EDITADOS/2026-10/2026-10-22 · Feedback · colaboradora da CIP.mp4
-- Legenda:
-
-```
-"Eu tinha muito medo de ir ao dentista."
-
-Ela é paciente há dois anos e também trabalha aqui na CIP. Ver o medo dar lugar à confiança, consulta após consulta, é uma das partes mais bonitas do meu trabalho.
-
-Se o medo é o que te segura, me conta no direct. A gente começa pela conversa. 🤍
-
-#medodedentista #depoimento #atendimentohumanizado #uniaodospalmares
-
-Dra. Camilla Wanderley · Clínica Geral e Endodontia · às quintas na CIP, União dos Palmares
-```
-
 ### ter 17/11 · post de data · Dia Mundial da Prematuridade (com o pai)
 
 - Arquivo: `posts/2026-11/17-prematuridade`
@@ -316,7 +299,24 @@ Foto: Ministério da Cultura, Parque Memorial Quilombo dos Palmares (CC BY 2.0, 
 Dra. Camilla Wanderley · Clínica Geral e Endodontia · às quintas na CIP, União dos Palmares
 ```
 
-### sáb 21/11 · reels · Espaço entre os dentes · resina
+### sáb 21/11 · reels · Feedback · colaboradora da CIP
+
+- Arquivo: Drive: VÍDEOS EDITADOS/2026-10/2026-10-22 · Feedback · colaboradora da CIP.mp4
+- Legenda:
+
+```
+"Eu tinha muito medo de ir ao dentista."
+
+Ela é paciente há dois anos e também trabalha aqui na CIP. Ver o medo dar lugar à confiança, consulta após consulta, é uma das partes mais bonitas do meu trabalho.
+
+Se o medo é o que te segura, me conta no direct. A gente começa pela conversa. 🤍
+
+#medodedentista #depoimento #atendimentohumanizado #uniaodospalmares
+
+Dra. Camilla Wanderley · Clínica Geral e Endodontia · às quintas na CIP, União dos Palmares
+```
+
+### seg 23/11 · reels · Espaço entre os dentes · resina
 
 - Arquivo: Drive: VÍDEOS EDITADOS/2026-10/2026-10-22 · Espaço entre os dentes · resina.mp4
 - Legenda:
@@ -333,7 +333,7 @@ Me chama no direct. 🤍
 Dra. Camilla Wanderley · Clínica Geral e Endodontia · às quintas na CIP, União dos Palmares
 ```
 
-### seg 23/11 · carrossel · Aquele espacinho entre os dentes tem solução
+### qua 25/11 · carrossel · Aquele espacinho entre os dentes tem solução
 
 - Arquivo: `posts/2026-10/16-espaco-entre-dentes`
 - Legenda:

@@ -1,0 +1,407 @@
+{
+ "arquivo": "IMG_1037",
+ "duracao": 41.92,
+ "segmentos": [
+  {
+   "ini": 0.5,
+   "fim": 13.64,
+   "texto": "E por último, e não vem desigualtando, eu digo aqui que é a mesma pegada de fita, porém de oncinha, deste vela, da coisinha dela.",
+   "palavras": [
+    {
+     "p": "E",
+     "ini": 0.5,
+     "fim": 0.88,
+     "conf": 0.24
+    },
+    {
+     "p": "por",
+     "ini": 0.88,
+     "fim": 1.14,
+     "conf": 0.83
+    },
+    {
+     "p": "último,",
+     "ini": 1.14,
+     "fim": 1.56,
+     "conf": 0.32
+    },
+    {
+     "p": "e",
+     "ini": 1.76,
+     "fim": 2.12,
+     "conf": 0.37
+    },
+    {
+     "p": "não",
+     "ini": 2.12,
+     "fim": 2.24,
+     "conf": 0.91
+    },
+    {
+     "p": "vem",
+     "ini": 2.24,
+     "fim": 2.44,
+     "conf": 0.46
+    },
+    {
+     "p": "desigualtando,",
+     "ini": 2.44,
+     "fim": 3.08,
+     "conf": 0.53
+    },
+    {
+     "p": "eu",
+     "ini": 3.16,
+     "fim": 3.3,
+     "conf": 0.17
+    },
+    {
+     "p": "digo",
+     "ini": 3.3,
+     "fim": 4.62,
+     "conf": 0.59
+    },
+    {
+     "p": "aqui",
+     "ini": 4.62,
+     "fim": 5.6,
+     "conf": 0.49
+    },
+    {
+     "p": "que",
+     "ini": 5.6,
+     "fim": 6.24,
+     "conf": 0.51
+    },
+    {
+     "p": "é",
+     "ini": 6.24,
+     "fim": 6.64,
+     "conf": 0.92
+    },
+    {
+     "p": "a",
+     "ini": 6.64,
+     "fim": 6.76,
+     "conf": 0.97
+    },
+    {
+     "p": "mesma",
+     "ini": 6.76,
+     "fim": 7.08,
+     "conf": 0.99
+    },
+    {
+     "p": "pegada",
+     "ini": 7.08,
+     "fim": 7.52,
+     "conf": 0.84
+    },
+    {
+     "p": "de",
+     "ini": 7.52,
+     "fim": 7.74,
+     "conf": 0.19
+    },
+    {
+     "p": "fita,",
+     "ini": 7.74,
+     "fim": 8.42,
+     "conf": 0.5
+    },
+    {
+     "p": "porém",
+     "ini": 8.44,
+     "fim": 9.98,
+     "conf": 0.93
+    },
+    {
+     "p": "de",
+     "ini": 9.98,
+     "fim": 10.44,
+     "conf": 0.79
+    },
+    {
+     "p": "oncinha,",
+     "ini": 10.44,
+     "fim": 11.26,
+     "conf": 0.46
+    },
+    {
+     "p": "deste",
+     "ini": 11.3,
+     "fim": 12.16,
+     "conf": 0.34
+    },
+    {
+     "p": "vela,",
+     "ini": 12.16,
+     "fim": 12.72,
+     "conf": 0.37
+    },
+    {
+     "p": "da",
+     "ini": 12.72,
+     "fim": 12.82,
+     "conf": 0.4
+    },
+    {
+     "p": "coisinha",
+     "ini": 12.82,
+     "fim": 13.28,
+     "conf": 0.82
+    },
+    {
+     "p": "dela.",
+     "ini": 13.28,
+     "fim": 13.64,
+     "conf": 0.87
+    }
+   ]
+  },
+  {
+   "ini": 14.34,
+   "fim": 20.86,
+   "texto": "Ó, ele aparenta ser um pouco maior, tá, você vê. E o top visualmente não.",
+   "palavras": [
+    {
+     "p": "Ó,",
+     "ini": 14.34,
+     "fim": 15.02,
+     "conf": 0.28
+    },
+    {
+     "p": "ele",
+     "ini": 15.28,
+     "fim": 15.72,
+     "conf": 0.93
+    },
+    {
+     "p": "aparenta",
+     "ini": 15.72,
+     "fim": 16.24,
+     "conf": 0.83
+    },
+    {
+     "p": "ser",
+     "ini": 16.24,
+     "fim": 16.34,
+     "conf": 0.96
+    },
+    {
+     "p": "um",
+     "ini": 16.34,
+     "fim": 16.52,
+     "conf": 1.0
+    },
+    {
+     "p": "pouco",
+     "ini": 16.52,
+     "fim": 16.56,
+     "conf": 0.72
+    },
+    {
+     "p": "maior,",
+     "ini": 16.56,
+     "fim": 17.04,
+     "conf": 0.96
+    },
+    {
+     "p": "tá,",
+     "ini": 17.18,
+     "fim": 17.32,
+     "conf": 0.69
+    },
+    {
+     "p": "você",
+     "ini": 17.36,
+     "fim": 17.52,
+     "conf": 0.41
+    },
+    {
+     "p": "vê.",
+     "ini": 17.52,
+     "fim": 17.82,
+     "conf": 0.98
+    },
+    {
+     "p": "E",
+     "ini": 18.72,
+     "fim": 19.4,
+     "conf": 0.98
+    },
+    {
+     "p": "o",
+     "ini": 19.4,
+     "fim": 19.5,
+     "conf": 0.15
+    },
+    {
+     "p": "top",
+     "ini": 19.5,
+     "fim": 19.76,
+     "conf": 0.85
+    },
+    {
+     "p": "visualmente",
+     "ini": 19.76,
+     "fim": 20.6,
+     "conf": 0.23
+    },
+    {
+     "p": "não.",
+     "ini": 20.6,
+     "fim": 20.86,
+     "conf": 0.63
+    }
+   ]
+  },
+  {
+   "ini": 21.96,
+   "fim": 29.08,
+   "texto": "Nesse mesmo estilo, estilo armadador, e ele tem uma compressão maravilhosa, gente, ó.",
+   "palavras": [
+    {
+     "p": "Nesse",
+     "ini": 21.96,
+     "fim": 22.64,
+     "conf": 0.64
+    },
+    {
+     "p": "mesmo",
+     "ini": 22.64,
+     "fim": 23.0,
+     "conf": 1.0
+    },
+    {
+     "p": "estilo,",
+     "ini": 23.0,
+     "fim": 23.5,
+     "conf": 0.99
+    },
+    {
+     "p": "estilo",
+     "ini": 23.78,
+     "fim": 24.12,
+     "conf": 0.89
+    },
+    {
+     "p": "nadador,",
+     "ini": 24.12,
+     "fim": 24.74,
+     "conf": 0.63
+    },
+    {
+     "p": "e",
+     "ini": 25.24,
+     "fim": 25.94,
+     "conf": 0.78
+    },
+    {
+     "p": "ele",
+     "ini": 25.94,
+     "fim": 26.26,
+     "conf": 0.96
+    },
+    {
+     "p": "tem",
+     "ini": 26.26,
+     "fim": 26.74,
+     "conf": 1.0
+    },
+    {
+     "p": "uma",
+     "ini": 26.74,
+     "fim": 26.9,
+     "conf": 0.99
+    },
+    {
+     "p": "compressão",
+     "ini": 26.9,
+     "fim": 27.48,
+     "conf": 0.91
+    },
+    {
+     "p": "maravilhosa,",
+     "ini": 27.48,
+     "fim": 28.56,
+     "conf": 1.0
+    },
+    {
+     "p": "gente,",
+     "ini": 28.6,
+     "fim": 28.8,
+     "conf": 0.97
+    },
+    {
+     "p": "ó.",
+     "ini": 28.82,
+     "fim": 29.08,
+     "conf": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 29.08,
+   "fim": 30.74,
+   "texto": "Muito boa",
+   "palavras": [
+    {
+     "p": "Muito",
+     "ini": 29.08,
+     "fim": 30.34,
+     "conf": 0.85
+    },
+    {
+     "p": "boa.",
+     "ini": 30.34,
+     "fim": 30.74,
+     "conf": 0.78
+    }
+   ]
+  },
+  {
+   "ini": 30.74,
+   "fim": 39.58,
+   "texto": "Todos, todos têm o pedido agora",
+   "palavras": [
+    {
+     "p": "Todos,",
+     "ini": 30.74,
+     "fim": 31.58,
+     "conf": 0.09
+    },
+    {
+     "p": "todos",
+     "ini": 31.88,
+     "fim": 32.32,
+     "conf": 1.0
+    },
+    {
+     "p": "têm",
+     "ini": 32.32,
+     "fim": 32.78,
+     "conf": 0.62
+    },
+    {
+     "p": "o",
+     "ini": 32.78,
+     "fim": 33.0,
+     "conf": 0.61
+    },
+    {
+     "p": "pedido",
+     "ini": 39.04,
+     "fim": 39.3,
+     "conf": 0.85
+    },
+    {
+     "p": "agora",
+     "ini": 39.3,
+     "fim": 39.58,
+     "conf": 0.27
+    }
+   ]
+  }
+ ]
+}

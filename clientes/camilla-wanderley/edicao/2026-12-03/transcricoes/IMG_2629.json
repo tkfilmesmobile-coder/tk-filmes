@@ -1,0 +1,590 @@
+{
+ "arquivo": "IMG_2629",
+ "duracao": 37.5,
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 4.6,
+   "texto": "Já recebi aqui no consultório muitos pacientes com dor querendo arrancar o dente de cara,",
+   "palavras": [
+    {
+     "p": "Já",
+     "ini": 0.0,
+     "fim": 0.24,
+     "conf": 0.78
+    },
+    {
+     "p": "recebi",
+     "ini": 0.24,
+     "fim": 0.68,
+     "conf": 1.0
+    },
+    {
+     "p": "aqui",
+     "ini": 0.68,
+     "fim": 0.84,
+     "conf": 1.0
+    },
+    {
+     "p": "no",
+     "ini": 0.84,
+     "fim": 0.96,
+     "conf": 1.0
+    },
+    {
+     "p": "consultório",
+     "ini": 0.96,
+     "fim": 1.6,
+     "conf": 1.0
+    },
+    {
+     "p": "muitos",
+     "ini": 1.6,
+     "fim": 2.08,
+     "conf": 0.78
+    },
+    {
+     "p": "pacientes",
+     "ini": 2.08,
+     "fim": 2.52,
+     "conf": 1.0
+    },
+    {
+     "p": "com",
+     "ini": 2.52,
+     "fim": 2.72,
+     "conf": 1.0
+    },
+    {
+     "p": "dor",
+     "ini": 2.72,
+     "fim": 2.96,
+     "conf": 1.0
+    },
+    {
+     "p": "querendo",
+     "ini": 2.96,
+     "fim": 3.34,
+     "conf": 0.98
+    },
+    {
+     "p": "arrancar",
+     "ini": 3.34,
+     "fim": 3.66,
+     "conf": 1.0
+    },
+    {
+     "p": "o",
+     "ini": 3.66,
+     "fim": 3.82,
+     "conf": 0.98
+    },
+    {
+     "p": "dente",
+     "ini": 3.82,
+     "fim": 4.1,
+     "conf": 1.0
+    },
+    {
+     "p": "de",
+     "ini": 4.1,
+     "fim": 4.24,
+     "conf": 1.0
+    },
+    {
+     "p": "cara,",
+     "ini": 4.24,
+     "fim": 4.6,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 4.78,
+   "fim": 7.78,
+   "texto": "sem saber exatamente quais são, quais eram os tratamentos possíveis.",
+   "palavras": [
+    {
+     "p": "sem",
+     "ini": 4.78,
+     "fim": 4.88,
+     "conf": 1.0
+    },
+    {
+     "p": "saber",
+     "ini": 4.88,
+     "fim": 5.28,
+     "conf": 1.0
+    },
+    {
+     "p": "exatamente",
+     "ini": 5.28,
+     "fim": 5.76,
+     "conf": 0.97
+    },
+    {
+     "p": "quais",
+     "ini": 5.76,
+     "fim": 6.02,
+     "conf": 0.93
+    },
+    {
+     "p": "são,",
+     "ini": 6.02,
+     "fim": 6.14,
+     "conf": 0.8
+    },
+    {
+     "p": "quais",
+     "ini": 6.24,
+     "fim": 6.4,
+     "conf": 0.98
+    },
+    {
+     "p": "eram",
+     "ini": 6.4,
+     "fim": 6.58,
+     "conf": 1.0
+    },
+    {
+     "p": "os",
+     "ini": 6.58,
+     "fim": 6.7,
+     "conf": 1.0
+    },
+    {
+     "p": "tratamentos",
+     "ini": 6.7,
+     "fim": 7.16,
+     "conf": 1.0
+    },
+    {
+     "p": "possíveis.",
+     "ini": 7.16,
+     "fim": 7.78,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 8.46,
+   "fim": 13.82,
+   "texto": "A gente sabe que a dor de dente é uma dor desesperadora para alguns,",
+   "palavras": [
+    {
+     "p": "A",
+     "ini": 8.46,
+     "fim": 8.92,
+     "conf": 1.0
+    },
+    {
+     "p": "gente",
+     "ini": 8.92,
+     "fim": 8.98,
+     "conf": 1.0
+    },
+    {
+     "p": "sabe",
+     "ini": 8.98,
+     "fim": 9.3,
+     "conf": 1.0
+    },
+    {
+     "p": "que",
+     "ini": 9.3,
+     "fim": 9.58,
+     "conf": 1.0
+    },
+    {
+     "p": "a",
+     "ini": 9.58,
+     "fim": 10.02,
+     "conf": 1.0
+    },
+    {
+     "p": "dor",
+     "ini": 10.02,
+     "fim": 10.2,
+     "conf": 1.0
+    },
+    {
+     "p": "de",
+     "ini": 10.2,
+     "fim": 10.36,
+     "conf": 1.0
+    },
+    {
+     "p": "dente",
+     "ini": 10.36,
+     "fim": 10.64,
+     "conf": 1.0
+    },
+    {
+     "p": "é",
+     "ini": 10.64,
+     "fim": 10.84,
+     "conf": 0.83
+    },
+    {
+     "p": "uma",
+     "ini": 10.84,
+     "fim": 10.98,
+     "conf": 1.0
+    },
+    {
+     "p": "dor",
+     "ini": 10.98,
+     "fim": 11.36,
+     "conf": 1.0
+    },
+    {
+     "p": "desesperadora",
+     "ini": 11.36,
+     "fim": 13.2,
+     "conf": 1.0
+    },
+    {
+     "p": "para",
+     "ini": 13.2,
+     "fim": 13.42,
+     "conf": 1.0
+    },
+    {
+     "p": "alguns,",
+     "ini": 13.42,
+     "fim": 13.82,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 15.24,
+   "fim": 18.82,
+   "texto": "porém, o melhor tratamento não é simplesmente arrancar,",
+   "palavras": [
+    {
+     "p": "porém,",
+     "ini": 15.24,
+     "fim": 15.76,
+     "conf": 1.0
+    },
+    {
+     "p": "o",
+     "ini": 15.76,
+     "fim": 16.28,
+     "conf": 1.0
+    },
+    {
+     "p": "melhor",
+     "ini": 16.28,
+     "fim": 16.58,
+     "conf": 1.0
+    },
+    {
+     "p": "tratamento",
+     "ini": 16.58,
+     "fim": 17.2,
+     "conf": 1.0
+    },
+    {
+     "p": "não",
+     "ini": 17.2,
+     "fim": 17.42,
+     "conf": 1.0
+    },
+    {
+     "p": "é",
+     "ini": 17.42,
+     "fim": 17.66,
+     "conf": 1.0
+    },
+    {
+     "p": "simplesmente",
+     "ini": 17.66,
+     "fim": 18.2,
+     "conf": 1.0
+    },
+    {
+     "p": "arrancar,",
+     "ini": 18.2,
+     "fim": 18.82,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 19.04,
+   "fim": 20.98,
+   "texto": "a gente só arranca dente em último caso.",
+   "palavras": [
+    {
+     "p": "a",
+     "ini": 19.04,
+     "fim": 19.18,
+     "conf": 1.0
+    },
+    {
+     "p": "gente",
+     "ini": 19.18,
+     "fim": 19.32,
+     "conf": 1.0
+    },
+    {
+     "p": "só",
+     "ini": 19.32,
+     "fim": 19.5,
+     "conf": 1.0
+    },
+    {
+     "p": "arranca",
+     "ini": 19.5,
+     "fim": 19.82,
+     "conf": 1.0
+    },
+    {
+     "p": "dente",
+     "ini": 19.82,
+     "fim": 20.14,
+     "conf": 0.89
+    },
+    {
+     "p": "em",
+     "ini": 20.14,
+     "fim": 20.26,
+     "conf": 1.0
+    },
+    {
+     "p": "último",
+     "ini": 20.26,
+     "fim": 20.52,
+     "conf": 0.96
+    },
+    {
+     "p": "caso.",
+     "ini": 20.52,
+     "fim": 20.98,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 21.3,
+   "fim": 24.74,
+   "texto": "A perda de um dente, ele mexe muito com a mastigação,",
+   "palavras": [
+    {
+     "p": "A",
+     "ini": 21.3,
+     "fim": 21.66,
+     "conf": 1.0
+    },
+    {
+     "p": "perda",
+     "ini": 21.66,
+     "fim": 21.94,
+     "conf": 1.0
+    },
+    {
+     "p": "de",
+     "ini": 21.94,
+     "fim": 22.08,
+     "conf": 1.0
+    },
+    {
+     "p": "um",
+     "ini": 22.08,
+     "fim": 22.24,
+     "conf": 1.0
+    },
+    {
+     "p": "dente,",
+     "ini": 22.24,
+     "fim": 22.64,
+     "conf": 1.0
+    },
+    {
+     "p": "ele",
+     "ini": 22.64,
+     "fim": 23.16,
+     "conf": 1.0
+    },
+    {
+     "p": "mexe",
+     "ini": 23.16,
+     "fim": 23.56,
+     "conf": 1.0
+    },
+    {
+     "p": "muito",
+     "ini": 23.56,
+     "fim": 23.82,
+     "conf": 1.0
+    },
+    {
+     "p": "com",
+     "ini": 23.82,
+     "fim": 24.0,
+     "conf": 1.0
+    },
+    {
+     "p": "a",
+     "ini": 24.0,
+     "fim": 24.12,
+     "conf": 1.0
+    },
+    {
+     "p": "mastigação,",
+     "ini": 24.12,
+     "fim": 24.74,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 24.94,
+   "fim": 26.54,
+   "texto": "ele vai mexer com a posição do dente,",
+   "palavras": [
+    {
+     "p": "ele",
+     "ini": 24.94,
+     "fim": 25.02,
+     "conf": 1.0
+    },
+    {
+     "p": "vai",
+     "ini": 25.02,
+     "fim": 25.14,
+     "conf": 1.0
+    },
+    {
+     "p": "mexer",
+     "ini": 25.14,
+     "fim": 25.4,
+     "conf": 1.0
+    },
+    {
+     "p": "com",
+     "ini": 25.4,
+     "fim": 25.54,
+     "conf": 1.0
+    },
+    {
+     "p": "a",
+     "ini": 25.54,
+     "fim": 25.64,
+     "conf": 1.0
+    },
+    {
+     "p": "posição",
+     "ini": 25.64,
+     "fim": 26.0,
+     "conf": 1.0
+    },
+    {
+     "p": "do",
+     "ini": 26.0,
+     "fim": 26.22,
+     "conf": 1.0
+    },
+    {
+     "p": "dente,",
+     "ini": 26.22,
+     "fim": 26.54,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 26.54,
+   "fim": 31.5,
+   "texto": "E depois, no final, você só vai conseguir resolver com outras formas mais complexas.",
+   "palavras": [
+    {
+     "p": "E",
+     "ini": 26.54,
+     "fim": 27.12,
+     "conf": 0.73
+    },
+    {
+     "p": "depois,",
+     "ini": 27.12,
+     "fim": 27.42,
+     "conf": 0.99
+    },
+    {
+     "p": "no",
+     "ini": 27.42,
+     "fim": 27.62,
+     "conf": 1.0
+    },
+    {
+     "p": "final,",
+     "ini": 27.62,
+     "fim": 28.0,
+     "conf": 1.0
+    },
+    {
+     "p": "você",
+     "ini": 28.28,
+     "fim": 28.5,
+     "conf": 1.0
+    },
+    {
+     "p": "só",
+     "ini": 28.5,
+     "fim": 28.66,
+     "conf": 0.99
+    },
+    {
+     "p": "vai",
+     "ini": 28.66,
+     "fim": 28.74,
+     "conf": 1.0
+    },
+    {
+     "p": "conseguir",
+     "ini": 28.74,
+     "fim": 29.08,
+     "conf": 1.0
+    },
+    {
+     "p": "resolver",
+     "ini": 29.08,
+     "fim": 29.6,
+     "conf": 1.0
+    },
+    {
+     "p": "com",
+     "ini": 29.6,
+     "fim": 29.98,
+     "conf": 0.99
+    },
+    {
+     "p": "outras",
+     "ini": 29.98,
+     "fim": 30.24,
+     "conf": 1.0
+    },
+    {
+     "p": "formas",
+     "ini": 30.24,
+     "fim": 30.56,
+     "conf": 1.0
+    },
+    {
+     "p": "mais",
+     "ini": 30.56,
+     "fim": 30.84,
+     "conf": 1.0
+    },
+    {
+     "p": "complexas.",
+     "ini": 30.84,
+     "fim": 31.5,
+     "conf": 1.0
+    }
+   ]
+  }
+ ]
+}

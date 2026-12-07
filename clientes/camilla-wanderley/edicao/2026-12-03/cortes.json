@@ -1,0 +1,232 @@
+{
+ "_como": "Versão 2 (2026-12-05, depois do retorno da Talyta: corte no início exato da fala, sem hesitação nem direção, mais assets, zooms e headlines; o vlog da menina virou 3 vídeos). A v1 está em cortes-v1.json. Trechos 'voz' são cortados por fala.py (ilhas de voz pela energia do áudio). tipo: voz, natural, musica. pular: intervalos (s do arquivo) a tirar. pausa: respiro máximo dentro do trecho (padrão 0,5 s). exato: usa de/ate como estão. semLegenda, fonte ('fina' = transcricoes_fina). chamadas, zooms e motions marcam o tempo por palavra: 'palavra#n' (n-ésima ocorrência na legenda do vídeo; '^' na frente = fim da palavra; '+0.3' desloca) ou '@k' / '@k^' (início/fim do trecho k). pos: 'baixo' (entre o peito e a legenda) ou 'alto' (parede, quando há rosto embaixo). Regra CFO 196/2019: nada de procedimento em andamento. IMG_2595T = recorte 4K só da doutora (IMG_2595 de 130 a 170 s), sem a criança nem instrumento.",
+ "correcoes": {
+  "Camila": "Camilla",
+  "Camila,": "Camilla,",
+  "Camila.": "Camilla.",
+  "Pareceu": "Apareceu",
+  "fochichando,": "bochechando,",
+  "fochichando": "bochechando",
+  "sedentinho": "seu dentinho"
+ },
+ "frases": {
+  "por par": "pulpar",
+  "não pode não": "pode não",
+  "signo de dor": "sem dor",
+  "está doente": "está doendo",
+  "me descer melhor": "me dizer se melhorou",
+  "com a aba da gente": "com raiva da gente",
+  "com a água da gente": "com raiva da gente",
+  "dor de mente": "dor de dente",
+  "estou fechando": "bochechando,",
+  "deixam diferente": "deixa diferente"
+ },
+ "videos": [
+  {
+   "id": "dente-parou-de-doer",
+   "nome": "O dente que parou de doer",
+   "musica": "explicativo",
+   "headline": {"caps": "PAROU DE DOER", "serifa": "de repente?", "selo": "fique atento", "ate": 3.2},
+   "destaques": ["sensibilidade", "necrose", "abscesso", "inchaço", "fístula", "atento", "dentista", "negligencie"],
+   "trechos": [
+    {"arq": "IMG_2625", "de": 39.1, "ate": 45.35, "tipo": "voz", "foco": [540, 700], "zoom": 1.0},
+    {"arq": "IMG_2625", "de": 79.5, "ate": 88.7, "tipo": "voz", "foco": [540, 700], "zoom": 1.08, "corteIni": 79.58, "_obs": "o filmmaker conta 1, 2, 3, 4 até 79,5"},
+    {"arq": "IMG_2625", "de": 229.0, "ate": 238.2, "tipo": "voz", "foco": [540, 700], "zoom": 1.0},
+    {"arq": "IMG_2625", "de": 237.9, "ate": 249.4, "tipo": "voz", "foco": [540, 700], "zoom": 1.08, "corteIni": 238.34},
+    {"arq": "IMG_2626", "de": 2.6, "ate": 19.9, "tipo": "voz", "foco": [540, 700], "zoom": 1.0, "fonte": "velha", "corteIni": 3.40, "_obs": "a transcrição do arquivo inteiro tem a pontuação certa aqui; o Então esticado (2,1 a 3,2 s) fica de fora"}
+   ],
+   "zooms": [
+    {"de": "Fique#1", "ate": "^sensibilidade#1", "z": 1.1},
+    {"de": "Apareceu#1", "ate": "^repente#2", "z": 1.1},
+    {"de": "negligencie#1", "ate": "^dor#2", "z": 1.12}
+   ],
+   "motions": [
+    {"tipo": "dente-polpa", "de": "Em#1", "ate": "^necrose#1", "sensibilidade": "sensibilidade#2", "necrose": "necrose#1", "foco": 0.3},
+    {"tipo": "lista", "de": "abscesso#1-0.6", "ate": "^pus#1+0.5", "tag": "Sinais de alerta", "titulo": "perto do dente", "marca": "ponto", "foco": 0.3,
+     "itens": [{"em": "abscesso#1", "texto": "Abscesso"}, {"em": "inchaço#1", "texto": "Inchaço"}, {"em": "fístula#1", "texto": "Fístula", "sub": "a “espinhazinha” com pus na gengiva"}]}
+   ],
+   "chamadas": [
+    {"de": "Se#1", "ate": "^sinais#1", "caps": "Necrose pulpar", "serifa": "dá sinais"},
+    {"de": "Apareceu#1", "ate": "^repente#2", "caps": "Dor que sumiu", "serifa": "não é sinal de cura"},
+    {"de": "Essas#1", "ate": "^comuns#1+0.4", "caps": "Essa dor", "serifa": "não é comum"}
+   ]
+  },
+  {
+   "id": "natal-antes-do-recesso",
+   "nome": "Final de ano: marque antes do recesso",
+   "musica": "explicativo",
+   "headline": {"caps": "FINAL DE ANO", "serifa": "e o recesso", "selo": "marque antes", "ate": 3.2},
+   "destaques": ["recesso", "limpeza", "avaliação", "antecedência", "Natal", "urgência"],
+   "frases": {"também tem o seu": "também têm o seu", "feliz natal um feliz ano novo": "feliz Natal, um feliz Ano Novo."},
+   "trechos": [
+    {"arq": "IMG_2627", "de": 13.5, "ate": 19.3, "tipo": "voz", "foco": [540, 650], "zoom": 1.0},
+    {"arq": "IMG_2627", "de": 18.7, "ate": 29.6, "tipo": "voz", "foco": [540, 650], "zoom": 1.08, "corteIni": 19.9, "fonte": "velha"},
+    {"arq": "IMG_2627", "de": 38.2, "ate": 42.95, "tipo": "voz", "foco": [540, 650], "zoom": 1.0},
+    {"arq": "IMG_2627", "de": 43.8, "ate": 51.8, "tipo": "voz", "foco": [540, 650], "zoom": 1.08, "_obs": "primeira tomada da urgência (a segunda tem o tropeço em não pode não)"},
+    {"arq": "IMG_2627", "de": 61.2, "ate": 73.5, "tipo": "voz", "foco": [540, 650], "zoom": 1.0},
+    {"arq": "IMG_2627", "de": 105.7, "ate": 114.5, "tipo": "voz", "foco": [540, 650], "zoom": 1.08}
+   ],
+   "zooms": [
+    {"de": "urgência#2", "ate": "^urgência#2+0.5", "z": 1.12},
+    {"de": "surpresa#1", "ate": "^surpresa#1+0.9", "z": 1.1}
+   ],
+   "motions": [
+    {"tipo": "calendario", "de": "Porém#1", "ate": "^avaliação#1", "recesso": "recesso#1", "marque": "aproveitou#1", "foco": 0.3,
+     "itens": [{"em": "limpeza#1", "texto": "limpeza"}, {"em": "avaliação#1", "texto": "avaliação"}]}
+   ],
+   "chamadas": [
+    {"de": "Até#1", "ate": "^né#1", "caps": "Ninguém merece", "serifa": "dor de dente no Réveillon"},
+    {"de": "Em#1", "ate": "^disponível#1", "caps": "Urgência no recesso?", "serifa": "pode faltar dentista"},
+    {"de": "antecedência#1-0.4", "ate": "^dezembro#1+0.4", "caps": "Marque antes", "serifa": "do recesso", "selo": "limpeza · avaliação"},
+    {"de": "feliz#1", "ate": "^feliz#1+0.3", "caps": "Feliz Natal", "serifa": "e um ótimo Ano Novo"}
+   ]
+  },
+  {
+   "id": "arrancar-nao-e-a-unica-saida",
+   "nome": "Arrancar não é a única saída",
+   "musica": "explicativo",
+   "headline": {"caps": "ARRANCAR", "serifa": "não é a única saída", "selo": "o canal salva o dente", "ate": 3.2},
+   "frases": {"gente sabe que a": "a gente sabe que a", "hoje em dia não é": "hoje em dia não é", "é desesperadora para": "ela é desesperadora para"},
+   "destaques": ["extração", "canal", "radiografia", "implante", "arrancar", "avaliação", "desesperadora"],
+   "trechos": [
+    {"arq": "IMG_2630", "de": 0.0, "ate": 3.9, "tipo": "voz", "foco": [540, 650], "zoom": 1.0},
+    {"arq": "IMG_2630", "de": 4.4, "ate": 12.0, "tipo": "voz", "foco": [540, 650], "zoom": 1.08},
+    {"arq": "IMG_2630", "de": 21.5, "ate": 26.0, "tipo": "voz", "foco": [540, 650], "zoom": 1.0, "corteIni": 21.62, "_obs": "antes disso o filmmaker comenta (gostei da carta do desesperador)"},
+    {"arq": "IMG_2630", "de": 39.5, "ate": 43.9, "tipo": "voz", "foco": [540, 650], "zoom": 1.12, "partes": [[40.08, 40.96], [41.35, 43.92]], "_obs": "tira a repetição: não é, hoje em dia, não é (corte nos vales de energia 40,96 e 41,35)"},
+    {"arq": "IMG_2630", "de": 67.4, "ate": 75.1, "tipo": "voz", "foco": [540, 650], "zoom": 1.0},
+    {"arq": "IMG_2630", "de": 75.3, "ate": 82.1, "tipo": "voz", "foco": [540, 650], "zoom": 1.08},
+    {"arq": "IMG_2630", "de": 82.4, "ate": 88.9, "tipo": "voz", "foco": [540, 650], "zoom": 1.0},
+    {"arq": "IMG_2630", "de": 89.2, "ate": 94.35, "tipo": "voz", "foco": [540, 650], "zoom": 1.08, "corteFim": 94.10, "_obs": "o E esticado de 94,12 a 94,36 fica de fora"},
+    {"arq": "IMG_2630", "de": 94.3, "ate": 100.4, "tipo": "voz", "foco": [540, 650], "zoom": 1.0},
+    {"arq": "IMG_2630", "de": 117.2, "ate": 123.8, "tipo": "voz", "foco": [540, 650], "zoom": 1.08, "fonte": "fina", "_obs": "a câmera assenta em 117,4 s; a transcrição velha não pegou 'Se você está sentindo'"},
+    {"arq": "IMG_2630", "de": 124.4, "ate": 132.7, "tipo": "voz", "foco": [540, 650], "zoom": 1.0},
+    {"arq": "IMG_2630", "de": 132.5, "ate": 141.8, "tipo": "voz", "foco": [540, 650], "zoom": 1.1}
+   ],
+   "zooms": [
+    {"de": "@2", "ate": "@2^", "z": 1.12},
+    {"de": "conversa#1", "ate": "^resolve#1", "z": 1.1}
+   ],
+   "motions": [
+    {"tipo": "lista", "de": "@5", "ate": "@6^-0.2", "tag": "Na consulta", "titulo": "antes de decidir", "foco": 0.3,
+     "itens": [{"em": "radiografia#1", "texto": "Radiografia", "sub": "mostra se o dente tem jeito"}, {"em": "indicar#1", "texto": "A melhor opção pra você"}, {"em": "tratado#1", "texto": "Canal tratado: dente na boca", "marca": "ok"}]},
+    {"tipo": "comparativo", "de": "@7", "ate": "@8^-0.1", "foco": 0.3,
+     "esq": {"tag": "Extrair", "titulo": "perder o dente", "em": "@7", "itens": [{"em": "fala#1", "texto": "prejudica a fala"}, {"em": "mastigação#1", "texto": "e a mastigação"}, {"em": "implante#1", "texto": "pede um implante"}]},
+     "dir": {"tag": "Tratar o canal", "titulo": "o dente fica", "em": "@7+1.2", "bom": true, "itens": [{"em": "@7+1.6", "texto": "mantém o dente"}, {"em": "@7+2.0", "texto": "fala e mastiga"}]}}
+   ],
+   "chamadas": [
+    {"de": "Porém#1", "ate": "^boca#1", "caps": "A extração", "serifa": "não era a única saída"},
+    {"de": "@9", "ate": "^dentista#1", "caps": "Sentiu dor?", "serifa": "procure uma avaliação"},
+    {"de": "@11", "ate": "@11+3.2", "caps": "Não decida", "serifa": "no desespero"}
+   ]
+  },
+  {
+   "id": "vlog-2026-11-19",
+   "nome": "Vlog · uma quinta de novembro na CIP",
+   "musica": "vlog",
+   "headline": {"caps": "UMA QUINTA", "serifa": "de novembro", "selo": "na CIP · União dos Palmares", "ate": 3.2},
+   "destaques": ["bochecho", "anestésico", "sete", "fio", "escovação"],
+   "frases": {"minutinho bochechando": "minutinho, bochechando,"},
+   "trechos": [
+    {"arq": "IMG_1894", "de": 0.0, "ate": 4.5, "tipo": "musica", "zoom": 1.0},
+    {"arq": "IMG_1894", "de": 9.0, "ate": 15.5, "tipo": "musica", "zoom": 1.08},
+    {"arq": "IMG_1894", "de": 20.5, "ate": 26.0, "tipo": "musica", "zoom": 1.0},
+    {"arq": "IMG_1880", "de": 0.0, "ate": 4.0, "tipo": "musica", "zoom": 1.1},
+    {"arq": "IMG_1893", "de": 10.0, "ate": 16.0, "tipo": "natural", "zoom": 1.0},
+    {"arq": "IMG_1917", "de": 0.0, "ate": 24.9, "tipo": "voz", "zoom": 1.0},
+    {"arq": "IMG_1895", "de": 0.0, "ate": 5.0, "tipo": "musica", "zoom": 1.0},
+    {"arq": "IMG_1895", "de": 9.0, "ate": 14.0, "tipo": "musica", "zoom": 1.1},
+    {"arq": "IMG_1880", "de": 49.0, "ate": 56.0, "tipo": "musica", "zoom": 1.0}
+   ],
+   "motions": [
+    {"tipo": "lista", "de": "fio#1-0.3", "ate": "^dias#1+0.6", "tag": "Orientação · a ordem certa", "foco": 0.25,
+     "itens": [{"em": "fio#1", "texto": "Fio dental"}, {"em": "escovação#1", "texto": "Escovação"}, {"em": "bochecho#1", "texto": "Bochecho", "sub": "um minutinho"}, {"em": "sete#1", "texto": "Por 7 dias"}]}
+   ],
+   "chamadas": [
+    {"de": "@1", "ate": "@2^-0.2", "caps": "Antes de atender", "serifa": "a paramentação", "pos": "alto"},
+    {"de": "@3", "ate": "@4^-0.2", "caps": "A consulta", "serifa": "começa na conversa", "pos": "alto"},
+    {"de": "anestésico#1", "ate": "^logo#1", "caps": "Sensação diferente?", "serifa": "é normal e passa logo"},
+    {"de": "@6", "ate": "@7^-0.2", "caps": "Tudo pronto", "serifa": "pra começar", "pos": "alto"},
+    {"de": "@8", "ate": "@8^-0.2", "caps": "Cuidado", "serifa": "do começo ao fim"}
+   ],
+   "fotoFinal": {"src": "midia/2026-12-03/fotos/IMG_1919.jpg", "dur": 3.0}
+  },
+  {
+   "id": "vlog-2026-12-03",
+   "nome": "Vlog · perdendo o medo",
+   "musica": "vlog",
+   "headline": {"caps": "PERDENDO", "serifa": "o medo", "selo": "uma quinta na CIP", "ate": 3.2},
+   "semMusica": true,
+   "destaques": ["vacina", "corajosa", "medo", "chorar", "abraço"],
+   "trechos": [
+    {"arq": "IMG_2596", "de": 0.0, "ate": 5.5, "tipo": "voz", "zoom": 1.0, "pausa": 3.0, "manterHesitacao": true},
+    {"arq": "IMG_2601", "de": 0.0, "ate": 28.3, "tipo": "voz", "zoom": 1.0, "pausa": 3.0},
+    {"arq": "IMG_2597", "de": 2.0, "ate": 9.0, "tipo": "ambiente", "zoom": 1.0},
+    {"arq": "IMG_2595", "de": 185.6, "ate": 206.0, "tipo": "voz", "zoom": 1.0, "pausa": 3.0, "corteIni": 185.66},
+    {"arq": "IMG_2601", "de": 35.7, "ate": 50.8, "tipo": "voz", "zoom": 1.0, "pausa": 3.0, "corteIni": 35.76, "corteFim": 50.96},
+    {"arq": "IMG_2598", "de": 29.3, "ate": 35.0, "tipo": "voz", "zoom": 1.0, "pausa": 3.0}
+   ],
+   "chamadas": [
+    {"de": "Lembra#1", "ate": "^vacina#4", "caps": "A vacina", "serifa": "vira referência", "pos": "alto"},
+    {"de": "@2", "ate": "@2^-0.2", "caps": "Um abraço", "serifa": "antes de tudo"},
+    {"de": "chorar#1", "ate": "^chorar#3", "caps": "Pode chorar", "serifa": "não tem problema", "pos": "alto"},
+    {"de": "@4", "ate": "^corajosa#3+0.3", "caps": "Hoje", "serifa": "você foi muito corajosa", "pos": "alto"},
+    {"de": "@5", "ate": "@5^-0.1", "caps": "Perdeu", "serifa": "o medo?"}
+   ],
+   "fotoFinal": {"src": "midia/2026-12-03/fotos/IMG_2600.jpg", "dur": 3.0}
+  },
+  {
+   "id": "anestesia-infantil",
+   "nome": "Anestesia na criança: como a doutora explica",
+   "musica": "explicativo",
+   "headline": {"caps": "ANESTESIA INFANTIL", "serifa": "sem trauma", "selo": "como a dra. explica", "ate": 3.2},
+   "semMusica": true,
+   "correcoes": {"Não.": ""},
+   "frases": {"mas é bem menos": "mas dói bem menos", "aqui eu faço uma": "a tia faz uma"},
+   "destaques": ["vacina", "picadinha", "pomadinha", "dormir", "massagenzinha", "corajosa", "doer"],
+   "trechos": [
+    {"arq": "IMG_2601", "de": 0.0, "ate": 16.8, "tipo": "voz", "zoom": 1.0, "pausa": 3.0},
+    {"arq": "IMG_2601", "de": 17.5, "ate": 33.5, "tipo": "voz", "zoom": 1.1},
+    {"arq": "IMG_2595T", "de": 7.0, "ate": 32.2, "tipo": "voz", "zoom": 1.1, "manterHesitacao": true, "pausa": 1.2},
+    {"arq": "IMG_2601", "de": 35.7, "ate": 40.3, "tipo": "voz", "zoom": 1.1, "corteIni": 35.76}
+   ],
+   "zooms": [
+    {"de": "picadinha#2", "ate": "^vacina#4", "z": 1.1, "ox": 540, "oy": 1000}
+   ],
+   "motions": [
+    {"tipo": "lista", "de": "@1", "ate": "^tratando#1", "tag": "Anestesia infantil", "titulo": "como ela explica", "pos": "alto", "foco": 0.25,
+     "itens": [{"em": "dormir#1", "texto": "Dentinho pra dormir"}, {"em": "picadinha#3", "texto": "Uma picadinha", "sub": "dói menos que a da vacina"}, {"em": "pomadinha#1", "texto": "Antes, a pomadinha", "sub": "gel que adormece a gengiva"}, {"em": "boquinha#1", "texto": "Boquinha aberta", "sub": "só durante o tratamento"}]},
+    {"tipo": "lista", "de": "massagenzinha#1-0.4", "ate": "^acontecendo#1", "tag": "Pra relaxar", "titulo": "na hora da anestesia", "pos": "alto", "marca": "ponto", "foco": 0.2,
+     "itens": [{"em": "massagenzinha#1", "texto": "Uma massagenzinha"}, {"em": "olhinho#1", "texto": "Olhinho fechado"}, {"em": "gosta#1", "texto": "Pensar no que gosta"}, {"em": "sentindo#1", "texto": "Não sente o tratamento", "marca": "ok"}]}
+   ],
+   "chamadas": [
+    {"de": "Lembra#1", "ate": "^vacina#4", "caps": "A vacina", "serifa": "como referência", "selo": "ela já conhece a picadinha", "pos": "alto"},
+    {"de": "@2", "ate": "^vez#1", "caps": "Dentinho", "serifa": "pra dormir", "pos": "alto"},
+    {"de": "Entendeu#1", "ate": "^melhor#1+0.3", "caps": "Explicar antes", "serifa": "tira o medo", "pos": "alto"}
+   ]
+  },
+  {
+   "id": "comunicacao-crianca",
+   "nome": "Comunicação que acalma: a criança se sente segura",
+   "musica": "vlog",
+   "headline": {"caps": "COMUNICAÇÃO", "serifa": "que acalma", "selo": "criança segura, consulta tranquila", "ate": 3.4},
+   "semMusica": true,
+   "destaques": ["choro", "medo", "guerreiras", "conseguir", "raiva", "abraço"],
+   "frases": {"vou fazer porque": "vou fazer, porque"},
+   "trechos": [
+    {"arq": "IMG_2597", "de": 7.0, "ate": 12.0, "tipo": "ambiente", "zoom": 1.0, "_obs": "o abraço; o som de fundo tem alguém falando em dor, então fica só o clima da sala"},
+    {"arq": "IMG_2597", "de": 17.0, "ate": 29.4, "tipo": "ambiente", "zoom": 1.1, "_obs": "a auxiliar fala baixinho no ouvido dela: inaudível, fica como clima"},
+    {"arq": "IMG_2597", "de": 29.5, "ate": 41.3, "tipo": "voz", "zoom": 1.0, "pausa": 1.0, "corteFim": 41.28, "legendaManual": "Vai chorar? Eita, tá, normal. Eu também choro, sabia? Quando eu vou fazer, porque eu tenho medo. Mas assim, nós somos guerreiras, né? Isso é besteira pra gente. A gente vai conseguir, né?"},
+    {"arq": "IMG_2598", "de": 29.3, "ate": 35.0, "tipo": "voz", "zoom": 1.06, "pausa": 3.0}
+   ],
+   "motions": [
+    {"tipo": "lista", "de": "@1+0.3", "ate": "@1^-0.2", "tag": "Comunicação", "titulo": "o que acalma a criança", "marca": "ponto", "foco": 0.2,
+     "itens": [{"em": "@1+1.2", "texto": "Voz baixa, de pertinho"}, {"em": "@1+3.6", "texto": "Abraço e carinho"}, {"em": "@1+6.0", "texto": "Acolher o medo"}, {"em": "@1+8.4", "texto": "Fazer dela parceira"}]}
+   ],
+   "chamadas": [
+    {"de": "choro#1", "ate": "^medo#1", "caps": "Acolher o medo", "serifa": "“eu também choro”"},
+    {"de": "guerreiras#1-0.3", "ate": "^conseguir#1+0.3", "caps": "Parceria", "serifa": "nós somos guerreiras"},
+    {"de": "@3", "ate": "@3+1.7", "caps": "Perdeu o medo?", "serifa": "pergunte como ela se sente"}
+   ]
+  }
+ ]
+}

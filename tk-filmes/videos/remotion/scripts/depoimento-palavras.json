@@ -1,0 +1,607 @@
+[
+{
+"texto": "A",
+"ini": 0.0,
+"fim": 0.1
+},
+{
+"texto": "gente",
+"ini": 0.1,
+"fim": 0.3
+},
+{
+"texto": "diz,",
+"ini": 0.3,
+"fim": 0.5
+},
+{
+"texto": "poxa,",
+"ini": 0.64,
+"fim": 0.86
+},
+{
+"texto": "eu",
+"ini": 0.96,
+"fim": 1.08
+},
+{
+"texto": "vou",
+"ini": 1.08,
+"fim": 1.24
+},
+{
+"texto": "gastar",
+"ini": 1.24,
+"fim": 1.7
+},
+{
+"texto": "com",
+"ini": 1.7,
+"fim": 1.86
+},
+{
+"texto": "marketing,",
+"ini": 1.86,
+"fim": 2.3
+},
+{
+"texto": "eu",
+"ini": 2.46,
+"fim": 2.48
+},
+{
+"texto": "vou",
+"ini": 2.48,
+"fim": 2.58
+},
+{
+"texto": "gastar",
+"ini": 2.58,
+"fim": 2.92
+},
+{
+"texto": "com",
+"ini": 2.92,
+"fim": 3.1
+},
+{
+"texto": "isso,",
+"ini": 3.1,
+"fim": 3.32
+},
+{
+"texto": "eu",
+"ini": 3.42,
+"fim": 3.44
+},
+{
+"texto": "vou",
+"ini": 3.44,
+"fim": 3.52
+},
+{
+"texto": "gastar",
+"ini": 3.52,
+"fim": 3.78
+},
+{
+"texto": "com",
+"ini": 3.78,
+"fim": 3.9
+},
+{
+"texto": "aquilo.",
+"ini": 3.9,
+"fim": 4.16
+},
+{
+"texto": "Cara,",
+"ini": 4.27,
+"fim": 4.49
+},
+{
+"texto": "mas",
+"ini": 4.61,
+"fim": 4.75
+},
+{
+"texto": "você",
+"ini": 4.75,
+"fim": 4.99
+},
+{
+"texto": "está",
+"ini": 4.99,
+"fim": 5.19
+},
+{
+"texto": "pensando,",
+"ini": 5.19,
+"fim": 6.07
+},
+{
+"texto": "pós",
+"ini": 6.37,
+"fim": 6.65
+},
+{
+"texto": "isso,",
+"ini": 6.65,
+"fim": 6.93
+},
+{
+"texto": "o",
+"ini": 6.96,
+"fim": 7.44
+},
+{
+"texto": "que",
+"ini": 7.44,
+"fim": 7.56
+},
+{
+"texto": "é",
+"ini": 7.56,
+"fim": 7.66
+},
+{
+"texto": "que",
+"ini": 7.66,
+"fim": 7.8
+},
+{
+"texto": "vem",
+"ini": 7.8,
+"fim": 8.08
+},
+{
+"texto": "após",
+"ini": 8.08,
+"fim": 8.6
+},
+{
+"texto": "uma",
+"ini": 8.6,
+"fim": 8.78
+},
+{
+"texto": "divulgação",
+"ini": 8.78,
+"fim": 9.42
+},
+{
+"texto": "dessa?",
+"ini": 9.42,
+"fim": 9.78
+},
+{
+"texto": "Então,",
+"ini": 10.08,
+"fim": 10.56
+},
+{
+"texto": "todos",
+"ini": 10.56,
+"fim": 11.04
+},
+{
+"texto": "os",
+"ini": 11.04,
+"fim": 12.26
+},
+{
+"texto": "investimentos,",
+"ini": 12.26,
+"fim": 13.64
+},
+{
+"texto": "que",
+"ini": 13.86,
+"fim": 14.16
+},
+{
+"texto": "são",
+"ini": 14.16,
+"fim": 14.44
+},
+{
+"texto": "vários,",
+"ini": 14.44,
+"fim": 14.94
+},
+{
+"texto": "que",
+"ini": 15.07,
+"fim": 15.23
+},
+{
+"texto": "é",
+"ini": 15.23,
+"fim": 15.55
+},
+{
+"texto": "implantado",
+"ini": 15.55,
+"fim": 16.39
+},
+{
+"texto": "dentro",
+"ini": 16.39,
+"fim": 16.69
+},
+{
+"texto": "da",
+"ini": 16.69,
+"fim": 16.91
+},
+{
+"texto": "empresa,",
+"ini": 16.91,
+"fim": 17.41
+},
+{
+"texto": "cara,",
+"ini": 17.59,
+"fim": 17.83
+},
+{
+"texto": "ele",
+"ini": 18.03,
+"fim": 18.17
+},
+{
+"texto": "vai",
+"ini": 18.17,
+"fim": 18.31
+},
+{
+"texto": "ter",
+"ini": 18.31,
+"fim": 18.49
+},
+{
+"texto": "um",
+"ini": 18.49,
+"fim": 18.59
+},
+{
+"texto": "resultado.",
+"ini": 18.59,
+"fim": 19.01
+},
+{
+"texto": "Não",
+"ini": 19.15,
+"fim": 19.29
+},
+{
+"texto": "tem",
+"ini": 19.29,
+"fim": 19.45
+},
+{
+"texto": "como",
+"ini": 19.45,
+"fim": 19.67
+},
+{
+"texto": "você",
+"ini": 19.67,
+"fim": 20.13
+},
+{
+"texto": "entregar,",
+"ini": 20.13,
+"fim": 21.81
+},
+{
+"texto": "entregar,",
+"ini": 21.95,
+"fim": 22.29
+},
+{
+"texto": "entregar",
+"ini": 22.37,
+"fim": 22.83
+},
+{
+"texto": "e",
+"ini": 22.83,
+"fim": 23.45
+},
+{
+"texto": "não",
+"ini": 23.45,
+"fim": 23.61
+},
+{
+"texto": "receber,",
+"ini": 23.61,
+"fim": 24.05
+},
+{
+"texto": "não",
+"ini": 24.48,
+"fim": 24.9
+},
+{
+"texto": "ter",
+"ini": 24.9,
+"fim": 25.06
+},
+{
+"texto": "retorno,",
+"ini": 25.06,
+"fim": 25.44
+},
+{
+"texto": "vai",
+"ini": 25.5,
+"fim": 25.7
+},
+{
+"texto": "ter,",
+"ini": 25.7,
+"fim": 25.88
+},
+{
+"texto": "então",
+"ini": 26.02,
+"fim": 26.26
+},
+{
+"texto": "o",
+"ini": 26.26,
+"fim": 27.12
+},
+{
+"texto": "marketing,",
+"ini": 27.12,
+"fim": 27.5
+},
+{
+"texto": "depois",
+"ini": 27.68,
+"fim": 27.9
+},
+{
+"texto": "que",
+"ini": 27.9,
+"fim": 28.08
+},
+{
+"texto": "o",
+"ini": 28.08,
+"fim": 28.24
+},
+{
+"texto": "Passaporte",
+"ini": 28.24,
+"fim": 28.7
+},
+{
+"texto": "Galeguinho",
+"ini": 28.7,
+"fim": 29.01
+},
+{
+"texto": "buscou",
+"ini": 29.05,
+"fim": 29.47
+},
+{
+"texto": "um",
+"ini": 29.47,
+"fim": 29.67
+},
+{
+"texto": "marketing",
+"ini": 29.67,
+"fim": 30.05
+},
+{
+"texto": "a",
+"ini": 30.05,
+"fim": 30.37
+},
+{
+"texto": "parte",
+"ini": 30.37,
+"fim": 30.93
+},
+{
+"texto": "pra",
+"ini": 30.93,
+"fim": 31.15
+},
+{
+"texto": "fazer",
+"ini": 31.15,
+"fim": 31.47
+},
+{
+"texto": "esse",
+"ini": 31.47,
+"fim": 31.65
+},
+{
+"texto": "serviço,",
+"ini": 31.65,
+"fim": 32.11
+},
+{
+"texto": "é,",
+"ini": 32.18,
+"fim": 32.28
+},
+{
+"texto": "eu",
+"ini": 32.28,
+"fim": 32.56
+},
+{
+"texto": "vou",
+"ini": 32.56,
+"fim": 32.58
+},
+{
+"texto": "dizer",
+"ini": 32.58,
+"fim": 32.7
+},
+{
+"texto": "pra",
+"ini": 32.7,
+"fim": 32.88
+},
+{
+"texto": "você,",
+"ini": 32.88,
+"fim": 33.28
+},
+{
+"texto": "o",
+"ini": 33.61,
+"fim": 33.81
+},
+{
+"texto": "negócio",
+"ini": 33.81,
+"fim": 34.27
+},
+{
+"texto": "mudou",
+"ini": 34.27,
+"fim": 34.73
+},
+{
+"texto": "mudou",
+"ini": 34.9,
+"fim": 35.38
+},
+{
+"texto": "de",
+"ini": 35.38,
+"fim": 35.7
+},
+{
+"texto": "verdade",
+"ini": 35.7,
+"fim": 36.12
+},
+{
+"texto": "então,",
+"ini": 36.37,
+"fim": 36.85
+},
+{
+"texto": "fica",
+"ini": 37.17,
+"fim": 37.53
+},
+{
+"texto": "uma",
+"ini": 37.53,
+"fim": 37.73
+},
+{
+"texto": "dica",
+"ini": 37.73,
+"fim": 37.93
+},
+{
+"texto": "aí,",
+"ini": 37.93,
+"fim": 38.09
+},
+{
+"texto": "né,",
+"ini": 38.17,
+"fim": 38.23
+},
+{
+"texto": "você",
+"ini": 38.23,
+"fim": 38.51
+},
+{
+"texto": "que",
+"ini": 38.51,
+"fim": 38.69
+},
+{
+"texto": "ainda",
+"ini": 38.69,
+"fim": 38.93
+},
+{
+"texto": "não",
+"ini": 38.93,
+"fim": 39.21
+},
+{
+"texto": "contratou",
+"ini": 39.21,
+"fim": 39.79
+},
+{
+"texto": "inclusive",
+"ini": 39.79,
+"fim": 40.25
+},
+{
+"texto": "a",
+"ini": 40.25,
+"fim": 40.49
+},
+{
+"texto": "Talyta",
+"ini": 40.49,
+"fim": 40.85
+},
+{
+"texto": "aqui,",
+"ini": 40.85,
+"fim": 41.13
+},
+{
+"texto": "ó",
+"ini": 41.27,
+"fim": 41.31
+},
+{
+"texto": "ela",
+"ini": 41.31,
+"fim": 41.89
+},
+{
+"texto": "tem",
+"ini": 41.89,
+"fim": 42.21
+},
+{
+"texto": "a",
+"ini": 42.21,
+"fim": 42.33
+},
+{
+"texto": "agenda",
+"ini": 42.33,
+"fim": 42.57
+},
+{
+"texto": "aberta",
+"ini": 42.57,
+"fim": 42.97
+},
+{
+"texto": "aí,",
+"ini": 42.97,
+"fim": 43.19
+},
+{
+"texto": "viu,",
+"ini": 43.27,
+"fim": 43.35
+}
+]

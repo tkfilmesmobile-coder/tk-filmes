@@ -1,0 +1,757 @@
+{
+ "arquivo": "IMG_1020",
+ "duracao": 52.84,
+ "segmentos": [
+  {
+   "ini": 0.43,
+   "fim": 6.11,
+   "texto": "O próximo modelo, meu amor, eu escolhi não só pela estampa, mas pelo modelo também.",
+   "palavras": [
+    {
+     "p": "O",
+     "ini": 0.43,
+     "fim": 0.77,
+     "conf": 0.29
+    },
+    {
+     "p": "próximo",
+     "ini": 0.77,
+     "fim": 1.51,
+     "conf": 0.99
+    },
+    {
+     "p": "modelo,",
+     "ini": 1.51,
+     "fim": 1.99,
+     "conf": 0.99
+    },
+    {
+     "p": "meu",
+     "ini": 2.31,
+     "fim": 2.49,
+     "conf": 0.99
+    },
+    {
+     "p": "amor,",
+     "ini": 2.49,
+     "fim": 2.77,
+     "conf": 1.0
+    },
+    {
+     "p": "eu",
+     "ini": 2.87,
+     "fim": 3.13,
+     "conf": 0.99
+    },
+    {
+     "p": "escolhi",
+     "ini": 3.13,
+     "fim": 3.77,
+     "conf": 1.0
+    },
+    {
+     "p": "não",
+     "ini": 3.77,
+     "fim": 4.27,
+     "conf": 0.84
+    },
+    {
+     "p": "só",
+     "ini": 4.27,
+     "fim": 4.45,
+     "conf": 1.0
+    },
+    {
+     "p": "pela",
+     "ini": 4.45,
+     "fim": 4.65,
+     "conf": 0.95
+    },
+    {
+     "p": "estampa,",
+     "ini": 4.65,
+     "fim": 5.15,
+     "conf": 1.0
+    },
+    {
+     "p": "mas",
+     "ini": 5.15,
+     "fim": 5.37,
+     "conf": 0.99
+    },
+    {
+     "p": "pelo",
+     "ini": 5.37,
+     "fim": 5.57,
+     "conf": 1.0
+    },
+    {
+     "p": "modelo",
+     "ini": 5.57,
+     "fim": 5.85,
+     "conf": 0.99
+    },
+    {
+     "p": "também.",
+     "ini": 5.85,
+     "fim": 6.11,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 6.39,
+   "fim": 10.53,
+   "texto": "Confesso que fiquei um pouco deseosa com o tamanho do short.",
+   "palavras": [
+    {
+     "p": "Confesso",
+     "ini": 6.39,
+     "fim": 6.99,
+     "conf": 0.95
+    },
+    {
+     "p": "que",
+     "ini": 6.99,
+     "fim": 7.81,
+     "conf": 1.0
+    },
+    {
+     "p": "fiquei",
+     "ini": 7.81,
+     "fim": 8.05,
+     "conf": 0.91
+    },
+    {
+     "p": "um",
+     "ini": 8.05,
+     "fim": 8.21,
+     "conf": 1.0
+    },
+    {
+     "p": "pouco",
+     "ini": 8.21,
+     "fim": 8.37,
+     "conf": 1.0
+    },
+    {
+     "p": "deseosa",
+     "ini": 8.37,
+     "fim": 9.07,
+     "conf": 0.65
+    },
+    {
+     "p": "com",
+     "ini": 9.07,
+     "fim": 9.39,
+     "conf": 0.95
+    },
+    {
+     "p": "o",
+     "ini": 9.39,
+     "fim": 9.43,
+     "conf": 1.0
+    },
+    {
+     "p": "tamanho",
+     "ini": 9.43,
+     "fim": 9.97,
+     "conf": 1.0
+    },
+    {
+     "p": "do",
+     "ini": 9.97,
+     "fim": 10.23,
+     "conf": 0.99
+    },
+    {
+     "p": "short.",
+     "ini": 10.23,
+     "fim": 10.53,
+     "conf": 0.05
+    }
+   ]
+  },
+  {
+   "ini": 10.83,
+   "fim": 12.97,
+   "texto": "Eu curto mais shorts assim.",
+   "palavras": [
+    {
+     "p": "Eu",
+     "ini": 10.83,
+     "fim": 11.15,
+     "conf": 0.98
+    },
+    {
+     "p": "curto",
+     "ini": 11.15,
+     "fim": 11.57,
+     "conf": 0.96
+    },
+    {
+     "p": "mais",
+     "ini": 11.57,
+     "fim": 11.81,
+     "conf": 1.0
+    },
+    {
+     "p": "shorts",
+     "ini": 11.81,
+     "fim": 12.55,
+     "conf": 0.62
+    },
+    {
+     "p": "assim.",
+     "ini": 12.55,
+     "fim": 12.97,
+     "conf": 0.94
+    }
+   ]
+  },
+  {
+   "ini": 13.83,
+   "fim": 18.01,
+   "texto": "Mas eu espero que não fique confuso, né? Como eu disse.",
+   "palavras": [
+    {
+     "p": "Mas",
+     "ini": 13.83,
+     "fim": 14.43,
+     "conf": 1.0
+    },
+    {
+     "p": "eu",
+     "ini": 14.43,
+     "fim": 15.03,
+     "conf": 0.89
+    },
+    {
+     "p": "espero",
+     "ini": 15.03,
+     "fim": 15.59,
+     "conf": 0.99
+    },
+    {
+     "p": "que",
+     "ini": 15.59,
+     "fim": 16.11,
+     "conf": 1.0
+    },
+    {
+     "p": "não",
+     "ini": 16.11,
+     "fim": 16.31,
+     "conf": 0.98
+    },
+    {
+     "p": "fique",
+     "ini": 16.31,
+     "fim": 16.49,
+     "conf": 0.93
+    },
+    {
+     "p": "confuso,",
+     "ini": 16.49,
+     "fim": 16.95,
+     "conf": 0.6
+    },
+    {
+     "p": "né?",
+     "ini": 17.11,
+     "fim": 17.41,
+     "conf": 0.91
+    },
+    {
+     "p": "Como",
+     "ini": 17.49,
+     "fim": 17.69,
+     "conf": 0.55
+    },
+    {
+     "p": "eu",
+     "ini": 17.69,
+     "fim": 17.83,
+     "conf": 0.6
+    },
+    {
+     "p": "disse.",
+     "ini": 17.83,
+     "fim": 18.01,
+     "conf": 0.48
+    }
+   ]
+  },
+  {
+   "ini": 18.59,
+   "fim": 27.09,
+   "texto": "Ó, a estampa dele que me chamou muita atenção foi que ele tem esse detalhe aqui, ó, da estilo nadador, tá?",
+   "palavras": [
+    {
+     "p": "Ó,",
+     "ini": 18.59,
+     "fim": 19.19,
+     "conf": 0.73
+    },
+    {
+     "p": "a",
+     "ini": 19.37,
+     "fim": 19.93,
+     "conf": 1.0
+    },
+    {
+     "p": "estampa",
+     "ini": 19.93,
+     "fim": 20.39,
+     "conf": 1.0
+    },
+    {
+     "p": "dele",
+     "ini": 20.39,
+     "fim": 20.75,
+     "conf": 1.0
+    },
+    {
+     "p": "que",
+     "ini": 20.75,
+     "fim": 21.07,
+     "conf": 0.69
+    },
+    {
+     "p": "me",
+     "ini": 21.07,
+     "fim": 21.43,
+     "conf": 1.0
+    },
+    {
+     "p": "chamou",
+     "ini": 21.43,
+     "fim": 21.77,
+     "conf": 1.0
+    },
+    {
+     "p": "muita",
+     "ini": 21.77,
+     "fim": 22.03,
+     "conf": 0.7
+    },
+    {
+     "p": "atenção",
+     "ini": 22.03,
+     "fim": 22.47,
+     "conf": 1.0
+    },
+    {
+     "p": "foi",
+     "ini": 22.47,
+     "fim": 23.63,
+     "conf": 0.97
+    },
+    {
+     "p": "que",
+     "ini": 23.63,
+     "fim": 23.75,
+     "conf": 0.98
+    },
+    {
+     "p": "ele",
+     "ini": 23.75,
+     "fim": 23.93,
+     "conf": 0.99
+    },
+    {
+     "p": "tem",
+     "ini": 23.93,
+     "fim": 24.07,
+     "conf": 1.0
+    },
+    {
+     "p": "esse",
+     "ini": 24.07,
+     "fim": 24.27,
+     "conf": 1.0
+    },
+    {
+     "p": "detalhe",
+     "ini": 24.27,
+     "fim": 24.79,
+     "conf": 1.0
+    },
+    {
+     "p": "aqui,",
+     "ini": 24.79,
+     "fim": 24.97,
+     "conf": 1.0
+    },
+    {
+     "p": "ó,",
+     "ini": 25.07,
+     "fim": 25.21,
+     "conf": 1.0
+    },
+    {
+     "p": "da",
+     "ini": 25.23,
+     "fim": 25.41,
+     "conf": 0.89
+    },
+    {
+     "p": "estilo",
+     "ini": 25.41,
+     "fim": 25.65,
+     "conf": 0.25
+    },
+    {
+     "p": "nadador,",
+     "ini": 25.65,
+     "fim": 26.27,
+     "conf": 0.99
+    },
+    {
+     "p": "tá?",
+     "ini": 26.41,
+     "fim": 27.09,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 27.45,
+   "fim": 28.37,
+   "texto": "Muito top.",
+   "palavras": [
+    {
+     "p": "Muito",
+     "ini": 27.45,
+     "fim": 28.05,
+     "conf": 1.0
+    },
+    {
+     "p": "top.",
+     "ini": 28.05,
+     "fim": 28.37,
+     "conf": 0.86
+    }
+   ]
+  },
+  {
+   "ini": 28.37,
+   "fim": 50.71,
+   "texto": "e ele tem um estilo como se fosse um zíper e eu amei esse detalhe amei amei e o shortinho ele é muito gostoso muito soltinho ele me lembra muito aquele shortinho que a gente utiliza em banhos de praia piscina muito gostoso bem geladinho e tem essas aberturas aqui na frente",
+   "palavras": [
+    {
+     "p": "e",
+     "ini": 28.37,
+     "fim": 29.29,
+     "conf": 0.13
+    },
+    {
+     "p": "ele",
+     "ini": 29.29,
+     "fim": 29.51,
+     "conf": 0.43
+    },
+    {
+     "p": "tem",
+     "ini": 29.51,
+     "fim": 29.63,
+     "conf": 0.87
+    },
+    {
+     "p": "um",
+     "ini": 29.63,
+     "fim": 29.71,
+     "conf": 0.67
+    },
+    {
+     "p": "estilo",
+     "ini": 29.71,
+     "fim": 29.93,
+     "conf": 0.99
+    },
+    {
+     "p": "como",
+     "ini": 29.93,
+     "fim": 30.17,
+     "conf": 0.51
+    },
+    {
+     "p": "se",
+     "ini": 30.17,
+     "fim": 30.35,
+     "conf": 0.97
+    },
+    {
+     "p": "fosse",
+     "ini": 30.35,
+     "fim": 30.55,
+     "conf": 1.0
+    },
+    {
+     "p": "um",
+     "ini": 30.55,
+     "fim": 30.67,
+     "conf": 0.99
+    },
+    {
+     "p": "zíper",
+     "ini": 30.67,
+     "fim": 30.99,
+     "conf": 0.96
+    },
+    {
+     "p": "e",
+     "ini": 30.99,
+     "fim": 31.53,
+     "conf": 0.59
+    },
+    {
+     "p": "eu",
+     "ini": 31.53,
+     "fim": 31.87,
+     "conf": 0.99
+    },
+    {
+     "p": "amei",
+     "ini": 31.87,
+     "fim": 32.29,
+     "conf": 0.98
+    },
+    {
+     "p": "esse",
+     "ini": 32.29,
+     "fim": 32.47,
+     "conf": 0.98
+    },
+    {
+     "p": "detalhe",
+     "ini": 32.47,
+     "fim": 33.03,
+     "conf": 1.0
+    },
+    {
+     "p": "amei",
+     "ini": 33.03,
+     "fim": 34.13,
+     "conf": 0.82
+    },
+    {
+     "p": "amei",
+     "ini": 34.13,
+     "fim": 34.41,
+     "conf": 0.6
+    },
+    {
+     "p": "e",
+     "ini": 34.41,
+     "fim": 35.15,
+     "conf": 0.8
+    },
+    {
+     "p": "o",
+     "ini": 35.15,
+     "fim": 35.31,
+     "conf": 0.98
+    },
+    {
+     "p": "shortinho",
+     "ini": 35.31,
+     "fim": 35.91,
+     "conf": 0.65
+    },
+    {
+     "p": "ele",
+     "ini": 35.91,
+     "fim": 36.51,
+     "conf": 0.81
+    },
+    {
+     "p": "é",
+     "ini": 36.51,
+     "fim": 36.63,
+     "conf": 0.99
+    },
+    {
+     "p": "muito",
+     "ini": 36.63,
+     "fim": 36.87,
+     "conf": 1.0
+    },
+    {
+     "p": "gostoso",
+     "ini": 36.87,
+     "fim": 37.79,
+     "conf": 1.0
+    },
+    {
+     "p": "muito",
+     "ini": 37.79,
+     "fim": 38.19,
+     "conf": 0.76
+    },
+    {
+     "p": "soltinho",
+     "ini": 38.19,
+     "fim": 38.89,
+     "conf": 0.91
+    },
+    {
+     "p": "ele",
+     "ini": 38.89,
+     "fim": 39.51,
+     "conf": 0.92
+    },
+    {
+     "p": "me",
+     "ini": 39.51,
+     "fim": 39.67,
+     "conf": 0.99
+    },
+    {
+     "p": "lembra",
+     "ini": 39.67,
+     "fim": 39.95,
+     "conf": 0.99
+    },
+    {
+     "p": "muito",
+     "ini": 39.95,
+     "fim": 40.13,
+     "conf": 0.95
+    },
+    {
+     "p": "aquele",
+     "ini": 40.13,
+     "fim": 40.33,
+     "conf": 0.81
+    },
+    {
+     "p": "shortinho",
+     "ini": 40.33,
+     "fim": 40.99,
+     "conf": 0.97
+    },
+    {
+     "p": "que",
+     "ini": 40.99,
+     "fim": 41.15,
+     "conf": 0.99
+    },
+    {
+     "p": "a",
+     "ini": 41.15,
+     "fim": 41.29,
+     "conf": 0.99
+    },
+    {
+     "p": "gente",
+     "ini": 41.29,
+     "fim": 41.37,
+     "conf": 1.0
+    },
+    {
+     "p": "utiliza",
+     "ini": 41.37,
+     "fim": 41.89,
+     "conf": 0.98
+    },
+    {
+     "p": "em",
+     "ini": 41.89,
+     "fim": 41.99,
+     "conf": 0.99
+    },
+    {
+     "p": "banhos",
+     "ini": 41.99,
+     "fim": 42.63,
+     "conf": 0.95
+    },
+    {
+     "p": "de",
+     "ini": 42.63,
+     "fim": 43.29,
+     "conf": 0.96
+    },
+    {
+     "p": "praia",
+     "ini": 43.29,
+     "fim": 43.91,
+     "conf": 0.99
+    },
+    {
+     "p": "piscina",
+     "ini": 43.91,
+     "fim": 44.59,
+     "conf": 0.75
+    },
+    {
+     "p": "muito",
+     "ini": 44.59,
+     "fim": 45.29,
+     "conf": 0.85
+    },
+    {
+     "p": "gostoso",
+     "ini": 45.29,
+     "fim": 45.75,
+     "conf": 1.0
+    },
+    {
+     "p": "bem",
+     "ini": 45.75,
+     "fim": 46.69,
+     "conf": 0.98
+    },
+    {
+     "p": "geladinho",
+     "ini": 46.69,
+     "fim": 47.39,
+     "conf": 1.0
+    },
+    {
+     "p": "e",
+     "ini": 47.39,
+     "fim": 48.55,
+     "conf": 0.99
+    },
+    {
+     "p": "tem",
+     "ini": 48.55,
+     "fim": 49.39,
+     "conf": 0.96
+    },
+    {
+     "p": "essas",
+     "ini": 49.39,
+     "fim": 49.57,
+     "conf": 0.78
+    },
+    {
+     "p": "aberturas",
+     "ini": 49.57,
+     "fim": 50.09,
+     "conf": 0.96
+    },
+    {
+     "p": "aqui",
+     "ini": 50.09,
+     "fim": 50.29,
+     "conf": 0.82
+    },
+    {
+     "p": "na",
+     "ini": 50.29,
+     "fim": 50.43,
+     "conf": 0.84
+    },
+    {
+     "p": "frente",
+     "ini": 50.43,
+     "fim": 50.71,
+     "conf": 0.24
+    }
+   ]
+  }
+ ]
+}

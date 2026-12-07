@@ -1,0 +1,67 @@
+{
+ "arquivo": "IMG_6708",
+ "duracao": 9.09,
+ "segmentos": [
+  {
+   "ini": 0.53,
+   "fim": 5.09,
+   "texto": "E isso vai ficar disponível a todos os dias.",
+   "palavras": [
+    {
+     "p": "E",
+     "ini": 0.53,
+     "fim": 0.63,
+     "conf": 0.06
+    },
+    {
+     "p": "isso",
+     "ini": 0.63,
+     "fim": 1.23,
+     "conf": 0.6
+    },
+    {
+     "p": "vai",
+     "ini": 1.23,
+     "fim": 1.93,
+     "conf": 0.94
+    },
+    {
+     "p": "ficar",
+     "ini": 1.93,
+     "fim": 2.45,
+     "conf": 0.32
+    },
+    {
+     "p": "disponível",
+     "ini": 2.45,
+     "fim": 3.65,
+     "conf": 0.58
+    },
+    {
+     "p": "a",
+     "ini": 3.65,
+     "fim": 4.09,
+     "conf": 0.05
+    },
+    {
+     "p": "todos",
+     "ini": 4.09,
+     "fim": 4.39,
+     "conf": 0.22
+    },
+    {
+     "p": "os",
+     "ini": 4.39,
+     "fim": 4.87,
+     "conf": 0.04
+    },
+    {
+     "p": "dias.",
+     "ini": 4.87,
+     "fim": 5.09,
+     "conf": 0.91
+    }
+   ]
+  }
+ ]
+}

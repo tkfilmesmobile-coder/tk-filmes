@@ -1,0 +1,1854 @@
+{
+ "arquivo": "IMG_2627",
+ "duracao": 115.24,
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 1.7,
+   "texto": "Final do ano chegou, Natal chegou.",
+   "palavras": [
+    {
+     "p": "Final",
+     "ini": 0.0,
+     "fim": 0.1,
+     "conf": 0.73,
+     "ini_w": 0.0
+    },
+    {
+     "p": "do",
+     "ini": 0.1,
+     "fim": 0.24,
+     "conf": 0.99,
+     "ini_w": 0.1
+    },
+    {
+     "p": "ano",
+     "ini": 0.24,
+     "fim": 0.38,
+     "conf": 1.0,
+     "ini_w": 0.24
+    },
+    {
+     "p": "chegou,",
+     "ini": 0.38,
+     "fim": 0.66,
+     "conf": 1.0,
+     "ini_w": 0.38
+    },
+    {
+     "p": "Natal",
+     "ini": 0.66,
+     "fim": 1.4,
+     "conf": 0.94,
+     "ini_w": 0.96
+    },
+    {
+     "p": "chegou.",
+     "ini": 1.4,
+     "fim": 1.7,
+     "conf": 1.0,
+     "ini_w": 1.4
+    }
+   ]
+  },
+  {
+   "ini": 2.14,
+   "fim": 5.4,
+   "texto": "Ai, eu gostei!",
+   "palavras": [
+    {
+     "p": "Ai,",
+     "ini": 1.84,
+     "fim": 2.7,
+     "conf": 0.57,
+     "ini_w": 2.14
+    },
+    {
+     "p": "eu",
+     "ini": 4.24,
+     "fim": 4.72,
+     "conf": 1.0,
+     "ini_w": 4.54
+    },
+    {
+     "p": "gostei!",
+     "ini": 4.72,
+     "fim": 5.4,
+     "conf": 1.0,
+     "ini_w": 4.72
+    }
+   ]
+  },
+  {
+   "ini": 5.4,
+   "fim": 7.36,
+   "texto": "Era só você ter contido o ano.",
+   "palavras": [
+    {
+     "p": "Era",
+     "ini": 5.4,
+     "fim": 5.84,
+     "conf": 0.92,
+     "ini_w": 5.4
+    },
+    {
+     "p": "só",
+     "ini": 5.84,
+     "fim": 6.1,
+     "conf": 1.0,
+     "ini_w": 5.84
+    },
+    {
+     "p": "você",
+     "ini": 6.1,
+     "fim": 6.26,
+     "conf": 1.0,
+     "ini_w": 6.1
+    },
+    {
+     "p": "ter",
+     "ini": 6.26,
+     "fim": 6.48,
+     "conf": 0.99,
+     "ini_w": 6.26
+    },
+    {
+     "p": "contido",
+     "ini": 6.64,
+     "fim": 6.92,
+     "conf": 0.64,
+     "ini_w": 6.48
+    },
+    {
+     "p": "o",
+     "ini": 6.95,
+     "fim": 7.0,
+     "conf": 0.77,
+     "ini_w": 6.92
+    },
+    {
+     "p": "ano.",
+     "ini": 7.0,
+     "fim": 7.36,
+     "conf": 0.6,
+     "ini_w": 7.0
+    }
+   ]
+  },
+  {
+   "ini": 8.48,
+   "fim": 9.8,
+   "texto": "E eu ficar muito...",
+   "palavras": [
+    {
+     "p": "E",
+     "ini": 7.94,
+     "fim": 8.52,
+     "conf": 0.58,
+     "ini_w": 8.24
+    },
+    {
+     "p": "eu",
+     "ini": 8.55,
+     "fim": 8.72,
+     "conf": 1.0,
+     "ini_w": 8.52
+    },
+    {
+     "p": "ficar",
+     "ini": 8.72,
+     "fim": 9.0,
+     "conf": 0.71,
+     "ini_w": 8.72
+    },
+    {
+     "p": "muito...",
+     "ini": 9.11,
+     "fim": 9.8,
+     "conf": 0.56,
+     "ini_w": 9.0
+    }
+   ]
+  },
+  {
+   "ini": 10.78,
+   "fim": 13.58,
+   "texto": "Vai, vamos lá, um, dois, três...",
+   "palavras": [
+    {
+     "p": "Vai,",
+     "ini": 10.48,
+     "fim": 11.34,
+     "conf": 0.62,
+     "ini_w": 10.78
+    },
+    {
+     "p": "vamos",
+     "ini": 11.34,
+     "fim": 11.6,
+     "conf": 0.31,
+     "ini_w": 11.34
+    },
+    {
+     "p": "lá,",
+     "ini": 11.6,
+     "fim": 11.92,
+     "conf": 1.0,
+     "ini_w": 11.6
+    },
+    {
+     "p": "um,",
+     "ini": 11.92,
+     "fim": 12.08,
+     "conf": 0.77,
+     "ini_w": 11.92
+    },
+    {
+     "p": "dois,",
+     "ini": 12.08,
+     "fim": 12.46,
+     "conf": 1.0,
+     "ini_w": 12.2
+    },
+    {
+     "p": "três...",
+     "ini": 12.46,
+     "fim": 13.58,
+     "conf": 0.79,
+     "ini_w": 12.64
+    }
+   ]
+  },
+  {
+   "ini": 13.58,
+   "fim": 16.32,
+   "texto": "Final do ano chegou, Natal chegou.",
+   "palavras": [
+    {
+     "p": "Final",
+     "ini": 13.58,
+     "fim": 14.0,
+     "conf": 1.0,
+     "ini_w": 13.58
+    },
+    {
+     "p": "do",
+     "ini": 14.0,
+     "fim": 14.22,
+     "conf": 1.0,
+     "ini_w": 14.0
+    },
+    {
+     "p": "ano",
+     "ini": 14.22,
+     "fim": 14.36,
+     "conf": 1.0,
+     "ini_w": 14.22
+    },
+    {
+     "p": "chegou,",
+     "ini": 14.36,
+     "fim": 14.66,
+     "conf": 1.0,
+     "ini_w": 14.36
+    },
+    {
+     "p": "Natal",
+     "ini": 14.7,
+     "fim": 15.94,
+     "conf": 1.0,
+     "ini_w": 15.0
+    },
+    {
+     "p": "chegou.",
+     "ini": 15.94,
+     "fim": 16.32,
+     "conf": 1.0,
+     "ini_w": 15.94
+    }
+   ]
+  },
+  {
+   "ini": 16.64,
+   "fim": 18.88,
+   "texto": "Graças a Deus, uma época muito bonita.",
+   "palavras": [
+    {
+     "p": "Graças",
+     "ini": 16.34,
+     "fim": 17.2,
+     "conf": 1.0,
+     "ini_w": 16.64
+    },
+    {
+     "p": "a",
+     "ini": 17.23,
+     "fim": 17.36,
+     "conf": 1.0,
+     "ini_w": 17.2
+    },
+    {
+     "p": "Deus,",
+     "ini": 17.36,
+     "fim": 17.66,
+     "conf": 1.0,
+     "ini_w": 17.36
+    },
+    {
+     "p": "uma",
+     "ini": 17.66,
+     "fim": 17.96,
+     "conf": 0.97,
+     "ini_w": 17.86
+    },
+    {
+     "p": "época",
+     "ini": 17.96,
+     "fim": 18.12,
+     "conf": 1.0,
+     "ini_w": 17.96
+    },
+    {
+     "p": "muito",
+     "ini": 18.23,
+     "fim": 18.36,
+     "conf": 1.0,
+     "ini_w": 18.12
+    },
+    {
+     "p": "bonita.",
+     "ini": 18.36,
+     "fim": 18.88,
+     "conf": 1.0,
+     "ini_w": 18.36
+    }
+   ]
+  },
+  {
+   "ini": 19.74,
+   "fim": 22.72,
+   "texto": "Porém, os dentistas também têm o seu recesso.",
+   "palavras": [
+    {
+     "p": "Porém,",
+     "ini": 19.85,
+     "fim": 20.3,
+     "conf": 0.99,
+     "ini_w": 19.74
+    },
+    {
+     "p": "os",
+     "ini": 20.3,
+     "fim": 20.56,
+     "conf": 1.0,
+     "ini_w": 20.3
+    },
+    {
+     "p": "dentistas",
+     "ini": 20.78,
+     "fim": 21.0,
+     "conf": 1.0,
+     "ini_w": 20.56
+    },
+    {
+     "p": "também",
+     "ini": 21.03,
+     "fim": 21.3,
+     "conf": 1.0,
+     "ini_w": 21.0
+    },
+    {
+     "p": "têm",
+     "ini": 21.3,
+     "fim": 21.74,
+     "conf": 0.93,
+     "ini_w": 21.3
+    },
+    {
+     "p": "o",
+     "ini": 21.89,
+     "fim": 22.04,
+     "conf": 1.0,
+     "ini_w": 21.74
+    },
+    {
+     "p": "seu",
+     "ini": 22.04,
+     "fim": 22.16,
+     "conf": 1.0,
+     "ini_w": 22.04
+    },
+    {
+     "p": "recesso.",
+     "ini": 22.16,
+     "fim": 22.72,
+     "conf": 0.98,
+     "ini_w": 22.16
+    }
+   ]
+  },
+  {
+   "ini": 22.98,
+   "fim": 26.22,
+   "texto": "Então, você já aproveitou pra fazer as suas últimas consultas?",
+   "palavras": [
+    {
+     "p": "Então,",
+     "ini": 22.72,
+     "fim": 23.54,
+     "conf": 1.0,
+     "ini_w": 22.98
+    },
+    {
+     "p": "você",
+     "ini": 23.54,
+     "fim": 23.7,
+     "conf": 1.0,
+     "ini_w": 23.56
+    },
+    {
+     "p": "já",
+     "ini": 23.7,
+     "fim": 23.86,
+     "conf": 1.0,
+     "ini_w": 23.7
+    },
+    {
+     "p": "aproveitou",
+     "ini": 23.86,
+     "fim": 24.36,
+     "conf": 1.0,
+     "ini_w": 23.86
+    },
+    {
+     "p": "pra",
+     "ini": 24.36,
+     "fim": 24.48,
+     "conf": 0.33,
+     "ini_w": 24.36
+    },
+    {
+     "p": "fazer",
+     "ini": 24.63,
+     "fim": 24.76,
+     "conf": 1.0,
+     "ini_w": 24.48
+    },
+    {
+     "p": "as",
+     "ini": 24.77,
+     "fim": 24.86,
+     "conf": 1.0,
+     "ini_w": 24.76
+    },
+    {
+     "p": "suas",
+     "ini": 24.86,
+     "fim": 25.04,
+     "conf": 1.0,
+     "ini_w": 24.86
+    },
+    {
+     "p": "últimas",
+     "ini": 25.04,
+     "fim": 25.46,
+     "conf": 1.0,
+     "ini_w": 25.04
+    },
+    {
+     "p": "consultas?",
+     "ini": 25.46,
+     "fim": 26.22,
+     "conf": 1.0,
+     "ini_w": 25.46
+    }
+   ]
+  },
+  {
+   "ini": 26.28,
+   "fim": 29.3,
+   "texto": "Sua limpeza, ou mesmo a sua avaliação?",
+   "palavras": [
+    {
+     "p": "Sua",
+     "ini": 26.22,
+     "fim": 26.82,
+     "conf": 1.0,
+     "ini_w": 26.28
+    },
+    {
+     "p": "limpeza,",
+     "ini": 26.82,
+     "fim": 27.58,
+     "conf": 1.0,
+     "ini_w": 26.82
+    },
+    {
+     "p": "ou",
+     "ini": 27.59,
+     "fim": 28.14,
+     "conf": 1.0,
+     "ini_w": 27.64
+    },
+    {
+     "p": "mesmo",
+     "ini": 28.14,
+     "fim": 28.4,
+     "conf": 1.0,
+     "ini_w": 28.14
+    },
+    {
+     "p": "a",
+     "ini": 28.4,
+     "fim": 28.52,
+     "conf": 1.0,
+     "ini_w": 28.4
+    },
+    {
+     "p": "sua",
+     "ini": 28.52,
+     "fim": 28.66,
+     "conf": 1.0,
+     "ini_w": 28.52
+    },
+    {
+     "p": "avaliação?",
+     "ini": 28.69,
+     "fim": 29.3,
+     "conf": 1.0,
+     "ini_w": 28.66
+    }
+   ]
+  },
+  {
+   "ini": 32.18,
+   "fim": 42.76,
+   "texto": "Até porque ninguém quer passar final de ano, ano novo, sem dor de dente, né?",
+   "palavras": [
+    {
+     "p": "Até",
+     "ini": 32.14,
+     "fim": 32.9,
+     "conf": 0.25,
+     "ini_w": 32.18
+    },
+    {
+     "p": "porque",
+     "ini": 32.92,
+     "fim": 33.24,
+     "conf": 0.96,
+     "ini_w": 32.9
+    },
+    {
+     "p": "ninguém",
+     "ini": 33.24,
+     "fim": 33.68,
+     "conf": 0.95,
+     "ini_w": 33.24
+    },
+    {
+     "p": "quer",
+     "ini": 33.68,
+     "fim": 34.02,
+     "conf": 0.99,
+     "ini_w": 33.68
+    },
+    {
+     "p": "passar",
+     "ini": 34.16,
+     "fim": 34.34,
+     "conf": 1.0,
+     "ini_w": 34.02
+    },
+    {
+     "p": "final",
+     "ini": 34.4,
+     "fim": 34.8,
+     "conf": 0.49,
+     "ini_w": 34.34
+    },
+    {
+     "p": "de",
+     "ini": 34.8,
+     "fim": 34.98,
+     "conf": 0.98,
+     "ini_w": 34.8
+    },
+    {
+     "p": "ano,",
+     "ini": 34.98,
+     "fim": 35.32,
+     "conf": 1.0,
+     "ini_w": 34.98
+    },
+    {
+     "p": "ano",
+     "ini": 35.34,
+     "fim": 36.08,
+     "conf": 0.95,
+     "ini_w": 35.64
+    },
+    {
+     "p": "novo,",
+     "ini": 36.08,
+     "fim": 36.4,
+     "conf": 0.99,
+     "ini_w": 36.08
+    },
+    {
+     "p": "sem",
+     "ini": 36.4,
+     "fim": 36.62,
+     "conf": 0.56,
+     "ini_w": 36.4
+    },
+    {
+     "p": "dor",
+     "ini": 36.71,
+     "fim": 37.02,
+     "conf": 0.08,
+     "ini_w": 36.62
+    },
+    {
+     "p": "de",
+     "ini": 37.02,
+     "fim": 37.38,
+     "conf": 0.96,
+     "ini_w": 37.02
+    },
+    {
+     "p": "dente,",
+     "ini": 37.38,
+     "fim": 37.62,
+     "conf": 0.98,
+     "ini_w": 37.38
+    },
+    {
+     "p": "né?",
+     "ini": 42.3,
+     "fim": 42.76,
+     "conf": 0.98,
+     "ini_w": 42.6
+    }
+   ]
+  },
+  {
+   "ini": 43.74,
+   "fim": 56.52,
+   "texto": "Em casos de urgência de muita dor, talvez um dente quebrado,",
+   "palavras": [
+    {
+     "p": "Em",
+     "ini": 43.89,
+     "fim": 44.46,
+     "conf": 0.83,
+     "ini_w": 43.74
+    },
+    {
+     "p": "casos",
+     "ini": 44.46,
+     "fim": 44.74,
+     "conf": 0.27,
+     "ini_w": 44.46
+    },
+    {
+     "p": "de",
+     "ini": 44.74,
+     "fim": 45.56,
+     "conf": 1.0,
+     "ini_w": 44.74
+    },
+    {
+     "p": "urgência",
+     "ini": 45.66,
+     "fim": 46.24,
+     "conf": 1.0,
+     "ini_w": 45.56
+    },
+    {
+     "p": "de",
+     "ini": 46.33,
+     "fim": 47.46,
+     "conf": 0.34,
+     "ini_w": 46.24
+    },
+    {
+     "p": "muita",
+     "ini": 47.55,
+     "fim": 48.96,
+     "conf": 0.14,
+     "ini_w": 47.46
+    },
+    {
+     "p": "dor,",
+     "ini": 48.97,
+     "fim": 55.12,
+     "conf": 1.0,
+     "ini_w": 48.96
+    },
+    {
+     "p": "talvez",
+     "ini": 55.12,
+     "fim": 55.58,
+     "conf": 0.99,
+     "ini_w": 55.18
+    },
+    {
+     "p": "um",
+     "ini": 55.58,
+     "fim": 55.8,
+     "conf": 0.98,
+     "ini_w": 55.58
+    },
+    {
+     "p": "dente",
+     "ini": 55.8,
+     "fim": 55.98,
+     "conf": 0.97,
+     "ini_w": 55.8
+    },
+    {
+     "p": "quebrado,",
+     "ini": 55.98,
+     "fim": 56.52,
+     "conf": 1.0,
+     "ini_w": 55.98
+    }
+   ]
+  },
+  {
+   "ini": 56.52,
+   "fim": 61.0,
+   "texto": "Você não pode não vir encontrar um dentista disponível nessa época do ano.",
+   "palavras": [
+    {
+     "p": "Você",
+     "ini": 56.52,
+     "fim": 56.68,
+     "conf": 0.24,
+     "ini_w": 56.52
+    },
+    {
+     "p": "não",
+     "ini": 56.68,
+     "fim": 56.96,
+     "conf": 0.83,
+     "ini_w": 56.68
+    },
+    {
+     "p": "pode",
+     "ini": 56.96,
+     "fim": 57.18,
+     "conf": 1.0,
+     "ini_w": 56.96
+    },
+    {
+     "p": "não",
+     "ini": 57.18,
+     "fim": 57.46,
+     "conf": 0.95,
+     "ini_w": 57.18
+    },
+    {
+     "p": "vir",
+     "ini": 57.55,
+     "fim": 57.68,
+     "conf": 0.91,
+     "ini_w": 57.46
+    },
+    {
+     "p": "encontrar",
+     "ini": 57.68,
+     "fim": 58.02,
+     "conf": 0.96,
+     "ini_w": 57.68
+    },
+    {
+     "p": "um",
+     "ini": 58.17,
+     "fim": 59.0,
+     "conf": 0.75,
+     "ini_w": 58.02
+    },
+    {
+     "p": "dentista",
+     "ini": 59.0,
+     "fim": 59.44,
+     "conf": 0.99,
+     "ini_w": 59.0
+    },
+    {
+     "p": "disponível",
+     "ini": 59.44,
+     "fim": 60.04,
+     "conf": 1.0,
+     "ini_w": 59.44
+    },
+    {
+     "p": "nessa",
+     "ini": 60.05,
+     "fim": 60.26,
+     "conf": 0.98,
+     "ini_w": 60.04
+    },
+    {
+     "p": "época",
+     "ini": 60.41,
+     "fim": 60.54,
+     "conf": 1.0,
+     "ini_w": 60.26
+    },
+    {
+     "p": "do",
+     "ini": 60.66,
+     "fim": 60.76,
+     "conf": 1.0,
+     "ini_w": 60.54
+    },
+    {
+     "p": "ano.",
+     "ini": 60.76,
+     "fim": 61.0,
+     "conf": 1.0,
+     "ini_w": 60.76
+    }
+   ]
+  },
+  {
+   "ini": 61.22,
+   "fim": 64.28,
+   "texto": "Então, é importante que você venha ao consultório com antecedência,",
+   "palavras": [
+    {
+     "p": "Então,",
+     "ini": 61.0,
+     "fim": 61.4,
+     "conf": 0.99,
+     "ini_w": 61.22
+    },
+    {
+     "p": "é",
+     "ini": 61.4,
+     "fim": 61.48,
+     "conf": 1.0,
+     "ini_w": 61.4
+    },
+    {
+     "p": "importante",
+     "ini": 61.48,
+     "fim": 61.82,
+     "conf": 1.0,
+     "ini_w": 61.48
+    },
+    {
+     "p": "que",
+     "ini": 61.87,
+     "fim": 62.12,
+     "conf": 1.0,
+     "ini_w": 61.82
+    },
+    {
+     "p": "você",
+     "ini": 62.13,
+     "fim": 62.32,
+     "conf": 1.0,
+     "ini_w": 62.12
+    },
+    {
+     "p": "venha",
+     "ini": 62.4,
+     "fim": 62.72,
+     "conf": 1.0,
+     "ini_w": 62.32
+    },
+    {
+     "p": "ao",
+     "ini": 62.72,
+     "fim": 62.76,
+     "conf": 1.0,
+     "ini_w": 62.72
+    },
+    {
+     "p": "consultório",
+     "ini": 62.76,
+     "fim": 63.4,
+     "conf": 1.0,
+     "ini_w": 62.76
+    },
+    {
+     "p": "com",
+     "ini": 63.4,
+     "fim": 63.52,
+     "conf": 0.96,
+     "ini_w": 63.4
+    },
+    {
+     "p": "antecedência,",
+     "ini": 63.54,
+     "fim": 64.28,
+     "conf": 1.0,
+     "ini_w": 63.52
+    }
+   ]
+  },
+  {
+   "ini": 64.34,
+   "fim": 66.2,
+   "texto": "nesse finalzinho do mês de dezembro,",
+   "palavras": [
+    {
+     "p": "nesse",
+     "ini": 64.28,
+     "fim": 64.72,
+     "conf": 0.97,
+     "ini_w": 64.34
+    },
+    {
+     "p": "finalzinho",
+     "ini": 64.72,
+     "fim": 65.22,
+     "conf": 1.0,
+     "ini_w": 64.72
+    },
+    {
+     "p": "do",
+     "ini": 65.22,
+     "fim": 65.36,
+     "conf": 1.0,
+     "ini_w": 65.22
+    },
+    {
+     "p": "mês",
+     "ini": 65.36,
+     "fim": 65.5,
+     "conf": 1.0,
+     "ini_w": 65.36
+    },
+    {
+     "p": "de",
+     "ini": 65.5,
+     "fim": 65.62,
+     "conf": 1.0,
+     "ini_w": 65.5
+    },
+    {
+     "p": "dezembro,",
+     "ini": 65.62,
+     "fim": 66.2,
+     "conf": 1.0,
+     "ini_w": 65.62
+    }
+   ]
+  },
+  {
+   "ini": 66.26,
+   "fim": 70.22,
+   "texto": "para que você possa tratar o que está precisando de urgência",
+   "palavras": [
+    {
+     "p": "para",
+     "ini": 66.2,
+     "fim": 66.82,
+     "conf": 0.81,
+     "ini_w": 66.26
+    },
+    {
+     "p": "que",
+     "ini": 66.84,
+     "fim": 66.98,
+     "conf": 1.0,
+     "ini_w": 66.82
+    },
+    {
+     "p": "você",
+     "ini": 66.98,
+     "fim": 67.22,
+     "conf": 1.0,
+     "ini_w": 66.98
+    },
+    {
+     "p": "possa",
+     "ini": 67.22,
+     "fim": 67.6,
+     "conf": 1.0,
+     "ini_w": 67.22
+    },
+    {
+     "p": "tratar",
+     "ini": 67.6,
+     "fim": 68.08,
+     "conf": 1.0,
+     "ini_w": 67.6
+    },
+    {
+     "p": "o",
+     "ini": 68.17,
+     "fim": 68.46,
+     "conf": 1.0,
+     "ini_w": 68.08
+    },
+    {
+     "p": "que",
+     "ini": 68.46,
+     "fim": 68.62,
+     "conf": 1.0,
+     "ini_w": 68.46
+    },
+    {
+     "p": "está",
+     "ini": 68.65,
+     "fim": 68.74,
+     "conf": 0.98,
+     "ini_w": 68.62
+    },
+    {
+     "p": "precisando",
+     "ini": 68.76,
+     "fim": 69.44,
+     "conf": 1.0,
+     "ini_w": 68.74
+    },
+    {
+     "p": "de",
+     "ini": 69.44,
+     "fim": 69.62,
+     "conf": 0.99,
+     "ini_w": 69.44
+    },
+    {
+     "p": "urgência",
+     "ini": 69.81,
+     "fim": 70.22,
+     "conf": 1.0,
+     "ini_w": 69.62
+    }
+   ]
+  },
+  {
+   "ini": 70.22,
+   "fim": 73.3,
+   "texto": "e não ter uma surpresa no final do ano.",
+   "palavras": [
+    {
+     "p": "e",
+     "ini": 70.33,
+     "fim": 70.38,
+     "conf": 0.98,
+     "ini_w": 70.22
+    },
+    {
+     "p": "não",
+     "ini": 70.38,
+     "fim": 70.54,
+     "conf": 1.0,
+     "ini_w": 70.38
+    },
+    {
+     "p": "ter",
+     "ini": 70.54,
+     "fim": 71.36,
+     "conf": 0.99,
+     "ini_w": 70.54
+    },
+    {
+     "p": "uma",
+     "ini": 71.36,
+     "fim": 71.48,
+     "conf": 1.0,
+     "ini_w": 71.36
+    },
+    {
+     "p": "surpresa",
+     "ini": 71.48,
+     "fim": 72.12,
+     "conf": 1.0,
+     "ini_w": 71.48
+    },
+    {
+     "p": "no",
+     "ini": 72.12,
+     "fim": 72.68,
+     "conf": 1.0,
+     "ini_w": 72.12
+    },
+    {
+     "p": "final",
+     "ini": 72.68,
+     "fim": 72.98,
+     "conf": 1.0,
+     "ini_w": 72.68
+    },
+    {
+     "p": "do",
+     "ini": 72.98,
+     "fim": 73.16,
+     "conf": 1.0,
+     "ini_w": 72.98
+    },
+    {
+     "p": "ano.",
+     "ini": 73.16,
+     "fim": 73.3,
+     "conf": 1.0,
+     "ini_w": 73.16
+    }
+   ]
+  },
+  {
+   "ini": 73.94,
+   "fim": 75.48,
+   "texto": "Então, agora a gente finaliza.",
+   "palavras": [
+    {
+     "p": "Então,",
+     "ini": 74.13,
+     "fim": 74.42,
+     "conf": 0.3,
+     "ini_w": 73.94
+    },
+    {
+     "p": "agora",
+     "ini": 74.42,
+     "fim": 74.68,
+     "conf": 0.45,
+     "ini_w": 74.54
+    },
+    {
+     "p": "a",
+     "ini": 74.73,
+     "fim": 74.82,
+     "conf": 0.98,
+     "ini_w": 74.68
+    },
+    {
+     "p": "gente",
+     "ini": 74.82,
+     "fim": 74.98,
+     "conf": 1.0,
+     "ini_w": 74.82
+    },
+    {
+     "p": "finaliza.",
+     "ini": 74.98,
+     "fim": 75.48,
+     "conf": 0.76,
+     "ini_w": 74.98
+    }
+   ]
+  },
+  {
+   "ini": 75.92,
+   "fim": 81.94,
+   "texto": "Então, desejamos um ótimo Natal, uma ótima festa de final de ano.",
+   "palavras": [
+    {
+     "p": "Então,",
+     "ini": 75.62,
+     "fim": 76.4,
+     "conf": 0.99,
+     "ini_w": 75.92
+    },
+    {
+     "p": "desejamos",
+     "ini": 76.4,
+     "fim": 77.02,
+     "conf": 0.85,
+     "ini_w": 76.4
+    },
+    {
+     "p": "um",
+     "ini": 77.02,
+     "fim": 77.06,
+     "conf": 0.27,
+     "ini_w": 77.02
+    },
+    {
+     "p": "ótimo",
+     "ini": 77.06,
+     "fim": 78.36,
+     "conf": 0.99,
+     "ini_w": 77.06
+    },
+    {
+     "p": "Natal,",
+     "ini": 78.36,
+     "fim": 79.74,
+     "conf": 0.98,
+     "ini_w": 78.36
+    },
+    {
+     "p": "uma",
+     "ini": 79.74,
+     "fim": 80.32,
+     "conf": 0.88,
+     "ini_w": 79.8
+    },
+    {
+     "p": "ótima",
+     "ini": 80.32,
+     "fim": 80.86,
+     "conf": 1.0,
+     "ini_w": 80.32
+    },
+    {
+     "p": "festa",
+     "ini": 81.04,
+     "fim": 81.04,
+     "conf": 0.66,
+     "ini_w": 80.86
+    },
+    {
+     "p": "de",
+     "ini": 81.04,
+     "fim": 81.22,
+     "conf": 0.78,
+     "ini_w": 81.04
+    },
+    {
+     "p": "final",
+     "ini": 81.22,
+     "fim": 81.48,
+     "conf": 0.97,
+     "ini_w": 81.22
+    },
+    {
+     "p": "de",
+     "ini": 81.76,
+     "fim": 81.64,
+     "conf": 0.96,
+     "ini_w": 81.48
+    },
+    {
+     "p": "ano.",
+     "ini": 81.76,
+     "fim": 81.94,
+     "conf": 1.0,
+     "ini_w": 81.64
+    }
+   ]
+  },
+  {
+   "ini": 83.08,
+   "fim": 83.94,
+   "texto": "E até a próxima.",
+   "palavras": [
+    {
+     "p": "E",
+     "ini": 82.83,
+     "fim": 83.56,
+     "conf": 0.45,
+     "ini_w": 83.08
+    },
+    {
+     "p": "até",
+     "ini": 83.59,
+     "fim": 83.7,
+     "conf": 0.96,
+     "ini_w": 83.56
+    },
+    {
+     "p": "a",
+     "ini": 83.7,
+     "fim": 83.86,
+     "conf": 0.49,
+     "ini_w": 83.7
+    },
+    {
+     "p": "próxima.",
+     "ini": 83.86,
+     "fim": 83.94,
+     "conf": 0.23,
+     "ini_w": 83.86
+    }
+   ]
+  },
+  {
+   "ini": 86.8,
+   "fim": 89.16,
+   "texto": "não esquece, não falte sua consulta",
+   "palavras": [
+    {
+     "p": "não",
+     "ini": 86.49,
+     "fim": 87.32,
+     "conf": 0.17,
+     "ini_w": 86.8
+    },
+    {
+     "p": "esquece,",
+     "ini": 87.32,
+     "fim": 87.84,
+     "conf": 0.98,
+     "ini_w": 87.32
+    },
+    {
+     "p": "não",
+     "ini": 87.84,
+     "fim": 88.14,
+     "conf": 1.0,
+     "ini_w": 87.84
+    },
+    {
+     "p": "falte",
+     "ini": 88.16,
+     "fim": 88.56,
+     "conf": 0.78,
+     "ini_w": 88.14
+    },
+    {
+     "p": "sua",
+     "ini": 88.56,
+     "fim": 88.7,
+     "conf": 0.59,
+     "ini_w": 88.56
+    },
+    {
+     "p": "consulta",
+     "ini": 88.73,
+     "fim": 89.16,
+     "conf": 0.98,
+     "ini_w": 88.7
+    }
+   ]
+  },
+  {
+   "ini": 89.16,
+   "fim": 89.82,
+   "texto": "de agente",
+   "palavras": [
+    {
+     "p": "de",
+     "ini": 89.16,
+     "fim": 89.26,
+     "conf": 0.49,
+     "ini_w": 89.16
+    },
+    {
+     "p": "agente",
+     "ini": 89.26,
+     "fim": 89.82,
+     "conf": 0.37,
+     "ini_w": 89.26
+    }
+   ]
+  },
+  {
+   "ini": 89.82,
+   "fim": 92.34,
+   "texto": "1, 2, 3, 4",
+   "palavras": [
+    {
+     "p": "1,",
+     "ini": 90.11,
+     "fim": 90.84,
+     "conf": 0.39,
+     "ini_w": 89.82
+    },
+    {
+     "p": "2,",
+     "ini": 90.84,
+     "fim": 91.5,
+     "conf": 0.96,
+     "ini_w": 90.84
+    },
+    {
+     "p": "3,",
+     "ini": 91.5,
+     "fim": 91.86,
+     "conf": 1.0,
+     "ini_w": 91.54
+    },
+    {
+     "p": "4",
+     "ini": 91.89,
+     "fim": 92.34,
+     "conf": 0.31,
+     "ini_w": 91.92
+    }
+   ]
+  },
+  {
+   "ini": 92.34,
+   "fim": 95.02,
+   "texto": "então pra você, meus pacientes",
+   "palavras": [
+    {
+     "p": "então",
+     "ini": 92.34,
+     "fim": 93.04,
+     "conf": 0.81,
+     "ini_w": 92.34
+    },
+    {
+     "p": "pra",
+     "ini": 93.04,
+     "fim": 93.3,
+     "conf": 0.69,
+     "ini_w": 93.04
+    },
+    {
+     "p": "você,",
+     "ini": 93.3,
+     "fim": 93.66,
+     "conf": 0.99,
+     "ini_w": 93.3
+    },
+    {
+     "p": "meus",
+     "ini": 93.68,
+     "fim": 94.58,
+     "conf": 1.0,
+     "ini_w": 93.8
+    },
+    {
+     "p": "pacientes",
+     "ini": 94.58,
+     "fim": 95.02,
+     "conf": 1.0,
+     "ini_w": 94.58
+    }
+   ]
+  },
+  {
+   "ini": 95.02,
+   "fim": 97.18,
+   "texto": "queridos, meus amigos, um feliz ano novo",
+   "palavras": [
+    {
+     "p": "queridos,",
+     "ini": 95.02,
+     "fim": 95.6,
+     "conf": 0.98,
+     "ini_w": 95.02
+    },
+    {
+     "p": "meus",
+     "ini": 95.62,
+     "fim": 95.74,
+     "conf": 1.0,
+     "ini_w": 95.6
+    },
+    {
+     "p": "amigos,",
+     "ini": 95.74,
+     "fim": 96.1,
+     "conf": 1.0,
+     "ini_w": 95.74
+    },
+    {
+     "p": "um",
+     "ini": 96.1,
+     "fim": 96.38,
+     "conf": 1.0,
+     "ini_w": 96.26
+    },
+    {
+     "p": "feliz",
+     "ini": 96.52,
+     "fim": 96.54,
+     "conf": 0.96,
+     "ini_w": 96.38
+    },
+    {
+     "p": "ano",
+     "ini": 96.54,
+     "fim": 96.78,
+     "conf": 1.0,
+     "ini_w": 96.54
+    },
+    {
+     "p": "novo",
+     "ini": 96.78,
+     "fim": 97.18,
+     "conf": 0.99,
+     "ini_w": 96.78
+    }
+   ]
+  },
+  {
+   "ini": 97.18,
+   "fim": 98.44,
+   "texto": "um feliz natal",
+   "palavras": [
+    {
+     "p": "um",
+     "ini": 97.18,
+     "fim": 97.64,
+     "conf": 0.63,
+     "ini_w": 97.18
+    },
+    {
+     "p": "feliz",
+     "ini": 97.68,
+     "fim": 97.9,
+     "conf": 0.99,
+     "ini_w": 97.64
+    },
+    {
+     "p": "natal",
+     "ini": 97.9,
+     "fim": 98.44,
+     "conf": 0.94,
+     "ini_w": 97.9
+    }
+   ]
+  },
+  {
+   "ini": 99.28,
+   "fim": 99.8,
+   "texto": "troquei",
+   "palavras": [
+    {
+     "p": "troquei",
+     "ini": 99.1,
+     "fim": 99.8,
+     "conf": 0.96,
+     "ini_w": 99.28
+    }
+   ]
+  },
+  {
+   "ini": 99.8,
+   "fim": 101.52,
+   "texto": "primeiro natal",
+   "palavras": [
+    {
+     "p": "primeiro",
+     "ini": 99.8,
+     "fim": 100.7,
+     "conf": 0.64,
+     "ini_w": 99.8
+    },
+    {
+     "p": "natal",
+     "ini": 100.84,
+     "fim": 101.52,
+     "conf": 1.0,
+     "ini_w": 100.7
+    }
+   ]
+  },
+  {
+   "ini": 101.52,
+   "fim": 102.88,
+   "texto": "um feliz natal",
+   "palavras": [
+    {
+     "p": "um",
+     "ini": 101.52,
+     "fim": 101.92,
+     "conf": 0.27,
+     "ini_w": 101.52
+    },
+    {
+     "p": "feliz",
+     "ini": 102.21,
+     "fim": 102.24,
+     "conf": 0.97,
+     "ini_w": 101.92
+    },
+    {
+     "p": "natal",
+     "ini": 102.24,
+     "fim": 102.88,
+     "conf": 1.0,
+     "ini_w": 102.24
+    }
+   ]
+  },
+  {
+   "ini": 103.84,
+   "fim": 105.86,
+   "texto": "1, 2, 3, 4",
+   "palavras": [
+    {
+     "p": "1,",
+     "ini": 103.55,
+     "fim": 104.36,
+     "conf": 0.44,
+     "ini_w": 103.84
+    },
+    {
+     "p": "2,",
+     "ini": 104.36,
+     "fim": 104.88,
+     "conf": 1.0,
+     "ini_w": 104.36
+    },
+    {
+     "p": "3,",
+     "ini": 104.88,
+     "fim": 105.34,
+     "conf": 1.0,
+     "ini_w": 104.96
+    },
+    {
+     "p": "4",
+     "ini": 105.34,
+     "fim": 105.86,
+     "conf": 1.0,
+     "ini_w": 105.38
+    }
+   ]
+  },
+  {
+   "ini": 105.86,
+   "fim": 108.36,
+   "texto": "então pra vocês, meus queridos pacientes e amigos",
+   "palavras": [
+    {
+     "p": "então",
+     "ini": 105.86,
+     "fim": 106.22,
+     "conf": 0.99,
+     "ini_w": 105.86
+    },
+    {
+     "p": "pra",
+     "ini": 106.22,
+     "fim": 106.44,
+     "conf": 1.0,
+     "ini_w": 106.22
+    },
+    {
+     "p": "vocês,",
+     "ini": 106.44,
+     "fim": 106.84,
+     "conf": 0.96,
+     "ini_w": 106.44
+    },
+    {
+     "p": "meus",
+     "ini": 106.84,
+     "fim": 107.2,
+     "conf": 1.0,
+     "ini_w": 106.98
+    },
+    {
+     "p": "queridos",
+     "ini": 107.2,
+     "fim": 107.5,
+     "conf": 0.99,
+     "ini_w": 107.2
+    },
+    {
+     "p": "pacientes",
+     "ini": 107.5,
+     "fim": 108.02,
+     "conf": 1.0,
+     "ini_w": 107.5
+    },
+    {
+     "p": "e",
+     "ini": 108.02,
+     "fim": 108.16,
+     "conf": 1.0,
+     "ini_w": 108.02
+    },
+    {
+     "p": "amigos",
+     "ini": 108.16,
+     "fim": 108.36,
+     "conf": 1.0,
+     "ini_w": 108.16
+    }
+   ]
+  },
+  {
+   "ini": 108.36,
+   "fim": 110.28,
+   "texto": "um feliz natal, um feliz ano novo",
+   "palavras": [
+    {
+     "p": "um",
+     "ini": 108.36,
+     "fim": 108.62,
+     "conf": 0.64,
+     "ini_w": 108.36
+    },
+    {
+     "p": "feliz",
+     "ini": 108.62,
+     "fim": 108.84,
+     "conf": 1.0,
+     "ini_w": 108.62
+    },
+    {
+     "p": "natal,",
+     "ini": 108.84,
+     "fim": 109.42,
+     "conf": 1.0,
+     "ini_w": 108.84
+    },
+    {
+     "p": "um",
+     "ini": 109.42,
+     "fim": 109.6,
+     "conf": 1.0,
+     "ini_w": 109.42
+    },
+    {
+     "p": "feliz",
+     "ini": 109.7,
+     "fim": 109.72,
+     "conf": 1.0,
+     "ini_w": 109.6
+    },
+    {
+     "p": "ano",
+     "ini": 109.72,
+     "fim": 109.98,
+     "conf": 1.0,
+     "ini_w": 109.72
+    },
+    {
+     "p": "novo",
+     "ini": 110.12,
+     "fim": 110.28,
+     "conf": 1.0,
+     "ini_w": 109.98
+    }
+   ]
+  },
+  {
+   "ini": 110.28,
+   "fim": 113.16,
+   "texto": "não deixe de marcar sua consulta do final do ano",
+   "palavras": [
+    {
+     "p": "não",
+     "ini": 110.28,
+     "fim": 111.24,
+     "conf": 1.0,
+     "ini_w": 110.28
+    },
+    {
+     "p": "deixe",
+     "ini": 111.24,
+     "fim": 111.56,
+     "conf": 1.0,
+     "ini_w": 111.24
+    },
+    {
+     "p": "de",
+     "ini": 111.56,
+     "fim": 111.62,
+     "conf": 1.0,
+     "ini_w": 111.56
+    },
+    {
+     "p": "marcar",
+     "ini": 111.62,
+     "fim": 111.88,
+     "conf": 1.0,
+     "ini_w": 111.62
+    },
+    {
+     "p": "sua",
+     "ini": 111.88,
+     "fim": 112.02,
+     "conf": 0.92,
+     "ini_w": 111.88
+    },
+    {
+     "p": "consulta",
+     "ini": 112.05,
+     "fim": 112.46,
+     "conf": 1.0,
+     "ini_w": 112.02
+    },
+    {
+     "p": "do",
+     "ini": 112.46,
+     "fim": 112.54,
+     "conf": 0.85,
+     "ini_w": 112.46
+    },
+    {
+     "p": "final",
+     "ini": 112.69,
+     "fim": 112.74,
+     "conf": 0.99,
+     "ini_w": 112.54
+    },
+    {
+     "p": "do",
+     "ini": 112.74,
+     "fim": 112.94,
+     "conf": 1.0,
+     "ini_w": 112.74
+    },
+    {
+     "p": "ano",
+     "ini": 112.94,
+     "fim": 113.16,
+     "conf": 1.0,
+     "ini_w": 112.94
+    }
+   ]
+  },
+  {
+   "ini": 113.16,
+   "fim": 114.26,
+   "texto": "e a gente se vê ano que vem",
+   "palavras": [
+    {
+     "p": "e",
+     "ini": 113.16,
+     "fim": 113.32,
+     "conf": 0.98,
+     "ini_w": 113.16
+    },
+    {
+     "p": "a",
+     "ini": 113.32,
+     "fim": 113.42,
+     "conf": 1.0,
+     "ini_w": 113.32
+    },
+    {
+     "p": "gente",
+     "ini": 113.42,
+     "fim": 113.52,
+     "conf": 1.0,
+     "ini_w": 113.42
+    },
+    {
+     "p": "se",
+     "ini": 113.52,
+     "fim": 113.68,
+     "conf": 1.0,
+     "ini_w": 113.52
+    },
+    {
+     "p": "vê",
+     "ini": 113.7,
+     "fim": 113.82,
+     "conf": 1.0,
+     "ini_w": 113.68
+    },
+    {
+     "p": "ano",
+     "ini": 113.82,
+     "fim": 113.9,
+     "conf": 0.98,
+     "ini_w": 113.82
+    },
+    {
+     "p": "que",
+     "ini": 113.9,
+     "fim": 114.04,
+     "conf": 1.0,
+     "ini_w": 113.9
+    },
+    {
+     "p": "vem",
+     "ini": 114.1,
+     "fim": 114.26,
+     "conf": 1.0,
+     "ini_w": 114.04
+    }
+   ]
+  }
+ ]
+}

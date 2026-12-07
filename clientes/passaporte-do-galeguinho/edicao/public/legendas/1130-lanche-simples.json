@@ -1,0 +1,1234 @@
+[
+ {
+  "text": " aqui",
+  "startMs": 0,
+  "endMs": 960,
+  "timestampMs": 480,
+  "confidence": null
+ },
+ {
+  "text": " no",
+  "startMs": 960,
+  "endMs": 1180,
+  "timestampMs": 1070,
+  "confidence": null
+ },
+ {
+  "text": " passaporte",
+  "startMs": 1180,
+  "endMs": 1560,
+  "timestampMs": 1370,
+  "confidence": null
+ },
+ {
+  "text": " galeguinho",
+  "startMs": 1560,
+  "endMs": 1980,
+  "timestampMs": 1770,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " a",
+  "startMs": 1980,
+  "endMs": 2100,
+  "timestampMs": 2040,
+  "confidence": null
+ },
+ {
+  "text": " gente",
+  "startMs": 2100,
+  "endMs": 2220,
+  "timestampMs": 2160,
+  "confidence": null
+ },
+ {
+  "text": " tem",
+  "startMs": 2220,
+  "endMs": 2380,
+  "timestampMs": 2300,
+  "confidence": null
+ },
+ {
+  "text": " um",
+  "startMs": 2380,
+  "endMs": 2480,
+  "timestampMs": 2430,
+  "confidence": null
+ },
+ {
+  "text": " lanche",
+  "startMs": 2480,
+  "endMs": 2760,
+  "timestampMs": 2620,
+  "confidence": null
+ },
+ {
+  "text": " que",
+  "startMs": 2760,
+  "endMs": 3100,
+  "timestampMs": 2930,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " parece",
+  "startMs": 3100,
+  "endMs": 3740,
+  "timestampMs": 3420,
+  "confidence": null,
+  "enfase": true,
+  "apoio": true
+ },
+ {
+  "text": " ser",
+  "startMs": 3740,
+  "endMs": 4100,
+  "timestampMs": 3920,
+  "confidence": null,
+  "enfase": true,
+  "apoio": true
+ },
+ {
+  "text": " simples",
+  "startMs": 4100,
+  "endMs": 4560,
+  "timestampMs": 4330,
+  "confidence": null,
+  "enfase": true,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " mas",
+  "startMs": 4680,
+  "endMs": 4900,
+  "timestampMs": 4790,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " na",
+  "startMs": 4900,
+  "endMs": 5080,
+  "timestampMs": 4990,
+  "confidence": null,
+  "enfase": true,
+  "apoio": true
+ },
+ {
+  "text": " verdade",
+  "startMs": 5080,
+  "endMs": 5500,
+  "timestampMs": 5290,
+  "confidence": null,
+  "enfase": true,
+  "apoio": true
+ },
+ {
+  "text": " não",
+  "startMs": 5500,
+  "endMs": 6380,
+  "timestampMs": 5940,
+  "confidence": null,
+  "enfase": true
+ },
+ {
+  "text": " é",
+  "startMs": 6380,
+  "endMs": 6600,
+  "timestampMs": 6490,
+  "confidence": null,
+  "enfase": true,
+  "fimDeFrase": true,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " é",
+  "startMs": 6720,
+  "endMs": 6940,
+  "timestampMs": 6830,
+  "confidence": null
+ },
+ {
+  "text": " um",
+  "startMs": 6940,
+  "endMs": 7100,
+  "timestampMs": 7020,
+  "confidence": null
+ },
+ {
+  "text": " lanche",
+  "startMs": 7100,
+  "endMs": 7420,
+  "timestampMs": 7260,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " que",
+  "startMs": 7420,
+  "endMs": 7740,
+  "timestampMs": 7580,
+  "confidence": null
+ },
+ {
+  "text": " é",
+  "startMs": 7740,
+  "endMs": 8900,
+  "timestampMs": 8320,
+  "confidence": null
+ },
+ {
+  "text": " apenas",
+  "startMs": 8900,
+  "endMs": 9200,
+  "timestampMs": 9050,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " a",
+  "startMs": 9200,
+  "endMs": 9600,
+  "timestampMs": 9400,
+  "confidence": null
+ },
+ {
+  "text": " maionese",
+  "startMs": 9600,
+  "endMs": 10160,
+  "timestampMs": 9880,
+  "confidence": null
+ },
+ {
+  "text": " base",
+  "startMs": 10160,
+  "endMs": 10500,
+  "timestampMs": 10330,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " o",
+  "startMs": 10820,
+  "endMs": 11380,
+  "timestampMs": 11100,
+  "confidence": null,
+  "enfase": true,
+  "apoio": true
+ },
+ {
+  "text": " blend",
+  "startMs": 11380,
+  "endMs": 11680,
+  "timestampMs": 11530,
+  "confidence": null,
+  "enfase": true,
+  "apoio": true
+ },
+ {
+  "text": " de",
+  "startMs": 11680,
+  "endMs": 11920,
+  "timestampMs": 11800,
+  "confidence": null,
+  "enfase": true,
+  "apoio": true
+ },
+ {
+  "text": " 160",
+  "startMs": 11920,
+  "endMs": 12240,
+  "timestampMs": 12080,
+  "confidence": null,
+  "enfase": true,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " e",
+  "startMs": 12240,
+  "endMs": 12940,
+  "timestampMs": 12590,
+  "confidence": null
+ },
+ {
+  "text": " o",
+  "startMs": 12940,
+  "endMs": 13360,
+  "timestampMs": 13150,
+  "confidence": null
+ },
+ {
+  "text": " queijo",
+  "startMs": 13360,
+  "endMs": 13740,
+  "timestampMs": 13550,
+  "confidence": null,
+  "fimDeFrase": true,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " mas",
+  "startMs": 14130,
+  "endMs": 14440,
+  "timestampMs": 14285,
+  "confidence": null
+ },
+ {
+  "text": " é",
+  "startMs": 14440,
+  "endMs": 14680,
+  "timestampMs": 14560,
+  "confidence": null
+ },
+ {
+  "text": " um",
+  "startMs": 14680,
+  "endMs": 14840,
+  "timestampMs": 14760,
+  "confidence": null
+ },
+ {
+  "text": " lanche",
+  "startMs": 14840,
+  "endMs": 15440,
+  "timestampMs": 15140,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " que",
+  "startMs": 15440,
+  "endMs": 15620,
+  "timestampMs": 15530,
+  "confidence": null
+ },
+ {
+  "text": " traz",
+  "startMs": 15620,
+  "endMs": 15840,
+  "timestampMs": 15730,
+  "confidence": null
+ },
+ {
+  "text": " muita",
+  "startMs": 15840,
+  "endMs": 16440,
+  "timestampMs": 16140,
+  "confidence": null
+ },
+ {
+  "text": " identidade",
+  "startMs": 16440,
+  "endMs": 17180,
+  "timestampMs": 16810,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " sabe?",
+  "startMs": 17380,
+  "endMs": 18000,
+  "timestampMs": 17690,
+  "confidence": null,
+  "fimDeFrase": true,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " porque",
+  "startMs": 18020,
+  "endMs": 18320,
+  "timestampMs": 18170,
+  "confidence": null
+ },
+ {
+  "text": " é",
+  "startMs": 18320,
+  "endMs": 18640,
+  "timestampMs": 18480,
+  "confidence": null
+ },
+ {
+  "text": " um",
+  "startMs": 18640,
+  "endMs": 19460,
+  "timestampMs": 19050,
+  "confidence": null
+ },
+ {
+  "text": " lanche",
+  "startMs": 19460,
+  "endMs": 19680,
+  "timestampMs": 19570,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " que",
+  "startMs": 19680,
+  "endMs": 19900,
+  "timestampMs": 19790,
+  "confidence": null
+ },
+ {
+  "text": " com",
+  "startMs": 19900,
+  "endMs": 20480,
+  "timestampMs": 20190,
+  "confidence": null
+ },
+ {
+  "text": " ele",
+  "startMs": 20480,
+  "endMs": 20680,
+  "timestampMs": 20580,
+  "confidence": null
+ },
+ {
+  "text": " traz",
+  "startMs": 20680,
+  "endMs": 20900,
+  "timestampMs": 20790,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " um",
+  "startMs": 20900,
+  "endMs": 21160,
+  "timestampMs": 21030,
+  "confidence": null,
+  "enfase": true,
+  "apoio": true
+ },
+ {
+  "text": " sabor",
+  "startMs": 21160,
+  "endMs": 21580,
+  "timestampMs": 21370,
+  "confidence": null,
+  "enfase": true,
+  "apoio": true
+ },
+ {
+  "text": " que,",
+  "startMs": 21580,
+  "endMs": 21900,
+  "timestampMs": 21740,
+  "confidence": null,
+  "enfase": true,
+  "apoio": true
+ },
+ {
+  "text": " cara,",
+  "startMs": 21980,
+  "endMs": 22540,
+  "timestampMs": 22260,
+  "confidence": null,
+  "enfase": true,
+  "apoio": true
+ },
+ {
+  "text": " é",
+  "startMs": 22660,
+  "endMs": 23620,
+  "timestampMs": 23140,
+  "confidence": null,
+  "enfase": true,
+  "apoio": true
+ },
+ {
+  "text": " incomparável",
+  "startMs": 23620,
+  "endMs": 24620,
+  "timestampMs": 24120,
+  "confidence": null,
+  "enfase": true,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " sabe?",
+  "startMs": 24680,
+  "endMs": 24860,
+  "timestampMs": 24770,
+  "confidence": null,
+  "fimDeFrase": true,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " ele",
+  "startMs": 24860,
+  "endMs": 24860,
+  "timestampMs": 24860,
+  "confidence": null
+ },
+ {
+  "text": " é",
+  "startMs": 24860,
+  "endMs": 25080,
+  "timestampMs": 24970,
+  "confidence": null
+ },
+ {
+  "text": " simples,",
+  "startMs": 25080,
+  "endMs": 25420,
+  "timestampMs": 25250,
+  "confidence": null
+ },
+ {
+  "text": " mas",
+  "startMs": 25700,
+  "endMs": 25880,
+  "timestampMs": 25790,
+  "confidence": null
+ },
+ {
+  "text": " é",
+  "startMs": 25880,
+  "endMs": 26040,
+  "timestampMs": 25960,
+  "confidence": null
+ },
+ {
+  "text": " um",
+  "startMs": 26040,
+  "endMs": 26120,
+  "timestampMs": 26080,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " lanche",
+  "startMs": 26120,
+  "endMs": 26400,
+  "timestampMs": 26260,
+  "confidence": null
+ },
+ {
+  "text": " bem",
+  "startMs": 26400,
+  "endMs": 26620,
+  "timestampMs": 26510,
+  "confidence": null
+ },
+ {
+  "text": " montado",
+  "startMs": 26620,
+  "endMs": 27180,
+  "timestampMs": 26900,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " é",
+  "startMs": 27200,
+  "endMs": 27280,
+  "timestampMs": 27240,
+  "confidence": null
+ },
+ {
+  "text": " um",
+  "startMs": 27280,
+  "endMs": 27380,
+  "timestampMs": 27330,
+  "confidence": null
+ },
+ {
+  "text": " lanche",
+  "startMs": 27380,
+  "endMs": 27800,
+  "timestampMs": 27590,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " estratégico",
+  "startMs": 27800,
+  "endMs": 28940,
+  "timestampMs": 28370,
+  "confidence": null
+ },
+ {
+  "text": " e",
+  "startMs": 28940,
+  "endMs": 29020,
+  "timestampMs": 28980,
+  "confidence": null
+ },
+ {
+  "text": " que",
+  "startMs": 29020,
+  "endMs": 29180,
+  "timestampMs": 29100,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " transmite",
+  "startMs": 29180,
+  "endMs": 30100,
+  "timestampMs": 29640,
+  "confidence": null
+ },
+ {
+  "text": " muito",
+  "startMs": 30100,
+  "endMs": 30400,
+  "timestampMs": 30250,
+  "confidence": null
+ },
+ {
+  "text": " sabor",
+  "startMs": 30400,
+  "endMs": 30880,
+  "timestampMs": 30640,
+  "confidence": null,
+  "fimDeFrase": true,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " é",
+  "startMs": 34470,
+  "endMs": 34990,
+  "timestampMs": 34730,
+  "confidence": null
+ },
+ {
+  "text": " um",
+  "startMs": 34990,
+  "endMs": 35130,
+  "timestampMs": 35060,
+  "confidence": null
+ },
+ {
+  "text": " lanche",
+  "startMs": 35130,
+  "endMs": 35330,
+  "timestampMs": 35230,
+  "confidence": null
+ },
+ {
+  "text": " simples",
+  "startMs": 35330,
+  "endMs": 35610,
+  "timestampMs": 35470,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " mas",
+  "startMs": 35730,
+  "endMs": 35950,
+  "timestampMs": 35840,
+  "confidence": null
+ },
+ {
+  "text": " aqui",
+  "startMs": 35950,
+  "endMs": 36110,
+  "timestampMs": 36030,
+  "confidence": null
+ },
+ {
+  "text": " eu",
+  "startMs": 36110,
+  "endMs": 36250,
+  "timestampMs": 36180,
+  "confidence": null
+ },
+ {
+  "text": " consigo",
+  "startMs": 36250,
+  "endMs": 36450,
+  "timestampMs": 36350,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " identificar",
+  "startMs": 36450,
+  "endMs": 37030,
+  "timestampMs": 36740,
+  "confidence": null
+ },
+ {
+  "text": " o",
+  "startMs": 37030,
+  "endMs": 37170,
+  "timestampMs": 37100,
+  "confidence": null
+ },
+ {
+  "text": " quê?",
+  "startMs": 37170,
+  "endMs": 37310,
+  "timestampMs": 37240,
+  "confidence": null,
+  "fimDeFrase": true,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " o",
+  "startMs": 37410,
+  "endMs": 37570,
+  "timestampMs": 37490,
+  "confidence": null,
+  "enfase": true,
+  "apoio": true
+ },
+ {
+  "text": " sabor",
+  "startMs": 37570,
+  "endMs": 37850,
+  "timestampMs": 37710,
+  "confidence": null,
+  "enfase": true,
+  "apoio": true
+ },
+ {
+  "text": " da",
+  "startMs": 37850,
+  "endMs": 38050,
+  "timestampMs": 37950,
+  "confidence": null,
+  "enfase": true,
+  "apoio": true
+ },
+ {
+  "text": " maionese",
+  "startMs": 38050,
+  "endMs": 38490,
+  "timestampMs": 38270,
+  "confidence": null,
+  "enfase": true,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " na",
+  "startMs": 38490,
+  "endMs": 39210,
+  "timestampMs": 38850,
+  "confidence": null
+ },
+ {
+  "text": " base",
+  "startMs": 39210,
+  "endMs": 39610,
+  "timestampMs": 39410,
+  "confidence": null,
+  "fimDeFrase": true,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " a",
+  "startMs": 39670,
+  "endMs": 41410,
+  "timestampMs": 40540,
+  "confidence": null
+ },
+ {
+  "text": " carne,",
+  "startMs": 41410,
+  "endMs": 42010,
+  "timestampMs": 41710,
+  "confidence": null
+ },
+ {
+  "text": " ó",
+  "startMs": 42090,
+  "endMs": 42390,
+  "timestampMs": 42240,
+  "confidence": null
+ },
+ {
+  "text": " lá",
+  "startMs": 42390,
+  "endMs": 42570,
+  "timestampMs": 42480,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " olha",
+  "startMs": 42570,
+  "endMs": 42830,
+  "timestampMs": 42700,
+  "confidence": null,
+  "enfase": true,
+  "apoio": true
+ },
+ {
+  "text": " a",
+  "startMs": 42830,
+  "endMs": 42970,
+  "timestampMs": 42900,
+  "confidence": null,
+  "enfase": true,
+  "apoio": true
+ },
+ {
+  "text": " cor",
+  "startMs": 42970,
+  "endMs": 43090,
+  "timestampMs": 43030,
+  "confidence": null,
+  "enfase": true,
+  "apoio": true
+ },
+ {
+  "text": " dessa",
+  "startMs": 43090,
+  "endMs": 43250,
+  "timestampMs": 43170,
+  "confidence": null,
+  "enfase": true
+ },
+ {
+  "text": " carne",
+  "startMs": 43250,
+  "endMs": 43670,
+  "timestampMs": 43460,
+  "confidence": null,
+  "enfase": true,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " por",
+  "startMs": 43670,
+  "endMs": 43870,
+  "timestampMs": 43770,
+  "confidence": null
+ },
+ {
+  "text": " dentro",
+  "startMs": 43870,
+  "endMs": 44230,
+  "timestampMs": 44050,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " olha",
+  "startMs": 44410,
+  "endMs": 45730,
+  "timestampMs": 45070,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 45730,
+  "endMs": 45910,
+  "timestampMs": 45820,
+  "confidence": null
+ },
+ {
+  "text": " cor",
+  "startMs": 45910,
+  "endMs": 46070,
+  "timestampMs": 45990,
+  "confidence": null
+ },
+ {
+  "text": " disso",
+  "startMs": 46070,
+  "endMs": 46250,
+  "timestampMs": 46160,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " ou",
+  "startMs": 46310,
+  "endMs": 46470,
+  "timestampMs": 46390,
+  "confidence": null
+ },
+ {
+  "text": " seja,",
+  "startMs": 46470,
+  "endMs": 46690,
+  "timestampMs": 46580,
+  "confidence": null
+ },
+ {
+  "text": " suculência",
+  "startMs": 46810,
+  "endMs": 47590,
+  "timestampMs": 47200,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " a",
+  "startMs": 47730,
+  "endMs": 48530,
+  "timestampMs": 48130,
+  "confidence": null,
+  "enfase": true,
+  "apoio": true
+ },
+ {
+  "text": " crostazinha",
+  "startMs": 48530,
+  "endMs": 49490,
+  "timestampMs": 49010,
+  "confidence": null,
+  "enfase": true,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " embaixo,",
+  "startMs": 49490,
+  "endMs": 49670,
+  "timestampMs": 49580,
+  "confidence": null
+ },
+ {
+  "text": " né",
+  "startMs": 50170,
+  "endMs": 50890,
+  "timestampMs": 50530,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " e",
+  "startMs": 51070,
+  "endMs": 51770,
+  "timestampMs": 51420,
+  "confidence": null
+ },
+ {
+  "text": " o",
+  "startMs": 51770,
+  "endMs": 51910,
+  "timestampMs": 51840,
+  "confidence": null
+ },
+ {
+  "text": " sabor",
+  "startMs": 51910,
+  "endMs": 52210,
+  "timestampMs": 52060,
+  "confidence": null
+ },
+ {
+  "text": " do",
+  "startMs": 52210,
+  "endMs": 52390,
+  "timestampMs": 52300,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " queijo",
+  "startMs": 52390,
+  "endMs": 52910,
+  "timestampMs": 52650,
+  "confidence": null
+ },
+ {
+  "text": " mais",
+  "startMs": 52910,
+  "endMs": 53150,
+  "timestampMs": 53030,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 53150,
+  "endMs": 53390,
+  "timestampMs": 53270,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " base",
+  "startMs": 53390,
+  "endMs": 53730,
+  "timestampMs": 53560,
+  "confidence": null
+ },
+ {
+  "text": " da",
+  "startMs": 53730,
+  "endMs": 53830,
+  "timestampMs": 53780,
+  "confidence": null
+ },
+ {
+  "text": " maionese",
+  "startMs": 53830,
+  "endMs": 54290,
+  "timestampMs": 54060,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " cobrindo",
+  "startMs": 54290,
+  "endMs": 55830,
+  "timestampMs": 55060,
+  "confidence": null
+ },
+ {
+  "text": " o",
+  "startMs": 55830,
+  "endMs": 55930,
+  "timestampMs": 55880,
+  "confidence": null
+ },
+ {
+  "text": " queijo",
+  "startMs": 55930,
+  "endMs": 56110,
+  "timestampMs": 56020,
+  "confidence": null,
+  "fimDeFrase": true,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " ou",
+  "startMs": 56170,
+  "endMs": 56290,
+  "timestampMs": 56230,
+  "confidence": null
+ },
+ {
+  "text": " seja,",
+  "startMs": 56290,
+  "endMs": 56490,
+  "timestampMs": 56390,
+  "confidence": null
+ },
+ {
+  "text": " um",
+  "startMs": 56510,
+  "endMs": 56630,
+  "timestampMs": 56570,
+  "confidence": null
+ },
+ {
+  "text": " lanche",
+  "startMs": 56630,
+  "endMs": 56910,
+  "timestampMs": 56770,
+  "confidence": null
+ },
+ {
+  "text": " simples",
+  "startMs": 56910,
+  "endMs": 57290,
+  "timestampMs": 57100,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " mas",
+  "startMs": 57370,
+  "endMs": 57570,
+  "timestampMs": 57470,
+  "confidence": null
+ },
+ {
+  "text": " que",
+  "startMs": 57570,
+  "endMs": 57770,
+  "timestampMs": 57670,
+  "confidence": null
+ },
+ {
+  "text": " transmite",
+  "startMs": 57770,
+  "endMs": 58490,
+  "timestampMs": 58130,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " muito",
+  "startMs": 58490,
+  "endMs": 58710,
+  "timestampMs": 58600,
+  "confidence": null
+ },
+ {
+  "text": " sabor,",
+  "startMs": 58710,
+  "endMs": 59030,
+  "timestampMs": 58870,
+  "confidence": null
+ },
+ {
+  "text": " cara",
+  "startMs": 59030,
+  "endMs": 59190,
+  "timestampMs": 59110,
+  "confidence": null,
+  "fimDeFrase": true,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " aqui,",
+  "startMs": 59430,
+  "endMs": 59550,
+  "timestampMs": 59490,
+  "confidence": null
+ },
+ {
+  "text": " ó,",
+  "startMs": 59610,
+  "endMs": 59690,
+  "timestampMs": 59650,
+  "confidence": null
+ },
+ {
+  "text": " que",
+  "startMs": 59690,
+  "endMs": 59770,
+  "timestampMs": 59730,
+  "confidence": null
+ },
+ {
+  "text": " não",
+  "startMs": 59770,
+  "endMs": 59870,
+  "timestampMs": 59820,
+  "confidence": null
+ },
+ {
+  "text": " pode",
+  "startMs": 59870,
+  "endMs": 60110,
+  "timestampMs": 59990,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " faltar",
+  "startMs": 60110,
+  "endMs": 60470,
+  "timestampMs": 60290,
+  "confidence": null
+ },
+ {
+  "text": " essa",
+  "startMs": 60490,
+  "endMs": 60610,
+  "timestampMs": 60550,
+  "confidence": null
+ },
+ {
+  "text": " maionese,",
+  "startMs": 60610,
+  "endMs": 61150,
+  "timestampMs": 60880,
+  "confidence": null
+ },
+ {
+  "text": " cara",
+  "startMs": 61150,
+  "endMs": 61370,
+  "timestampMs": 61260,
+  "confidence": null,
+  "fimDeFrase": true,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " você",
+  "startMs": 61530,
+  "endMs": 62190,
+  "timestampMs": 61860,
+  "confidence": null
+ },
+ {
+  "text": " não",
+  "startMs": 62190,
+  "endMs": 62570,
+  "timestampMs": 62380,
+  "confidence": null
+ },
+ {
+  "text": " vai",
+  "startMs": 62570,
+  "endMs": 62810,
+  "timestampMs": 62690,
+  "confidence": null
+ },
+ {
+  "text": " encontrar",
+  "startMs": 62810,
+  "endMs": 63270,
+  "timestampMs": 63040,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " em",
+  "startMs": 63270,
+  "endMs": 63470,
+  "timestampMs": 63370,
+  "confidence": null
+ },
+ {
+  "text": " lugar",
+  "startMs": 63470,
+  "endMs": 63670,
+  "timestampMs": 63570,
+  "confidence": null
+ },
+ {
+  "text": " nenhum",
+  "startMs": 63670,
+  "endMs": 64010,
+  "timestampMs": 63840,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " essa",
+  "startMs": 64010,
+  "endMs": 64350,
+  "timestampMs": 64180,
+  "confidence": null,
+  "enfase": true,
+  "apoio": true
+ },
+ {
+  "text": " maionese",
+  "startMs": 64350,
+  "endMs": 64830,
+  "timestampMs": 64590,
+  "confidence": null,
+  "enfase": true,
+  "apoio": true
+ },
+ {
+  "text": " de",
+  "startMs": 64830,
+  "endMs": 64890,
+  "timestampMs": 64860,
+  "confidence": null,
+  "enfase": true,
+  "apoio": true
+ },
+ {
+  "text": " cenoura",
+  "startMs": 64890,
+  "endMs": 65310,
+  "timestampMs": 65100,
+  "confidence": null,
+  "enfase": true,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " pô",
+  "startMs": 65310,
+  "endMs": 65400,
+  "timestampMs": 65355,
+  "confidence": null,
+  "fimDeFrase": true,
+  "pageBreakAfter": true
+ }
+]

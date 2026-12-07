@@ -1,0 +1,81 @@
+{
+ "arquivo": "IMG_2583",
+ "duracao": 8.57,
+ "segmentos": [
+  {
+   "ini": 0.92,
+   "fim": 1.9,
+   "texto": "Foi não, foi",
+   "palavras": [
+    {
+     "p": "Foi",
+     "ini": 0.92,
+     "fim": 1.42,
+     "conf": 0.38
+    },
+    {
+     "p": "não,",
+     "ini": 1.42,
+     "fim": 1.58,
+     "conf": 0.63
+    },
+    {
+     "p": "foi",
+     "ini": 1.72,
+     "fim": 1.9,
+     "conf": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 3.88,
+   "fim": 5.0,
+   "texto": "Então foi não",
+   "palavras": [
+    {
+     "p": "Então",
+     "ini": 3.88,
+     "fim": 4.38,
+     "conf": 0.05
+    },
+    {
+     "p": "foi",
+     "ini": 4.38,
+     "fim": 4.72,
+     "conf": 0.93
+    },
+    {
+     "p": "não",
+     "ini": 4.72,
+     "fim": 5.0,
+     "conf": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 5.0,
+   "fim": 5.98,
+   "texto": "Sai de não",
+   "palavras": [
+    {
+     "p": "Sai",
+     "ini": 5.0,
+     "fim": 5.6,
+     "conf": 0.08
+    },
+    {
+     "p": "de",
+     "ini": 5.6,
+     "fim": 5.76,
+     "conf": 0.67
+    },
+    {
+     "p": "não",
+     "ini": 5.76,
+     "fim": 5.98,
+     "conf": 0.97
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,459 @@
+{
+ "arquivo": "IMG_2608",
+ "duracao": 75.84,
+ "segmentos": [
+  {
+   "ini": 2.42,
+   "fim": 4.08,
+   "texto": "Imagina que ela regrevia.",
+   "palavras": [
+    {
+     "p": "Imagina",
+     "ini": 2.42,
+     "fim": 3.36,
+     "conf": 0.68
+    },
+    {
+     "p": "que",
+     "ini": 3.36,
+     "fim": 3.46,
+     "conf": 0.83
+    },
+    {
+     "p": "ela",
+     "ini": 3.46,
+     "fim": 3.54,
+     "conf": 0.95
+    },
+    {
+     "p": "regrevia.",
+     "ini": 3.54,
+     "fim": 4.08,
+     "conf": 0.88
+    }
+   ]
+  },
+  {
+   "ini": 5.88,
+   "fim": 7.68,
+   "texto": "Ela já não deu mais demoração.",
+   "palavras": [
+    {
+     "p": "Ela",
+     "ini": 5.88,
+     "fim": 6.52,
+     "conf": 0.87
+    },
+    {
+     "p": "já",
+     "ini": 6.52,
+     "fim": 6.68,
+     "conf": 0.81
+    },
+    {
+     "p": "não",
+     "ini": 6.68,
+     "fim": 6.84,
+     "conf": 0.33
+    },
+    {
+     "p": "deu",
+     "ini": 6.84,
+     "fim": 6.96,
+     "conf": 0.37
+    },
+    {
+     "p": "mais",
+     "ini": 6.96,
+     "fim": 7.18,
+     "conf": 0.45
+    },
+    {
+     "p": "demoração.",
+     "ini": 7.18,
+     "fim": 7.68,
+     "conf": 0.57
+    }
+   ]
+  },
+  {
+   "ini": 12.25,
+   "fim": 14.35,
+   "texto": "Ela quase cochila.",
+   "palavras": [
+    {
+     "p": "Ela",
+     "ini": 12.25,
+     "fim": 12.57,
+     "conf": 0.88
+    },
+    {
+     "p": "quase",
+     "ini": 12.57,
+     "fim": 13.87,
+     "conf": 0.36
+    },
+    {
+     "p": "cochila.",
+     "ini": 13.87,
+     "fim": 14.35,
+     "conf": 0.9
+    }
+   ]
+  },
+  {
+   "ini": 15.11,
+   "fim": 15.75,
+   "texto": "Imagina.",
+   "palavras": [
+    {
+     "p": "Imagina.",
+     "ini": 15.11,
+     "fim": 15.75,
+     "conf": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 16.93,
+   "fim": 17.57,
+   "texto": "Fechado.",
+   "palavras": [
+    {
+     "p": "Fechado.",
+     "ini": 16.93,
+     "fim": 17.57,
+     "conf": 0.73
+    }
+   ]
+  },
+  {
+   "ini": 18.13,
+   "fim": 18.77,
+   "texto": "Fechado.",
+   "palavras": [
+    {
+     "p": "Fechado.",
+     "ini": 18.13,
+     "fim": 18.77,
+     "conf": 0.96
+    }
+   ]
+  },
+  {
+   "ini": 19.35,
+   "fim": 20.89,
+   "texto": "Encolhida na cadeira.",
+   "palavras": [
+    {
+     "p": "Encolhida",
+     "ini": 19.35,
+     "fim": 19.99,
+     "conf": 0.75
+    },
+    {
+     "p": "na",
+     "ini": 19.99,
+     "fim": 20.19,
+     "conf": 1.0
+    },
+    {
+     "p": "cadeira.",
+     "ini": 20.19,
+     "fim": 20.89,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 21.57,
+   "fim": 22.69,
+   "texto": "Tentando se concentrar.",
+   "palavras": [
+    {
+     "p": "Tentando",
+     "ini": 21.57,
+     "fim": 21.91,
+     "conf": 0.96
+    },
+    {
+     "p": "se",
+     "ini": 21.91,
+     "fim": 22.03,
+     "conf": 1.0
+    },
+    {
+     "p": "concentrar.",
+     "ini": 22.03,
+     "fim": 22.69,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 30.19,
+   "fim": 31.93,
+   "texto": "Já mais sem eu, tava tudo calado aqui, né?",
+   "palavras": [
+    {
+     "p": "Já",
+     "ini": 30.19,
+     "fim": 30.43,
+     "conf": 0.41
+    },
+    {
+     "p": "mais",
+     "ini": 30.43,
+     "fim": 30.61,
+     "conf": 0.91
+    },
+    {
+     "p": "sem",
+     "ini": 30.61,
+     "fim": 30.77,
+     "conf": 0.71
+    },
+    {
+     "p": "eu,",
+     "ini": 30.77,
+     "fim": 30.87,
+     "conf": 0.99
+    },
+    {
+     "p": "tava",
+     "ini": 30.91,
+     "fim": 31.03,
+     "conf": 0.65
+    },
+    {
+     "p": "tudo",
+     "ini": 31.03,
+     "fim": 31.25,
+     "conf": 0.98
+    },
+    {
+     "p": "calado",
+     "ini": 31.25,
+     "fim": 31.61,
+     "conf": 0.99
+    },
+    {
+     "p": "aqui,",
+     "ini": 31.61,
+     "fim": 31.79,
+     "conf": 0.99
+    },
+    {
+     "p": "né?",
+     "ini": 31.89,
+     "fim": 31.93,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 32.09,
+   "fim": 32.89,
+   "texto": "Ficou bonito mesmo.",
+   "palavras": [
+    {
+     "p": "Ficou",
+     "ini": 32.09,
+     "fim": 32.27,
+     "conf": 0.85
+    },
+    {
+     "p": "bonito",
+     "ini": 32.27,
+     "fim": 32.59,
+     "conf": 0.95
+    },
+    {
+     "p": "mesmo.",
+     "ini": 32.59,
+     "fim": 32.89,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 35.7,
+   "fim": 36.54,
+   "texto": "Tô chique.",
+   "palavras": [
+    {
+     "p": "Tô",
+     "ini": 35.7,
+     "fim": 36.34,
+     "conf": 0.82
+    },
+    {
+     "p": "chique.",
+     "ini": 36.34,
+     "fim": 36.54,
+     "conf": 0.62
+    }
+   ]
+  },
+  {
+   "ini": 37.54,
+   "fim": 40.26,
+   "texto": "Esses últimos jogis, mordi muito esse lado.",
+   "palavras": [
+    {
+     "p": "Esses",
+     "ini": 37.54,
+     "fim": 38.18,
+     "conf": 0.66
+    },
+    {
+     "p": "últimos",
+     "ini": 38.18,
+     "fim": 38.48,
+     "conf": 0.99
+    },
+    {
+     "p": "jogis,",
+     "ini": 38.48,
+     "fim": 38.9,
+     "conf": 0.35
+    },
+    {
+     "p": "mordi",
+     "ini": 38.98,
+     "fim": 39.34,
+     "conf": 0.92
+    },
+    {
+     "p": "muito",
+     "ini": 39.34,
+     "fim": 39.66,
+     "conf": 1.0
+    },
+    {
+     "p": "esse",
+     "ini": 39.66,
+     "fim": 39.88,
+     "conf": 0.96
+    },
+    {
+     "p": "lado.",
+     "ini": 39.88,
+     "fim": 40.26,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 40.62,
+   "fim": 41.82,
+   "texto": "Da bochecha.",
+   "palavras": [
+    {
+     "p": "Da",
+     "ini": 40.62,
+     "fim": 41.26,
+     "conf": 0.83
+    },
+    {
+     "p": "bochecha.",
+     "ini": 41.26,
+     "fim": 41.82,
+     "conf": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 43.22,
+   "fim": 44.7,
+   "texto": "É, tem mais cara.",
+   "palavras": [
+    {
+     "p": "É,",
+     "ini": 43.22,
+     "fim": 43.86,
+     "conf": 0.69
+    },
+    {
+     "p": "tem",
+     "ini": 44.0,
+     "fim": 44.12,
+     "conf": 0.48
+    },
+    {
+     "p": "mais",
+     "ini": 44.12,
+     "fim": 44.32,
+     "conf": 0.29
+    },
+    {
+     "p": "cara.",
+     "ini": 44.32,
+     "fim": 44.7,
+     "conf": 0.22
+    }
+   ]
+  },
+  {
+   "ini": 46.7,
+   "fim": 50.84,
+   "texto": "Melhorou. Usou a pomada? Usei, lembrei. Usei lá também.",
+   "palavras": [
+    {
+     "p": "Melhorou.",
+     "ini": 46.7,
+     "fim": 47.32,
+     "conf": 0.87
+    },
+    {
+     "p": "Usou",
+     "ini": 47.46,
+     "fim": 47.78,
+     "conf": 0.98
+    },
+    {
+     "p": "a",
+     "ini": 47.78,
+     "fim": 47.86,
+     "conf": 0.98
+    },
+    {
+     "p": "pomada?",
+     "ini": 47.86,
+     "fim": 48.16,
+     "conf": 0.97
+    },
+    {
+     "p": "Usei,",
+     "ini": 48.58,
+     "fim": 49.2,
+     "conf": 0.93
+    },
+    {
+     "p": "lembrei.",
+     "ini": 49.28,
+     "fim": 49.66,
+     "conf": 0.99
+    },
+    {
+     "p": "Usei",
+     "ini": 49.92,
+     "fim": 50.5,
+     "conf": 0.78
+    },
+    {
+     "p": "lá",
+     "ini": 50.5,
+     "fim": 50.54,
+     "conf": 0.98
+    },
+    {
+     "p": "também.",
+     "ini": 50.54,
+     "fim": 50.84,
+     "conf": 1.0
+    }
+   ]
+  }
+ ]
+}

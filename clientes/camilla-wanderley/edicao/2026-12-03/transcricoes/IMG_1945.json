@@ -1,0 +1,51 @@
+{
+ "arquivo": "IMG_1945",
+ "duracao": 14.08,
+ "segmentos": [
+  {
+   "ini": 7.06,
+   "fim": 7.74,
+   "texto": "Não!",
+   "palavras": [
+    {
+     "p": "Não!",
+     "ini": 7.06,
+     "fim": 7.74,
+     "conf": 0.1
+    }
+   ]
+  },
+  {
+   "ini": 12.21,
+   "fim": 12.93,
+   "texto": "Não!",
+   "palavras": [
+    {
+     "p": "Não!",
+     "ini": 12.21,
+     "fim": 12.93,
+     "conf": 0.21
+    }
+   ]
+  },
+  {
+   "ini": 13.29,
+   "fim": 14.05,
+   "texto": "Eu fumo!",
+   "palavras": [
+    {
+     "p": "Eu",
+     "ini": 13.29,
+     "fim": 13.79,
+     "conf": 0.37
+    },
+    {
+     "p": "fumo!",
+     "ini": 13.79,
+     "fim": 14.05,
+     "conf": 0.2
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,279 @@
+{
+ "arquivo": "IMG_2604",
+ "duracao": 22.31,
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 2.54,
+   "texto": "Mas eu fiquei sem lembrar",
+   "palavras": [
+    {
+     "p": "Mas",
+     "ini": 0.0,
+     "fim": 0.66,
+     "conf": 0.15
+    },
+    {
+     "p": "eu",
+     "ini": 0.66,
+     "fim": 0.86,
+     "conf": 0.54
+    },
+    {
+     "p": "fiquei",
+     "ini": 0.86,
+     "fim": 1.24,
+     "conf": 0.88
+    },
+    {
+     "p": "sem",
+     "ini": 1.24,
+     "fim": 1.98,
+     "conf": 0.86
+    },
+    {
+     "p": "lembrar",
+     "ini": 1.98,
+     "fim": 2.54,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 2.54,
+   "fim": 3.5,
+   "texto": "Que estava já",
+   "palavras": [
+    {
+     "p": "Que",
+     "ini": 2.54,
+     "fim": 3.0,
+     "conf": 0.07
+    },
+    {
+     "p": "estava",
+     "ini": 3.0,
+     "fim": 3.28,
+     "conf": 0.44
+    },
+    {
+     "p": "já",
+     "ini": 3.28,
+     "fim": 3.5,
+     "conf": 0.85
+    }
+   ]
+  },
+  {
+   "ini": 3.5,
+   "fim": 4.68,
+   "texto": "Mas eu ficava",
+   "palavras": [
+    {
+     "p": "Mas",
+     "ini": 3.5,
+     "fim": 3.76,
+     "conf": 0.08
+    },
+    {
+     "p": "eu",
+     "ini": 3.76,
+     "fim": 4.38,
+     "conf": 0.98
+    },
+    {
+     "p": "ficava",
+     "ini": 4.38,
+     "fim": 4.68,
+     "conf": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 4.68,
+   "fim": 8.78,
+   "texto": "A minha filha caindo",
+   "palavras": [
+    {
+     "p": "A",
+     "ini": 4.68,
+     "fim": 6.04,
+     "conf": 0.03
+    },
+    {
+     "p": "minha",
+     "ini": 6.04,
+     "fim": 7.02,
+     "conf": 0.22
+    },
+    {
+     "p": "filha",
+     "ini": 7.02,
+     "fim": 8.16,
+     "conf": 0.48
+    },
+    {
+     "p": "caindo",
+     "ini": 8.16,
+     "fim": 8.78,
+     "conf": 0.66
+    }
+   ]
+  },
+  {
+   "ini": 8.78,
+   "fim": 10.46,
+   "texto": "Aquela filha caindo ainda",
+   "palavras": [
+    {
+     "p": "Aquela",
+     "ini": 8.78,
+     "fim": 9.4,
+     "conf": 0.96
+    },
+    {
+     "p": "filha",
+     "ini": 9.4,
+     "fim": 9.72,
+     "conf": 0.94
+    },
+    {
+     "p": "caindo",
+     "ini": 9.72,
+     "fim": 10.16,
+     "conf": 0.99
+    },
+    {
+     "p": "ainda",
+     "ini": 10.16,
+     "fim": 10.46,
+     "conf": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 11.62,
+   "fim": 13.48,
+   "texto": "Estava meio receosa",
+   "palavras": [
+    {
+     "p": "Estava",
+     "ini": 11.62,
+     "fim": 12.5,
+     "conf": 0.63
+    },
+    {
+     "p": "meio",
+     "ini": 12.5,
+     "fim": 12.68,
+     "conf": 0.93
+    },
+    {
+     "p": "receosa",
+     "ini": 12.68,
+     "fim": 13.48,
+     "conf": 0.86
+    }
+   ]
+  },
+  {
+   "ini": 13.48,
+   "fim": 14.34,
+   "texto": "Achando que estava igual",
+   "palavras": [
+    {
+     "p": "Achando",
+     "ini": 13.48,
+     "fim": 13.82,
+     "conf": 0.6
+    },
+    {
+     "p": "que",
+     "ini": 13.82,
+     "fim": 13.94,
+     "conf": 1.0
+    },
+    {
+     "p": "estava",
+     "ini": 13.94,
+     "fim": 14.1,
+     "conf": 0.98
+    },
+    {
+     "p": "igual",
+     "ini": 14.1,
+     "fim": 14.34,
+     "conf": 0.85
+    }
+   ]
+  },
+  {
+   "ini": 14.34,
+   "fim": 18.26,
+   "texto": "Que olha no espelho",
+   "palavras": [
+    {
+     "p": "Que",
+     "ini": 14.34,
+     "fim": 15.6,
+     "conf": 0.11
+    },
+    {
+     "p": "olha",
+     "ini": 15.6,
+     "fim": 17.52,
+     "conf": 0.54
+    },
+    {
+     "p": "no",
+     "ini": 17.52,
+     "fim": 17.66,
+     "conf": 0.99
+    },
+    {
+     "p": "espelho",
+     "ini": 17.66,
+     "fim": 18.26,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 18.26,
+   "fim": 20.54,
+   "texto": "É porque você não enxerga",
+   "palavras": [
+    {
+     "p": "É",
+     "ini": 18.26,
+     "fim": 18.84,
+     "conf": 0.73
+    },
+    {
+     "p": "porque",
+     "ini": 18.84,
+     "fim": 19.0,
+     "conf": 0.62
+    },
+    {
+     "p": "você",
+     "ini": 19.0,
+     "fim": 19.22,
+     "conf": 0.96
+    },
+    {
+     "p": "não",
+     "ini": 19.22,
+     "fim": 19.36,
+     "conf": 0.88
+    },
+    {
+     "p": "enxerga",
+     "ini": 19.36,
+     "fim": 20.54,
+     "conf": 0.99
+    }
+   ]
+  }
+ ]
+}

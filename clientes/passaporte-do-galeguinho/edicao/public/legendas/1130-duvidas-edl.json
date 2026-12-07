@@ -1,0 +1,77 @@
+{
+ "total": 24.45,
+ "fps": 30,
+ "trechos": [
+  {
+   "id": "abre",
+   "de": 0.0,
+   "ate": 15.35,
+   "txt": "E aqui estamos pra tirar mais dúvidas. Eu sei que antes a produção da carne, eu queria mostrar e vocês também queriam saber. Porque quem é que não tem curiosidade de saber de onde é que está saindo o principal produto?",
+   "imagens": [
+    {
+     "de": 0.0,
+     "ate": 5.5,
+     "fonte": "IMG_2189",
+     "ini": 0.05
+    },
+    {
+     "de": 5.5,
+     "ate": 8.1,
+     "fonte": "IMG_1329",
+     "ini": 230.5
+    },
+    {
+     "de": 8.1,
+     "ate": 10.7,
+     "fonte": "IMG_1332",
+     "ini": 244.0
+    },
+    {
+     "de": 10.7,
+     "ate": 15.35,
+     "fonte": "IMG_2189",
+     "ini": 10.75
+    }
+   ],
+   "som": [
+    "IMG_2189",
+    0.05,
+    15.4
+   ]
+  },
+  {
+   "id": "fecha",
+   "de": 15.35,
+   "ate": 20.85,
+   "txt": "Surgiram com isso outras dúvidas que vou estar tirando agora pra vocês.",
+   "imagens": [
+    {
+     "de": 15.35,
+     "ate": 20.85,
+     "fonte": "IMG_2189",
+     "ini": 22.7
+    }
+   ],
+   "som": [
+    "IMG_2189",
+    22.7,
+    28.2
+   ]
+  },
+  {
+   "id": "fecho",
+   "de": 20.85,
+   "ate": 24.45,
+   "txt": "",
+   "imagens": [
+    {
+     "de": 20.85,
+     "ate": 24.45,
+     "fonte": "IMG_2181",
+     "ini": 2.0
+    }
+   ],
+   "som": null
+  }
+ ]
+}

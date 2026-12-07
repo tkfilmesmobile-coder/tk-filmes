@@ -1,0 +1,138 @@
+{
+ "arquivo": "IMG_1895",
+ "duracao": 29.14,
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 8.52,
+   "texto": "E quantos anos?",
+   "palavras": [
+    {
+     "p": "E",
+     "ini": 0.0,
+     "fim": 0.86,
+     "conf": 0.17
+    },
+    {
+     "p": "quantos",
+     "ini": 8.06,
+     "fim": 8.34,
+     "conf": 0.8
+    },
+    {
+     "p": "anos?",
+     "ini": 8.34,
+     "fim": 8.52,
+     "conf": 0.84
+    }
+   ]
+  },
+  {
+   "ini": 9.06,
+   "fim": 9.66,
+   "texto": "20",
+   "palavras": [
+    {
+     "p": "20",
+     "ini": 9.06,
+     "fim": 9.66,
+     "conf": 0.9
+    }
+   ]
+  },
+  {
+   "ini": 9.66,
+   "fim": 12.6,
+   "texto": "Porque ele tava namorado",
+   "palavras": [
+    {
+     "p": "Porque",
+     "ini": 9.66,
+     "fim": 11.74,
+     "conf": 0.06
+    },
+    {
+     "p": "ele",
+     "ini": 11.74,
+     "fim": 11.96,
+     "conf": 0.72
+    },
+    {
+     "p": "tava",
+     "ini": 11.96,
+     "fim": 12.08,
+     "conf": 0.4
+    },
+    {
+     "p": "namorado",
+     "ini": 12.08,
+     "fim": 12.6,
+     "conf": 0.61
+    }
+   ]
+  },
+  {
+   "ini": 12.6,
+   "fim": 14.04,
+   "texto": "Pra namorar com 40",
+   "palavras": [
+    {
+     "p": "Pra",
+     "ini": 12.6,
+     "fim": 13.0,
+     "conf": 0.0
+    },
+    {
+     "p": "namorar",
+     "ini": 13.0,
+     "fim": 13.56,
+     "conf": 0.99
+    },
+    {
+     "p": "com",
+     "ini": 13.56,
+     "fim": 13.72,
+     "conf": 0.69
+    },
+    {
+     "p": "40",
+     "ini": 13.72,
+     "fim": 14.04,
+     "conf": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 21.61,
+   "fim": 23.73,
+   "texto": "No momento",
+   "palavras": [
+    {
+     "p": "No",
+     "ini": 21.61,
+     "fim": 22.67,
+     "conf": 0.14
+    },
+    {
+     "p": "momento",
+     "ini": 22.67,
+     "fim": 23.73,
+     "conf": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 26.94,
+   "fim": 28.0,
+   "texto": "40",
+   "palavras": [
+    {
+     "p": "40",
+     "ini": 26.94,
+     "fim": 28.0,
+     "conf": 0.76
+    }
+   ]
+  }
+ ]
+}

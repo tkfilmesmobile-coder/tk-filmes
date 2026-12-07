@@ -61,6 +61,31 @@ No fim, dizer à Talyta, cliente por cliente, o que mudou e o que ficou `[a defi
   Aplicada em (2026-10-23): Camilla, Ary, Tamara, Galeguinho, Melissa, Annalibya; Pote Fitness com
   pasta **a definir**; Start Fitness (2026-10-28): não se aplica por enquanto (o vídeo chega pronto, sem diária).
 
+- **Antes de apagar bruto, B-roll pro banco da TK (2026-12-06, pedido da Talyta).** Nenhum material bruto
+  sai do Drive de um cliente sem passar por isto, nesta ordem:
+  (1) **levantar tudo** o que existe na pasta do cliente e separar o que é bruto do que é entrega,
+  identidade visual ou vídeo antigo do cliente (esses ficam, não são bruto);
+  (2) **analisar cada vídeo** (folha de quadros a cada 2 s, depois conferir onde a cena troca) **e cada foto**;
+  (3) **separar o material viável de B-roll** e copiar pro **banco da TK** no Drive
+  (`TK FILMES/04 BANCO DE B-ROLL/NN <tema> - <cliente>/`, vídeo com código `BR-NNN`, foto em `fotos/` com
+  `FT-NNN`, nome dizendo a cena) e registrar no catálogo (`tk-filmes/b-roll/catalogo.md` e `.csv`); se o
+  cliente tem pasta de B-roll própria, o B-roll dele também vai pra lá (regra de 2026-10-23);
+  (4) só então **apagar o bruto descartado**, sempre pra lixeira do Drive (volta em até 30 dias), e
+  dizer à Talyta a lista do que saiu e do que entrou no banco.
+  **Material viável de B-roll:** trecho firme (sem tremida forte; nunca estabilizar por software), bem
+  exposto e em foco, cortado no começo e no fim limpos (antes da troca de cena), sem fala ou com fala
+  dispensável, que conte algo sozinho (espaço, detalhe, textura, preparação, chegada, mãos trabalhando,
+  processo, ambiente) e sirva pra cobrir outro vídeo ou uma frase em b-roll. Corta-se só o trecho bom, na
+  qualidade original da câmera, sem cor aplicada, em pé. Das quase iguais fica a melhor.
+  **Fica de fora:** rosto, nome, foto ou dado de pessoa sem autorização de imagem (cliente, paciente,
+  criança, convidado, casal homenageado), tela ou documento com dado de terceiro, marca de outra empresa
+  em destaque, material com legenda ou arte já gravada por cima, trecho tremido, escuro ou fora de foco.
+  **Bruto ainda preso a uma pendência** (ajuste pedido, autorização esperando resposta) só sai quando a
+  pendência fecha, a não ser que o B-roll separado já cubra o que a pendência pode precisar.
+  Aplicada em (2026-12-06): Chácara Flor de Mandacaru (primeira vez: BR-025 a BR-032 e FT-001 a FT-010),
+  Annalibya, Ary, Camilla, Melissa, Galeguinho, Pingo de Gente, Pote Fitness, Start Fitness, Tamara.
+  Sem ficha ainda (`contexto.md`), recebem no cadastro: Alana Rodrigues, Chácara, Marielly, Mercadinho Zé Cristovão.
+
 - **Curadoria de toda edição antes de entregar (2026-10-24).** Nenhum vídeo editado sai sem: (1) retranscrever o
   áudio final da montagem e comparar palavra por palavra com o que foi escolhido (palavra faltando = corte errado);
   (2) conferir cada corte no áudio (corte só no silêncio, nunca no meio de palavra); (3) ler a fala inteira montada:

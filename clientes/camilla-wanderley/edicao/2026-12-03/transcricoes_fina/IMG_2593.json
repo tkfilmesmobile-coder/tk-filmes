@@ -1,0 +1,279 @@
+{
+ "arquivo": "IMG_2593",
+ "duracao": 28.84,
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 0.88,
+   "texto": "Prontinho, pronto.",
+   "palavras": [
+    {
+     "p": "Prontinho,",
+     "ini": 0.0,
+     "fim": 0.38,
+     "conf": 0.45,
+     "ini_w": 0.0
+    },
+    {
+     "p": "pronto.",
+     "ini": 0.38,
+     "fim": 0.88,
+     "conf": 1.0,
+     "ini_w": 0.38
+    }
+   ]
+  },
+  {
+   "ini": 2.64,
+   "fim": 4.14,
+   "texto": "Quando bate a água, dói, é?",
+   "palavras": [
+    {
+     "p": "Quando",
+     "ini": 2.66,
+     "fim": 3.1,
+     "conf": 0.92,
+     "ini_w": 2.64
+    },
+    {
+     "p": "bate",
+     "ini": 3.1,
+     "fim": 3.38,
+     "conf": 0.99,
+     "ini_w": 3.1
+    },
+    {
+     "p": "a",
+     "ini": 3.38,
+     "fim": 3.54,
+     "conf": 0.49,
+     "ini_w": 3.38
+    },
+    {
+     "p": "água,",
+     "ini": 3.54,
+     "fim": 3.7,
+     "conf": 1.0,
+     "ini_w": 3.54
+    },
+    {
+     "p": "dói,",
+     "ini": 3.73,
+     "fim": 4.04,
+     "conf": 1.0,
+     "ini_w": 3.76
+    },
+    {
+     "p": "é?",
+     "ini": 4.04,
+     "fim": 4.14,
+     "conf": 0.74,
+     "ini_w": 4.04
+    }
+   ]
+  },
+  {
+   "ini": 4.82,
+   "fim": 6.52,
+   "texto": "E quando você toma água em casa, dói?",
+   "palavras": [
+    {
+     "p": "E",
+     "ini": 4.82,
+     "fim": 5.28,
+     "conf": 1.0,
+     "ini_w": 4.82
+    },
+    {
+     "p": "quando",
+     "ini": 5.29,
+     "fim": 5.46,
+     "conf": 1.0,
+     "ini_w": 5.28
+    },
+    {
+     "p": "você",
+     "ini": 5.46,
+     "fim": 5.58,
+     "conf": 1.0,
+     "ini_w": 5.46
+    },
+    {
+     "p": "toma",
+     "ini": 5.59,
+     "fim": 5.74,
+     "conf": 0.91,
+     "ini_w": 5.58
+    },
+    {
+     "p": "água",
+     "ini": 5.74,
+     "fim": 5.92,
+     "conf": 0.95,
+     "ini_w": 5.74
+    },
+    {
+     "p": "em",
+     "ini": 5.92,
+     "fim": 6.08,
+     "conf": 1.0,
+     "ini_w": 5.92
+    },
+    {
+     "p": "casa,",
+     "ini": 6.19,
+     "fim": 6.3,
+     "conf": 1.0,
+     "ini_w": 6.08
+    },
+    {
+     "p": "dói?",
+     "ini": 6.34,
+     "fim": 6.52,
+     "conf": 1.0,
+     "ini_w": 6.3
+    }
+   ]
+  },
+  {
+   "ini": 7.12,
+   "fim": 7.58,
+   "texto": "Não?",
+   "palavras": [
+    {
+     "p": "Não?",
+     "ini": 6.87,
+     "fim": 7.58,
+     "conf": 0.11,
+     "ini_w": 7.12
+    }
+   ]
+  },
+  {
+   "ini": 8.46,
+   "fim": 8.92,
+   "texto": "Não.",
+   "palavras": [
+    {
+     "p": "Não.",
+     "ini": 8.22,
+     "fim": 8.92,
+     "conf": 0.15,
+     "ini_w": 8.46
+    }
+   ]
+  },
+  {
+   "ini": 14.16,
+   "fim": 22.26,
+   "texto": "Vamos lá, porque ela tá?",
+   "palavras": [
+    {
+     "p": "Vamos",
+     "ini": 14.159999999999997,
+     "fim": 14.62,
+     "conf": 0.94,
+     "ini_w": 14.16
+    },
+    {
+     "p": "lá,",
+     "ini": 14.62,
+     "fim": 15.08,
+     "conf": 0.99,
+     "ini_w": 14.62
+    },
+    {
+     "p": "porque",
+     "ini": 21.52,
+     "fim": 21.88,
+     "conf": 0.24,
+     "ini_w": 21.74
+    },
+    {
+     "p": "ela",
+     "ini": 21.88,
+     "fim": 22.12,
+     "conf": 0.56,
+     "ini_w": 21.88
+    },
+    {
+     "p": "tá?",
+     "ini": 22.12,
+     "fim": 22.26,
+     "conf": 0.71,
+     "ini_w": 22.12
+    }
+   ]
+  },
+  {
+   "ini": 24.94,
+   "fim": 25.92,
+   "texto": "Cinquenta e cinco.",
+   "palavras": [
+    {
+     "p": "Cinquenta",
+     "ini": 24.7,
+     "fim": 25.4,
+     "conf": 0.89,
+     "ini_w": 24.94
+    },
+    {
+     "p": "e",
+     "ini": 25.4,
+     "fim": 25.44,
+     "conf": 1.0,
+     "ini_w": 25.4
+    },
+    {
+     "p": "cinco.",
+     "ini": 25.44,
+     "fim": 25.92,
+     "conf": 1.0,
+     "ini_w": 25.44
+    }
+   ]
+  },
+  {
+   "ini": 26.92,
+   "fim": 27.38,
+   "texto": "Cinquenta e cinco.",
+   "palavras": [
+    {
+     "p": "Cinquenta",
+     "ini": 26.92,
+     "fim": 27.38,
+     "conf": 0.53,
+     "ini_w": 26.92
+    },
+    {
+     "p": "e",
+     "ini": 27.39,
+     "fim": 27.38,
+     "conf": 0.97,
+     "ini_w": 27.38
+    },
+    {
+     "p": "cinco.",
+     "ini": 27.39,
+     "fim": 27.38,
+     "conf": 0.99,
+     "ini_w": 27.38
+    }
+   ]
+  },
+  {
+   "ini": 27.46,
+   "fim": 27.92,
+   "texto": "Um.",
+   "palavras": [
+    {
+     "p": "Um.",
+     "ini": 27.39,
+     "fim": 27.92,
+     "conf": 0.25,
+     "ini_w": 27.46
+    }
+   ]
+  }
+ ]
+}

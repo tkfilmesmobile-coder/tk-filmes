@@ -1,0 +1,196 @@
+{
+ "arquivo": "IMG_1944",
+ "duracao": 10.94,
+ "segmentos": [
+  {
+   "ini": 0.59,
+   "fim": 2.27,
+   "texto": "Eu vou te falar de novo.",
+   "palavras": [
+    {
+     "p": "Eu",
+     "ini": 0.59,
+     "fim": 1.25,
+     "conf": 0.08
+    },
+    {
+     "p": "vou",
+     "ini": 1.25,
+     "fim": 1.39,
+     "conf": 0.2
+    },
+    {
+     "p": "te",
+     "ini": 1.39,
+     "fim": 1.77,
+     "conf": 0.39
+    },
+    {
+     "p": "falar",
+     "ini": 1.77,
+     "fim": 1.99,
+     "conf": 0.29
+    },
+    {
+     "p": "de",
+     "ini": 1.99,
+     "fim": 2.13,
+     "conf": 0.12
+    },
+    {
+     "p": "novo.",
+     "ini": 2.13,
+     "fim": 2.27,
+     "conf": 0.12
+    }
+   ]
+  },
+  {
+   "ini": 3.53,
+   "fim": 4.71,
+   "texto": "Eu sei que eu vou te falar de novo.",
+   "palavras": [
+    {
+     "p": "Eu",
+     "ini": 3.53,
+     "fim": 4.03,
+     "conf": 0.69
+    },
+    {
+     "p": "sei",
+     "ini": 4.03,
+     "fim": 4.15,
+     "conf": 0.07
+    },
+    {
+     "p": "que",
+     "ini": 4.15,
+     "fim": 4.29,
+     "conf": 0.8
+    },
+    {
+     "p": "eu",
+     "ini": 4.29,
+     "fim": 4.37,
+     "conf": 0.11
+    },
+    {
+     "p": "vou",
+     "ini": 4.37,
+     "fim": 4.53,
+     "conf": 0.22
+    },
+    {
+     "p": "te",
+     "ini": 4.53,
+     "fim": 4.53,
+     "conf": 0.97
+    },
+    {
+     "p": "falar",
+     "ini": 4.53,
+     "fim": 4.53,
+     "conf": 0.45
+    },
+    {
+     "p": "de",
+     "ini": 4.53,
+     "fim": 4.71,
+     "conf": 0.62
+    },
+    {
+     "p": "novo.",
+     "ini": 4.71,
+     "fim": 4.71,
+     "conf": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 4.71,
+   "fim": 4.83,
+   "texto": "Eu vou te falar de novo.",
+   "palavras": [
+    {
+     "p": "Eu",
+     "ini": 4.71,
+     "fim": 4.71,
+     "conf": 0.84
+    },
+    {
+     "p": "vou",
+     "ini": 4.71,
+     "fim": 4.71,
+     "conf": 0.22
+    },
+    {
+     "p": "te",
+     "ini": 4.71,
+     "fim": 4.71,
+     "conf": 0.98
+    },
+    {
+     "p": "falar",
+     "ini": 4.71,
+     "fim": 4.71,
+     "conf": 0.7
+    },
+    {
+     "p": "de",
+     "ini": 4.71,
+     "fim": 4.71,
+     "conf": 0.8
+    },
+    {
+     "p": "novo.",
+     "ini": 4.71,
+     "fim": 4.83,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 5.57,
+   "fim": 8.23,
+   "texto": "Eu vou te falar de novo.",
+   "palavras": [
+    {
+     "p": "Eu",
+     "ini": 5.57,
+     "fim": 6.07,
+     "conf": 0.87
+    },
+    {
+     "p": "vou",
+     "ini": 6.07,
+     "fim": 6.57,
+     "conf": 0.64
+    },
+    {
+     "p": "te",
+     "ini": 6.57,
+     "fim": 6.69,
+     "conf": 0.99
+    },
+    {
+     "p": "falar",
+     "ini": 6.69,
+     "fim": 7.07,
+     "conf": 0.88
+    },
+    {
+     "p": "de",
+     "ini": 7.07,
+     "fim": 7.95,
+     "conf": 0.86
+    },
+    {
+     "p": "novo.",
+     "ini": 7.95,
+     "fim": 8.23,
+     "conf": 1.0
+    }
+   ]
+  }
+ ]
+}

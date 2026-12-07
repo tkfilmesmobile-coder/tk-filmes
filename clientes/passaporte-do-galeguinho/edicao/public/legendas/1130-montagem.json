@@ -1,0 +1,187 @@
+[
+ {
+  "text": " a",
+  "startMs": 600,
+  "endMs": 925,
+  "timestampMs": 762,
+  "confidence": null,
+  "enfase": true,
+  "apoio": true
+ },
+ {
+  "text": " mesa",
+  "startMs": 925,
+  "endMs": 1250,
+  "timestampMs": 1088,
+  "confidence": null,
+  "enfase": true,
+  "apoio": true
+ },
+ {
+  "text": " tá",
+  "startMs": 1250,
+  "endMs": 1575,
+  "timestampMs": 1412,
+  "confidence": null,
+  "enfase": true,
+  "apoio": true
+ },
+ {
+  "text": " vazia?",
+  "startMs": 1575,
+  "endMs": 3200,
+  "timestampMs": 2388,
+  "confidence": null,
+  "enfase": true,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " conta",
+  "startMs": 3800,
+  "endMs": 4080,
+  "timestampMs": 3940,
+  "confidence": null,
+  "enfase": true,
+  "apoio": true
+ },
+ {
+  "text": " comigo:",
+  "startMs": 4080,
+  "endMs": 4360,
+  "timestampMs": 4220,
+  "confidence": null,
+  "enfase": true,
+  "apoio": true
+ },
+ {
+  "text": " 1,",
+  "startMs": 4360,
+  "endMs": 4640,
+  "timestampMs": 4500,
+  "confidence": null,
+  "enfase": true
+ },
+ {
+  "text": " 2,",
+  "startMs": 4640,
+  "endMs": 4920,
+  "timestampMs": 4780,
+  "confidence": null,
+  "enfase": true
+ },
+ {
+  "text": " 3",
+  "startMs": 4920,
+  "endMs": 6600,
+  "timestampMs": 5760,
+  "confidence": null,
+  "enfase": true,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " o",
+  "startMs": 7200,
+  "endMs": 7550,
+  "timestampMs": 7375,
+  "confidence": null,
+  "enfase": true,
+  "apoio": true
+ },
+ {
+  "text": " pedido",
+  "startMs": 7550,
+  "endMs": 7900,
+  "timestampMs": 7725,
+  "confidence": null,
+  "enfase": true,
+  "apoio": true
+ },
+ {
+  "text": " chegou!",
+  "startMs": 7900,
+  "endMs": 9300,
+  "timestampMs": 8600,
+  "confidence": null,
+  "enfase": true,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " o",
+  "startMs": 15100,
+  "endMs": 15450,
+  "timestampMs": 15275,
+  "confidence": null,
+  "enfase": true,
+  "apoio": true
+ },
+ {
+  "text": " queijo",
+  "startMs": 15450,
+  "endMs": 15800,
+  "timestampMs": 15625,
+  "confidence": null,
+  "enfase": true,
+  "apoio": true
+ },
+ {
+  "text": " derretendo",
+  "startMs": 15800,
+  "endMs": 17300,
+  "timestampMs": 16550,
+  "confidence": null,
+  "enfase": true,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " e",
+  "startMs": 23500,
+  "endMs": 23733,
+  "timestampMs": 23617,
+  "confidence": null,
+  "enfase": true,
+  "apoio": true
+ },
+ {
+  "text": " o",
+  "startMs": 23733,
+  "endMs": 23967,
+  "timestampMs": 23850,
+  "confidence": null,
+  "enfase": true,
+  "apoio": true
+ },
+ {
+  "text": " teu,",
+  "startMs": 23967,
+  "endMs": 24200,
+  "timestampMs": 24083,
+  "confidence": null,
+  "enfase": true,
+  "apoio": true
+ },
+ {
+  "text": " qual",
+  "startMs": 24200,
+  "endMs": 24433,
+  "timestampMs": 24317,
+  "confidence": null,
+  "enfase": true
+ },
+ {
+  "text": " vai",
+  "startMs": 24433,
+  "endMs": 24667,
+  "timestampMs": 24550,
+  "confidence": null,
+  "enfase": true
+ },
+ {
+  "text": " ser?",
+  "startMs": 24667,
+  "endMs": 26300,
+  "timestampMs": 25483,
+  "confidence": null,
+  "enfase": true,
+  "pageBreakAfter": true
+ }
+]

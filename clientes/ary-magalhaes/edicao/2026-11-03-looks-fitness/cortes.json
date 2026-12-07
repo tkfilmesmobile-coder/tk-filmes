@@ -1,0 +1,64 @@
+{
+ "_nota": "Recebidos pagos da Legbox: a Ary prova os 3 looks fitness (gravado na diária de 2026-11-03; brutos IMG_1020-1023, 1037-1039, 6705-6708 no BRUTO do Drive desde 04/11). Pedido da Talyta em 2026-11-22: vídeo pronto e editado. Perfil pessoal. Roteiro: promessa dos recebidos (realidade nua e crua) → por que a Legbox (paquerando faz tempo, promo, 'Legbox, por favor, estamos por aqui') → tamanho de cima e de baixo separados → look 1 verde de banana (forro duplo, ombro de fora, sem costura) → look 2 vermelho e preto (estilo nadador, zíper, tamanho P) → look 3 oncinha (brega é quem não sabe amar, tamanhos, aprovado) → preço (R$ 260 as 6 peças, frete grátis, valeu cada centavo). Fora: falas de direção da Talyta (v1 recusada em 2026-11-22: 'minha primeira compra', 'parte de cima você pode escolher um tamanho...', 'Tá? Perfeito', 'Tu gostasse? Diz aí. Pra mim tá aprovado' — conferidas pela boca parada da Ary), tentativas, conversa com quem grava, 1037 0-13 s (fala embolada), 1038 (repetição do 1039), 6707/6708 e 1022/1023 entram só como B-roll (sem fala), 1bc33d77 (6 s sem som, baixa resolução).",
+ "correcoes": {},
+ "videos": [
+  {
+   "id": "looks-legbox",
+   "nome": "Recebidos da Legbox · provando os looks",
+   "headline": {"caps": "", "titulo": "Recebidos da Legbox", "italico": "provando os *looks* fitness", "de": 1.6, "ate": 5.4, "arq": "IMG_6705"},
+   "destaques": ["Legbox", "crua,", "paquerando", "promo", "favor,", "problema", "banana.", "duplo,", "Jesus", "costura", "nadador,", "zíper", "P.", "oncinha,", "brega", "amar.", "maravilhoso.", "aprovado.", "R$ 260,00,", "grátis,", "centavo"],
+   "trechos": [
+    {"arq": "IMG_6705", "de": 1.5, "ate": 11.4, "tipo": "voz"},
+    {"arq": "IMG_6705", "de": 12.4, "ate": 14.25, "tipo": "voz", "zoom": 1.08},
+    {"arq": "IMG_6705", "de": 20.8, "ate": 24.4, "tipo": "voz"},
+    {"arq": "IMG_6705", "de": 128.3, "ate": 138.4, "tipo": "voz", "zoom": 1.08},
+    {"arq": "IMG_6705", "de": 196.0, "ate": 206.0, "tipo": "voz"},
+    {"arq": "IMG_6705", "de": 208.6, "ate": 211.45, "tipo": "voz", "zoom": 1.08},
+    {"arq": "IMG_6705", "de": 63.45, "ate": 72.6, "tipo": "voz"},
+    {"arq": "IMG_6705", "de": 223.3, "ate": 227.1, "tipo": "voz", "zoom": 1.08},
+    {"arq": "IMG_6705", "de": 233.4, "ate": 242.2, "tipo": "voz"},
+    {"arq": "IMG_6705", "de": 248.7, "ate": 251.35, "tipo": "voz", "zoom": 1.08},
+    {"arq": "IMG_6706", "de": 2.0, "ate": 7.1, "tipo": "voz"},
+    {"arq": "IMG_6706", "de": 8.4, "ate": 15.6, "tipo": "voz", "zoom": 1.08},
+    {"arq": "IMG_6706", "de": 19.2, "ate": 25.0, "tipo": "voz"},
+    {"arq": "IMG_1020", "de": 0.4, "ate": 6.0, "tipo": "voz"},
+    {"arq": "IMG_1020", "de": 19.3, "ate": 26.9, "tipo": "voz", "zoom": 1.08},
+    {"arq": "IMG_1020", "de": 29.2, "ate": 34.35, "tipo": "voz"},
+    {"arq": "IMG_1021", "de": 0.1, "ate": 4.45, "tipo": "voz"},
+    {"arq": "IMG_1021", "de": 8.4, "ate": 13.4, "tipo": "voz", "zoom": 1.08},
+    {"arq": "IMG_1021", "de": 21.9, "ate": 23.25, "tipo": "voz"},
+    {"arq": "IMG_1021", "de": 27.6, "ate": 29.3, "tipo": "voz", "zoom": 1.08},
+    {"arq": "IMG_1037", "de": 0.45, "ate": 1.7, "tipo": "voz"},
+    {"arq": "IMG_1037", "de": 15.2, "ate": 17.7, "tipo": "voz", "zoom": 1.08},
+    {"arq": "IMG_1037", "de": 22.0, "ate": 30.6, "tipo": "voz"},
+    {"arq": "IMG_1039", "de": 16.2, "ate": 27.7, "tipo": "voz", "fimForcado": 27.68},
+    {"arq": "IMG_1039", "de": 30.3, "ate": 38.3, "tipo": "voz", "zoom": 1.08, "fimForcado": 38.3},
+    {"arq": "IMG_1039", "de": 38.7, "ate": 40.9, "tipo": "voz"},
+    {"arq": "IMG_1039", "de": 46.0, "ate": 51.15, "tipo": "voz", "zoom": 1.08},
+    {"arq": "IMG_1039", "de": 65.5, "ate": 81.9, "tipo": "voz", "zoom": 1.08},
+    {"arq": "IMG_1039", "de": 83.7, "ate": 87.2, "tipo": "voz", "fimForcado": 87.2},
+    {"arq": "IMG_1039", "de": 87.5, "ate": 95.4, "tipo": "voz", "zoom": 1.08}
+   ],
+   "brolls": [
+    {"arq": "IMG_6705", "de": 128.08, "ate": 140.0, "video": "IMG_6707", "srcDe": 0.0},
+    {"arq": "IMG_6706", "de": 2.0, "ate": 6.9, "video": "IMG_6708", "srcDe": 0.5},
+    {"arq": "IMG_6706", "de": 19.2, "ate": 24.9, "video": "IMG_6707", "srcDe": 10.5},
+    {"arq": "IMG_1021", "de": 8.4, "ate": 13.3, "video": "IMG_1022", "srcDe": 0.5},
+    {"arq": "IMG_1021", "de": 27.6, "ate": 29.2, "video": "IMG_1023", "srcDe": 3.0}
+   ],
+   "cartoes": [], "textos": [], "motions": [], "sfx": [],
+   "zooms": [
+    {"arq": "IMG_6705", "de": 22.5, "ate": 24.4, "z": 1.25, "seco": true},
+    {"arq": "IMG_6705", "de": 208.6, "ate": 211.45, "z": 1.22, "som": false},
+    {"arq": "IMG_6705", "de": 238.8, "ate": 242.2, "z": 1.2, "som": false},
+    {"arq": "IMG_6706", "de": 12.0, "ate": 15.6, "z": 1.25, "seco": true},
+    {"arq": "IMG_1021", "de": 0.1, "ate": 3.6, "z": 1.2, "som": false},
+    {"arq": "IMG_1037", "de": 26.6, "ate": 30.6, "z": 1.2, "som": false},
+    {"arq": "IMG_1039", "de": 24.8, "ate": 27.6, "z": 1.25, "seco": true},
+    {"arq": "IMG_1039", "de": 84.3, "ate": 86.8, "z": 1.2, "som": false},
+    {"arq": "IMG_1039", "de": 91.7, "ate": 95.4, "z": 1.15, "som": false}
+   ],
+   "fotoFinal": null
+  }
+ ]
+}

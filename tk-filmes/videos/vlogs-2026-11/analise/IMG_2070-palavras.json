@@ -1,0 +1,922 @@
+[
+ {
+  "texto": "Sabe",
+  "ini": 0.0,
+  "fim": 0.42
+ },
+ {
+  "texto": "quando",
+  "ini": 0.42,
+  "fim": 0.62
+ },
+ {
+  "texto": "parece",
+  "ini": 0.62,
+  "fim": 0.94
+ },
+ {
+  "texto": "que",
+  "ini": 0.94,
+  "fim": 1.18
+ },
+ {
+  "texto": "nada",
+  "ini": 1.18,
+  "fim": 1.54
+ },
+ {
+  "texto": "dá",
+  "ini": 1.54,
+  "fim": 1.72
+ },
+ {
+  "texto": "certo?",
+  "ini": 1.72,
+  "fim": 2.12
+ },
+ {
+  "texto": "A",
+  "ini": 2.24,
+  "fim": 2.34
+ },
+ {
+  "texto": "gente",
+  "ini": 2.34,
+  "fim": 2.5
+ },
+ {
+  "texto": "cai,",
+  "ini": 2.5,
+  "fim": 2.74
+ },
+ {
+  "texto": "levanta,",
+  "ini": 2.92,
+  "fim": 3.28
+ },
+ {
+  "texto": "sacole",
+  "ini": 3.38,
+  "fim": 3.7
+ },
+ {
+  "texto": "a",
+  "ini": 3.7,
+  "fim": 3.78
+ },
+ {
+  "texto": "poeira",
+  "ini": 3.78,
+  "fim": 4.26
+ },
+ {
+  "texto": "e",
+  "ini": 4.26,
+  "fim": 4.46
+ },
+ {
+  "texto": "faz",
+  "ini": 4.46,
+  "fim": 4.84
+ },
+ {
+  "texto": "dar",
+  "ini": 4.84,
+  "fim": 5.02
+ },
+ {
+  "texto": "certo.",
+  "ini": 5.02,
+  "fim": 5.38
+ },
+ {
+  "texto": "As",
+  "ini": 5.46,
+  "fim": 5.58
+ },
+ {
+  "texto": "nossas",
+  "ini": 5.58,
+  "fim": 5.82
+ },
+ {
+  "texto": "dores",
+  "ini": 5.82,
+  "fim": 6.18
+ },
+ {
+  "texto": "só",
+  "ini": 6.18,
+  "fim": 6.52
+ },
+ {
+  "texto": "a",
+  "ini": 6.52,
+  "fim": 6.76
+ },
+ {
+  "texto": "gente",
+  "ini": 6.76,
+  "fim": 7.06
+ },
+ {
+  "texto": "vai",
+  "ini": 7.06,
+  "fim": 7.38
+ },
+ {
+  "texto": "entender.",
+  "ini": 7.38,
+  "fim": 7.58
+ },
+ {
+  "texto": "E",
+  "ini": 7.6,
+  "fim": 7.72
+ },
+ {
+  "texto": "quando",
+  "ini": 7.72,
+  "fim": 7.88
+ },
+ {
+  "texto": "você",
+  "ini": 7.88,
+  "fim": 8.12
+ },
+ {
+  "texto": "é",
+  "ini": 8.12,
+  "fim": 8.22
+ },
+ {
+  "texto": "uma",
+  "ini": 8.22,
+  "fim": 8.3
+ },
+ {
+  "texto": "mulher",
+  "ini": 8.3,
+  "fim": 8.66
+ },
+ {
+  "texto": "empreendedora,",
+  "ini": 8.66,
+  "fim": 9.54
+ },
+ {
+  "texto": "tem",
+  "ini": 9.68,
+  "fim": 9.78
+ },
+ {
+  "texto": "a",
+  "ini": 9.78,
+  "fim": 9.96
+ },
+ {
+  "texto": "casa,",
+  "ini": 9.96,
+  "fim": 10.34
+ },
+ {
+  "texto": "tem",
+  "ini": 10.46,
+  "fim": 10.54
+ },
+ {
+  "texto": "família,",
+  "ini": 10.54,
+  "fim": 11.08
+ },
+ {
+  "texto": "tem",
+  "ini": 11.24,
+  "fim": 11.32
+ },
+ {
+  "texto": "serviços,",
+  "ini": 11.32,
+  "fim": 11.98
+ },
+ {
+  "texto": "tem",
+  "ini": 12.28,
+  "fim": 12.52
+ },
+ {
+  "texto": "muita",
+  "ini": 12.52,
+  "fim": 12.94
+ },
+ {
+  "texto": "coisa",
+  "ini": 12.94,
+  "fim": 13.22
+ },
+ {
+  "texto": "pra",
+  "ini": 13.22,
+  "fim": 13.4
+ },
+ {
+  "texto": "dar",
+  "ini": 13.4,
+  "fim": 13.56
+ },
+ {
+  "texto": "conta,",
+  "ini": 13.56,
+  "fim": 13.84
+ },
+ {
+  "texto": "a",
+  "ini": 13.9,
+  "fim": 14.02
+ },
+ {
+  "texto": "gente",
+  "ini": 14.02,
+  "fim": 14.16
+ },
+ {
+  "texto": "sabe",
+  "ini": 14.16,
+  "fim": 14.46
+ },
+ {
+  "texto": "o",
+  "ini": 14.46,
+  "fim": 14.6
+ },
+ {
+  "texto": "peso",
+  "ini": 14.6,
+  "fim": 14.82
+ },
+ {
+  "texto": "que",
+  "ini": 14.82,
+  "fim": 15.0
+ },
+ {
+  "texto": "é",
+  "ini": 15.0,
+  "fim": 15.12
+ },
+ {
+  "texto": "carregar",
+  "ini": 15.12,
+  "fim": 15.52
+ },
+ {
+  "texto": "tudo",
+  "ini": 15.52,
+  "fim": 15.76
+ },
+ {
+  "texto": "isso.",
+  "ini": 15.76,
+  "fim": 16.0
+ },
+ {
+  "texto": "Mas",
+  "ini": 16.06,
+  "fim": 16.2
+ },
+ {
+  "texto": "tem",
+  "ini": 16.2,
+  "fim": 16.38
+ },
+ {
+  "texto": "uma",
+  "ini": 16.38,
+  "fim": 16.54
+ },
+ {
+  "texto": "coisa",
+  "ini": 16.54,
+  "fim": 16.76
+ },
+ {
+  "texto": "que",
+  "ini": 16.76,
+  "fim": 16.9
+ },
+ {
+  "texto": "a",
+  "ini": 16.9,
+  "fim": 17.0
+ },
+ {
+  "texto": "gente",
+  "ini": 17.0,
+  "fim": 17.14
+ },
+ {
+  "texto": "também",
+  "ini": 17.14,
+  "fim": 17.54
+ },
+ {
+  "texto": "sabe,",
+  "ini": 17.54,
+  "fim": 18.1
+ },
+ {
+  "texto": "é",
+  "ini": 18.26,
+  "fim": 18.48
+ },
+ {
+  "texto": "o",
+  "ini": 18.48,
+  "fim": 18.64
+ },
+ {
+  "texto": "amor",
+  "ini": 18.64,
+  "fim": 19.24
+ },
+ {
+  "texto": "que",
+  "ini": 19.24,
+  "fim": 19.52
+ },
+ {
+  "texto": "a",
+  "ini": 19.52,
+  "fim": 19.64
+ },
+ {
+  "texto": "gente",
+  "ini": 19.64,
+  "fim": 19.8
+ },
+ {
+  "texto": "tem",
+  "ini": 19.8,
+  "fim": 20.14
+ },
+ {
+  "texto": "pelo",
+  "ini": 20.14,
+  "fim": 20.64
+ },
+ {
+  "texto": "aquilo",
+  "ini": 20.64,
+  "fim": 20.92
+ },
+ {
+  "texto": "que",
+  "ini": 20.92,
+  "fim": 21.06
+ },
+ {
+  "texto": "a",
+  "ini": 21.06,
+  "fim": 21.18
+ },
+ {
+  "texto": "gente",
+  "ini": 21.18,
+  "fim": 21.34
+ },
+ {
+  "texto": "faz.",
+  "ini": 21.34,
+  "fim": 21.72
+ },
+ {
+  "texto": "Em",
+  "ini": 21.94,
+  "fim": 22.12
+ },
+ {
+  "texto": "meio",
+  "ini": 22.12,
+  "fim": 22.26
+ },
+ {
+  "texto": "a",
+  "ini": 22.26,
+  "fim": 22.38
+ },
+ {
+  "texto": "um",
+  "ini": 22.38,
+  "fim": 22.46
+ },
+ {
+  "texto": "milhão",
+  "ini": 22.46,
+  "fim": 22.7
+ },
+ {
+  "texto": "de",
+  "ini": 22.7,
+  "fim": 22.84
+ },
+ {
+  "texto": "dificuldades,",
+  "ini": 22.84,
+  "fim": 23.64
+ },
+ {
+  "texto": "em",
+  "ini": 23.72,
+  "fim": 23.8
+ },
+ {
+  "texto": "meio",
+  "ini": 23.8,
+  "fim": 23.98
+ },
+ {
+  "texto": "a",
+  "ini": 23.98,
+  "fim": 24.12
+ },
+ {
+  "texto": "um",
+  "ini": 24.12,
+  "fim": 24.24
+ },
+ {
+  "texto": "milhão",
+  "ini": 24.24,
+  "fim": 24.52
+ },
+ {
+  "texto": "de",
+  "ini": 24.52,
+  "fim": 24.64
+ },
+ {
+  "texto": "coisas",
+  "ini": 24.64,
+  "fim": 24.96
+ },
+ {
+  "texto": "que",
+  "ini": 24.96,
+  "fim": 25.16
+ },
+ {
+  "texto": "a",
+  "ini": 25.16,
+  "fim": 25.26
+ },
+ {
+  "texto": "gente",
+  "ini": 25.26,
+  "fim": 25.4
+ },
+ {
+  "texto": "tem",
+  "ini": 25.4,
+  "fim": 25.58
+ },
+ {
+  "texto": "pra",
+  "ini": 25.58,
+  "fim": 25.74
+ },
+ {
+  "texto": "reclamar,",
+  "ini": 25.74,
+  "fim": 26.22
+ },
+ {
+  "texto": "Eu",
+  "ini": 26.22,
+  "fim": 26.4
+ },
+ {
+  "texto": "acredito",
+  "ini": 26.4,
+  "fim": 26.8
+ },
+ {
+  "texto": "que",
+  "ini": 26.8,
+  "fim": 26.94
+ },
+ {
+  "texto": "agradecer",
+  "ini": 26.94,
+  "fim": 27.76
+ },
+ {
+  "texto": "é",
+  "ini": 27.76,
+  "fim": 28.68
+ },
+ {
+  "texto": "a",
+  "ini": 28.68,
+  "fim": 28.88
+ },
+ {
+  "texto": "melhor",
+  "ini": 28.88,
+  "fim": 29.32
+ },
+ {
+  "texto": "coisa",
+  "ini": 29.32,
+  "fim": 29.98
+ },
+ {
+  "texto": "que",
+  "ini": 29.98,
+  "fim": 30.18
+ },
+ {
+  "texto": "a",
+  "ini": 30.18,
+  "fim": 30.3
+ },
+ {
+  "texto": "gente",
+  "ini": 30.3,
+  "fim": 30.52
+ },
+ {
+  "texto": "faz",
+  "ini": 30.52,
+  "fim": 30.92
+ },
+ {
+  "texto": "O",
+  "ini": 30.92,
+  "fim": 31.16
+ },
+ {
+  "texto": "amor",
+  "ini": 31.16,
+  "fim": 31.38
+ },
+ {
+  "texto": "que",
+  "ini": 31.38,
+  "fim": 31.5
+ },
+ {
+  "texto": "eu",
+  "ini": 31.5,
+  "fim": 31.6
+ },
+ {
+  "texto": "carrego",
+  "ini": 31.6,
+  "fim": 31.94
+ },
+ {
+  "texto": "por",
+  "ini": 31.94,
+  "fim": 32.2
+ },
+ {
+  "texto": "cada",
+  "ini": 32.2,
+  "fim": 32.52
+ },
+ {
+  "texto": "captação,",
+  "ini": 32.52,
+  "fim": 33.12
+ },
+ {
+  "texto": "por",
+  "ini": 33.3,
+  "fim": 33.36
+ },
+ {
+  "texto": "cada",
+  "ini": 33.36,
+  "fim": 33.64
+ },
+ {
+  "texto": "cliente,",
+  "ini": 33.64,
+  "fim": 34.2
+ },
+ {
+  "texto": "por",
+  "ini": 34.3,
+  "fim": 34.38
+ },
+ {
+  "texto": "cada",
+  "ini": 34.38,
+  "fim": 34.6
+ },
+ {
+  "texto": "trabalho",
+  "ini": 34.6,
+  "fim": 35.02
+ },
+ {
+  "texto": "que",
+  "ini": 35.02,
+  "fim": 35.22
+ },
+ {
+  "texto": "eu",
+  "ini": 35.22,
+  "fim": 35.32
+ },
+ {
+  "texto": "faço",
+  "ini": 35.32,
+  "fim": 35.56
+ },
+ {
+  "texto": "Em",
+  "ini": 35.56,
+  "fim": 35.82
+ },
+ {
+  "texto": "meio",
+  "ini": 35.82,
+  "fim": 35.92
+ },
+ {
+  "texto": "a",
+  "ini": 35.92,
+  "fim": 36.06
+ },
+ {
+  "texto": "tanta",
+  "ini": 36.06,
+  "fim": 36.22
+ },
+ {
+  "texto": "coisa",
+  "ini": 36.22,
+  "fim": 36.58
+ },
+ {
+  "texto": "assim,",
+  "ini": 36.58,
+  "fim": 36.82
+ },
+ {
+  "texto": "eu",
+  "ini": 36.88,
+  "fim": 36.98
+ },
+ {
+  "texto": "só",
+  "ini": 36.98,
+  "fim": 37.14
+ },
+ {
+  "texto": "tenho",
+  "ini": 37.14,
+  "fim": 37.52
+ },
+ {
+  "texto": "a",
+  "ini": 37.52,
+  "fim": 37.9
+ },
+ {
+  "texto": "única",
+  "ini": 37.9,
+  "fim": 38.32
+ },
+ {
+  "texto": "certeza",
+  "ini": 38.32,
+  "fim": 38.82
+ },
+ {
+  "texto": "de",
+  "ini": 38.82,
+  "fim": 39.08
+ },
+ {
+  "texto": "que",
+  "ini": 39.08,
+  "fim": 39.24
+ },
+ {
+  "texto": "eu",
+  "ini": 39.24,
+  "fim": 39.4
+ },
+ {
+  "texto": "amo",
+  "ini": 39.4,
+  "fim": 39.72
+ },
+ {
+  "texto": "o",
+  "ini": 39.72,
+  "fim": 39.96
+ },
+ {
+  "texto": "que",
+  "ini": 39.96,
+  "fim": 40.06
+ },
+ {
+  "texto": "eu",
+  "ini": 40.06,
+  "fim": 40.18
+ },
+ {
+  "texto": "faço",
+  "ini": 40.18,
+  "fim": 40.38
+ },
+ {
+  "texto": "Cada",
+  "ini": 40.38,
+  "fim": 40.6
+ },
+ {
+  "texto": "entrega,",
+  "ini": 40.6,
+  "fim": 41.06
+ },
+ {
+  "texto": "cada",
+  "ini": 41.18,
+  "fim": 41.34
+ },
+ {
+  "texto": "trabalho,",
+  "ini": 41.34,
+  "fim": 41.96
+ },
+ {
+  "texto": "cada",
+  "ini": 42.24,
+  "fim": 42.38
+ },
+ {
+  "texto": "conversa,",
+  "ini": 42.38,
+  "fim": 43.24
+ },
+ {
+  "texto": "cada",
+  "ini": 43.44,
+  "fim": 43.76
+ },
+ {
+  "texto": "entendimento",
+  "ini": 43.76,
+  "fim": 44.68
+ },
+ {
+  "texto": "com",
+  "ini": 44.68,
+  "fim": 44.96
+ },
+ {
+  "texto": "os",
+  "ini": 44.96,
+  "fim": 45.2
+ },
+ {
+  "texto": "clientes",
+  "ini": 45.2,
+  "fim": 45.88
+ },
+ {
+  "texto": "que",
+  "ini": 45.88,
+  "fim": 46.14
+ },
+ {
+  "texto": "eu",
+  "ini": 46.14,
+  "fim": 46.56
+ },
+ {
+  "texto": "trago",
+  "ini": 46.56,
+  "fim": 46.94
+ },
+ {
+  "texto": "junto",
+  "ini": 46.94,
+  "fim": 47.3
+ },
+ {
+  "texto": "comigo",
+  "ini": 47.3,
+  "fim": 47.8
+ },
+ {
+  "texto": "É",
+  "ini": 47.8,
+  "fim": 48.44
+ },
+ {
+  "texto": "um",
+  "ini": 48.44,
+  "fim": 48.54
+ },
+ {
+  "texto": "aprendizado,",
+  "ini": 48.54,
+  "fim": 49.14
+ },
+ {
+  "texto": "é",
+  "ini": 49.3,
+  "fim": 49.34
+ },
+ {
+  "texto": "uma",
+  "ini": 49.34,
+  "fim": 49.38
+ },
+ {
+  "texto": "experiência",
+  "ini": 49.38,
+  "fim": 50.18
+ },
+ {
+  "texto": "e",
+  "ini": 50.18,
+  "fim": 50.68
+ },
+ {
+  "texto": "um",
+  "ini": 50.68,
+  "fim": 50.8
+ },
+ {
+  "texto": "amor",
+  "ini": 50.8,
+  "fim": 51.12
+ },
+ {
+  "texto": "que",
+  "ini": 51.12,
+  "fim": 51.28
+ },
+ {
+  "texto": "transborda",
+  "ini": 51.28,
+  "fim": 51.94
+ },
+ {
+  "texto": "Muito",
+  "ini": 51.94,
+  "fim": 52.2
+ },
+ {
+  "texto": "obrigada",
+  "ini": 52.2,
+  "fim": 52.64
+ },
+ {
+  "texto": "a",
+  "ini": 52.64,
+  "fim": 52.9
+ },
+ {
+  "texto": "cada",
+  "ini": 52.9,
+  "fim": 53.24
+ },
+ {
+  "texto": "um",
+  "ini": 53.24,
+  "fim": 53.42
+ },
+ {
+  "texto": "que",
+  "ini": 53.42,
+  "fim": 53.56
+ },
+ {
+  "texto": "confia",
+  "ini": 53.56,
+  "fim": 53.94
+ },
+ {
+  "texto": "no",
+  "ini": 53.94,
+  "fim": 54.08
+ },
+ {
+  "texto": "meu",
+  "ini": 54.08,
+  "fim": 54.22
+ },
+ {
+  "texto": "trabalho",
+  "ini": 54.22,
+  "fim": 54.6
+ }
+]

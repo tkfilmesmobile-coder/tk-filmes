@@ -1,0 +1,3904 @@
+{
+ "arquivo": "IMG_6705",
+ "duracao": 252.44,
+ "segmentos": [
+  {
+   "ini": 1.62,
+   "fim": 9.04,
+   "texto": "Eu prometi para vocês que eu ia trazer os meus recebidos pagos da Legbox e estou aqui para mostrar",
+   "palavras": [
+    {
+     "p": "Eu",
+     "ini": 1.62,
+     "fim": 2.02,
+     "conf": 0.94
+    },
+    {
+     "p": "prometi",
+     "ini": 2.02,
+     "fim": 2.52,
+     "conf": 1.0
+    },
+    {
+     "p": "para",
+     "ini": 2.52,
+     "fim": 2.64,
+     "conf": 0.2
+    },
+    {
+     "p": "vocês",
+     "ini": 2.64,
+     "fim": 2.94,
+     "conf": 1.0
+    },
+    {
+     "p": "que",
+     "ini": 2.94,
+     "fim": 3.1,
+     "conf": 0.99
+    },
+    {
+     "p": "eu",
+     "ini": 3.1,
+     "fim": 3.18,
+     "conf": 0.94
+    },
+    {
+     "p": "ia",
+     "ini": 3.18,
+     "fim": 3.3,
+     "conf": 1.0
+    },
+    {
+     "p": "trazer",
+     "ini": 3.3,
+     "fim": 3.6,
+     "conf": 1.0
+    },
+    {
+     "p": "os",
+     "ini": 3.6,
+     "fim": 4.62,
+     "conf": 0.94
+    },
+    {
+     "p": "meus",
+     "ini": 4.62,
+     "fim": 4.9,
+     "conf": 1.0
+    },
+    {
+     "p": "recebidos",
+     "ini": 4.9,
+     "fim": 5.58,
+     "conf": 1.0
+    },
+    {
+     "p": "pagos",
+     "ini": 5.58,
+     "fim": 6.52,
+     "conf": 1.0
+    },
+    {
+     "p": "da",
+     "ini": 6.52,
+     "fim": 7.08,
+     "conf": 1.0
+    },
+    {
+     "p": "Legbox",
+     "ini": 7.08,
+     "fim": 7.56,
+     "conf": 0.91
+    },
+    {
+     "p": "e",
+     "ini": 7.56,
+     "fim": 7.86,
+     "conf": 0.08
+    },
+    {
+     "p": "estou",
+     "ini": 7.86,
+     "fim": 8.22,
+     "conf": 1.0
+    },
+    {
+     "p": "aqui",
+     "ini": 8.22,
+     "fim": 8.54,
+     "conf": 1.0
+    },
+    {
+     "p": "para",
+     "ini": 8.54,
+     "fim": 8.74,
+     "conf": 1.0
+    },
+    {
+     "p": "mostrar",
+     "ini": 8.74,
+     "fim": 9.04,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 9.04,
+   "fim": 16.4,
+   "texto": "para vocês direitinho cada peça. Lembrando, é a primeira vez, minha primeira compra da Legbox,",
+   "palavras": [
+    {
+     "p": "para",
+     "ini": 9.04,
+     "fim": 9.3,
+     "conf": 1.0
+    },
+    {
+     "p": "vocês",
+     "ini": 9.3,
+     "fim": 9.58,
+     "conf": 1.0
+    },
+    {
+     "p": "direitinho",
+     "ini": 9.58,
+     "fim": 10.4,
+     "conf": 1.0
+    },
+    {
+     "p": "cada",
+     "ini": 10.4,
+     "fim": 11.18,
+     "conf": 1.0
+    },
+    {
+     "p": "peça.",
+     "ini": 11.18,
+     "fim": 11.82,
+     "conf": 1.0
+    },
+    {
+     "p": "Lembrando,",
+     "ini": 12.5,
+     "fim": 13.06,
+     "conf": 1.0
+    },
+    {
+     "p": "é",
+     "ini": 13.1,
+     "fim": 13.6,
+     "conf": 1.0
+    },
+    {
+     "p": "a",
+     "ini": 13.6,
+     "fim": 13.72,
+     "conf": 1.0
+    },
+    {
+     "p": "primeira",
+     "ini": 13.72,
+     "fim": 13.96,
+     "conf": 1.0
+    },
+    {
+     "p": "vez,",
+     "ini": 13.96,
+     "fim": 14.36,
+     "conf": 1.0
+    },
+    {
+     "p": "minha",
+     "ini": 14.44,
+     "fim": 14.66,
+     "conf": 0.95
+    },
+    {
+     "p": "primeira",
+     "ini": 14.66,
+     "fim": 15.08,
+     "conf": 1.0
+    },
+    {
+     "p": "compra",
+     "ini": 15.08,
+     "fim": 15.6,
+     "conf": 1.0
+    },
+    {
+     "p": "da",
+     "ini": 15.6,
+     "fim": 15.9,
+     "conf": 0.5
+    },
+    {
+     "p": "Legbox,",
+     "ini": 15.9,
+     "fim": 16.4,
+     "conf": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 16.42,
+   "fim": 21.9,
+   "texto": "já até está arradadinho, que eu mostrei naquele dia para vocês, mas eu não mexi. Vou ver junto",
+   "palavras": [
+    {
+     "p": "já",
+     "ini": 16.42,
+     "fim": 16.54,
+     "conf": 0.8
+    },
+    {
+     "p": "até",
+     "ini": 16.54,
+     "fim": 16.7,
+     "conf": 0.77
+    },
+    {
+     "p": "está",
+     "ini": 16.7,
+     "fim": 16.9,
+     "conf": 0.86
+    },
+    {
+     "p": "arradadinho,",
+     "ini": 16.9,
+     "fim": 17.52,
+     "conf": 0.75
+    },
+    {
+     "p": "que",
+     "ini": 17.6,
+     "fim": 18.04,
+     "conf": 1.0
+    },
+    {
+     "p": "eu",
+     "ini": 18.04,
+     "fim": 18.14,
+     "conf": 1.0
+    },
+    {
+     "p": "mostrei",
+     "ini": 18.14,
+     "fim": 18.42,
+     "conf": 1.0
+    },
+    {
+     "p": "naquele",
+     "ini": 18.42,
+     "fim": 18.72,
+     "conf": 1.0
+    },
+    {
+     "p": "dia",
+     "ini": 18.72,
+     "fim": 19.0,
+     "conf": 1.0
+    },
+    {
+     "p": "para",
+     "ini": 19.0,
+     "fim": 19.2,
+     "conf": 1.0
+    },
+    {
+     "p": "vocês,",
+     "ini": 19.2,
+     "fim": 19.56,
+     "conf": 1.0
+    },
+    {
+     "p": "mas",
+     "ini": 19.64,
+     "fim": 19.92,
+     "conf": 1.0
+    },
+    {
+     "p": "eu",
+     "ini": 19.92,
+     "fim": 20.14,
+     "conf": 1.0
+    },
+    {
+     "p": "não",
+     "ini": 20.14,
+     "fim": 20.26,
+     "conf": 1.0
+    },
+    {
+     "p": "mexi.",
+     "ini": 20.26,
+     "fim": 20.58,
+     "conf": 0.99
+    },
+    {
+     "p": "Vou",
+     "ini": 20.9,
+     "fim": 21.46,
+     "conf": 1.0
+    },
+    {
+     "p": "ver",
+     "ini": 21.46,
+     "fim": 21.68,
+     "conf": 1.0
+    },
+    {
+     "p": "junto",
+     "ini": 21.68,
+     "fim": 21.9,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 21.9,
+   "fim": 24.12,
+   "texto": "com vocês a realidade nua e crua, viu?",
+   "palavras": [
+    {
+     "p": "com",
+     "ini": 21.9,
+     "fim": 22.06,
+     "conf": 0.44
+    },
+    {
+     "p": "vocês",
+     "ini": 22.06,
+     "fim": 22.48,
+     "conf": 1.0
+    },
+    {
+     "p": "a",
+     "ini": 22.48,
+     "fim": 22.68,
+     "conf": 0.8
+    },
+    {
+     "p": "realidade",
+     "ini": 22.68,
+     "fim": 23.0,
+     "conf": 0.99
+    },
+    {
+     "p": "nua",
+     "ini": 23.0,
+     "fim": 23.54,
+     "conf": 0.69
+    },
+    {
+     "p": "e",
+     "ini": 23.54,
+     "fim": 23.64,
+     "conf": 1.0
+    },
+    {
+     "p": "crua,",
+     "ini": 23.64,
+     "fim": 23.9,
+     "conf": 0.99
+    },
+    {
+     "p": "viu?",
+     "ini": 23.96,
+     "fim": 24.12,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 24.8,
+   "fim": 25.94,
+   "texto": "Vamos contar com vocês",
+   "palavras": [
+    {
+     "p": "Vamos",
+     "ini": 24.8,
+     "fim": 25.32,
+     "conf": 0.02
+    },
+    {
+     "p": "contar",
+     "ini": 25.32,
+     "fim": 25.6,
+     "conf": 0.76
+    },
+    {
+     "p": "com",
+     "ini": 25.6,
+     "fim": 25.76,
+     "conf": 0.79
+    },
+    {
+     "p": "vocês",
+     "ini": 25.76,
+     "fim": 25.94,
+     "conf": 0.65
+    }
+   ]
+  },
+  {
+   "ini": 25.94,
+   "fim": 27.56,
+   "texto": "pra saber como você vai poder...",
+   "palavras": [
+    {
+     "p": "pra",
+     "ini": 25.94,
+     "fim": 26.14,
+     "conf": 0.4
+    },
+    {
+     "p": "saber",
+     "ini": 26.14,
+     "fim": 26.56,
+     "conf": 0.6
+    },
+    {
+     "p": "como",
+     "ini": 26.56,
+     "fim": 26.86,
+     "conf": 0.83
+    },
+    {
+     "p": "você",
+     "ini": 26.86,
+     "fim": 27.08,
+     "conf": 0.77
+    },
+    {
+     "p": "vai",
+     "ini": 27.08,
+     "fim": 27.2,
+     "conf": 0.99
+    },
+    {
+     "p": "poder...",
+     "ini": 27.2,
+     "fim": 27.56,
+     "conf": 0.39
+    }
+   ]
+  },
+  {
+   "ini": 27.56,
+   "fim": 28.56,
+   "texto": "São seis peças.",
+   "palavras": [
+    {
+     "p": "São",
+     "ini": 27.56,
+     "fim": 27.78,
+     "conf": 1.0
+    },
+    {
+     "p": "seis",
+     "ini": 27.78,
+     "fim": 28.06,
+     "conf": 0.93
+    },
+    {
+     "p": "peças.",
+     "ini": 28.06,
+     "fim": 28.56,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 31.18,
+   "fim": 40.36,
+   "texto": "Eu tenho aqui nesse pacotinho seis peças, tá?",
+   "palavras": [
+    {
+     "p": "Eu",
+     "ini": 31.18,
+     "fim": 31.7,
+     "conf": 0.57
+    },
+    {
+     "p": "tenho",
+     "ini": 31.7,
+     "fim": 31.96,
+     "conf": 0.7
+    },
+    {
+     "p": "aqui",
+     "ini": 31.96,
+     "fim": 35.62,
+     "conf": 0.99
+    },
+    {
+     "p": "nesse",
+     "ini": 38.18,
+     "fim": 38.52,
+     "conf": 0.93
+    },
+    {
+     "p": "pacotinho",
+     "ini": 38.52,
+     "fim": 39.1,
+     "conf": 1.0
+    },
+    {
+     "p": "seis",
+     "ini": 39.1,
+     "fim": 39.42,
+     "conf": 0.95
+    },
+    {
+     "p": "peças,",
+     "ini": 39.42,
+     "fim": 40.14,
+     "conf": 1.0
+    },
+    {
+     "p": "tá?",
+     "ini": 40.2,
+     "fim": 40.36,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 40.5,
+   "fim": 42.66,
+   "texto": "Eu dei a opção de conjuntinho.",
+   "palavras": [
+    {
+     "p": "Eu",
+     "ini": 40.5,
+     "fim": 41.02,
+     "conf": 1.0
+    },
+    {
+     "p": "dei",
+     "ini": 41.02,
+     "fim": 41.2,
+     "conf": 0.92
+    },
+    {
+     "p": "a",
+     "ini": 41.2,
+     "fim": 41.24,
+     "conf": 0.99
+    },
+    {
+     "p": "opção",
+     "ini": 41.24,
+     "fim": 41.6,
+     "conf": 1.0
+    },
+    {
+     "p": "de",
+     "ini": 41.6,
+     "fim": 41.76,
+     "conf": 0.98
+    },
+    {
+     "p": "conjuntinho.",
+     "ini": 41.76,
+     "fim": 42.66,
+     "conf": 0.93
+    }
+   ]
+  },
+  {
+   "ini": 43.32,
+   "fim": 43.84,
+   "texto": "Bermuda",
+   "palavras": [
+    {
+     "p": "Bermuda",
+     "ini": 43.32,
+     "fim": 43.84,
+     "conf": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 43.84,
+   "fim": 45.8,
+   "texto": "e o croppedzinho.",
+   "palavras": [
+    {
+     "p": "e",
+     "ini": 43.84,
+     "fim": 44.52,
+     "conf": 1.0
+    },
+    {
+     "p": "o",
+     "ini": 44.52,
+     "fim": 45.12,
+     "conf": 1.0
+    },
+    {
+     "p": "croppedzinho.",
+     "ini": 45.12,
+     "fim": 45.8,
+     "conf": 0.95
+    }
+   ]
+  },
+  {
+   "ini": 46.46,
+   "fim": 47.78,
+   "texto": "Sem falar que, assim,",
+   "palavras": [
+    {
+     "p": "Sem",
+     "ini": 46.46,
+     "fim": 46.98,
+     "conf": 1.0
+    },
+    {
+     "p": "falar",
+     "ini": 46.98,
+     "fim": 47.34,
+     "conf": 1.0
+    },
+    {
+     "p": "que,",
+     "ini": 47.34,
+     "fim": 47.56,
+     "conf": 1.0
+    },
+    {
+     "p": "assim,",
+     "ini": 47.56,
+     "fim": 47.78,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 48.42,
+   "fim": 50.64,
+   "texto": "eu vi que tem na opção...",
+   "palavras": [
+    {
+     "p": "eu",
+     "ini": 48.42,
+     "fim": 48.68,
+     "conf": 1.0
+    },
+    {
+     "p": "vi",
+     "ini": 48.68,
+     "fim": 48.86,
+     "conf": 1.0
+    },
+    {
+     "p": "que",
+     "ini": 48.86,
+     "fim": 48.96,
+     "conf": 1.0
+    },
+    {
+     "p": "tem",
+     "ini": 48.96,
+     "fim": 49.24,
+     "conf": 1.0
+    },
+    {
+     "p": "na",
+     "ini": 49.24,
+     "fim": 49.42,
+     "conf": 1.0
+    },
+    {
+     "p": "opção...",
+     "ini": 49.42,
+     "fim": 50.64,
+     "conf": 0.89
+    }
+   ]
+  },
+  {
+   "ini": 50.64,
+   "fim": 52.72,
+   "texto": "Vi não, né? Eu amei essa opção.",
+   "palavras": [
+    {
+     "p": "Vi",
+     "ini": 50.64,
+     "fim": 50.92,
+     "conf": 0.87
+    },
+    {
+     "p": "não,",
+     "ini": 50.92,
+     "fim": 51.18,
+     "conf": 0.55
+    },
+    {
+     "p": "né?",
+     "ini": 51.26,
+     "fim": 51.38,
+     "conf": 1.0
+    },
+    {
+     "p": "Eu",
+     "ini": 51.44,
+     "fim": 51.7,
+     "conf": 1.0
+    },
+    {
+     "p": "amei",
+     "ini": 51.7,
+     "fim": 52.14,
+     "conf": 1.0
+    },
+    {
+     "p": "essa",
+     "ini": 52.14,
+     "fim": 52.32,
+     "conf": 1.0
+    },
+    {
+     "p": "opção.",
+     "ini": 52.32,
+     "fim": 52.72,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 52.72,
+   "fim": 55.0,
+   "texto": "que você pode comprar um tamanho",
+   "palavras": [
+    {
+     "p": "que",
+     "ini": 52.72,
+     "fim": 53.42,
+     "conf": 0.22
+    },
+    {
+     "p": "você",
+     "ini": 53.42,
+     "fim": 53.6,
+     "conf": 0.99
+    },
+    {
+     "p": "pode",
+     "ini": 53.6,
+     "fim": 53.84,
+     "conf": 1.0
+    },
+    {
+     "p": "comprar",
+     "ini": 53.84,
+     "fim": 54.24,
+     "conf": 1.0
+    },
+    {
+     "p": "um",
+     "ini": 54.24,
+     "fim": 54.4,
+     "conf": 0.95
+    },
+    {
+     "p": "tamanho",
+     "ini": 54.4,
+     "fim": 55.0,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 55.0,
+   "fim": 56.48,
+   "texto": "de cima",
+   "palavras": [
+    {
+     "p": "de",
+     "ini": 55.0,
+     "fim": 55.92,
+     "conf": 0.93
+    },
+    {
+     "p": "cima",
+     "ini": 55.92,
+     "fim": 56.48,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 56.48,
+   "fim": 57.9,
+   "texto": "um, um e",
+   "palavras": [
+    {
+     "p": "um,",
+     "ini": 56.48,
+     "fim": 57.1,
+     "conf": 0.6
+    },
+    {
+     "p": "um",
+     "ini": 57.1,
+     "fim": 57.36,
+     "conf": 0.98
+    },
+    {
+     "p": "e",
+     "ini": 57.36,
+     "fim": 57.9,
+     "conf": 0.78
+    }
+   ]
+  },
+  {
+   "ini": 59.88,
+   "fim": 60.96,
+   "texto": "parte de cima",
+   "palavras": [
+    {
+     "p": "parte",
+     "ini": 59.88,
+     "fim": 60.42,
+     "conf": 0.12
+    },
+    {
+     "p": "de",
+     "ini": 60.42,
+     "fim": 60.7,
+     "conf": 1.0
+    },
+    {
+     "p": "cima",
+     "ini": 60.7,
+     "fim": 60.96,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 60.96,
+   "fim": 62.54,
+   "texto": "você pode escolher um tamanho, parte de baixo",
+   "palavras": [
+    {
+     "p": "você",
+     "ini": 60.96,
+     "fim": 61.16,
+     "conf": 0.99
+    },
+    {
+     "p": "pode",
+     "ini": 61.16,
+     "fim": 61.38,
+     "conf": 1.0
+    },
+    {
+     "p": "escolher",
+     "ini": 61.38,
+     "fim": 61.68,
+     "conf": 1.0
+    },
+    {
+     "p": "um",
+     "ini": 61.68,
+     "fim": 61.74,
+     "conf": 0.99
+    },
+    {
+     "p": "tamanho,",
+     "ini": 61.74,
+     "fim": 62.04,
+     "conf": 1.0
+    },
+    {
+     "p": "parte",
+     "ini": 62.12,
+     "fim": 62.28,
+     "conf": 0.91
+    },
+    {
+     "p": "de",
+     "ini": 62.28,
+     "fim": 62.4,
+     "conf": 1.0
+    },
+    {
+     "p": "baixo",
+     "ini": 62.4,
+     "fim": 62.54,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 62.54,
+   "fim": 63.46,
+   "texto": "você pode escolher outra",
+   "palavras": [
+    {
+     "p": "você",
+     "ini": 62.54,
+     "fim": 62.68,
+     "conf": 1.0
+    },
+    {
+     "p": "pode",
+     "ini": 62.68,
+     "fim": 62.86,
+     "conf": 1.0
+    },
+    {
+     "p": "escolher",
+     "ini": 62.86,
+     "fim": 63.08,
+     "conf": 0.99
+    },
+    {
+     "p": "outra",
+     "ini": 63.08,
+     "fim": 63.46,
+     "conf": 0.81
+    }
+   ]
+  },
+  {
+   "ini": 63.46,
+   "fim": 67.1,
+   "texto": "e o bom da compra",
+   "palavras": [
+    {
+     "p": "e",
+     "ini": 63.46,
+     "fim": 64.2,
+     "conf": 0.15
+    },
+    {
+     "p": "o",
+     "ini": 64.2,
+     "fim": 65.98,
+     "conf": 1.0
+    },
+    {
+     "p": "bom",
+     "ini": 65.98,
+     "fim": 66.2,
+     "conf": 1.0
+    },
+    {
+     "p": "da",
+     "ini": 66.2,
+     "fim": 66.7,
+     "conf": 1.0
+    },
+    {
+     "p": "compra",
+     "ini": 66.7,
+     "fim": 67.1,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 67.1,
+   "fim": 68.22,
+   "texto": "foi que eu consegui",
+   "palavras": [
+    {
+     "p": "foi",
+     "ini": 67.1,
+     "fim": 67.4,
+     "conf": 1.0
+    },
+    {
+     "p": "que",
+     "ini": 67.4,
+     "fim": 67.52,
+     "conf": 1.0
+    },
+    {
+     "p": "eu",
+     "ini": 67.52,
+     "fim": 67.68,
+     "conf": 1.0
+    },
+    {
+     "p": "consegui",
+     "ini": 67.68,
+     "fim": 68.22,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 68.22,
+   "fim": 70.88,
+   "texto": "comprar a parte de cima um tamanho que é sempre",
+   "palavras": [
+    {
+     "p": "comprar",
+     "ini": 68.22,
+     "fim": 68.98,
+     "conf": 1.0
+    },
+    {
+     "p": "a",
+     "ini": 68.98,
+     "fim": 69.14,
+     "conf": 0.91
+    },
+    {
+     "p": "parte",
+     "ini": 69.14,
+     "fim": 69.34,
+     "conf": 1.0
+    },
+    {
+     "p": "de",
+     "ini": 69.34,
+     "fim": 69.5,
+     "conf": 1.0
+    },
+    {
+     "p": "cima",
+     "ini": 69.5,
+     "fim": 69.74,
+     "conf": 1.0
+    },
+    {
+     "p": "um",
+     "ini": 69.74,
+     "fim": 69.88,
+     "conf": 0.98
+    },
+    {
+     "p": "tamanho",
+     "ini": 69.88,
+     "fim": 70.2,
+     "conf": 1.0
+    },
+    {
+     "p": "que",
+     "ini": 70.2,
+     "fim": 70.5,
+     "conf": 0.87
+    },
+    {
+     "p": "é",
+     "ini": 70.5,
+     "fim": 70.56,
+     "conf": 1.0
+    },
+    {
+     "p": "sempre",
+     "ini": 70.56,
+     "fim": 70.88,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 70.88,
+   "fim": 72.68,
+   "texto": "o meu problema e a de baixo outra",
+   "palavras": [
+    {
+     "p": "o",
+     "ini": 70.88,
+     "fim": 71.02,
+     "conf": 0.96
+    },
+    {
+     "p": "meu",
+     "ini": 71.02,
+     "fim": 71.12,
+     "conf": 1.0
+    },
+    {
+     "p": "problema",
+     "ini": 71.12,
+     "fim": 71.5,
+     "conf": 1.0
+    },
+    {
+     "p": "e",
+     "ini": 71.5,
+     "fim": 71.84,
+     "conf": 0.97
+    },
+    {
+     "p": "a",
+     "ini": 71.84,
+     "fim": 71.94,
+     "conf": 1.0
+    },
+    {
+     "p": "de",
+     "ini": 71.94,
+     "fim": 72.02,
+     "conf": 0.98
+    },
+    {
+     "p": "baixo",
+     "ini": 72.02,
+     "fim": 72.26,
+     "conf": 1.0
+    },
+    {
+     "p": "outra",
+     "ini": 72.26,
+     "fim": 72.68,
+     "conf": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 72.68,
+   "fim": 74.2,
+   "texto": "aqui eu comprei P",
+   "palavras": [
+    {
+     "p": "aqui",
+     "ini": 72.68,
+     "fim": 73.46,
+     "conf": 0.83
+    },
+    {
+     "p": "eu",
+     "ini": 73.46,
+     "fim": 73.66,
+     "conf": 1.0
+    },
+    {
+     "p": "comprei",
+     "ini": 73.66,
+     "fim": 74.02,
+     "conf": 1.0
+    },
+    {
+     "p": "P",
+     "ini": 74.02,
+     "fim": 74.2,
+     "conf": 0.79
+    }
+   ]
+  },
+  {
+   "ini": 74.2,
+   "fim": 76.9,
+   "texto": "não sei se dará, porém",
+   "palavras": [
+    {
+     "p": "não",
+     "ini": 74.2,
+     "fim": 74.96,
+     "conf": 0.85
+    },
+    {
+     "p": "sei",
+     "ini": 74.96,
+     "fim": 75.48,
+     "conf": 1.0
+    },
+    {
+     "p": "se",
+     "ini": 75.48,
+     "fim": 75.62,
+     "conf": 1.0
+    },
+    {
+     "p": "dará,",
+     "ini": 75.62,
+     "fim": 76.1,
+     "conf": 1.0
+    },
+    {
+     "p": "porém",
+     "ini": 76.14,
+     "fim": 76.9,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 76.9,
+   "fim": 78.0,
+   "texto": "vamos testar, né?",
+   "palavras": [
+    {
+     "p": "vamos",
+     "ini": 76.9,
+     "fim": 77.28,
+     "conf": 0.98
+    },
+    {
+     "p": "testar,",
+     "ini": 77.28,
+     "fim": 77.84,
+     "conf": 1.0
+    },
+    {
+     "p": "né?",
+     "ini": 77.86,
+     "fim": 78.0,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 78.43,
+   "fim": 81.08,
+   "texto": "e na parte de baixo eu comprei",
+   "palavras": [
+    {
+     "p": "e",
+     "ini": 78.43,
+     "fim": 78.7,
+     "conf": 0.95
+    },
+    {
+     "p": "na",
+     "ini": 78.7,
+     "fim": 79.26,
+     "conf": 1.0
+    },
+    {
+     "p": "parte",
+     "ini": 79.26,
+     "fim": 79.52,
+     "conf": 1.0
+    },
+    {
+     "p": "de",
+     "ini": 79.52,
+     "fim": 79.68,
+     "conf": 1.0
+    },
+    {
+     "p": "baixo",
+     "ini": 79.68,
+     "fim": 79.96,
+     "conf": 1.0
+    },
+    {
+     "p": "eu",
+     "ini": 79.96,
+     "fim": 80.72,
+     "conf": 0.95
+    },
+    {
+     "p": "comprei",
+     "ini": 80.72,
+     "fim": 81.08,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 81.08,
+   "fim": 82.78,
+   "texto": "E aí, Amy? Bora simbora?",
+   "palavras": [
+    {
+     "p": "E",
+     "ini": 81.08,
+     "fim": 81.16,
+     "conf": 0.07
+    },
+    {
+     "p": "aí,",
+     "ini": 81.16,
+     "fim": 81.2,
+     "conf": 0.9
+    },
+    {
+     "p": "Amy?",
+     "ini": 81.2,
+     "fim": 81.38,
+     "conf": 0.79
+    },
+    {
+     "p": "Bora",
+     "ini": 82.06,
+     "fim": 82.42,
+     "conf": 0.99
+    },
+    {
+     "p": "simbora?",
+     "ini": 82.42,
+     "fim": 82.78,
+     "conf": 0.78
+    }
+   ]
+  },
+  {
+   "ini": 84.36,
+   "fim": 84.72,
+   "texto": "Bora.",
+   "palavras": [
+    {
+     "p": "Bora.",
+     "ini": 84.36,
+     "fim": 84.72,
+     "conf": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 86.68,
+   "fim": 87.04,
+   "texto": "Bora.",
+   "palavras": [
+    {
+     "p": "Bora.",
+     "ini": 86.68,
+     "fim": 87.04,
+     "conf": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 87.04,
+   "fim": 88.52,
+   "texto": "Vai, eu quero que você pegue o meu cinto.",
+   "palavras": [
+    {
+     "p": "Vai,",
+     "ini": 87.04,
+     "fim": 87.26,
+     "conf": 0.02
+    },
+    {
+     "p": "eu",
+     "ini": 87.38,
+     "fim": 87.42,
+     "conf": 0.56
+    },
+    {
+     "p": "quero",
+     "ini": 87.42,
+     "fim": 87.6,
+     "conf": 0.99
+    },
+    {
+     "p": "que",
+     "ini": 87.6,
+     "fim": 87.72,
+     "conf": 0.43
+    },
+    {
+     "p": "você",
+     "ini": 87.72,
+     "fim": 87.84,
+     "conf": 0.98
+    },
+    {
+     "p": "pegue",
+     "ini": 87.84,
+     "fim": 88.04,
+     "conf": 0.57
+    },
+    {
+     "p": "o",
+     "ini": 88.04,
+     "fim": 88.04,
+     "conf": 0.26
+    },
+    {
+     "p": "meu",
+     "ini": 88.04,
+     "fim": 88.2,
+     "conf": 0.15
+    },
+    {
+     "p": "cinto.",
+     "ini": 88.2,
+     "fim": 88.52,
+     "conf": 0.7
+    }
+   ]
+  },
+  {
+   "ini": 89.04,
+   "fim": 90.76,
+   "texto": "Tá, você vai pegar a sua vila.",
+   "palavras": [
+    {
+     "p": "Tá,",
+     "ini": 89.04,
+     "fim": 89.4,
+     "conf": 0.14
+    },
+    {
+     "p": "você",
+     "ini": 89.42,
+     "fim": 89.78,
+     "conf": 0.95
+    },
+    {
+     "p": "vai",
+     "ini": 89.78,
+     "fim": 89.96,
+     "conf": 1.0
+    },
+    {
+     "p": "pegar",
+     "ini": 89.96,
+     "fim": 90.22,
+     "conf": 0.99
+    },
+    {
+     "p": "a",
+     "ini": 90.22,
+     "fim": 90.3,
+     "conf": 0.42
+    },
+    {
+     "p": "sua",
+     "ini": 90.3,
+     "fim": 90.46,
+     "conf": 0.65
+    },
+    {
+     "p": "vila.",
+     "ini": 90.46,
+     "fim": 90.76,
+     "conf": 0.63
+    }
+   ]
+  },
+  {
+   "ini": 91.1,
+   "fim": 91.46,
+   "texto": "Tchau.",
+   "palavras": [
+    {
+     "p": "Tchau.",
+     "ini": 91.1,
+     "fim": 91.46,
+     "conf": 0.77
+    }
+   ]
+  },
+  {
+   "ini": 92.1,
+   "fim": 94.0,
+   "texto": "Não, você faz ela pra cima.",
+   "palavras": [
+    {
+     "p": "Não,",
+     "ini": 92.1,
+     "fim": 92.46,
+     "conf": 0.46
+    },
+    {
+     "p": "você",
+     "ini": 93.1,
+     "fim": 93.12,
+     "conf": 0.98
+    },
+    {
+     "p": "faz",
+     "ini": 93.12,
+     "fim": 93.34,
+     "conf": 0.37
+    },
+    {
+     "p": "ela",
+     "ini": 93.34,
+     "fim": 93.5,
+     "conf": 0.72
+    },
+    {
+     "p": "pra",
+     "ini": 93.5,
+     "fim": 93.7,
+     "conf": 0.84
+    },
+    {
+     "p": "cima.",
+     "ini": 93.7,
+     "fim": 94.0,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 94.16,
+   "fim": 94.32,
+   "texto": "Né?",
+   "palavras": [
+    {
+     "p": "Né?",
+     "ini": 94.16,
+     "fim": 94.32,
+     "conf": 0.61
+    }
+   ]
+  },
+  {
+   "ini": 96.4,
+   "fim": 96.76,
+   "texto": "Bora.",
+   "palavras": [
+    {
+     "p": "Bora.",
+     "ini": 96.4,
+     "fim": 96.76,
+     "conf": 0.43
+    }
+   ]
+  },
+  {
+   "ini": 102.24,
+   "fim": 103.88,
+   "texto": "Agora eu vou separar o que é que eu tenho.",
+   "palavras": [
+    {
+     "p": "Agora",
+     "ini": 102.24,
+     "fim": 102.6,
+     "conf": 0.55
+    },
+    {
+     "p": "eu",
+     "ini": 102.6,
+     "fim": 102.72,
+     "conf": 0.31
+    },
+    {
+     "p": "vou",
+     "ini": 102.72,
+     "fim": 102.8,
+     "conf": 0.92
+    },
+    {
+     "p": "separar",
+     "ini": 102.8,
+     "fim": 103.34,
+     "conf": 0.73
+    },
+    {
+     "p": "o",
+     "ini": 103.34,
+     "fim": 103.38,
+     "conf": 0.64
+    },
+    {
+     "p": "que",
+     "ini": 103.38,
+     "fim": 103.56,
+     "conf": 1.0
+    },
+    {
+     "p": "é",
+     "ini": 103.56,
+     "fim": 103.66,
+     "conf": 0.99
+    },
+    {
+     "p": "que",
+     "ini": 103.66,
+     "fim": 103.7,
+     "conf": 0.96
+    },
+    {
+     "p": "eu",
+     "ini": 103.7,
+     "fim": 103.84,
+     "conf": 0.47
+    },
+    {
+     "p": "tenho.",
+     "ini": 103.84,
+     "fim": 103.88,
+     "conf": 0.3
+    }
+   ]
+  },
+  {
+   "ini": 104.44,
+   "fim": 105.1,
+   "texto": "Bora, amiga.",
+   "palavras": [
+    {
+     "p": "Bora,",
+     "ini": 104.44,
+     "fim": 104.8,
+     "conf": 0.87
+    },
+    {
+     "p": "amiga.",
+     "ini": 104.94,
+     "fim": 105.1,
+     "conf": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 106.6,
+   "fim": 108.06,
+   "texto": "Isso aqui é o que? Choque?",
+   "palavras": [
+    {
+     "p": "Isso",
+     "ini": 106.6,
+     "fim": 106.96,
+     "conf": 0.94
+    },
+    {
+     "p": "aqui",
+     "ini": 106.96,
+     "fim": 107.12,
+     "conf": 0.98
+    },
+    {
+     "p": "é",
+     "ini": 107.12,
+     "fim": 107.3,
+     "conf": 1.0
+    },
+    {
+     "p": "o",
+     "ini": 107.3,
+     "fim": 107.34,
+     "conf": 1.0
+    },
+    {
+     "p": "que?",
+     "ini": 107.34,
+     "fim": 107.5,
+     "conf": 0.5
+    },
+    {
+     "p": "Choque?",
+     "ini": 107.7,
+     "fim": 108.06,
+     "conf": 0.96
+    }
+   ]
+  },
+  {
+   "ini": 108.5,
+   "fim": 110.1,
+   "texto": "Choque. Aqui, o choque da banana.",
+   "palavras": [
+    {
+     "p": "Choque.",
+     "ini": 108.5,
+     "fim": 108.86,
+     "conf": 1.0
+    },
+    {
+     "p": "Aqui,",
+     "ini": 108.94,
+     "fim": 109.24,
+     "conf": 0.99
+    },
+    {
+     "p": "o",
+     "ini": 109.4,
+     "fim": 109.58,
+     "conf": 0.97
+    },
+    {
+     "p": "choque",
+     "ini": 109.58,
+     "fim": 109.76,
+     "conf": 0.98
+    },
+    {
+     "p": "da",
+     "ini": 109.76,
+     "fim": 109.88,
+     "conf": 1.0
+    },
+    {
+     "p": "banana.",
+     "ini": 109.88,
+     "fim": 110.1,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 110.56,
+   "fim": 112.38,
+   "texto": "Ai, ai. O choque da banana.",
+   "palavras": [
+    {
+     "p": "Ai,",
+     "ini": 110.56,
+     "fim": 110.92,
+     "conf": 0.82
+    },
+    {
+     "p": "ai.",
+     "ini": 110.92,
+     "fim": 111.22,
+     "conf": 0.28
+    },
+    {
+     "p": "O",
+     "ini": 111.3,
+     "fim": 111.36,
+     "conf": 0.61
+    },
+    {
+     "p": "choque",
+     "ini": 111.36,
+     "fim": 111.46,
+     "conf": 0.99
+    },
+    {
+     "p": "da",
+     "ini": 111.46,
+     "fim": 111.66,
+     "conf": 1.0
+    },
+    {
+     "p": "banana.",
+     "ini": 111.66,
+     "fim": 112.38,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 114.06,
+   "fim": 115.36,
+   "texto": "esse eu amei",
+   "palavras": [
+    {
+     "p": "esse",
+     "ini": 114.06,
+     "fim": 114.58,
+     "conf": 0.11
+    },
+    {
+     "p": "eu",
+     "ini": 114.58,
+     "fim": 115.1,
+     "conf": 0.87
+    },
+    {
+     "p": "amei",
+     "ini": 115.1,
+     "fim": 115.36,
+     "conf": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 115.36,
+   "fim": 117.0,
+   "texto": "porque parece, é aqui a calça dele",
+   "palavras": [
+    {
+     "p": "porque",
+     "ini": 115.36,
+     "fim": 115.5,
+     "conf": 0.53
+    },
+    {
+     "p": "parece,",
+     "ini": 115.5,
+     "fim": 115.84,
+     "conf": 0.96
+    },
+    {
+     "p": "é",
+     "ini": 116.06,
+     "fim": 116.2,
+     "conf": 0.86
+    },
+    {
+     "p": "aqui",
+     "ini": 116.2,
+     "fim": 116.36,
+     "conf": 0.97
+    },
+    {
+     "p": "a",
+     "ini": 116.36,
+     "fim": 116.52,
+     "conf": 0.93
+    },
+    {
+     "p": "calça",
+     "ini": 116.52,
+     "fim": 116.8,
+     "conf": 0.93
+    },
+    {
+     "p": "dele",
+     "ini": 116.8,
+     "fim": 117.0,
+     "conf": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 117.0,
+   "fim": 117.5,
+   "texto": "é isso aqui",
+   "palavras": [
+    {
+     "p": "é",
+     "ini": 117.0,
+     "fim": 117.14,
+     "conf": 0.81
+    },
+    {
+     "p": "isso",
+     "ini": 117.14,
+     "fim": 117.26,
+     "conf": 0.99
+    },
+    {
+     "p": "aqui",
+     "ini": 117.26,
+     "fim": 117.5,
+     "conf": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 120.15,
+   "fim": 121.37,
+   "texto": "é isso mesmo",
+   "palavras": [
+    {
+     "p": "é",
+     "ini": 120.15,
+     "fim": 120.67,
+     "conf": 0.62
+    },
+    {
+     "p": "isso",
+     "ini": 120.67,
+     "fim": 121.01,
+     "conf": 0.3
+    },
+    {
+     "p": "mesmo",
+     "ini": 121.01,
+     "fim": 121.37,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 122.77,
+   "fim": 123.81,
+   "texto": "vamos lá",
+   "palavras": [
+    {
+     "p": "vamos",
+     "ini": 122.77,
+     "fim": 123.29,
+     "conf": 0.45
+    },
+    {
+     "p": "lá",
+     "ini": 123.29,
+     "fim": 123.81,
+     "conf": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 125.93,
+   "fim": 126.45,
+   "texto": "sim",
+   "palavras": [
+    {
+     "p": "sim",
+     "ini": 125.93,
+     "fim": 126.45,
+     "conf": 0.69
+    }
+   ]
+  },
+  {
+   "ini": 128.43,
+   "fim": 130.85,
+   "texto": "essa marca era uma marca que eu já",
+   "palavras": [
+    {
+     "p": "essa",
+     "ini": 128.43,
+     "fim": 128.95,
+     "conf": 0.78
+    },
+    {
+     "p": "marca",
+     "ini": 128.95,
+     "fim": 129.47,
+     "conf": 1.0
+    },
+    {
+     "p": "era",
+     "ini": 129.47,
+     "fim": 130.03,
+     "conf": 0.83
+    },
+    {
+     "p": "uma",
+     "ini": 130.03,
+     "fim": 130.19,
+     "conf": 1.0
+    },
+    {
+     "p": "marca",
+     "ini": 130.19,
+     "fim": 130.43,
+     "conf": 1.0
+    },
+    {
+     "p": "que",
+     "ini": 130.43,
+     "fim": 130.65,
+     "conf": 1.0
+    },
+    {
+     "p": "eu",
+     "ini": 130.65,
+     "fim": 130.71,
+     "conf": 1.0
+    },
+    {
+     "p": "já",
+     "ini": 130.71,
+     "fim": 130.85,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 130.85,
+   "fim": 132.23,
+   "texto": "estava paquerando faz tempo",
+   "palavras": [
+    {
+     "p": "estava",
+     "ini": 130.85,
+     "fim": 131.19,
+     "conf": 0.91
+    },
+    {
+     "p": "paquerando",
+     "ini": 131.19,
+     "fim": 131.77,
+     "conf": 0.99
+    },
+    {
+     "p": "faz",
+     "ini": 131.77,
+     "fim": 131.99,
+     "conf": 0.96
+    },
+    {
+     "p": "tempo",
+     "ini": 131.99,
+     "fim": 132.23,
+     "conf": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 133.11,
+   "fim": 134.35,
+   "texto": "passava pra mim pelo site",
+   "palavras": [
+    {
+     "p": "passava",
+     "ini": 133.11,
+     "fim": 133.63,
+     "conf": 0.68
+    },
+    {
+     "p": "pra",
+     "ini": 133.63,
+     "fim": 133.81,
+     "conf": 0.55
+    },
+    {
+     "p": "mim",
+     "ini": 133.81,
+     "fim": 133.95,
+     "conf": 0.94
+    },
+    {
+     "p": "pelo",
+     "ini": 133.95,
+     "fim": 134.05,
+     "conf": 0.93
+    },
+    {
+     "p": "site",
+     "ini": 134.05,
+     "fim": 134.35,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 134.93,
+   "fim": 136.85,
+   "texto": "e eu já estava vendo algumas",
+   "palavras": [
+    {
+     "p": "e",
+     "ini": 134.93,
+     "fim": 135.45,
+     "conf": 1.0
+    },
+    {
+     "p": "eu",
+     "ini": 135.45,
+     "fim": 135.93,
+     "conf": 1.0
+    },
+    {
+     "p": "já",
+     "ini": 135.93,
+     "fim": 136.19,
+     "conf": 1.0
+    },
+    {
+     "p": "estava",
+     "ini": 136.19,
+     "fim": 136.39,
+     "conf": 0.97
+    },
+    {
+     "p": "vendo",
+     "ini": 136.39,
+     "fim": 136.59,
+     "conf": 0.99
+    },
+    {
+     "p": "algumas",
+     "ini": 136.59,
+     "fim": 136.85,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 136.85,
+   "fim": 139.01,
+   "texto": "pessoas que eu sigo usando ela",
+   "palavras": [
+    {
+     "p": "pessoas",
+     "ini": 136.85,
+     "fim": 137.29,
+     "conf": 1.0
+    },
+    {
+     "p": "que",
+     "ini": 137.29,
+     "fim": 137.49,
+     "conf": 0.97
+    },
+    {
+     "p": "eu",
+     "ini": 137.49,
+     "fim": 137.55,
+     "conf": 0.99
+    },
+    {
+     "p": "sigo",
+     "ini": 137.55,
+     "fim": 137.91,
+     "conf": 0.89
+    },
+    {
+     "p": "usando",
+     "ini": 137.91,
+     "fim": 138.15,
+     "conf": 0.87
+    },
+    {
+     "p": "ela",
+     "ini": 138.15,
+     "fim": 139.01,
+     "conf": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 139.01,
+   "fim": 140.87,
+   "texto": "e eu entrei",
+   "palavras": [
+    {
+     "p": "e",
+     "ini": 139.01,
+     "fim": 140.03,
+     "conf": 0.99
+    },
+    {
+     "p": "eu",
+     "ini": 140.03,
+     "fim": 140.15,
+     "conf": 0.97
+    },
+    {
+     "p": "entrei",
+     "ini": 140.15,
+     "fim": 140.87,
+     "conf": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 140.87,
+   "fim": 141.49,
+   "texto": "na minha curiosidade",
+   "palavras": [
+    {
+     "p": "na",
+     "ini": 140.87,
+     "fim": 140.95,
+     "conf": 0.72
+    },
+    {
+     "p": "minha",
+     "ini": 140.95,
+     "fim": 141.07,
+     "conf": 0.22
+    },
+    {
+     "p": "curiosidade",
+     "ini": 141.07,
+     "fim": 141.49,
+     "conf": 0.95
+    }
+   ]
+  },
+  {
+   "ini": 142.57,
+   "fim": 144.43,
+   "texto": "O feedback do pessoal era bom",
+   "palavras": [
+    {
+     "p": "O",
+     "ini": 142.57,
+     "fim": 143.09,
+     "conf": 0.33
+    },
+    {
+     "p": "feedback",
+     "ini": 143.09,
+     "fim": 143.53,
+     "conf": 0.28
+    },
+    {
+     "p": "do",
+     "ini": 143.53,
+     "fim": 143.77,
+     "conf": 1.0
+    },
+    {
+     "p": "pessoal",
+     "ini": 143.77,
+     "fim": 144.03,
+     "conf": 1.0
+    },
+    {
+     "p": "era",
+     "ini": 144.03,
+     "fim": 144.23,
+     "conf": 1.0
+    },
+    {
+     "p": "bom",
+     "ini": 144.23,
+     "fim": 144.43,
+     "conf": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 144.43,
+   "fim": 146.57,
+   "texto": "O pessoal que tu viu usando ela",
+   "palavras": [
+    {
+     "p": "O",
+     "ini": 144.43,
+     "fim": 145.11,
+     "conf": 0.01
+    },
+    {
+     "p": "pessoal",
+     "ini": 145.11,
+     "fim": 145.71,
+     "conf": 1.0
+    },
+    {
+     "p": "que",
+     "ini": 145.71,
+     "fim": 145.87,
+     "conf": 1.0
+    },
+    {
+     "p": "tu",
+     "ini": 145.87,
+     "fim": 145.97,
+     "conf": 0.97
+    },
+    {
+     "p": "viu",
+     "ini": 145.97,
+     "fim": 146.15,
+     "conf": 0.99
+    },
+    {
+     "p": "usando",
+     "ini": 146.15,
+     "fim": 146.33,
+     "conf": 0.78
+    },
+    {
+     "p": "ela",
+     "ini": 146.33,
+     "fim": 146.57,
+     "conf": 0.74
+    }
+   ]
+  },
+  {
+   "ini": 146.57,
+   "fim": 148.65,
+   "texto": "Era mais musculação ou comida?",
+   "palavras": [
+    {
+     "p": "Era",
+     "ini": 146.57,
+     "fim": 146.77,
+     "conf": 0.33
+    },
+    {
+     "p": "mais",
+     "ini": 146.77,
+     "fim": 147.03,
+     "conf": 0.99
+    },
+    {
+     "p": "musculação",
+     "ini": 147.03,
+     "fim": 147.95,
+     "conf": 0.94
+    },
+    {
+     "p": "ou",
+     "ini": 147.95,
+     "fim": 148.29,
+     "conf": 0.95
+    },
+    {
+     "p": "comida?",
+     "ini": 148.29,
+     "fim": 148.65,
+     "conf": 0.54
+    }
+   ]
+  },
+  {
+   "ini": 149.45,
+   "fim": 150.53,
+   "texto": "Musculação e crossfit",
+   "palavras": [
+    {
+     "p": "Musculação",
+     "ini": 149.45,
+     "fim": 149.97,
+     "conf": 1.0
+    },
+    {
+     "p": "e",
+     "ini": 149.97,
+     "fim": 150.13,
+     "conf": 1.0
+    },
+    {
+     "p": "crossfit",
+     "ini": 150.13,
+     "fim": 150.53,
+     "conf": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 150.53,
+   "fim": 152.93,
+   "texto": "O pessoal que eu vi comprar",
+   "palavras": [
+    {
+     "p": "O",
+     "ini": 150.53,
+     "fim": 150.93,
+     "conf": 0.86
+    },
+    {
+     "p": "pessoal",
+     "ini": 150.93,
+     "fim": 152.17,
+     "conf": 1.0
+    },
+    {
+     "p": "que",
+     "ini": 152.17,
+     "fim": 152.41,
+     "conf": 1.0
+    },
+    {
+     "p": "eu",
+     "ini": 152.41,
+     "fim": 152.51,
+     "conf": 1.0
+    },
+    {
+     "p": "vi",
+     "ini": 152.51,
+     "fim": 152.63,
+     "conf": 0.99
+    },
+    {
+     "p": "comprar",
+     "ini": 152.63,
+     "fim": 152.93,
+     "conf": 0.93
+    }
+   ]
+  },
+  {
+   "ini": 152.93,
+   "fim": 153.95,
+   "texto": "E aí eu queria ver",
+   "palavras": [
+    {
+     "p": "E",
+     "ini": 152.93,
+     "fim": 153.15,
+     "conf": 0.99
+    },
+    {
+     "p": "aí",
+     "ini": 153.15,
+     "fim": 153.29,
+     "conf": 0.98
+    },
+    {
+     "p": "eu",
+     "ini": 153.29,
+     "fim": 153.45,
+     "conf": 0.99
+    },
+    {
+     "p": "queria",
+     "ini": 153.45,
+     "fim": 153.67,
+     "conf": 1.0
+    },
+    {
+     "p": "ver",
+     "ini": 153.67,
+     "fim": 153.95,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 153.95,
+   "fim": 155.97,
+   "texto": "Na beira se realmente",
+   "palavras": [
+    {
+     "p": "Na",
+     "ini": 153.95,
+     "fim": 154.49,
+     "conf": 0.41
+    },
+    {
+     "p": "beira",
+     "ini": 154.49,
+     "fim": 155.15,
+     "conf": 0.83
+    },
+    {
+     "p": "se",
+     "ini": 155.15,
+     "fim": 155.49,
+     "conf": 0.54
+    },
+    {
+     "p": "realmente",
+     "ini": 155.49,
+     "fim": 155.97,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 156.95,
+   "fim": 157.95,
+   "texto": "Faz juiz",
+   "palavras": [
+    {
+     "p": "Faz",
+     "ini": 156.95,
+     "fim": 157.47,
+     "conf": 0.97
+    },
+    {
+     "p": "juiz",
+     "ini": 157.47,
+     "fim": 157.95,
+     "conf": 0.84
+    }
+   ]
+  },
+  {
+   "ini": 157.95,
+   "fim": 160.31,
+   "texto": "O material e o preço",
+   "palavras": [
+    {
+     "p": "O",
+     "ini": 157.95,
+     "fim": 158.59,
+     "conf": 0.99
+    },
+    {
+     "p": "material",
+     "ini": 158.59,
+     "fim": 159.93,
+     "conf": 1.0
+    },
+    {
+     "p": "e",
+     "ini": 159.93,
+     "fim": 160.05,
+     "conf": 0.73
+    },
+    {
+     "p": "o",
+     "ini": 160.05,
+     "fim": 160.09,
+     "conf": 0.99
+    },
+    {
+     "p": "preço",
+     "ini": 160.09,
+     "fim": 160.31,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 160.31,
+   "fim": 162.29,
+   "texto": "Pronto, então tu vai falar isso agora",
+   "palavras": [
+    {
+     "p": "Pronto,",
+     "ini": 160.31,
+     "fim": 161.11,
+     "conf": 0.93
+    },
+    {
+     "p": "então",
+     "ini": 161.11,
+     "fim": 161.29,
+     "conf": 0.76
+    },
+    {
+     "p": "tu",
+     "ini": 161.29,
+     "fim": 161.49,
+     "conf": 0.93
+    },
+    {
+     "p": "vai",
+     "ini": 161.49,
+     "fim": 161.61,
+     "conf": 1.0
+    },
+    {
+     "p": "falar",
+     "ini": 161.61,
+     "fim": 161.85,
+     "conf": 1.0
+    },
+    {
+     "p": "isso",
+     "ini": 161.85,
+     "fim": 162.05,
+     "conf": 0.97
+    },
+    {
+     "p": "agora",
+     "ini": 162.05,
+     "fim": 162.29,
+     "conf": 0.88
+    }
+   ]
+  },
+  {
+   "ini": 162.29,
+   "fim": 164.53,
+   "texto": "Eu já tava",
+   "palavras": [
+    {
+     "p": "Eu",
+     "ini": 162.29,
+     "fim": 162.53,
+     "conf": 0.58
+    },
+    {
+     "p": "já",
+     "ini": 162.53,
+     "fim": 163.85,
+     "conf": 0.97
+    },
+    {
+     "p": "tava",
+     "ini": 163.85,
+     "fim": 164.53,
+     "conf": 0.65
+    }
+   ]
+  },
+  {
+   "ini": 164.53,
+   "fim": 165.43,
+   "texto": "Sacrando essa máquina",
+   "palavras": [
+    {
+     "p": "Sacrando",
+     "ini": 164.53,
+     "fim": 164.97,
+     "conf": 0.45
+    },
+    {
+     "p": "essa",
+     "ini": 164.97,
+     "fim": 165.15,
+     "conf": 0.98
+    },
+    {
+     "p": "máquina",
+     "ini": 165.15,
+     "fim": 165.43,
+     "conf": 0.96
+    }
+   ]
+  },
+  {
+   "ini": 167.39,
+   "fim": 168.85,
+   "texto": "Vinha muita gente comprando",
+   "palavras": [
+    {
+     "p": "Vinha",
+     "ini": 167.39,
+     "fim": 167.91,
+     "conf": 0.45
+    },
+    {
+     "p": "muita",
+     "ini": 167.91,
+     "fim": 168.05,
+     "conf": 0.99
+    },
+    {
+     "p": "gente",
+     "ini": 168.05,
+     "fim": 168.31,
+     "conf": 1.0
+    },
+    {
+     "p": "comprando",
+     "ini": 168.31,
+     "fim": 168.85,
+     "conf": 0.82
+    }
+   ]
+  },
+  {
+   "ini": 170.09,
+   "fim": 170.61,
+   "texto": "Aliás",
+   "palavras": [
+    {
+     "p": "Aliás",
+     "ini": 170.09,
+     "fim": 170.61,
+     "conf": 0.87
+    }
+   ]
+  },
+  {
+   "ini": 170.61,
+   "fim": 188.02,
+   "texto": "leg box já tá rodando é eu já tava procurando eu já tava querendo essas peças já um bom tempo",
+   "palavras": [
+    {
+     "p": "leg",
+     "ini": 170.61,
+     "fim": 170.79,
+     "conf": 0.19
+    },
+    {
+     "p": "box",
+     "ini": 170.79,
+     "fim": 171.15,
+     "conf": 0.46
+    },
+    {
+     "p": "já",
+     "ini": 171.15,
+     "fim": 171.75,
+     "conf": 0.09
+    },
+    {
+     "p": "tá",
+     "ini": 171.75,
+     "fim": 173.59,
+     "conf": 0.29
+    },
+    {
+     "p": "rodando",
+     "ini": 173.59,
+     "fim": 175.85,
+     "conf": 0.88
+    },
+    {
+     "p": "é",
+     "ini": 175.85,
+     "fim": 176.01,
+     "conf": 0.37
+    },
+    {
+     "p": "eu",
+     "ini": 176.01,
+     "fim": 176.53,
+     "conf": 0.42
+    },
+    {
+     "p": "já",
+     "ini": 176.53,
+     "fim": 179.15,
+     "conf": 0.99
+    },
+    {
+     "p": "tava",
+     "ini": 179.15,
+     "fim": 179.49,
+     "conf": 0.84
+    },
+    {
+     "p": "procurando",
+     "ini": 179.49,
+     "fim": 180.17,
+     "conf": 0.99
+    },
+    {
+     "p": "eu",
+     "ini": 180.17,
+     "fim": 180.53,
+     "conf": 0.3
+    },
+    {
+     "p": "já",
+     "ini": 180.53,
+     "fim": 182.25,
+     "conf": 0.93
+    },
+    {
+     "p": "tava",
+     "ini": 185.36,
+     "fim": 185.6,
+     "conf": 0.91
+    },
+    {
+     "p": "querendo",
+     "ini": 185.6,
+     "fim": 186.02,
+     "conf": 0.57
+    },
+    {
+     "p": "essas",
+     "ini": 186.02,
+     "fim": 186.24,
+     "conf": 0.77
+    },
+    {
+     "p": "peças",
+     "ini": 186.24,
+     "fim": 186.6,
+     "conf": 0.97
+    },
+    {
+     "p": "já",
+     "ini": 186.6,
+     "fim": 186.82,
+     "conf": 0.97
+    },
+    {
+     "p": "um",
+     "ini": 186.82,
+     "fim": 186.98,
+     "conf": 0.67
+    },
+    {
+     "p": "bom",
+     "ini": 186.98,
+     "fim": 187.3,
+     "conf": 1.0
+    },
+    {
+     "p": "tempo",
+     "ini": 187.3,
+     "fim": 188.02,
+     "conf": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 188.02,
+   "fim": 195.92,
+   "texto": "tá acabando os blogueiros que eu sei utilizando e aí eu disse peraí vamos ver na real no e cru",
+   "palavras": [
+    {
+     "p": "tá",
+     "ini": 188.02,
+     "fim": 188.4,
+     "conf": 0.68
+    },
+    {
+     "p": "acabando",
+     "ini": 188.4,
+     "fim": 188.78,
+     "conf": 0.4
+    },
+    {
+     "p": "os",
+     "ini": 188.78,
+     "fim": 189.04,
+     "conf": 0.1
+    },
+    {
+     "p": "blogueiros",
+     "ini": 189.04,
+     "fim": 189.5,
+     "conf": 0.58
+    },
+    {
+     "p": "que",
+     "ini": 189.5,
+     "fim": 189.68,
+     "conf": 0.58
+    },
+    {
+     "p": "eu",
+     "ini": 189.68,
+     "fim": 189.76,
+     "conf": 0.91
+    },
+    {
+     "p": "sei",
+     "ini": 189.76,
+     "fim": 189.92,
+     "conf": 0.52
+    },
+    {
+     "p": "utilizando",
+     "ini": 189.92,
+     "fim": 190.76,
+     "conf": 0.8
+    },
+    {
+     "p": "e",
+     "ini": 190.76,
+     "fim": 191.56,
+     "conf": 0.62
+    },
+    {
+     "p": "aí",
+     "ini": 191.56,
+     "fim": 191.9,
+     "conf": 0.99
+    },
+    {
+     "p": "eu",
+     "ini": 191.9,
+     "fim": 192.18,
+     "conf": 0.98
+    },
+    {
+     "p": "disse",
+     "ini": 192.18,
+     "fim": 192.38,
+     "conf": 0.77
+    },
+    {
+     "p": "peraí",
+     "ini": 192.38,
+     "fim": 192.76,
+     "conf": 0.66
+    },
+    {
+     "p": "vamos",
+     "ini": 192.76,
+     "fim": 193.08,
+     "conf": 0.84
+    },
+    {
+     "p": "ver",
+     "ini": 193.08,
+     "fim": 193.52,
+     "conf": 0.99
+    },
+    {
+     "p": "na",
+     "ini": 193.52,
+     "fim": 194.7,
+     "conf": 0.9
+    },
+    {
+     "p": "real",
+     "ini": 194.7,
+     "fim": 195.1,
+     "conf": 0.96
+    },
+    {
+     "p": "no",
+     "ini": 195.1,
+     "fim": 195.52,
+     "conf": 0.74
+    },
+    {
+     "p": "e",
+     "ini": 195.52,
+     "fim": 195.7,
+     "conf": 0.41
+    },
+    {
+     "p": "cru",
+     "ini": 195.7,
+     "fim": 195.92,
+     "conf": 0.54
+    }
+   ]
+  },
+  {
+   "ini": 195.92,
+   "fim": 197.4,
+   "texto": "cru, aproveitei uma promo",
+   "palavras": [
+    {
+     "p": "cru,",
+     "ini": 195.92,
+     "fim": 196.0,
+     "conf": 0.18
+    },
+    {
+     "p": "aproveitei",
+     "ini": 196.06,
+     "fim": 196.78,
+     "conf": 1.0
+    },
+    {
+     "p": "uma",
+     "ini": 196.78,
+     "fim": 196.94,
+     "conf": 1.0
+    },
+    {
+     "p": "promo",
+     "ini": 196.94,
+     "fim": 197.4,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 197.4,
+   "fim": 199.44,
+   "texto": "que já estava no",
+   "palavras": [
+    {
+     "p": "que",
+     "ini": 197.4,
+     "fim": 197.8,
+     "conf": 0.99
+    },
+    {
+     "p": "já",
+     "ini": 197.8,
+     "fim": 198.02,
+     "conf": 1.0
+    },
+    {
+     "p": "estava",
+     "ini": 198.02,
+     "fim": 198.64,
+     "conf": 1.0
+    },
+    {
+     "p": "no",
+     "ini": 198.64,
+     "fim": 199.44,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 199.44,
+   "fim": 201.56,
+   "texto": "site da Legbox. E aí",
+   "palavras": [
+    {
+     "p": "site",
+     "ini": 199.44,
+     "fim": 199.88,
+     "conf": 1.0
+    },
+    {
+     "p": "da",
+     "ini": 199.88,
+     "fim": 200.12,
+     "conf": 1.0
+    },
+    {
+     "p": "Legbox.",
+     "ini": 200.12,
+     "fim": 200.72,
+     "conf": 0.93
+    },
+    {
+     "p": "E",
+     "ini": 200.98,
+     "fim": 201.42,
+     "conf": 0.99
+    },
+    {
+     "p": "aí",
+     "ini": 201.42,
+     "fim": 201.56,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 201.56,
+   "fim": 202.92,
+   "texto": "eu disse, eu vou ver se realmente",
+   "palavras": [
+    {
+     "p": "eu",
+     "ini": 201.56,
+     "fim": 201.7,
+     "conf": 0.78
+    },
+    {
+     "p": "disse,",
+     "ini": 201.7,
+     "fim": 201.82,
+     "conf": 0.99
+    },
+    {
+     "p": "eu",
+     "ini": 201.86,
+     "fim": 201.96,
+     "conf": 1.0
+    },
+    {
+     "p": "vou",
+     "ini": 201.96,
+     "fim": 202.1,
+     "conf": 1.0
+    },
+    {
+     "p": "ver",
+     "ini": 202.1,
+     "fim": 202.3,
+     "conf": 1.0
+    },
+    {
+     "p": "se",
+     "ini": 202.3,
+     "fim": 202.42,
+     "conf": 1.0
+    },
+    {
+     "p": "realmente",
+     "ini": 202.42,
+     "fim": 202.92,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 203.8,
+   "fim": 205.46,
+   "texto": "é válido aquilo tudo que a gente",
+   "palavras": [
+    {
+     "p": "é",
+     "ini": 203.8,
+     "fim": 204.24,
+     "conf": 1.0
+    },
+    {
+     "p": "válido",
+     "ini": 204.24,
+     "fim": 204.64,
+     "conf": 1.0
+    },
+    {
+     "p": "aquilo",
+     "ini": 204.64,
+     "fim": 204.84,
+     "conf": 0.99
+    },
+    {
+     "p": "tudo",
+     "ini": 204.84,
+     "fim": 205.12,
+     "conf": 1.0
+    },
+    {
+     "p": "que",
+     "ini": 205.12,
+     "fim": 205.28,
+     "conf": 1.0
+    },
+    {
+     "p": "a",
+     "ini": 205.28,
+     "fim": 205.36,
+     "conf": 1.0
+    },
+    {
+     "p": "gente",
+     "ini": 205.36,
+     "fim": 205.46,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 205.46,
+   "fim": 207.42,
+   "texto": "escuta, né? Eu mesma só acredito, né,",
+   "palavras": [
+    {
+     "p": "escuta,",
+     "ini": 205.46,
+     "fim": 205.84,
+     "conf": 0.95
+    },
+    {
+     "p": "né?",
+     "ini": 205.94,
+     "fim": 206.02,
+     "conf": 0.99
+    },
+    {
+     "p": "Eu",
+     "ini": 206.1,
+     "fim": 206.34,
+     "conf": 1.0
+    },
+    {
+     "p": "mesma",
+     "ini": 206.34,
+     "fim": 206.58,
+     "conf": 0.8
+    },
+    {
+     "p": "só",
+     "ini": 206.58,
+     "fim": 206.76,
+     "conf": 0.99
+    },
+    {
+     "p": "acredito,",
+     "ini": 206.76,
+     "fim": 207.26,
+     "conf": 1.0
+    },
+    {
+     "p": "né,",
+     "ini": 207.26,
+     "fim": 207.42,
+     "conf": 0.76
+    }
+   ]
+  },
+  {
+   "ini": 207.48,
+   "fim": 209.74,
+   "texto": "amiga? Aliás, Legbox,",
+   "palavras": [
+    {
+     "p": "amiga?",
+     "ini": 207.48,
+     "fim": 207.64,
+     "conf": 0.48
+    },
+    {
+     "p": "Aliás,",
+     "ini": 208.66,
+     "fim": 209.1,
+     "conf": 1.0
+    },
+    {
+     "p": "Legbox,",
+     "ini": 209.12,
+     "fim": 209.74,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 209.8,
+   "fim": 211.4,
+   "texto": "por favor, estamos por aqui, viu?",
+   "palavras": [
+    {
+     "p": "por",
+     "ini": 209.8,
+     "fim": 210.08,
+     "conf": 1.0
+    },
+    {
+     "p": "favor,",
+     "ini": 210.08,
+     "fim": 210.42,
+     "conf": 1.0
+    },
+    {
+     "p": "estamos",
+     "ini": 210.5,
+     "fim": 210.7,
+     "conf": 0.99
+    },
+    {
+     "p": "por",
+     "ini": 210.7,
+     "fim": 211.02,
+     "conf": 1.0
+    },
+    {
+     "p": "aqui,",
+     "ini": 211.02,
+     "fim": 211.24,
+     "conf": 1.0
+    },
+    {
+     "p": "viu?",
+     "ini": 211.3,
+     "fim": 211.4,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 211.56,
+   "fim": 212.52,
+   "texto": "Aceitamos só pra você.",
+   "palavras": [
+    {
+     "p": "Aceitamos",
+     "ini": 211.56,
+     "fim": 212.0,
+     "conf": 0.82
+    },
+    {
+     "p": "só",
+     "ini": 212.0,
+     "fim": 212.18,
+     "conf": 0.51
+    },
+    {
+     "p": "pra",
+     "ini": 212.18,
+     "fim": 212.3,
+     "conf": 0.69
+    },
+    {
+     "p": "você.",
+     "ini": 212.3,
+     "fim": 212.52,
+     "conf": 0.39
+    }
+   ]
+  },
+  {
+   "ini": 213.02,
+   "fim": 213.96,
+   "texto": "Você vai abrir?",
+   "palavras": [
+    {
+     "p": "Você",
+     "ini": 213.02,
+     "fim": 213.46,
+     "conf": 0.32
+    },
+    {
+     "p": "vai",
+     "ini": 213.46,
+     "fim": 213.62,
+     "conf": 0.99
+    },
+    {
+     "p": "abrir?",
+     "ini": 213.62,
+     "fim": 213.96,
+     "conf": 0.36
+    }
+   ]
+  },
+  {
+   "ini": 214.82,
+   "fim": 216.64,
+   "texto": "Você vai falar do material, né?",
+   "palavras": [
+    {
+     "p": "Você",
+     "ini": 214.82,
+     "fim": 215.26,
+     "conf": 0.86
+    },
+    {
+     "p": "vai",
+     "ini": 215.26,
+     "fim": 215.52,
+     "conf": 1.0
+    },
+    {
+     "p": "falar",
+     "ini": 215.52,
+     "fim": 215.76,
+     "conf": 1.0
+    },
+    {
+     "p": "do",
+     "ini": 215.76,
+     "fim": 215.98,
+     "conf": 0.98
+    },
+    {
+     "p": "material,",
+     "ini": 215.98,
+     "fim": 216.32,
+     "conf": 1.0
+    },
+    {
+     "p": "né?",
+     "ini": 216.48,
+     "fim": 216.64,
+     "conf": 0.38
+    }
+   ]
+  },
+  {
+   "ini": 217.7,
+   "fim": 219.24,
+   "texto": "Abrindo junto aqui com vocês,",
+   "palavras": [
+    {
+     "p": "Abrindo",
+     "ini": 217.7,
+     "fim": 218.14,
+     "conf": 0.99
+    },
+    {
+     "p": "junto",
+     "ini": 218.14,
+     "fim": 218.34,
+     "conf": 1.0
+    },
+    {
+     "p": "aqui",
+     "ini": 218.34,
+     "fim": 218.64,
+     "conf": 1.0
+    },
+    {
+     "p": "com",
+     "ini": 218.64,
+     "fim": 218.82,
+     "conf": 1.0
+    },
+    {
+     "p": "vocês,",
+     "ini": 218.82,
+     "fim": 219.24,
+     "conf": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 219.9,
+   "fim": 221.56,
+   "texto": "bora ver a nossa primeira impressão",
+   "palavras": [
+    {
+     "p": "bora",
+     "ini": 219.9,
+     "fim": 220.12,
+     "conf": 0.8
+    },
+    {
+     "p": "ver",
+     "ini": 220.12,
+     "fim": 220.4,
+     "conf": 1.0
+    },
+    {
+     "p": "a",
+     "ini": 220.4,
+     "fim": 220.5,
+     "conf": 0.96
+    },
+    {
+     "p": "nossa",
+     "ini": 220.5,
+     "fim": 220.66,
+     "conf": 1.0
+    },
+    {
+     "p": "primeira",
+     "ini": 220.66,
+     "fim": 220.98,
+     "conf": 1.0
+    },
+    {
+     "p": "impressão",
+     "ini": 220.98,
+     "fim": 221.56,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 221.56,
+   "fim": 222.4,
+   "texto": "do material.",
+   "palavras": [
+    {
+     "p": "do",
+     "ini": 221.56,
+     "fim": 221.66,
+     "conf": 0.99
+    },
+    {
+     "p": "material.",
+     "ini": 221.66,
+     "fim": 222.4,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 223.34,
+   "fim": 225.44,
+   "texto": "Eu amei esse conjuntinho quando eu vi,",
+   "palavras": [
+    {
+     "p": "Eu",
+     "ini": 223.34,
+     "fim": 223.78,
+     "conf": 1.0
+    },
+    {
+     "p": "amei",
+     "ini": 223.78,
+     "fim": 224.22,
+     "conf": 1.0
+    },
+    {
+     "p": "esse",
+     "ini": 224.22,
+     "fim": 224.4,
+     "conf": 1.0
+    },
+    {
+     "p": "conjuntinho",
+     "ini": 224.4,
+     "fim": 224.98,
+     "conf": 0.98
+    },
+    {
+     "p": "quando",
+     "ini": 224.98,
+     "fim": 225.16,
+     "conf": 0.88
+    },
+    {
+     "p": "eu",
+     "ini": 225.16,
+     "fim": 225.3,
+     "conf": 1.0
+    },
+    {
+     "p": "vi,",
+     "ini": 225.3,
+     "fim": 225.44,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 225.44,
+   "fim": 227.18,
+   "texto": "que é o de banania",
+   "palavras": [
+    {
+     "p": "que",
+     "ini": 225.44,
+     "fim": 225.58,
+     "conf": 0.14
+    },
+    {
+     "p": "é",
+     "ini": 225.58,
+     "fim": 226.5,
+     "conf": 0.95
+    },
+    {
+     "p": "o",
+     "ini": 226.5,
+     "fim": 226.6,
+     "conf": 0.77
+    },
+    {
+     "p": "de",
+     "ini": 226.6,
+     "fim": 226.72,
+     "conf": 0.99
+    },
+    {
+     "p": "bananinha.",
+     "ini": 226.72,
+     "fim": 227.18,
+     "conf": 0.73
+    }
+   ]
+  },
+  {
+   "ini": 228.68,
+   "fim": 229.76,
+   "texto": "gente, ai",
+   "palavras": [
+    {
+     "p": "gente,",
+     "ini": 228.68,
+     "fim": 229.16,
+     "conf": 0.06
+    },
+    {
+     "p": "ai",
+     "ini": 229.42,
+     "fim": 229.76,
+     "conf": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 230.82,
+   "fim": 231.3,
+   "texto": "ó",
+   "palavras": [
+    {
+     "p": "ó",
+     "ini": 230.82,
+     "fim": 231.3,
+     "conf": 0.94
+    }
+   ]
+  },
+  {
+   "ini": 233.4,
+   "fim": 234.8,
+   "texto": "na parte de cima",
+   "palavras": [
+    {
+     "p": "na",
+     "ini": 233.4,
+     "fim": 233.88,
+     "conf": 0.9
+    },
+    {
+     "p": "parte",
+     "ini": 233.88,
+     "fim": 234.36,
+     "conf": 1.0
+    },
+    {
+     "p": "de",
+     "ini": 234.36,
+     "fim": 234.52,
+     "conf": 1.0
+    },
+    {
+     "p": "cima",
+     "ini": 234.52,
+     "fim": 234.8,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 234.8,
+   "fim": 235.92,
+   "texto": "já é o meu forro, tá?",
+   "palavras": [
+    {
+     "p": "já",
+     "ini": 234.8,
+     "fim": 235.1,
+     "conf": 0.78
+    },
+    {
+     "p": "é",
+     "ini": 235.1,
+     "fim": 235.24,
+     "conf": 0.73
+    },
+    {
+     "p": "o",
+     "ini": 235.24,
+     "fim": 235.4,
+     "conf": 0.72
+    },
+    {
+     "p": "meu",
+     "ini": 235.4,
+     "fim": 235.44,
+     "conf": 0.97
+    },
+    {
+     "p": "forro,",
+     "ini": 235.44,
+     "fim": 235.8,
+     "conf": 0.99
+    },
+    {
+     "p": "tá?",
+     "ini": 235.8,
+     "fim": 235.92,
+     "conf": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 236.04,
+   "fim": 237.68,
+   "texto": "ele é forro duplo, ó",
+   "palavras": [
+    {
+     "p": "ele",
+     "ini": 236.04,
+     "fim": 236.44,
+     "conf": 0.85
+    },
+    {
+     "p": "é",
+     "ini": 236.44,
+     "fim": 236.58,
+     "conf": 1.0
+    },
+    {
+     "p": "forro",
+     "ini": 236.58,
+     "fim": 236.96,
+     "conf": 1.0
+    },
+    {
+     "p": "duplo,",
+     "ini": 236.96,
+     "fim": 237.34,
+     "conf": 1.0
+    },
+    {
+     "p": "ó",
+     "ini": 237.4,
+     "fim": 237.68,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 238.88,
+   "fim": 240.98,
+   "texto": "então não fica apagando o peitinho",
+   "palavras": [
+    {
+     "p": "então",
+     "ini": 238.88,
+     "fim": 239.36,
+     "conf": 1.0
+    },
+    {
+     "p": "não",
+     "ini": 239.36,
+     "fim": 239.74,
+     "conf": 0.99
+    },
+    {
+     "p": "fica",
+     "ini": 239.74,
+     "fim": 240.08,
+     "conf": 1.0
+    },
+    {
+     "p": "marcando",
+     "ini": 240.08,
+     "fim": 240.52,
+     "conf": 0.99
+    },
+    {
+     "p": "o",
+     "ini": 240.52,
+     "fim": 240.58,
+     "conf": 0.96
+    },
+    {
+     "p": "peitinho",
+     "ini": 240.58,
+     "fim": 240.98,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 240.98,
+   "fim": 242.24,
+   "texto": "graças a Deus, tá?",
+   "palavras": [
+    {
+     "p": "graças",
+     "ini": 240.98,
+     "fim": 241.44,
+     "conf": 0.64
+    },
+    {
+     "p": "a",
+     "ini": 241.44,
+     "fim": 241.58,
+     "conf": 1.0
+    },
+    {
+     "p": "Deus,",
+     "ini": 241.58,
+     "fim": 241.86,
+     "conf": 0.99
+    },
+    {
+     "p": "tá?",
+     "ini": 242.08,
+     "fim": 242.24,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 242.82,
+   "fim": 244.38,
+   "texto": "ele tem um forro bem",
+   "palavras": [
+    {
+     "p": "ele",
+     "ini": 242.82,
+     "fim": 243.3,
+     "conf": 0.99
+    },
+    {
+     "p": "tem",
+     "ini": 243.3,
+     "fim": 243.54,
+     "conf": 1.0
+    },
+    {
+     "p": "um",
+     "ini": 243.54,
+     "fim": 243.66,
+     "conf": 0.83
+    },
+    {
+     "p": "forro",
+     "ini": 243.66,
+     "fim": 243.96,
+     "conf": 1.0
+    },
+    {
+     "p": "bem",
+     "ini": 243.96,
+     "fim": 244.38,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 245.38,
+   "fim": 247.08,
+   "texto": "reforçado, tá? na parte do bucho",
+   "palavras": [
+    {
+     "p": "reforçado,",
+     "ini": 245.38,
+     "fim": 245.86,
+     "conf": 0.9
+    },
+    {
+     "p": "tá?",
+     "ini": 245.88,
+     "fim": 246.02,
+     "conf": 1.0
+    },
+    {
+     "p": "na",
+     "ini": 246.1,
+     "fim": 246.24,
+     "conf": 0.96
+    },
+    {
+     "p": "parte",
+     "ini": 246.24,
+     "fim": 246.48,
+     "conf": 1.0
+    },
+    {
+     "p": "do",
+     "ini": 246.48,
+     "fim": 246.66,
+     "conf": 1.0
+    },
+    {
+     "p": "bucho",
+     "ini": 246.66,
+     "fim": 247.08,
+     "conf": 0.88
+    }
+   ]
+  },
+  {
+   "ini": 247.08,
+   "fim": 247.84,
+   "texto": "e aqui também",
+   "palavras": [
+    {
+     "p": "e",
+     "ini": 247.08,
+     "fim": 247.26,
+     "conf": 0.95
+    },
+    {
+     "p": "aqui",
+     "ini": 247.26,
+     "fim": 247.5,
+     "conf": 1.0
+    },
+    {
+     "p": "também",
+     "ini": 247.5,
+     "fim": 247.84,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 248.7,
+   "fim": 250.94,
+   "texto": "gostei demais, vamos provar pra ver se fica transparente",
+   "palavras": [
+    {
+     "p": "gostei",
+     "ini": 248.7,
+     "fim": 249.18,
+     "conf": 0.96
+    },
+    {
+     "p": "demais,",
+     "ini": 249.18,
+     "fim": 249.38,
+     "conf": 1.0
+    },
+    {
+     "p": "vamos",
+     "ini": 249.48,
+     "fim": 249.58,
+     "conf": 0.99
+    },
+    {
+     "p": "provar",
+     "ini": 249.58,
+     "fim": 249.92,
+     "conf": 0.78
+    },
+    {
+     "p": "pra",
+     "ini": 249.92,
+     "fim": 250.02,
+     "conf": 0.94
+    },
+    {
+     "p": "ver",
+     "ini": 250.02,
+     "fim": 250.1,
+     "conf": 1.0
+    },
+    {
+     "p": "se",
+     "ini": 250.1,
+     "fim": 250.2,
+     "conf": 1.0
+    },
+    {
+     "p": "fica",
+     "ini": 250.2,
+     "fim": 250.32,
+     "conf": 1.0
+    },
+    {
+     "p": "transparente",
+     "ini": 250.32,
+     "fim": 250.94,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 250.94,
+   "fim": 251.48,
+   "texto": "se não fica",
+   "palavras": [
+    {
+     "p": "se",
+     "ini": 250.94,
+     "fim": 251.08,
+     "conf": 0.9
+    },
+    {
+     "p": "não",
+     "ini": 251.08,
+     "fim": 251.22,
+     "conf": 1.0
+    },
+    {
+     "p": "fica",
+     "ini": 251.22,
+     "fim": 251.48,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 251.48,
+   "fim": 251.6,
+   "texto": "Obrigada.",
+   "palavras": [
+    {
+     "p": "Obrigada.",
+     "ini": 251.48,
+     "fim": 251.6,
+     "conf": 0.71
+    }
+   ]
+  }
+ ]
+}

@@ -100,6 +100,7 @@ h1{{font-family:var(--display);font-weight:600;font-size:clamp(28px,4vw,40px);ma
   <div class="cabdias"><span>seg</span><span>ter</span><span>qua</span><span>qui</span><span>sex</span><span>sáb</span><span>dom</span></div>
   <div class="semana">{"".join(celulas)}</div>
   <ul class="lista">{"".join(lista)}</ul>
+  <div class="aviso"><p><b>Ajuste de 20/11:</b> não saíram o reels do clareamento caseiro (11/11), o Dia do Diabetes (14/11) e o feedback da colaboradora (15/11): o computador estava desligado. O feedback foi pra 21/11, e o espaço entre os dentes andou (reels 23/11, carrossel 25/11).</p></div>
   <div class="aviso"><p><b>Ajuste de 03/11:</b> o Novembro Azul não saiu em 01/11 (o computador estava em suspensão) e foi publicado em 03/11; o reels da noiva foi pra 04/11. O resto ficou igual.</p></div>
   <div class="aviso"><p><b>Dezembro está com 7 posts no feed:</b> três vídeos gravados em setembro e as datas de 05, 08, 25 e 31/12.</p></div>
 </main>

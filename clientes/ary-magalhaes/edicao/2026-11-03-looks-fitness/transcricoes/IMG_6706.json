@@ -1,0 +1,500 @@
+{
+ "arquivo": "IMG_6706",
+ "duracao": 27.33,
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 0.22,
+   "texto": "Bora!",
+   "palavras": [
+    {
+     "p": "Bora!",
+     "ini": 0.0,
+     "fim": 0.22,
+     "conf": 0.58
+    }
+   ]
+  },
+  {
+   "ini": 1.98,
+   "fim": 6.54,
+   "texto": "E eu já tô toda amostradinha, que eu já amei esse look, que é isso em Brasil, por",
+   "palavras": [
+    {
+     "p": "E",
+     "ini": 1.98,
+     "fim": 2.34,
+     "conf": 0.99
+    },
+    {
+     "p": "eu",
+     "ini": 2.34,
+     "fim": 2.46,
+     "conf": 1.0
+    },
+    {
+     "p": "já",
+     "ini": 2.46,
+     "fim": 2.56,
+     "conf": 1.0
+    },
+    {
+     "p": "tô",
+     "ini": 2.56,
+     "fim": 2.68,
+     "conf": 0.72
+    },
+    {
+     "p": "toda",
+     "ini": 2.68,
+     "fim": 2.86,
+     "conf": 1.0
+    },
+    {
+     "p": "amostradinha,",
+     "ini": 2.86,
+     "fim": 3.56,
+     "conf": 0.82
+    },
+    {
+     "p": "que",
+     "ini": 3.56,
+     "fim": 3.68,
+     "conf": 0.6
+    },
+    {
+     "p": "eu",
+     "ini": 3.68,
+     "fim": 3.78,
+     "conf": 1.0
+    },
+    {
+     "p": "já",
+     "ini": 3.78,
+     "fim": 3.9,
+     "conf": 1.0
+    },
+    {
+     "p": "amei",
+     "ini": 3.9,
+     "fim": 4.62,
+     "conf": 1.0
+    },
+    {
+     "p": "esse",
+     "ini": 4.62,
+     "fim": 4.88,
+     "conf": 1.0
+    },
+    {
+     "p": "look,",
+     "ini": 4.88,
+     "fim": 5.16,
+     "conf": 1.0
+    },
+    {
+     "p": "que",
+     "ini": 5.3,
+     "fim": 5.44,
+     "conf": 0.99
+    },
+    {
+     "p": "é",
+     "ini": 5.44,
+     "fim": 5.54,
+     "conf": 1.0
+    },
+    {
+     "p": "isso",
+     "ini": 5.54,
+     "fim": 5.74,
+     "conf": 0.75
+    },
+    {
+     "p": "em",
+     "ini": 5.74,
+     "fim": 5.9,
+     "conf": 0.78
+    },
+    {
+     "p": "Brasil,",
+     "ini": 5.9,
+     "fim": 6.24,
+     "conf": 1.0
+    },
+    {
+     "p": "por",
+     "ini": 6.42,
+     "fim": 6.54,
+     "conf": 0.89
+    }
+   ]
+  },
+  {
+   "ini": 6.54,
+   "fim": 7.22,
+   "texto": "Nossa Senhora.",
+   "palavras": [
+    {
+     "p": "Nossa",
+     "ini": 6.54,
+     "fim": 6.72,
+     "conf": 0.96
+    },
+    {
+     "p": "Senhora.",
+     "ini": 6.72,
+     "fim": 7.22,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 8.4,
+   "fim": 13.72,
+   "texto": "Ó, gente, isso aqui pra um treino de braço, com esse ombro de fora, ô Jesus, só Jesus",
+   "palavras": [
+    {
+     "p": "Ó,",
+     "ini": 8.4,
+     "fim": 8.76,
+     "conf": 0.91
+    },
+    {
+     "p": "gente,",
+     "ini": 8.76,
+     "fim": 9.12,
+     "conf": 1.0
+    },
+    {
+     "p": "isso",
+     "ini": 9.2,
+     "fim": 9.34,
+     "conf": 0.99
+    },
+    {
+     "p": "aqui",
+     "ini": 9.34,
+     "fim": 9.48,
+     "conf": 1.0
+    },
+    {
+     "p": "pra",
+     "ini": 9.48,
+     "fim": 9.62,
+     "conf": 0.94
+    },
+    {
+     "p": "um",
+     "ini": 9.62,
+     "fim": 9.72,
+     "conf": 1.0
+    },
+    {
+     "p": "treino",
+     "ini": 9.72,
+     "fim": 10.04,
+     "conf": 1.0
+    },
+    {
+     "p": "de",
+     "ini": 10.04,
+     "fim": 10.18,
+     "conf": 1.0
+    },
+    {
+     "p": "braço,",
+     "ini": 10.18,
+     "fim": 10.66,
+     "conf": 0.99
+    },
+    {
+     "p": "com",
+     "ini": 10.66,
+     "fim": 10.78,
+     "conf": 1.0
+    },
+    {
+     "p": "esse",
+     "ini": 10.78,
+     "fim": 10.92,
+     "conf": 1.0
+    },
+    {
+     "p": "ombro",
+     "ini": 10.92,
+     "fim": 11.3,
+     "conf": 1.0
+    },
+    {
+     "p": "de",
+     "ini": 11.3,
+     "fim": 11.44,
+     "conf": 1.0
+    },
+    {
+     "p": "fora,",
+     "ini": 11.44,
+     "fim": 11.8,
+     "conf": 1.0
+    },
+    {
+     "p": "ô",
+     "ini": 12.02,
+     "fim": 12.5,
+     "conf": 0.7
+    },
+    {
+     "p": "Jesus,",
+     "ini": 12.5,
+     "fim": 13.0,
+     "conf": 0.87
+    },
+    {
+     "p": "só",
+     "ini": 13.26,
+     "fim": 13.46,
+     "conf": 1.0
+    },
+    {
+     "p": "Jesus",
+     "ini": 13.46,
+     "fim": 13.72,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 13.72,
+   "fim": 15.46,
+   "texto": "na causa, já amei, viu?",
+   "palavras": [
+    {
+     "p": "na",
+     "ini": 13.72,
+     "fim": 13.96,
+     "conf": 0.68
+    },
+    {
+     "p": "causa,",
+     "ini": 13.96,
+     "fim": 14.22,
+     "conf": 0.92
+    },
+    {
+     "p": "já",
+     "ini": 14.32,
+     "fim": 14.46,
+     "conf": 0.99
+    },
+    {
+     "p": "amei,",
+     "ini": 14.46,
+     "fim": 15.3,
+     "conf": 0.97
+    },
+    {
+     "p": "viu?",
+     "ini": 15.3,
+     "fim": 15.46,
+     "conf": 0.87
+    }
+   ]
+  },
+  {
+   "ini": 16.0,
+   "fim": 18.54,
+   "texto": "Daqui eu já amei, eu já gostei da estampa.",
+   "palavras": [
+    {
+     "p": "Daqui",
+     "ini": 16.0,
+     "fim": 16.36,
+     "conf": 0.99
+    },
+    {
+     "p": "eu",
+     "ini": 16.36,
+     "fim": 16.48,
+     "conf": 0.93
+    },
+    {
+     "p": "já",
+     "ini": 16.48,
+     "fim": 16.66,
+     "conf": 1.0
+    },
+    {
+     "p": "amei,",
+     "ini": 16.66,
+     "fim": 16.94,
+     "conf": 1.0
+    },
+    {
+     "p": "eu",
+     "ini": 16.96,
+     "fim": 17.06,
+     "conf": 0.98
+    },
+    {
+     "p": "já",
+     "ini": 17.06,
+     "fim": 17.18,
+     "conf": 1.0
+    },
+    {
+     "p": "gostei",
+     "ini": 17.18,
+     "fim": 18.02,
+     "conf": 1.0
+    },
+    {
+     "p": "da",
+     "ini": 18.02,
+     "fim": 18.14,
+     "conf": 0.93
+    },
+    {
+     "p": "estampa.",
+     "ini": 18.14,
+     "fim": 18.54,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 19.16,
+   "fim": 21.82,
+   "texto": "E aí depois de vestida, aí detalhe, tá?",
+   "palavras": [
+    {
+     "p": "E",
+     "ini": 19.16,
+     "fim": 19.52,
+     "conf": 1.0
+    },
+    {
+     "p": "aí",
+     "ini": 19.52,
+     "fim": 19.72,
+     "conf": 1.0
+    },
+    {
+     "p": "depois",
+     "ini": 19.72,
+     "fim": 20.08,
+     "conf": 0.2
+    },
+    {
+     "p": "de",
+     "ini": 20.08,
+     "fim": 20.26,
+     "conf": 1.0
+    },
+    {
+     "p": "vestida,",
+     "ini": 20.26,
+     "fim": 20.8,
+     "conf": 1.0
+    },
+    {
+     "p": "aí",
+     "ini": 20.88,
+     "fim": 21.12,
+     "conf": 0.91
+    },
+    {
+     "p": "detalhe,",
+     "ini": 21.12,
+     "fim": 21.68,
+     "conf": 1.0
+    },
+    {
+     "p": "tá?",
+     "ini": 21.68,
+     "fim": 21.82,
+     "conf": 0.84
+    }
+   ]
+  },
+  {
+   "ini": 21.88,
+   "fim": 25.54,
+   "texto": "Não tem a costura aqui embaixo, então a mamô não marca, amei.",
+   "palavras": [
+    {
+     "p": "Não",
+     "ini": 21.88,
+     "fim": 21.98,
+     "conf": 1.0
+    },
+    {
+     "p": "tem",
+     "ini": 21.98,
+     "fim": 22.22,
+     "conf": 1.0
+    },
+    {
+     "p": "a",
+     "ini": 22.22,
+     "fim": 22.34,
+     "conf": 1.0
+    },
+    {
+     "p": "costura",
+     "ini": 22.34,
+     "fim": 22.8,
+     "conf": 1.0
+    },
+    {
+     "p": "aqui",
+     "ini": 22.8,
+     "fim": 22.94,
+     "conf": 1.0
+    },
+    {
+     "p": "embaixo,",
+     "ini": 22.94,
+     "fim": 23.2,
+     "conf": 1.0
+    },
+    {
+     "p": "então",
+     "ini": 23.3,
+     "fim": 23.46,
+     "conf": 1.0
+    },
+    {
+     "p": "",
+     "ini": 23.46,
+     "fim": 23.54,
+     "conf": 0.35
+    },
+    {
+     "p": "",
+     "ini": 23.54,
+     "fim": 23.74,
+     "conf": 0.61
+    },
+    {
+     "p": "não",
+     "ini": 23.74,
+     "fim": 23.84,
+     "conf": 0.99
+    },
+    {
+     "p": "marca,",
+     "ini": 23.84,
+     "fim": 24.34,
+     "conf": 1.0
+    },
+    {
+     "p": "amei.",
+     "ini": 24.5,
+     "fim": 25.54,
+     "conf": 0.72
+    }
+   ]
+  }
+ ]
+}

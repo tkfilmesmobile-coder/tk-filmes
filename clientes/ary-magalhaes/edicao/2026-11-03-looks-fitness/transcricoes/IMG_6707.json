@@ -1,0 +1,121 @@
+{
+ "arquivo": "IMG_6707",
+ "duracao": 17.39,
+ "segmentos": [
+  {
+   "ini": 0.94,
+   "fim": 6.22,
+   "texto": "O que você achou desse vídeo? Deixe seu like, compartilhe com seus amigos e se inscreva no canal.",
+   "palavras": [
+    {
+     "p": "O",
+     "ini": 0.94,
+     "fim": 1.2,
+     "conf": 0.04
+    },
+    {
+     "p": "que",
+     "ini": 1.2,
+     "fim": 1.36,
+     "conf": 0.41
+    },
+    {
+     "p": "você",
+     "ini": 1.36,
+     "fim": 1.58,
+     "conf": 0.23
+    },
+    {
+     "p": "achou",
+     "ini": 1.58,
+     "fim": 2.14,
+     "conf": 0.72
+    },
+    {
+     "p": "desse",
+     "ini": 2.14,
+     "fim": 2.46,
+     "conf": 0.09
+    },
+    {
+     "p": "vídeo?",
+     "ini": 2.46,
+     "fim": 2.46,
+     "conf": 0.55
+    },
+    {
+     "p": "Deixe",
+     "ini": 3.36,
+     "fim": 4.24,
+     "conf": 0.84
+    },
+    {
+     "p": "seu",
+     "ini": 4.24,
+     "fim": 4.24,
+     "conf": 0.67
+    },
+    {
+     "p": "like,",
+     "ini": 4.24,
+     "fim": 4.24,
+     "conf": 0.21
+    },
+    {
+     "p": "compartilhe",
+     "ini": 4.24,
+     "fim": 4.24,
+     "conf": 0.77
+    },
+    {
+     "p": "com",
+     "ini": 4.24,
+     "fim": 4.24,
+     "conf": 0.29
+    },
+    {
+     "p": "seus",
+     "ini": 4.24,
+     "fim": 4.24,
+     "conf": 0.9
+    },
+    {
+     "p": "amigos",
+     "ini": 4.24,
+     "fim": 4.24,
+     "conf": 0.94
+    },
+    {
+     "p": "e",
+     "ini": 4.24,
+     "fim": 4.24,
+     "conf": 0.64
+    },
+    {
+     "p": "se",
+     "ini": 4.24,
+     "fim": 4.24,
+     "conf": 0.31
+    },
+    {
+     "p": "inscreva",
+     "ini": 4.24,
+     "fim": 5.24,
+     "conf": 0.98
+    },
+    {
+     "p": "no",
+     "ini": 5.24,
+     "fim": 5.24,
+     "conf": 0.78
+    },
+    {
+     "p": "canal.",
+     "ini": 5.24,
+     "fim": 6.22,
+     "conf": 0.91
+    }
+   ]
+  }
+ ]
+}

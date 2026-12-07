@@ -1,0 +1,1716 @@
+{
+ "arquivo": "IMG_1911",
+ "duracao": 99.45,
+ "segmentos": [
+  {
+   "ini": 6.38,
+   "fim": 7.52,
+   "texto": "O que é que você vai fazer?",
+   "palavras": [
+    {
+     "p": "O",
+     "ini": 6.38,
+     "fim": 6.74,
+     "conf": 0.03
+    },
+    {
+     "p": "que",
+     "ini": 6.74,
+     "fim": 6.9,
+     "conf": 0.8
+    },
+    {
+     "p": "é",
+     "ini": 6.9,
+     "fim": 6.96,
+     "conf": 0.36
+    },
+    {
+     "p": "que",
+     "ini": 6.96,
+     "fim": 7.04,
+     "conf": 0.97
+    },
+    {
+     "p": "você",
+     "ini": 7.04,
+     "fim": 7.12,
+     "conf": 0.89
+    },
+    {
+     "p": "vai",
+     "ini": 7.12,
+     "fim": 7.2,
+     "conf": 0.99
+    },
+    {
+     "p": "fazer?",
+     "ini": 7.2,
+     "fim": 7.52,
+     "conf": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 7.96,
+   "fim": 13.28,
+   "texto": "Você vai pegar um fio grande, você vai enrolar no dedo, só vai pegar dois dedos de pouco, tá?",
+   "palavras": [
+    {
+     "p": "Você",
+     "ini": 7.96,
+     "fim": 8.1,
+     "conf": 0.75
+    },
+    {
+     "p": "vai",
+     "ini": 8.1,
+     "fim": 8.16,
+     "conf": 0.99
+    },
+    {
+     "p": "pegar",
+     "ini": 8.16,
+     "fim": 8.4,
+     "conf": 0.96
+    },
+    {
+     "p": "um",
+     "ini": 8.4,
+     "fim": 8.56,
+     "conf": 0.9
+    },
+    {
+     "p": "fio",
+     "ini": 8.56,
+     "fim": 8.74,
+     "conf": 0.9
+    },
+    {
+     "p": "grande,",
+     "ini": 8.74,
+     "fim": 9.14,
+     "conf": 0.92
+    },
+    {
+     "p": "você",
+     "ini": 10.36,
+     "fim": 10.44,
+     "conf": 0.71
+    },
+    {
+     "p": "vai",
+     "ini": 10.44,
+     "fim": 10.56,
+     "conf": 0.99
+    },
+    {
+     "p": "enrolar",
+     "ini": 10.56,
+     "fim": 10.86,
+     "conf": 0.97
+    },
+    {
+     "p": "no",
+     "ini": 10.86,
+     "fim": 11.04,
+     "conf": 0.55
+    },
+    {
+     "p": "dedo,",
+     "ini": 11.04,
+     "fim": 11.42,
+     "conf": 0.75
+    },
+    {
+     "p": "só",
+     "ini": 11.6,
+     "fim": 11.74,
+     "conf": 0.17
+    },
+    {
+     "p": "vai",
+     "ini": 11.74,
+     "fim": 11.82,
+     "conf": 0.4
+    },
+    {
+     "p": "pegar",
+     "ini": 11.82,
+     "fim": 12.04,
+     "conf": 0.77
+    },
+    {
+     "p": "dois",
+     "ini": 12.04,
+     "fim": 12.18,
+     "conf": 0.23
+    },
+    {
+     "p": "dedos",
+     "ini": 12.18,
+     "fim": 12.34,
+     "conf": 0.71
+    },
+    {
+     "p": "de",
+     "ini": 12.34,
+     "fim": 12.52,
+     "conf": 0.64
+    },
+    {
+     "p": "pouco,",
+     "ini": 12.52,
+     "fim": 12.68,
+     "conf": 0.11
+    },
+    {
+     "p": "tá?",
+     "ini": 13.06,
+     "fim": 13.28,
+     "conf": 0.83
+    }
+   ]
+  },
+  {
+   "ini": 14.14,
+   "fim": 21.24,
+   "texto": "E aí você vai pegar a parte limpa do fio, com os bapões de dois dedos aqui, ó, e vai entrar com sua companhia.",
+   "palavras": [
+    {
+     "p": "E",
+     "ini": 14.14,
+     "fim": 14.5,
+     "conf": 0.97
+    },
+    {
+     "p": "aí",
+     "ini": 14.5,
+     "fim": 14.66,
+     "conf": 0.94
+    },
+    {
+     "p": "você",
+     "ini": 14.66,
+     "fim": 14.92,
+     "conf": 0.87
+    },
+    {
+     "p": "vai",
+     "ini": 14.92,
+     "fim": 15.06,
+     "conf": 1.0
+    },
+    {
+     "p": "pegar",
+     "ini": 15.06,
+     "fim": 15.32,
+     "conf": 1.0
+    },
+    {
+     "p": "a",
+     "ini": 15.32,
+     "fim": 15.48,
+     "conf": 0.89
+    },
+    {
+     "p": "parte",
+     "ini": 15.48,
+     "fim": 15.66,
+     "conf": 0.6
+    },
+    {
+     "p": "limpa",
+     "ini": 15.66,
+     "fim": 15.96,
+     "conf": 0.6
+    },
+    {
+     "p": "do",
+     "ini": 15.96,
+     "fim": 16.12,
+     "conf": 0.99
+    },
+    {
+     "p": "fio,",
+     "ini": 16.12,
+     "fim": 16.54,
+     "conf": 0.99
+    },
+    {
+     "p": "com",
+     "ini": 16.86,
+     "fim": 16.98,
+     "conf": 0.37
+    },
+    {
+     "p": "os",
+     "ini": 16.98,
+     "fim": 17.12,
+     "conf": 0.39
+    },
+    {
+     "p": "bapões",
+     "ini": 17.12,
+     "fim": 17.48,
+     "conf": 0.51
+    },
+    {
+     "p": "de",
+     "ini": 17.48,
+     "fim": 17.68,
+     "conf": 0.71
+    },
+    {
+     "p": "dois",
+     "ini": 17.68,
+     "fim": 17.92,
+     "conf": 0.87
+    },
+    {
+     "p": "dedos",
+     "ini": 17.92,
+     "fim": 18.24,
+     "conf": 0.98
+    },
+    {
+     "p": "aqui,",
+     "ini": 18.24,
+     "fim": 18.48,
+     "conf": 0.94
+    },
+    {
+     "p": "ó,",
+     "ini": 18.66,
+     "fim": 18.66,
+     "conf": 0.75
+    },
+    {
+     "p": "e",
+     "ini": 19.72,
+     "fim": 19.88,
+     "conf": 0.88
+    },
+    {
+     "p": "vai",
+     "ini": 19.88,
+     "fim": 20.02,
+     "conf": 0.99
+    },
+    {
+     "p": "entrar",
+     "ini": 20.02,
+     "fim": 20.26,
+     "conf": 0.94
+    },
+    {
+     "p": "com",
+     "ini": 20.26,
+     "fim": 20.44,
+     "conf": 0.72
+    },
+    {
+     "p": "sua",
+     "ini": 20.44,
+     "fim": 20.62,
+     "conf": 0.37
+    },
+    {
+     "p": "companhia.",
+     "ini": 20.62,
+     "fim": 21.24,
+     "conf": 0.86
+    }
+   ]
+  },
+  {
+   "ini": 21.66,
+   "fim": 24.26,
+   "texto": "Tá vendo isso? Eu compro essa batulha devagar.",
+   "palavras": [
+    {
+     "p": "Tá",
+     "ini": 21.66,
+     "fim": 22.02,
+     "conf": 0.78
+    },
+    {
+     "p": "vendo",
+     "ini": 22.02,
+     "fim": 22.2,
+     "conf": 0.91
+    },
+    {
+     "p": "isso?",
+     "ini": 22.2,
+     "fim": 22.4,
+     "conf": 0.5
+    },
+    {
+     "p": "Eu",
+     "ini": 22.42,
+     "fim": 22.56,
+     "conf": 0.38
+    },
+    {
+     "p": "compro",
+     "ini": 22.56,
+     "fim": 22.84,
+     "conf": 0.57
+    },
+    {
+     "p": "essa",
+     "ini": 22.84,
+     "fim": 23.04,
+     "conf": 0.98
+    },
+    {
+     "p": "batulha",
+     "ini": 23.04,
+     "fim": 23.52,
+     "conf": 0.66
+    },
+    {
+     "p": "devagar.",
+     "ini": 23.52,
+     "fim": 24.26,
+     "conf": 0.75
+    }
+   ]
+  },
+  {
+   "ini": 24.92,
+   "fim": 28.06,
+   "texto": "Porque aqui eu não tenho nada, e ele não está com dois dedos.",
+   "palavras": [
+    {
+     "p": "Porque",
+     "ini": 24.92,
+     "fim": 25.28,
+     "conf": 0.91
+    },
+    {
+     "p": "aqui",
+     "ini": 25.28,
+     "fim": 25.5,
+     "conf": 0.99
+    },
+    {
+     "p": "eu",
+     "ini": 25.5,
+     "fim": 25.6,
+     "conf": 1.0
+    },
+    {
+     "p": "não",
+     "ini": 25.6,
+     "fim": 25.68,
+     "conf": 1.0
+    },
+    {
+     "p": "tenho",
+     "ini": 25.68,
+     "fim": 25.86,
+     "conf": 1.0
+    },
+    {
+     "p": "nada,",
+     "ini": 25.86,
+     "fim": 26.24,
+     "conf": 1.0
+    },
+    {
+     "p": "e",
+     "ini": 26.42,
+     "fim": 26.58,
+     "conf": 0.63
+    },
+    {
+     "p": "ele",
+     "ini": 26.58,
+     "fim": 26.72,
+     "conf": 0.35
+    },
+    {
+     "p": "não",
+     "ini": 26.72,
+     "fim": 26.9,
+     "conf": 0.37
+    },
+    {
+     "p": "está",
+     "ini": 26.9,
+     "fim": 27.24,
+     "conf": 0.19
+    },
+    {
+     "p": "com",
+     "ini": 27.24,
+     "fim": 27.44,
+     "conf": 0.24
+    },
+    {
+     "p": "dois",
+     "ini": 27.44,
+     "fim": 27.64,
+     "conf": 0.71
+    },
+    {
+     "p": "dedos.",
+     "ini": 27.64,
+     "fim": 28.06,
+     "conf": 0.96
+    }
+   ]
+  },
+  {
+   "ini": 28.06,
+   "fim": 31.8,
+   "texto": "Então eu vou encostar nesse dente, olha como ele se fica, se parece.",
+   "palavras": [
+    {
+     "p": "Então",
+     "ini": 28.06,
+     "fim": 28.8,
+     "conf": 0.18
+    },
+    {
+     "p": "eu",
+     "ini": 28.8,
+     "fim": 28.92,
+     "conf": 0.66
+    },
+    {
+     "p": "vou",
+     "ini": 28.92,
+     "fim": 29.02,
+     "conf": 0.99
+    },
+    {
+     "p": "encostar",
+     "ini": 29.02,
+     "fim": 29.48,
+     "conf": 0.97
+    },
+    {
+     "p": "nesse",
+     "ini": 29.48,
+     "fim": 29.7,
+     "conf": 0.64
+    },
+    {
+     "p": "dente,",
+     "ini": 29.7,
+     "fim": 29.98,
+     "conf": 0.52
+    },
+    {
+     "p": "olha",
+     "ini": 30.02,
+     "fim": 30.16,
+     "conf": 0.84
+    },
+    {
+     "p": "como",
+     "ini": 30.16,
+     "fim": 30.36,
+     "conf": 0.98
+    },
+    {
+     "p": "ele",
+     "ini": 30.36,
+     "fim": 30.5,
+     "conf": 0.79
+    },
+    {
+     "p": "se",
+     "ini": 30.5,
+     "fim": 30.68,
+     "conf": 0.71
+    },
+    {
+     "p": "fica,",
+     "ini": 30.68,
+     "fim": 30.98,
+     "conf": 0.38
+    },
+    {
+     "p": "se",
+     "ini": 31.2,
+     "fim": 31.46,
+     "conf": 0.32
+    },
+    {
+     "p": "parece.",
+     "ini": 31.46,
+     "fim": 31.8,
+     "conf": 0.46
+    }
+   ]
+  },
+  {
+   "ini": 32.96,
+   "fim": 35.02,
+   "texto": "Onde eu venho? Aqui embaixo.",
+   "palavras": [
+    {
+     "p": "Onde",
+     "ini": 32.96,
+     "fim": 33.48,
+     "conf": 0.69
+    },
+    {
+     "p": "eu",
+     "ini": 33.48,
+     "fim": 33.6,
+     "conf": 0.98
+    },
+    {
+     "p": "venho?",
+     "ini": 33.6,
+     "fim": 33.94,
+     "conf": 0.97
+    },
+    {
+     "p": "Aqui",
+     "ini": 34.2,
+     "fim": 34.56,
+     "conf": 0.87
+    },
+    {
+     "p": "embaixo.",
+     "ini": 34.56,
+     "fim": 35.02,
+     "conf": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 35.74,
+   "fim": 42.44,
+   "texto": "Então eu enrolo a parte suja, eu libero a parte limpa do fio, venho no mesmo por aqui.",
+   "palavras": [
+    {
+     "p": "Então",
+     "ini": 35.74,
+     "fim": 36.26,
+     "conf": 0.83
+    },
+    {
+     "p": "eu",
+     "ini": 36.26,
+     "fim": 36.4,
+     "conf": 0.91
+    },
+    {
+     "p": "enrolo",
+     "ini": 36.4,
+     "fim": 36.78,
+     "conf": 0.69
+    },
+    {
+     "p": "a",
+     "ini": 36.78,
+     "fim": 38.4,
+     "conf": 0.95
+    },
+    {
+     "p": "parte",
+     "ini": 38.4,
+     "fim": 38.64,
+     "conf": 1.0
+    },
+    {
+     "p": "suja,",
+     "ini": 38.64,
+     "fim": 39.0,
+     "conf": 0.89
+    },
+    {
+     "p": "eu",
+     "ini": 39.02,
+     "fim": 39.2,
+     "conf": 0.6
+    },
+    {
+     "p": "libero",
+     "ini": 39.2,
+     "fim": 39.52,
+     "conf": 0.94
+    },
+    {
+     "p": "a",
+     "ini": 39.52,
+     "fim": 39.6,
+     "conf": 0.85
+    },
+    {
+     "p": "parte",
+     "ini": 39.6,
+     "fim": 39.88,
+     "conf": 1.0
+    },
+    {
+     "p": "limpa",
+     "ini": 39.88,
+     "fim": 40.16,
+     "conf": 0.71
+    },
+    {
+     "p": "do",
+     "ini": 40.16,
+     "fim": 40.36,
+     "conf": 0.94
+    },
+    {
+     "p": "fio,",
+     "ini": 40.36,
+     "fim": 40.72,
+     "conf": 0.95
+    },
+    {
+     "p": "venho",
+     "ini": 41.0,
+     "fim": 41.52,
+     "conf": 0.93
+    },
+    {
+     "p": "no",
+     "ini": 41.52,
+     "fim": 41.64,
+     "conf": 0.72
+    },
+    {
+     "p": "mesmo",
+     "ini": 41.64,
+     "fim": 41.88,
+     "conf": 0.99
+    },
+    {
+     "p": "por",
+     "ini": 41.88,
+     "fim": 42.12,
+     "conf": 0.41
+    },
+    {
+     "p": "aqui.",
+     "ini": 42.12,
+     "fim": 42.44,
+     "conf": 0.94
+    }
+   ]
+  },
+  {
+   "ini": 45.8,
+   "fim": 50.2,
+   "texto": "Entendeu? Dessa forma eu consigo limpar essa parte do dente e outra parte do dente.",
+   "palavras": [
+    {
+     "p": "Entendeu?",
+     "ini": 45.8,
+     "fim": 46.32,
+     "conf": 0.85
+    },
+    {
+     "p": "Dessa",
+     "ini": 46.48,
+     "fim": 46.88,
+     "conf": 0.98
+    },
+    {
+     "p": "forma",
+     "ini": 46.88,
+     "fim": 47.26,
+     "conf": 1.0
+    },
+    {
+     "p": "eu",
+     "ini": 47.26,
+     "fim": 47.42,
+     "conf": 0.86
+    },
+    {
+     "p": "consigo",
+     "ini": 47.42,
+     "fim": 47.6,
+     "conf": 0.82
+    },
+    {
+     "p": "limpar",
+     "ini": 47.6,
+     "fim": 48.02,
+     "conf": 0.99
+    },
+    {
+     "p": "essa",
+     "ini": 48.02,
+     "fim": 48.32,
+     "conf": 0.97
+    },
+    {
+     "p": "parte",
+     "ini": 48.32,
+     "fim": 48.7,
+     "conf": 1.0
+    },
+    {
+     "p": "do",
+     "ini": 48.7,
+     "fim": 48.9,
+     "conf": 0.92
+    },
+    {
+     "p": "dente",
+     "ini": 48.9,
+     "fim": 49.2,
+     "conf": 0.96
+    },
+    {
+     "p": "e",
+     "ini": 49.2,
+     "fim": 49.32,
+     "conf": 0.95
+    },
+    {
+     "p": "outra",
+     "ini": 49.32,
+     "fim": 49.48,
+     "conf": 0.53
+    },
+    {
+     "p": "parte",
+     "ini": 49.48,
+     "fim": 49.76,
+     "conf": 0.99
+    },
+    {
+     "p": "do",
+     "ini": 49.76,
+     "fim": 49.94,
+     "conf": 0.76
+    },
+    {
+     "p": "dente.",
+     "ini": 49.94,
+     "fim": 50.2,
+     "conf": 0.84
+    }
+   ]
+  },
+  {
+   "ini": 50.2,
+   "fim": 59.08,
+   "texto": "O que você vai dar não serve para tirar só o óleo de dentro do dedo, não serve para descer lá, ó, tirar a sujeira que fica abaixo do dedinho.",
+   "palavras": [
+    {
+     "p": "O",
+     "ini": 50.2,
+     "fim": 50.78,
+     "conf": 0.15
+    },
+    {
+     "p": "que",
+     "ini": 50.78,
+     "fim": 50.84,
+     "conf": 0.1
+    },
+    {
+     "p": "você",
+     "ini": 50.84,
+     "fim": 50.9,
+     "conf": 0.23
+    },
+    {
+     "p": "vai",
+     "ini": 50.9,
+     "fim": 51.02,
+     "conf": 0.38
+    },
+    {
+     "p": "dar",
+     "ini": 51.02,
+     "fim": 51.16,
+     "conf": 0.7
+    },
+    {
+     "p": "não",
+     "ini": 51.16,
+     "fim": 51.32,
+     "conf": 0.78
+    },
+    {
+     "p": "serve",
+     "ini": 51.32,
+     "fim": 51.52,
+     "conf": 0.98
+    },
+    {
+     "p": "para",
+     "ini": 51.52,
+     "fim": 51.7,
+     "conf": 0.64
+    },
+    {
+     "p": "tirar",
+     "ini": 51.7,
+     "fim": 51.98,
+     "conf": 0.83
+    },
+    {
+     "p": "só",
+     "ini": 51.98,
+     "fim": 52.3,
+     "conf": 0.42
+    },
+    {
+     "p": "o",
+     "ini": 52.3,
+     "fim": 52.44,
+     "conf": 0.6
+    },
+    {
+     "p": "óleo",
+     "ini": 52.44,
+     "fim": 52.76,
+     "conf": 0.73
+    },
+    {
+     "p": "de",
+     "ini": 52.76,
+     "fim": 53.28,
+     "conf": 0.64
+    },
+    {
+     "p": "dentro",
+     "ini": 53.28,
+     "fim": 53.56,
+     "conf": 0.78
+    },
+    {
+     "p": "do",
+     "ini": 53.56,
+     "fim": 53.8,
+     "conf": 0.8
+    },
+    {
+     "p": "dedo,",
+     "ini": 53.8,
+     "fim": 54.0,
+     "conf": 0.73
+    },
+    {
+     "p": "não",
+     "ini": 54.08,
+     "fim": 54.16,
+     "conf": 0.37
+    },
+    {
+     "p": "serve",
+     "ini": 54.16,
+     "fim": 54.38,
+     "conf": 0.99
+    },
+    {
+     "p": "para",
+     "ini": 54.38,
+     "fim": 54.6,
+     "conf": 0.92
+    },
+    {
+     "p": "descer",
+     "ini": 54.6,
+     "fim": 55.2,
+     "conf": 0.65
+    },
+    {
+     "p": "lá,",
+     "ini": 55.2,
+     "fim": 55.58,
+     "conf": 0.26
+    },
+    {
+     "p": "ó,",
+     "ini": 55.74,
+     "fim": 55.74,
+     "conf": 0.57
+    },
+    {
+     "p": "tirar",
+     "ini": 55.74,
+     "fim": 56.08,
+     "conf": 0.43
+    },
+    {
+     "p": "a",
+     "ini": 56.08,
+     "fim": 57.1,
+     "conf": 0.89
+    },
+    {
+     "p": "sujeira",
+     "ini": 57.1,
+     "fim": 57.42,
+     "conf": 0.94
+    },
+    {
+     "p": "que",
+     "ini": 57.42,
+     "fim": 57.54,
+     "conf": 0.84
+    },
+    {
+     "p": "fica",
+     "ini": 57.54,
+     "fim": 57.82,
+     "conf": 0.95
+    },
+    {
+     "p": "abaixo",
+     "ini": 57.82,
+     "fim": 58.44,
+     "conf": 0.69
+    },
+    {
+     "p": "do",
+     "ini": 58.44,
+     "fim": 58.6,
+     "conf": 0.64
+    },
+    {
+     "p": "dedinho.",
+     "ini": 58.6,
+     "fim": 59.08,
+     "conf": 0.54
+    }
+   ]
+  },
+  {
+   "ini": 59.74,
+   "fim": 60.9,
+   "texto": "Ó, onde eu tô?",
+   "palavras": [
+    {
+     "p": "Ó,",
+     "ini": 59.74,
+     "fim": 60.14,
+     "conf": 0.67
+    },
+    {
+     "p": "onde",
+     "ini": 60.32,
+     "fim": 60.64,
+     "conf": 0.49
+    },
+    {
+     "p": "eu",
+     "ini": 60.64,
+     "fim": 60.76,
+     "conf": 0.91
+    },
+    {
+     "p": "tô?",
+     "ini": 60.76,
+     "fim": 60.9,
+     "conf": 0.69
+    }
+   ]
+  },
+  {
+   "ini": 61.84,
+   "fim": 62.62,
+   "texto": "Embaixo do dedinho.",
+   "palavras": [
+    {
+     "p": "Embaixo",
+     "ini": 61.84,
+     "fim": 62.24,
+     "conf": 0.59
+    },
+    {
+     "p": "do",
+     "ini": 62.24,
+     "fim": 62.44,
+     "conf": 0.43
+    },
+    {
+     "p": "dedinho.",
+     "ini": 62.44,
+     "fim": 62.62,
+     "conf": 0.59
+    }
+   ]
+  },
+  {
+   "ini": 63.74,
+   "fim": 64.12,
+   "texto": "Dói?",
+   "palavras": [
+    {
+     "p": "Dói?",
+     "ini": 63.74,
+     "fim": 64.12,
+     "conf": 0.93
+    }
+   ]
+  },
+  {
+   "ini": 64.58,
+   "fim": 64.98,
+   "texto": "Não.",
+   "palavras": [
+    {
+     "p": "Não.",
+     "ini": 64.58,
+     "fim": 64.98,
+     "conf": 0.3
+    }
+   ]
+  },
+  {
+   "ini": 65.54,
+   "fim": 65.84,
+   "texto": "Certo?",
+   "palavras": [
+    {
+     "p": "Certo?",
+     "ini": 65.54,
+     "fim": 65.84,
+     "conf": 0.67
+    }
+   ]
+  },
+  {
+   "ini": 66.42,
+   "fim": 68.36,
+   "texto": "Enfim, é para fazer com todos os outros.",
+   "palavras": [
+    {
+     "p": "Enfim,",
+     "ini": 66.42,
+     "fim": 66.68,
+     "conf": 0.81
+    },
+    {
+     "p": "é",
+     "ini": 66.94,
+     "fim": 67.16,
+     "conf": 0.99
+    },
+    {
+     "p": "para",
+     "ini": 67.16,
+     "fim": 67.3,
+     "conf": 0.69
+    },
+    {
+     "p": "fazer",
+     "ini": 67.3,
+     "fim": 67.6,
+     "conf": 0.98
+    },
+    {
+     "p": "com",
+     "ini": 67.6,
+     "fim": 67.82,
+     "conf": 0.29
+    },
+    {
+     "p": "todos",
+     "ini": 67.82,
+     "fim": 68.08,
+     "conf": 0.45
+    },
+    {
+     "p": "os",
+     "ini": 68.08,
+     "fim": 68.24,
+     "conf": 0.98
+    },
+    {
+     "p": "outros.",
+     "ini": 68.24,
+     "fim": 68.36,
+     "conf": 0.11
+    }
+   ]
+  },
+  {
+   "ini": 68.5,
+   "fim": 70.06,
+   "texto": "Ó, aqui eu vou ter uma bagulha.",
+   "palavras": [
+    {
+     "p": "Ó,",
+     "ini": 68.5,
+     "fim": 68.68,
+     "conf": 0.48
+    },
+    {
+     "p": "aqui",
+     "ini": 68.82,
+     "fim": 69.02,
+     "conf": 0.99
+    },
+    {
+     "p": "eu",
+     "ini": 69.02,
+     "fim": 69.14,
+     "conf": 0.98
+    },
+    {
+     "p": "vou",
+     "ini": 69.14,
+     "fim": 69.24,
+     "conf": 0.54
+    },
+    {
+     "p": "ter",
+     "ini": 69.24,
+     "fim": 69.38,
+     "conf": 0.79
+    },
+    {
+     "p": "uma",
+     "ini": 69.38,
+     "fim": 69.52,
+     "conf": 0.98
+    },
+    {
+     "p": "bagulha.",
+     "ini": 69.52,
+     "fim": 70.06,
+     "conf": 0.57
+    }
+   ]
+  },
+  {
+   "ini": 70.8,
+   "fim": 73.22,
+   "texto": "Então, se eu botar o fio, vai bater direto no dedinho, ó.",
+   "palavras": [
+    {
+     "p": "Então,",
+     "ini": 70.8,
+     "fim": 71.2,
+     "conf": 0.98
+    },
+    {
+     "p": "se",
+     "ini": 71.26,
+     "fim": 71.36,
+     "conf": 0.97
+    },
+    {
+     "p": "eu",
+     "ini": 71.36,
+     "fim": 71.48,
+     "conf": 1.0
+    },
+    {
+     "p": "botar",
+     "ini": 71.48,
+     "fim": 71.68,
+     "conf": 0.81
+    },
+    {
+     "p": "o",
+     "ini": 71.68,
+     "fim": 71.84,
+     "conf": 0.99
+    },
+    {
+     "p": "fio,",
+     "ini": 71.84,
+     "fim": 72.0,
+     "conf": 0.93
+    },
+    {
+     "p": "vai",
+     "ini": 72.06,
+     "fim": 72.14,
+     "conf": 0.96
+    },
+    {
+     "p": "bater",
+     "ini": 72.14,
+     "fim": 72.36,
+     "conf": 1.0
+    },
+    {
+     "p": "direto",
+     "ini": 72.36,
+     "fim": 72.68,
+     "conf": 0.99
+    },
+    {
+     "p": "no",
+     "ini": 72.68,
+     "fim": 72.78,
+     "conf": 0.67
+    },
+    {
+     "p": "dedinho,",
+     "ini": 72.78,
+     "fim": 73.14,
+     "conf": 1.0
+    },
+    {
+     "p": "ó.",
+     "ini": 73.22,
+     "fim": 73.22,
+     "conf": 0.95
+    }
+   ]
+  },
+  {
+   "ini": 73.32,
+   "fim": 76.02,
+   "texto": "Eu venho em pó, se eu venho em dedinho, eu venho em dedinho de cá.",
+   "palavras": [
+    {
+     "p": "Eu",
+     "ini": 73.32,
+     "fim": 73.48,
+     "conf": 0.93
+    },
+    {
+     "p": "venho",
+     "ini": 73.48,
+     "fim": 73.78,
+     "conf": 0.86
+    },
+    {
+     "p": "em",
+     "ini": 73.78,
+     "fim": 73.98,
+     "conf": 0.49
+    },
+    {
+     "p": "pó,",
+     "ini": 73.98,
+     "fim": 74.2,
+     "conf": 0.39
+    },
+    {
+     "p": "se",
+     "ini": 74.34,
+     "fim": 74.42,
+     "conf": 0.22
+    },
+    {
+     "p": "eu",
+     "ini": 74.42,
+     "fim": 74.56,
+     "conf": 0.66
+    },
+    {
+     "p": "venho",
+     "ini": 74.56,
+     "fim": 74.74,
+     "conf": 0.98
+    },
+    {
+     "p": "em",
+     "ini": 74.74,
+     "fim": 74.86,
+     "conf": 0.74
+    },
+    {
+     "p": "dedinho,",
+     "ini": 74.86,
+     "fim": 75.04,
+     "conf": 0.55
+    },
+    {
+     "p": "eu",
+     "ini": 75.06,
+     "fim": 75.14,
+     "conf": 0.62
+    },
+    {
+     "p": "venho",
+     "ini": 75.14,
+     "fim": 75.32,
+     "conf": 0.83
+    },
+    {
+     "p": "em",
+     "ini": 75.32,
+     "fim": 75.64,
+     "conf": 0.73
+    },
+    {
+     "p": "dedinho",
+     "ini": 75.64,
+     "fim": 75.66,
+     "conf": 0.87
+    },
+    {
+     "p": "de",
+     "ini": 75.66,
+     "fim": 75.82,
+     "conf": 0.33
+    },
+    {
+     "p": "cá.",
+     "ini": 75.82,
+     "fim": 76.02,
+     "conf": 0.82
+    }
+   ]
+  },
+  {
+   "ini": 77.3,
+   "fim": 86.64,
+   "texto": "Deixa eu ver o fio, o fio, caiu uma parte limpa, vem pra cá, ó, a escova não é limpa, tá?",
+   "palavras": [
+    {
+     "p": "Deixa",
+     "ini": 77.3,
+     "fim": 77.78,
+     "conf": 0.04
+    },
+    {
+     "p": "eu",
+     "ini": 77.78,
+     "fim": 77.84,
+     "conf": 0.96
+    },
+    {
+     "p": "ver",
+     "ini": 77.84,
+     "fim": 78.0,
+     "conf": 0.96
+    },
+    {
+     "p": "o",
+     "ini": 78.0,
+     "fim": 78.26,
+     "conf": 0.8
+    },
+    {
+     "p": "fio,",
+     "ini": 78.26,
+     "fim": 78.58,
+     "conf": 0.98
+    },
+    {
+     "p": "o",
+     "ini": 78.86,
+     "fim": 79.26,
+     "conf": 0.4
+    },
+    {
+     "p": "fio,",
+     "ini": 79.26,
+     "fim": 79.6,
+     "conf": 0.99
+    },
+    {
+     "p": "caiu",
+     "ini": 79.66,
+     "fim": 79.88,
+     "conf": 0.4
+    },
+    {
+     "p": "uma",
+     "ini": 79.88,
+     "fim": 80.0,
+     "conf": 0.75
+    },
+    {
+     "p": "parte",
+     "ini": 80.0,
+     "fim": 80.22,
+     "conf": 0.95
+    },
+    {
+     "p": "limpa,",
+     "ini": 80.22,
+     "fim": 80.58,
+     "conf": 0.91
+    },
+    {
+     "p": "vem",
+     "ini": 80.68,
+     "fim": 80.82,
+     "conf": 0.64
+    },
+    {
+     "p": "pra",
+     "ini": 80.82,
+     "fim": 81.04,
+     "conf": 0.64
+    },
+    {
+     "p": "cá,",
+     "ini": 81.04,
+     "fim": 81.32,
+     "conf": 0.99
+    },
+    {
+     "p": "ó,",
+     "ini": 81.48,
+     "fim": 81.48,
+     "conf": 0.63
+    },
+    {
+     "p": "a",
+     "ini": 84.54,
+     "fim": 84.82,
+     "conf": 0.56
+    },
+    {
+     "p": "escova",
+     "ini": 84.82,
+     "fim": 85.76,
+     "conf": 0.98
+    },
+    {
+     "p": "não",
+     "ini": 85.76,
+     "fim": 85.92,
+     "conf": 0.81
+    },
+    {
+     "p": "é",
+     "ini": 85.92,
+     "fim": 85.92,
+     "conf": 0.19
+    },
+    {
+     "p": "limpa,",
+     "ini": 85.92,
+     "fim": 86.24,
+     "conf": 0.61
+    },
+    {
+     "p": "tá?",
+     "ini": 86.64,
+     "fim": 86.64,
+     "conf": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 87.08,
+   "fim": 89.5,
+   "texto": "Aqui, ó, vem cá, tá vendo?",
+   "palavras": [
+    {
+     "p": "Aqui,",
+     "ini": 87.08,
+     "fim": 87.36,
+     "conf": 0.54
+    },
+    {
+     "p": "ó,",
+     "ini": 87.5,
+     "fim": 87.5,
+     "conf": 0.89
+    },
+    {
+     "p": "vem",
+     "ini": 87.54,
+     "fim": 87.62,
+     "conf": 0.16
+    },
+    {
+     "p": "cá,",
+     "ini": 87.62,
+     "fim": 87.84,
+     "conf": 0.85
+    },
+    {
+     "p": "tá",
+     "ini": 89.06,
+     "fim": 89.26,
+     "conf": 0.98
+    },
+    {
+     "p": "vendo?",
+     "ini": 89.26,
+     "fim": 89.5,
+     "conf": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 89.74,
+   "fim": 95.62,
+   "texto": "Vem aqui, caiu a parte, caiu uma parte limpa, vem lá por baixo do adivinho, ó, vem,",
+   "palavras": [
+    {
+     "p": "Vem",
+     "ini": 89.74,
+     "fim": 89.96,
+     "conf": 0.61
+    },
+    {
+     "p": "aqui,",
+     "ini": 89.96,
+     "fim": 90.12,
+     "conf": 0.24
+    },
+    {
+     "p": "caiu",
+     "ini": 90.62,
+     "fim": 91.3,
+     "conf": 0.53
+    },
+    {
+     "p": "a",
+     "ini": 91.3,
+     "fim": 91.3,
+     "conf": 0.36
+    },
+    {
+     "p": "parte,",
+     "ini": 91.3,
+     "fim": 91.52,
+     "conf": 0.94
+    },
+    {
+     "p": "caiu",
+     "ini": 91.8,
+     "fim": 92.06,
+     "conf": 0.79
+    },
+    {
+     "p": "uma",
+     "ini": 92.06,
+     "fim": 92.18,
+     "conf": 0.96
+    },
+    {
+     "p": "parte",
+     "ini": 92.18,
+     "fim": 92.42,
+     "conf": 1.0
+    },
+    {
+     "p": "limpa,",
+     "ini": 92.42,
+     "fim": 92.82,
+     "conf": 1.0
+    },
+    {
+     "p": "vem",
+     "ini": 93.5,
+     "fim": 93.64,
+     "conf": 0.55
+    },
+    {
+     "p": "lá",
+     "ini": 93.64,
+     "fim": 94.06,
+     "conf": 0.97
+    },
+    {
+     "p": "por",
+     "ini": 94.06,
+     "fim": 94.42,
+     "conf": 0.25
+    },
+    {
+     "p": "baixo",
+     "ini": 94.42,
+     "fim": 94.7,
+     "conf": 0.95
+    },
+    {
+     "p": "do",
+     "ini": 94.7,
+     "fim": 94.82,
+     "conf": 0.33
+    },
+    {
+     "p": "adivinho,",
+     "ini": 94.82,
+     "fim": 95.24,
+     "conf": 0.4
+    },
+    {
+     "p": "ó,",
+     "ini": 95.4,
+     "fim": 95.4,
+     "conf": 0.99
+    },
+    {
+     "p": "vem,",
+     "ini": 95.46,
+     "fim": 95.62,
+     "conf": 0.94
+    }
+   ]
+  },
+  {
+   "ini": 96.14,
+   "fim": 98.02,
+   "texto": "tirando o lado limpo pra fora mesmo.",
+   "palavras": [
+    {
+     "p": "tirando",
+     "ini": 96.14,
+     "fim": 96.62,
+     "conf": 0.91
+    },
+    {
+     "p": "o",
+     "ini": 96.62,
+     "fim": 96.74,
+     "conf": 0.56
+    },
+    {
+     "p": "lado",
+     "ini": 96.74,
+     "fim": 96.86,
+     "conf": 0.94
+    },
+    {
+     "p": "limpo",
+     "ini": 96.86,
+     "fim": 97.22,
+     "conf": 0.69
+    },
+    {
+     "p": "pra",
+     "ini": 97.22,
+     "fim": 97.36,
+     "conf": 0.85
+    },
+    {
+     "p": "fora",
+     "ini": 97.36,
+     "fim": 97.64,
+     "conf": 1.0
+    },
+    {
+     "p": "mesmo.",
+     "ini": 97.64,
+     "fim": 98.02,
+     "conf": 0.42
+    }
+   ]
+  },
+  {
+   "ini": 98.64,
+   "fim": 99.06,
+   "texto": "Tá certo?",
+   "palavras": [
+    {
+     "p": "Tá",
+     "ini": 98.64,
+     "fim": 98.84,
+     "conf": 0.88
+    },
+    {
+     "p": "certo?",
+     "ini": 98.84,
+     "fim": 99.06,
+     "conf": 0.92
+    }
+   ]
+  }
+ ]
+}

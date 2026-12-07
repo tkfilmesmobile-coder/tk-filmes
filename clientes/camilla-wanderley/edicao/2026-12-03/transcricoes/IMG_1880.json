@@ -1,0 +1,638 @@
+{
+ "arquivo": "IMG_1880",
+ "duracao": 60.07,
+ "segmentos": [
+  {
+   "ini": 0.53,
+   "fim": 2.23,
+   "texto": "Sim, a gente teve algum problema no coração?",
+   "palavras": [
+    {
+     "p": "Sim,",
+     "ini": 0.53,
+     "fim": 1.01,
+     "conf": 0.1
+    },
+    {
+     "p": "a",
+     "ini": 1.07,
+     "fim": 1.13,
+     "conf": 0.61
+    },
+    {
+     "p": "gente",
+     "ini": 1.13,
+     "fim": 1.19,
+     "conf": 0.98
+    },
+    {
+     "p": "teve",
+     "ini": 1.19,
+     "fim": 1.37,
+     "conf": 0.79
+    },
+    {
+     "p": "algum",
+     "ini": 1.37,
+     "fim": 1.49,
+     "conf": 0.95
+    },
+    {
+     "p": "problema",
+     "ini": 1.49,
+     "fim": 1.83,
+     "conf": 0.98
+    },
+    {
+     "p": "no",
+     "ini": 1.83,
+     "fim": 2.07,
+     "conf": 0.43
+    },
+    {
+     "p": "coração?",
+     "ini": 2.07,
+     "fim": 2.23,
+     "conf": 0.78
+    }
+   ]
+  },
+  {
+   "ini": 3.07,
+   "fim": 3.47,
+   "texto": "Não.",
+   "palavras": [
+    {
+     "p": "Não.",
+     "ini": 3.07,
+     "fim": 3.47,
+     "conf": 0.91
+    }
+   ]
+  },
+  {
+   "ini": 8.01,
+   "fim": 8.29,
+   "texto": "Não.",
+   "palavras": [
+    {
+     "p": "Não.",
+     "ini": 8.01,
+     "fim": 8.29,
+     "conf": 0.78
+    }
+   ]
+  },
+  {
+   "ini": 8.93,
+   "fim": 11.89,
+   "texto": "Quando se corta, sangramento e cicatrização são normais?",
+   "palavras": [
+    {
+     "p": "Quando",
+     "ini": 8.93,
+     "fim": 9.47,
+     "conf": 0.49
+    },
+    {
+     "p": "se",
+     "ini": 9.47,
+     "fim": 9.67,
+     "conf": 0.94
+    },
+    {
+     "p": "corta,",
+     "ini": 9.67,
+     "fim": 9.99,
+     "conf": 0.99
+    },
+    {
+     "p": "sangramento",
+     "ini": 10.07,
+     "fim": 10.35,
+     "conf": 0.4
+    },
+    {
+     "p": "e",
+     "ini": 10.35,
+     "fim": 10.65,
+     "conf": 0.83
+    },
+    {
+     "p": "cicatrização",
+     "ini": 10.65,
+     "fim": 11.27,
+     "conf": 0.62
+    },
+    {
+     "p": "são",
+     "ini": 11.27,
+     "fim": 11.43,
+     "conf": 0.97
+    },
+    {
+     "p": "normais?",
+     "ini": 11.43,
+     "fim": 11.89,
+     "conf": 0.87
+    }
+   ]
+  },
+  {
+   "ini": 12.55,
+   "fim": 14.71,
+   "texto": "O mais grave que já teve, por sua internação?",
+   "palavras": [
+    {
+     "p": "O",
+     "ini": 12.55,
+     "fim": 12.71,
+     "conf": 0.12
+    },
+    {
+     "p": "mais",
+     "ini": 12.71,
+     "fim": 12.85,
+     "conf": 0.83
+    },
+    {
+     "p": "grave",
+     "ini": 12.85,
+     "fim": 13.07,
+     "conf": 0.98
+    },
+    {
+     "p": "que",
+     "ini": 13.07,
+     "fim": 13.29,
+     "conf": 0.88
+    },
+    {
+     "p": "já",
+     "ini": 13.29,
+     "fim": 13.37,
+     "conf": 0.97
+    },
+    {
+     "p": "teve,",
+     "ini": 13.37,
+     "fim": 13.67,
+     "conf": 0.95
+    },
+    {
+     "p": "por",
+     "ini": 13.79,
+     "fim": 13.93,
+     "conf": 0.28
+    },
+    {
+     "p": "sua",
+     "ini": 13.93,
+     "fim": 13.99,
+     "conf": 0.44
+    },
+    {
+     "p": "internação?",
+     "ini": 13.99,
+     "fim": 14.71,
+     "conf": 0.91
+    }
+   ]
+  },
+  {
+   "ini": 15.43,
+   "fim": 18.27,
+   "texto": "Sim, mas não...",
+   "palavras": [
+    {
+     "p": "Sim,",
+     "ini": 15.43,
+     "fim": 15.43,
+     "conf": 0.7
+    },
+    {
+     "p": "mas",
+     "ini": 17.13,
+     "fim": 17.69,
+     "conf": 0.93
+    },
+    {
+     "p": "não...",
+     "ini": 17.69,
+     "fim": 18.27,
+     "conf": 0.86
+    }
+   ]
+  },
+  {
+   "ini": 19.35,
+   "fim": 24.28,
+   "texto": "Bom, foi meio de uma semana.",
+   "palavras": [
+    {
+     "p": "Bom,",
+     "ini": 19.35,
+     "fim": 19.89,
+     "conf": 0.36
+    },
+    {
+     "p": "foi",
+     "ini": 23.16,
+     "fim": 23.42,
+     "conf": 0.75
+    },
+    {
+     "p": "meio",
+     "ini": 23.42,
+     "fim": 23.64,
+     "conf": 0.7
+    },
+    {
+     "p": "de",
+     "ini": 23.64,
+     "fim": 23.74,
+     "conf": 0.97
+    },
+    {
+     "p": "uma",
+     "ini": 23.74,
+     "fim": 23.84,
+     "conf": 0.99
+    },
+    {
+     "p": "semana.",
+     "ini": 23.84,
+     "fim": 24.28,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 25.5,
+   "fim": 27.16,
+   "texto": "Mas não, não precisou operar?",
+   "palavras": [
+    {
+     "p": "Mas",
+     "ini": 25.5,
+     "fim": 26.04,
+     "conf": 0.62
+    },
+    {
+     "p": "não,",
+     "ini": 26.04,
+     "fim": 26.18,
+     "conf": 0.98
+    },
+    {
+     "p": "não",
+     "ini": 26.24,
+     "fim": 26.32,
+     "conf": 0.99
+    },
+    {
+     "p": "precisou",
+     "ini": 26.32,
+     "fim": 26.72,
+     "conf": 0.7
+    },
+    {
+     "p": "operar?",
+     "ini": 26.72,
+     "fim": 27.16,
+     "conf": 0.96
+    }
+   ]
+  },
+  {
+   "ini": 27.42,
+   "fim": 27.7,
+   "texto": "Não, não.",
+   "palavras": [
+    {
+     "p": "Não,",
+     "ini": 27.42,
+     "fim": 27.44,
+     "conf": 0.55
+    },
+    {
+     "p": "não.",
+     "ini": 27.56,
+     "fim": 27.7,
+     "conf": 0.91
+    }
+   ]
+  },
+  {
+   "ini": 28.62,
+   "fim": 29.66,
+   "texto": "Estou passando por essa.",
+   "palavras": [
+    {
+     "p": "Estou",
+     "ini": 28.62,
+     "fim": 29.1,
+     "conf": 0.48
+    },
+    {
+     "p": "passando",
+     "ini": 29.1,
+     "fim": 29.3,
+     "conf": 0.72
+    },
+    {
+     "p": "por",
+     "ini": 29.3,
+     "fim": 29.52,
+     "conf": 0.3
+    },
+    {
+     "p": "essa.",
+     "ini": 29.52,
+     "fim": 29.66,
+     "conf": 0.31
+    }
+   ]
+  },
+  {
+   "ini": 30.0,
+   "fim": 30.48,
+   "texto": "Está dando?",
+   "palavras": [
+    {
+     "p": "Está",
+     "ini": 30.0,
+     "fim": 30.3,
+     "conf": 0.5
+    },
+    {
+     "p": "dando?",
+     "ini": 30.3,
+     "fim": 30.48,
+     "conf": 0.64
+    }
+   ]
+  },
+  {
+   "ini": 31.28,
+   "fim": 31.52,
+   "texto": "Sim.",
+   "palavras": [
+    {
+     "p": "Sim.",
+     "ini": 31.28,
+     "fim": 31.52,
+     "conf": 0.95
+    }
+   ]
+  },
+  {
+   "ini": 31.52,
+   "fim": 36.72,
+   "texto": "Tá sentindo o drama da minha vida?",
+   "palavras": [
+    {
+     "p": "Tá",
+     "ini": 31.52,
+     "fim": 32.44,
+     "conf": 0.03
+    },
+    {
+     "p": "sentindo",
+     "ini": 35.2,
+     "fim": 35.58,
+     "conf": 0.96
+    },
+    {
+     "p": "o",
+     "ini": 35.58,
+     "fim": 35.7,
+     "conf": 0.18
+    },
+    {
+     "p": "drama",
+     "ini": 35.7,
+     "fim": 35.86,
+     "conf": 0.0
+    },
+    {
+     "p": "da",
+     "ini": 35.86,
+     "fim": 36.06,
+     "conf": 0.03
+    },
+    {
+     "p": "minha",
+     "ini": 36.06,
+     "fim": 36.42,
+     "conf": 0.21
+    },
+    {
+     "p": "vida?",
+     "ini": 36.42,
+     "fim": 36.72,
+     "conf": 0.4
+    }
+   ]
+  },
+  {
+   "ini": 36.98,
+   "fim": 37.54,
+   "texto": "Não é?",
+   "palavras": [
+    {
+     "p": "Não",
+     "ini": 36.98,
+     "fim": 37.38,
+     "conf": 0.04
+    },
+    {
+     "p": "é?",
+     "ini": 37.38,
+     "fim": 37.54,
+     "conf": 0.73
+    }
+   ]
+  },
+  {
+   "ini": 40.35,
+   "fim": 40.79,
+   "texto": "Não é?",
+   "palavras": [
+    {
+     "p": "Não",
+     "ini": 40.35,
+     "fim": 40.61,
+     "conf": 0.37
+    },
+    {
+     "p": "é?",
+     "ini": 40.61,
+     "fim": 40.79,
+     "conf": 0.6
+    }
+   ]
+  },
+  {
+   "ini": 42.91,
+   "fim": 44.43,
+   "texto": "Só um dia, quantas vocês têm?",
+   "palavras": [
+    {
+     "p": "Só",
+     "ini": 42.91,
+     "fim": 43.43,
+     "conf": 0.03
+    },
+    {
+     "p": "um",
+     "ini": 43.43,
+     "fim": 43.63,
+     "conf": 0.31
+    },
+    {
+     "p": "dia,",
+     "ini": 43.63,
+     "fim": 43.67,
+     "conf": 0.37
+    },
+    {
+     "p": "quantas",
+     "ini": 43.79,
+     "fim": 44.07,
+     "conf": 0.79
+    },
+    {
+     "p": "vocês",
+     "ini": 44.07,
+     "fim": 44.25,
+     "conf": 0.03
+    },
+    {
+     "p": "têm?",
+     "ini": 44.25,
+     "fim": 44.43,
+     "conf": 0.2
+    }
+   ]
+  },
+  {
+   "ini": 44.61,
+   "fim": 45.03,
+   "texto": "Três",
+   "palavras": [
+    {
+     "p": "Três",
+     "ini": 44.61,
+     "fim": 45.03,
+     "conf": 0.94
+    }
+   ]
+  },
+  {
+   "ini": 45.91,
+   "fim": 46.71,
+   "texto": "Sem fio",
+   "palavras": [
+    {
+     "p": "Sem",
+     "ini": 45.91,
+     "fim": 46.43,
+     "conf": 0.01
+    },
+    {
+     "p": "fio",
+     "ini": 46.43,
+     "fim": 46.71,
+     "conf": 0.03
+    }
+   ]
+  },
+  {
+   "ini": 46.71,
+   "fim": 50.7,
+   "texto": "Para a história, vamos ver",
+   "palavras": [
+    {
+     "p": "Para",
+     "ini": 46.71,
+     "fim": 47.63,
+     "conf": 0.0
+    },
+    {
+     "p": "a",
+     "ini": 49.26,
+     "fim": 49.74,
+     "conf": 0.2
+    },
+    {
+     "p": "história,",
+     "ini": 49.74,
+     "fim": 49.9,
+     "conf": 0.79
+    },
+    {
+     "p": "vamos",
+     "ini": 49.9,
+     "fim": 50.4,
+     "conf": 0.35
+    },
+    {
+     "p": "ver",
+     "ini": 50.4,
+     "fim": 50.7,
+     "conf": 0.82
+    }
+   ]
+  },
+  {
+   "ini": 50.7,
+   "fim": 57.09,
+   "texto": "Que a gente é a fia aqui",
+   "palavras": [
+    {
+     "p": "Que",
+     "ini": 50.7,
+     "fim": 51.18,
+     "conf": 0.0
+    },
+    {
+     "p": "a",
+     "ini": 51.18,
+     "fim": 52.52,
+     "conf": 0.37
+    },
+    {
+     "p": "gente",
+     "ini": 56.33,
+     "fim": 56.45,
+     "conf": 0.99
+    },
+    {
+     "p": "é",
+     "ini": 56.45,
+     "fim": 56.59,
+     "conf": 0.53
+    },
+    {
+     "p": "a",
+     "ini": 56.59,
+     "fim": 56.71,
+     "conf": 0.41
+    },
+    {
+     "p": "fia",
+     "ini": 56.71,
+     "fim": 56.87,
+     "conf": 0.18
+    },
+    {
+     "p": "aqui",
+     "ini": 56.87,
+     "fim": 57.09,
+     "conf": 0.03
+    }
+   ]
+  }
+ ]
+}

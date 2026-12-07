@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Orçamento TK Filmes - Alexia Torres</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 0; }
+  :root {
+    --fundo: #FAF6F3;
+    --circulo: #F3E7DC;
+    --caramelo: #CD9365;
+    --tinta: #5A3A2E;
+    --cinza: #8D7B70;
+    --claro: #AE9F95;
+    --linha: #EADDD2;
+    --card: #FFFFFF;
+    --destaque: #FBEFE4;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { background: var(--fundo); }
+  body { font-family: "Lato", sans-serif; color: var(--tinta); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+
+  .pagina { width: 210mm; height: 297mm; position: relative; overflow: hidden; background: var(--fundo); padding: 19mm 19mm 0 19mm; }
+  .circulo { position: absolute; width: 132mm; height: 132mm; border-radius: 50%; background: var(--circulo); top: -66mm; right: -20mm; }
+
+  header { position: relative; display: flex; justify-content: space-between; align-items: flex-start; padding-bottom: 8mm; border-bottom: 1px solid var(--linha); }
+  .logo { font-family: "Montserrat", sans-serif; font-size: 18pt; font-weight: 500; letter-spacing: 3px; margin-top: 2mm; }
+  .logo b { font-weight: 500; color: var(--caramelo); }
+  .logo-sub { font-size: 7.2pt; letter-spacing: 2.4px; color: var(--cinza); margin-top: 1.5mm; }
+  .meta { text-align: right; font-size: 8.6pt; line-height: 1.75; color: var(--cinza); }
+  .meta strong { color: var(--tinta); font-weight: 700; }
+
+  .rotulo { font-family: "Montserrat", sans-serif; font-size: 7.6pt; font-weight: 600; letter-spacing: 2.6px; color: var(--caramelo); text-transform: uppercase; }
+  .titulo { font-family: "Montserrat", sans-serif; font-size: 29pt; font-weight: 400; margin-top: 4mm; letter-spacing: -0.3px; }
+  .intro { font-size: 11.5pt; font-weight: 300; color: var(--cinza); margin-top: 4mm; line-height: 1.45; }
+  .intro strong { color: var(--tinta); font-weight: 700; }
+
+  .secao { margin-top: 7mm; }
+  .secao-cab { display: flex; justify-content: space-between; align-items: baseline; }
+  .selo { background: var(--caramelo); color: #fff; font-family: "Montserrat", sans-serif; font-size: 6.6pt; font-weight: 700; letter-spacing: 1.8px; padding: 1.3mm 3.6mm; border-radius: 4mm; white-space: nowrap; }
+
+  table { width: 100%; border-collapse: separate; border-spacing: 0; margin-top: 4mm; background: var(--card); border: 1px solid var(--linha); border-radius: 3mm; overflow: hidden; }
+  th { font-family: "Montserrat", sans-serif; font-size: 6.8pt; font-weight: 600; letter-spacing: 1.8px; color: var(--claro); text-transform: uppercase; text-align: right; padding: 3mm 5mm 2.4mm 5mm; white-space: nowrap; border-bottom: 1px solid var(--linha); }
+  th:first-child { text-align: left; }
+  td { padding: 2.6mm 5mm; font-size: 9.6pt; text-align: right; border-bottom: 1px solid var(--linha); white-space: nowrap; }
+  tr:last-child td { border-bottom: 0; }
+  td:first-child { text-align: left; white-space: normal; }
+  .servico { font-family: "Montserrat", sans-serif; font-size: 10.2pt; font-weight: 600; color: var(--tinta); }
+  .detalhe { font-size: 8.6pt; font-weight: 300; color: var(--cinza); margin-top: 1mm; }
+  .de { color: var(--claro); text-decoration: line-through; font-weight: 300; }
+  .desc { color: var(--caramelo); font-weight: 700; }
+  .por { font-family: "Montserrat", sans-serif; font-weight: 600; color: var(--tinta); font-size: 10.6pt; }
+  .col-valor { width: 26mm; }
+
+  /* resumo */
+  .resumo { margin-top: 8mm; display: grid; grid-template-columns: 1fr 66mm; gap: 6mm; align-items: stretch; }
+  .linhas { background: var(--card); border: 1px solid var(--linha); border-radius: 3mm; padding: 4mm 7mm; }
+  .linha { display: flex; justify-content: space-between; gap: 4mm; white-space: nowrap; font-size: 10pt; color: var(--cinza); padding: 1.8mm 0; }
+  .linha + .linha { border-top: 1px solid var(--linha); }
+  .linha strong { color: var(--tinta); font-weight: 700; }
+  .linha .desc { font-size: 10.4pt; }
+  .total { background: var(--destaque); border: 1.5px solid var(--caramelo); border-radius: 3mm; padding: 6mm 7mm; display: flex; flex-direction: column; justify-content: center; }
+  .total .rotulo { font-size: 7pt; }
+  .total .valor { display: flex; align-items: baseline; gap: 2mm; margin-top: 2.5mm; }
+  .total .valor small { font-family: "Montserrat", sans-serif; font-size: 11pt; font-weight: 600; color: var(--caramelo); }
+  .total .valor span { font-family: "Montserrat", sans-serif; font-size: 34pt; font-weight: 500; line-height: 1; }
+  .economia { margin-top: 3mm; font-size: 9pt; color: var(--cinza); }
+  .economia strong { color: var(--caramelo); font-weight: 700; }
+
+  .nota { margin-top: 6mm; font-size: 8.6pt; font-weight: 300; color: var(--cinza); line-height: 1.6; border-left: 1.5px solid var(--caramelo); padding-left: 5mm; }
+  .nota strong { color: var(--tinta); font-weight: 700; }
+
+  footer { position: absolute; left: 19mm; right: 19mm; bottom: 12mm; border-top: 1px solid var(--linha); padding-top: 4mm; display: flex; justify-content: space-between; font-size: 7.6pt; letter-spacing: 1.4px; color: var(--cinza); }
+</style>
+</head>
+<body>
+
+<section class="pagina">
+  <div class="circulo"></div>
+  <header>
+    <div>
+      <div class="logo">TK <b>FILMES</b></div>
+      <div class="logo-sub">AUDIOVISUAL &amp; CONTEÚDO DIGITAL</div>
+    </div>
+    <div class="meta">
+      Orçamento de serviços<br>
+      Preparado para <strong>Alexia Torres</strong><br>
+      Novembro de 2026
+    </div>
+  </header>
+
+  <div style="margin-top: 10mm" class="rotulo">Orçamento · serviços realizados</div>
+  <div class="titulo">Alexia Torres</div>
+  <p class="intro">Produção de vídeo e cobertura de eventos, com <strong>condição especial</strong> aplicada em cada serviço.</p>
+
+  <!-- VÍDEOS -->
+  <div class="secao">
+    <div class="secao-cab">
+      <div class="rotulo">Produção de vídeo</div>
+      <div class="selo">−R$ 25 EM CADA VÍDEO</div>
+    </div>
+    <table>
+      <tr><th>Serviço</th><th class="col-valor">Valor normal</th><th class="col-valor">Desconto</th><th class="col-valor">Valor final</th></tr>
+      <tr>
+        <td><div class="servico">Chamada · Festival da Negritude</div><div class="detalhe">1 vídeo editado</div></td>
+        <td class="de">R$ 100,00</td><td class="desc">−R$ 25,00</td><td class="por">R$ 75,00</td>
+      </tr>
+      <tr>
+        <td><div class="servico">Vídeo para a Shein · 1</div><div class="detalhe">1 vídeo editado</div></td>
+        <td class="de">R$ 100,00</td><td class="desc">−R$ 25,00</td><td class="por">R$ 75,00</td>
+      </tr>
+      <tr>
+        <td><div class="servico">Vídeo para a Shein · 2</div><div class="detalhe">1 vídeo editado</div></td>
+        <td class="de">R$ 100,00</td><td class="desc">−R$ 25,00</td><td class="por">R$ 75,00</td>
+      </tr>
+    </table>
+  </div>
+
+  <!-- COBERTURAS -->
+  <div class="secao">
+    <div class="secao-cab">
+      <div class="rotulo">Cobertura de eventos</div>
+      <div class="selo">−R$ 50 EM CADA COBERTURA</div>
+    </div>
+    <table>
+      <tr><th>Serviço</th><th class="col-valor">Valor normal</th><th class="col-valor">Desconto</th><th class="col-valor">Valor final</th></tr>
+      <tr>
+        <td><div class="servico">Cobertura de evento · 1</div><div class="detalhe">2 horas de cobertura · R$ 100 por hora</div></td>
+        <td class="de">R$ 200,00</td><td class="desc">−R$ 50,00</td><td class="por">R$ 150,00</td>
+      </tr>
+      <tr>
+        <td><div class="servico">Cobertura de evento · 2</div><div class="detalhe">2 horas de cobertura · R$ 100 por hora</div></td>
+        <td class="de">R$ 200,00</td><td class="desc">−R$ 50,00</td><td class="por">R$ 150,00</td>
+      </tr>
+    </table>
+  </div>
+
+  <!-- RESUMO -->
+  <div class="resumo">
+    <div class="linhas">
+      <div class="linha"><span>3 vídeos</span><span><span class="de">R$ 300,00</span> &nbsp;<strong>R$ 225,00</strong></span></div>
+      <div class="linha"><span>2 coberturas · 4 horas</span><span><span class="de">R$ 400,00</span> &nbsp;<strong>R$ 300,00</strong></span></div>
+      <div class="linha"><span>Valor normal dos serviços</span><strong>R$ 700,00</strong></div>
+      <div class="linha"><span>Descontos aplicados</span><span class="desc">−R$ 175,00</span></div>
+    </div>
+    <div class="total">
+      <div class="rotulo">Total a pagar</div>
+      <div class="valor"><small>R$</small><span>525</span></div>
+      <div class="economia">Você economiza <strong>R$ 175,00</strong></div>
+    </div>
+  </div>
+
+  <p class="nota"><strong>Condição especial:</strong> vídeos de R$ 100 saem por R$ 75 cada, e cada cobertura de 2 horas sai de R$ 200 por R$ 150.</p>
+
+  <footer><span>TK FILMES — AUDIOVISUAL</span><span>tkfilmesmobile@gmail.com · (82) 9 9120-2604</span></footer>
+</section>
+
+</body>
+</html>

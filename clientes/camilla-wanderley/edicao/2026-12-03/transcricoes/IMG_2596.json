@@ -1,0 +1,155 @@
+{
+ "arquivo": "IMG_2596",
+ "duracao": 16.28,
+ "segmentos": [
+  {
+   "ini": 0.02,
+   "fim": 2.16,
+   "texto": "Ah, tu gosta de gloss?",
+   "palavras": [
+    {
+     "p": "Ah,",
+     "ini": 0.02,
+     "fim": 0.76,
+     "conf": 0.14
+    },
+    {
+     "p": "tu",
+     "ini": 1.26,
+     "fim": 1.32,
+     "conf": 0.84
+    },
+    {
+     "p": "gosta",
+     "ini": 1.32,
+     "fim": 1.64,
+     "conf": 0.99
+    },
+    {
+     "p": "de",
+     "ini": 1.64,
+     "fim": 1.82,
+     "conf": 1.0
+    },
+    {
+     "p": "gloss?",
+     "ini": 1.82,
+     "fim": 2.16,
+     "conf": 0.92
+    }
+   ]
+  },
+  {
+   "ini": 2.42,
+   "fim": 2.9,
+   "texto": "Tu gosta?",
+   "palavras": [
+    {
+     "p": "Tu",
+     "ini": 2.42,
+     "fim": 2.64,
+     "conf": 0.79
+    },
+    {
+     "p": "gosta?",
+     "ini": 2.64,
+     "fim": 2.9,
+     "conf": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 3.8,
+   "fim": 5.18,
+   "texto": "Deixa eu ver se tem outra cor.",
+   "palavras": [
+    {
+     "p": "Deixa",
+     "ini": 3.8,
+     "fim": 4.32,
+     "conf": 0.98
+    },
+    {
+     "p": "eu",
+     "ini": 4.32,
+     "fim": 4.4,
+     "conf": 1.0
+    },
+    {
+     "p": "ver",
+     "ini": 4.4,
+     "fim": 4.46,
+     "conf": 1.0
+    },
+    {
+     "p": "se",
+     "ini": 4.46,
+     "fim": 4.56,
+     "conf": 1.0
+    },
+    {
+     "p": "tem",
+     "ini": 4.56,
+     "fim": 4.66,
+     "conf": 1.0
+    },
+    {
+     "p": "outra",
+     "ini": 4.66,
+     "fim": 4.84,
+     "conf": 0.99
+    },
+    {
+     "p": "cor.",
+     "ini": 4.84,
+     "fim": 5.18,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 6.18,
+   "fim": 7.14,
+   "texto": "Acho que só tem.",
+   "palavras": [
+    {
+     "p": "Acho",
+     "ini": 6.18,
+     "fim": 6.7,
+     "conf": 0.06
+    },
+    {
+     "p": "que",
+     "ini": 6.7,
+     "fim": 6.8,
+     "conf": 1.0
+    },
+    {
+     "p": "só",
+     "ini": 6.8,
+     "fim": 6.88,
+     "conf": 0.96
+    },
+    {
+     "p": "tem.",
+     "ini": 6.88,
+     "fim": 7.14,
+     "conf": 0.96
+    }
+   ]
+  },
+  {
+   "ini": 12.16,
+   "fim": 12.68,
+   "texto": "Gostou?",
+   "palavras": [
+    {
+     "p": "Gostou?",
+     "ini": 12.16,
+     "fim": 12.68,
+     "conf": 0.75
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,349 @@
+{
+ "arquivo": "IMG_2626",
+ "duracao": 20.78,
+ "segmentos": [
+  {
+   "ini": 3.08,
+   "fim": 7.98,
+   "texto": "Então, fique atento. Pareceu uma dor forte, passou, de repente.",
+   "palavras": [
+    {
+     "p": "Então,",
+     "ini": 2.78,
+     "fim": 3.6,
+     "conf": 0.3,
+     "ini_w": 3.08
+    },
+    {
+     "p": "fique",
+     "ini": 3.71,
+     "fim": 4.12,
+     "conf": 0.99,
+     "ini_w": 3.6
+    },
+    {
+     "p": "atento.",
+     "ini": 4.12,
+     "fim": 4.66,
+     "conf": 1.0,
+     "ini_w": 4.12
+    },
+    {
+     "p": "Pareceu",
+     "ini": 4.91,
+     "fim": 5.22,
+     "conf": 0.88,
+     "ini_w": 4.72
+    },
+    {
+     "p": "uma",
+     "ini": 5.22,
+     "fim": 5.4,
+     "conf": 1.0,
+     "ini_w": 5.22
+    },
+    {
+     "p": "dor",
+     "ini": 5.7,
+     "fim": 5.68,
+     "conf": 1.0,
+     "ini_w": 5.4
+    },
+    {
+     "p": "forte,",
+     "ini": 5.68,
+     "fim": 6.28,
+     "conf": 1.0,
+     "ini_w": 5.68
+    },
+    {
+     "p": "passou,",
+     "ini": 6.28,
+     "fim": 6.88,
+     "conf": 1.0,
+     "ini_w": 6.4
+    },
+    {
+     "p": "de",
+     "ini": 6.88,
+     "fim": 7.64,
+     "conf": 1.0,
+     "ini_w": 7.16
+    },
+    {
+     "p": "repente.",
+     "ini": 7.64,
+     "fim": 7.98,
+     "conf": 1.0,
+     "ini_w": 7.64
+    }
+   ]
+  },
+  {
+   "ini": 8.62,
+   "fim": 12.88,
+   "texto": "É sempre bom você procurar a avaliação do dentista pra ver o que é que tá acontecendo.",
+   "palavras": [
+    {
+     "p": "É",
+     "ini": 8.32,
+     "fim": 9.14,
+     "conf": 1.0,
+     "ini_w": 8.62
+    },
+    {
+     "p": "sempre",
+     "ini": 9.14,
+     "fim": 9.34,
+     "conf": 1.0,
+     "ini_w": 9.14
+    },
+    {
+     "p": "bom",
+     "ini": 9.34,
+     "fim": 9.6,
+     "conf": 1.0,
+     "ini_w": 9.34
+    },
+    {
+     "p": "você",
+     "ini": 9.6,
+     "fim": 9.76,
+     "conf": 0.94,
+     "ini_w": 9.6
+    },
+    {
+     "p": "procurar",
+     "ini": 9.81,
+     "fim": 10.24,
+     "conf": 1.0,
+     "ini_w": 9.76
+    },
+    {
+     "p": "a",
+     "ini": 10.24,
+     "fim": 10.36,
+     "conf": 0.93,
+     "ini_w": 10.24
+    },
+    {
+     "p": "avaliação",
+     "ini": 10.36,
+     "fim": 10.96,
+     "conf": 1.0,
+     "ini_w": 10.36
+    },
+    {
+     "p": "do",
+     "ini": 11.12,
+     "fim": 11.1,
+     "conf": 1.0,
+     "ini_w": 10.96
+    },
+    {
+     "p": "dentista",
+     "ini": 11.1,
+     "fim": 11.66,
+     "conf": 1.0,
+     "ini_w": 11.1
+    },
+    {
+     "p": "pra",
+     "ini": 11.73,
+     "fim": 11.82,
+     "conf": 0.38,
+     "ini_w": 11.66
+    },
+    {
+     "p": "ver",
+     "ini": 11.85,
+     "fim": 12.0,
+     "conf": 1.0,
+     "ini_w": 11.82
+    },
+    {
+     "p": "o",
+     "ini": 12.0,
+     "fim": 12.1,
+     "conf": 1.0,
+     "ini_w": 12.0
+    },
+    {
+     "p": "que",
+     "ini": 12.1,
+     "fim": 12.16,
+     "conf": 1.0,
+     "ini_w": 12.1
+    },
+    {
+     "p": "é",
+     "ini": 12.17,
+     "fim": 12.26,
+     "conf": 0.56,
+     "ini_w": 12.16
+    },
+    {
+     "p": "que",
+     "ini": 12.26,
+     "fim": 12.26,
+     "conf": 1.0,
+     "ini_w": 12.26
+    },
+    {
+     "p": "tá",
+     "ini": 12.26,
+     "fim": 12.36,
+     "conf": 0.81,
+     "ini_w": 12.26
+    },
+    {
+     "p": "acontecendo.",
+     "ini": 12.42,
+     "fim": 12.88,
+     "conf": 1.0,
+     "ini_w": 12.36
+    }
+   ]
+  },
+  {
+   "ini": 13.22,
+   "fim": 18.28,
+   "texto": "Essas dores não são comuns e não, não negligencie esse tipo de dor.",
+   "palavras": [
+    {
+     "p": "Essas",
+     "ini": 12.98,
+     "fim": 13.7,
+     "conf": 1.0,
+     "ini_w": 13.22
+    },
+    {
+     "p": "dores",
+     "ini": 13.7,
+     "fim": 13.98,
+     "conf": 1.0,
+     "ini_w": 13.7
+    },
+    {
+     "p": "não",
+     "ini": 13.98,
+     "fim": 14.18,
+     "conf": 1.0,
+     "ini_w": 13.98
+    },
+    {
+     "p": "são",
+     "ini": 14.18,
+     "fim": 14.42,
+     "conf": 1.0,
+     "ini_w": 14.18
+    },
+    {
+     "p": "comuns",
+     "ini": 14.42,
+     "fim": 15.08,
+     "conf": 1.0,
+     "ini_w": 14.42
+    },
+    {
+     "p": "e",
+     "ini": 15.08,
+     "fim": 15.58,
+     "conf": 0.71,
+     "ini_w": 15.08
+    },
+    {
+     "p": "não,",
+     "ini": 15.62,
+     "fim": 16.06,
+     "conf": 1.0,
+     "ini_w": 15.58
+    },
+    {
+     "p": "não",
+     "ini": 16.06,
+     "fim": 16.7,
+     "conf": 1.0,
+     "ini_w": 16.08
+    },
+    {
+     "p": "negligencie",
+     "ini": 16.7,
+     "fim": 17.46,
+     "conf": 0.97,
+     "ini_w": 16.7
+    },
+    {
+     "p": "esse",
+     "ini": 17.51,
+     "fim": 17.64,
+     "conf": 1.0,
+     "ini_w": 17.46
+    },
+    {
+     "p": "tipo",
+     "ini": 17.64,
+     "fim": 17.88,
+     "conf": 1.0,
+     "ini_w": 17.64
+    },
+    {
+     "p": "de",
+     "ini": 17.97,
+     "fim": 18.08,
+     "conf": 1.0,
+     "ini_w": 17.88
+    },
+    {
+     "p": "dor.",
+     "ini": 18.08,
+     "fim": 18.28,
+     "conf": 1.0,
+     "ini_w": 18.08
+    }
+   ]
+  },
+  {
+   "ini": 18.34,
+   "fim": 19.6,
+   "texto": "Pode ser algo muito maior.",
+   "palavras": [
+    {
+     "p": "Pode",
+     "ini": 18.28,
+     "fim": 18.56,
+     "conf": 1.0,
+     "ini_w": 18.34
+    },
+    {
+     "p": "ser",
+     "ini": 18.56,
+     "fim": 18.74,
+     "conf": 1.0,
+     "ini_w": 18.56
+    },
+    {
+     "p": "algo",
+     "ini": 18.77,
+     "fim": 18.96,
+     "conf": 1.0,
+     "ini_w": 18.74
+    },
+    {
+     "p": "muito",
+     "ini": 18.96,
+     "fim": 19.22,
+     "conf": 1.0,
+     "ini_w": 18.96
+    },
+    {
+     "p": "maior.",
+     "ini": 19.22,
+     "fim": 19.6,
+     "conf": 1.0,
+     "ini_w": 19.22
+    }
+   ]
+  }
+ ]
+}

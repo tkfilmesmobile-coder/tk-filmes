@@ -3,6 +3,7 @@ import { Reel, PLANOS } from "./reels/Reel";
 import { Capa, CAPAS } from "./reels/Capa";
 import { Post, POSTS } from "./reels/Post";
 import { PostVar, POSTS_VAR } from "./reels/PostVar";
+import { CarrosselLook, CARROSSEIS } from "./reels/CarrosselLook";
 
 const F = (s: number) => Math.round(s * 30);
 
@@ -23,6 +24,10 @@ export const RemotionRoot: React.FC = () => (
     {/* posts pós-reel com formato variado (2026-10-28): pv-<id>-<slide> */}
     {POSTS_VAR.flatMap((p) =>
       p.slides.map((_, n) => <Still key={`${p.id}-${n}`} id={`pv-${p.id}-${n + 1}`} component={PostVar} width={1080} height={1350} defaultProps={{ id: p.id, n }} />)
+    )}
+    {/* carrossel dos looks da Legbox (2026-11-22): look-<id>-<slide> */}
+    {CARROSSEIS.flatMap((c) =>
+      Array.from({ length: c.n }, (_, n) => <Still key={`${c.id}-${n}`} id={`look-${c.id}-${n + 1}`} component={CarrosselLook} width={1080} height={1350} defaultProps={{ id: c.id, n }} />)
     )}
   </>
 );

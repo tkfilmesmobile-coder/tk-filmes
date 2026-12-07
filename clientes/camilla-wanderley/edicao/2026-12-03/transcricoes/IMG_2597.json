@@ -1,0 +1,331 @@
+{
+ "arquivo": "IMG_2597",
+ "duracao": 55.85,
+ "segmentos": [
+  {
+   "ini": 44.51,
+   "fim": 47.79,
+   "texto": "Fofinha, ó, eu tô usando o sistema aqui, o que é que tá acontecendo?",
+   "palavras": [
+    {
+     "p": "Fofinha,",
+     "ini": 44.51,
+     "fim": 44.83,
+     "conf": 0.76
+    },
+    {
+     "p": "ó,",
+     "ini": 44.83,
+     "fim": 45.15,
+     "conf": 0.3
+    },
+    {
+     "p": "eu",
+     "ini": 45.49,
+     "fim": 45.63,
+     "conf": 0.96
+    },
+    {
+     "p": "tô",
+     "ini": 45.63,
+     "fim": 45.73,
+     "conf": 0.74
+    },
+    {
+     "p": "usando",
+     "ini": 45.73,
+     "fim": 45.97,
+     "conf": 1.0
+    },
+    {
+     "p": "o",
+     "ini": 45.97,
+     "fim": 46.13,
+     "conf": 0.98
+    },
+    {
+     "p": "sistema",
+     "ini": 46.13,
+     "fim": 46.49,
+     "conf": 0.99
+    },
+    {
+     "p": "aqui,",
+     "ini": 46.49,
+     "fim": 46.83,
+     "conf": 0.99
+    },
+    {
+     "p": "o",
+     "ini": 47.11,
+     "fim": 47.25,
+     "conf": 0.95
+    },
+    {
+     "p": "que",
+     "ini": 47.25,
+     "fim": 47.27,
+     "conf": 0.99
+    },
+    {
+     "p": "é",
+     "ini": 47.27,
+     "fim": 47.33,
+     "conf": 0.51
+    },
+    {
+     "p": "que",
+     "ini": 47.33,
+     "fim": 47.39,
+     "conf": 1.0
+    },
+    {
+     "p": "tá",
+     "ini": 47.39,
+     "fim": 47.45,
+     "conf": 0.97
+    },
+    {
+     "p": "acontecendo?",
+     "ini": 47.45,
+     "fim": 47.79,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 47.79,
+   "fim": 51.05,
+   "texto": "Ele botou mais em tradicional procedimento, só que não tá ficando gravado.",
+   "palavras": [
+    {
+     "p": "Ele",
+     "ini": 47.79,
+     "fim": 48.01,
+     "conf": 0.3
+    },
+    {
+     "p": "botou",
+     "ini": 48.01,
+     "fim": 48.37,
+     "conf": 0.98
+    },
+    {
+     "p": "mais",
+     "ini": 48.37,
+     "fim": 48.65,
+     "conf": 0.95
+    },
+    {
+     "p": "em",
+     "ini": 48.65,
+     "fim": 48.77,
+     "conf": 0.89
+    },
+    {
+     "p": "tradicional",
+     "ini": 48.77,
+     "fim": 49.17,
+     "conf": 0.82
+    },
+    {
+     "p": "procedimento,",
+     "ini": 49.17,
+     "fim": 49.81,
+     "conf": 0.95
+    },
+    {
+     "p": "só",
+     "ini": 49.89,
+     "fim": 49.99,
+     "conf": 0.99
+    },
+    {
+     "p": "que",
+     "ini": 49.99,
+     "fim": 50.09,
+     "conf": 1.0
+    },
+    {
+     "p": "não",
+     "ini": 50.09,
+     "fim": 50.17,
+     "conf": 1.0
+    },
+    {
+     "p": "tá",
+     "ini": 50.17,
+     "fim": 50.29,
+     "conf": 0.5
+    },
+    {
+     "p": "ficando",
+     "ini": 50.29,
+     "fim": 50.53,
+     "conf": 1.0
+    },
+    {
+     "p": "gravado.",
+     "ini": 50.53,
+     "fim": 51.05,
+     "conf": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 51.11,
+   "fim": 51.81,
+   "texto": "A gente merece nota 10.",
+   "palavras": [
+    {
+     "p": "A",
+     "ini": 51.11,
+     "fim": 51.11,
+     "conf": 0.26
+    },
+    {
+     "p": "gente",
+     "ini": 51.11,
+     "fim": 51.21,
+     "conf": 1.0
+    },
+    {
+     "p": "merece",
+     "ini": 51.21,
+     "fim": 51.53,
+     "conf": 1.0
+    },
+    {
+     "p": "nota",
+     "ini": 51.53,
+     "fim": 51.71,
+     "conf": 0.5
+    },
+    {
+     "p": "10.",
+     "ini": 51.71,
+     "fim": 51.81,
+     "conf": 0.49
+    }
+   ]
+  },
+  {
+   "ini": 51.81,
+   "fim": 53.71,
+   "texto": "Aí eu tô tendo que escrever toda vez, entendeu?",
+   "palavras": [
+    {
+     "p": "Aí",
+     "ini": 51.81,
+     "fim": 51.95,
+     "conf": 0.85
+    },
+    {
+     "p": "eu",
+     "ini": 51.95,
+     "fim": 52.05,
+     "conf": 0.58
+    },
+    {
+     "p": "tô",
+     "ini": 52.05,
+     "fim": 52.11,
+     "conf": 1.0
+    },
+    {
+     "p": "tendo",
+     "ini": 52.11,
+     "fim": 52.35,
+     "conf": 0.98
+    },
+    {
+     "p": "que",
+     "ini": 52.35,
+     "fim": 52.43,
+     "conf": 1.0
+    },
+    {
+     "p": "escrever",
+     "ini": 52.43,
+     "fim": 52.81,
+     "conf": 1.0
+    },
+    {
+     "p": "toda",
+     "ini": 52.81,
+     "fim": 53.13,
+     "conf": 0.93
+    },
+    {
+     "p": "vez,",
+     "ini": 53.13,
+     "fim": 53.41,
+     "conf": 1.0
+    },
+    {
+     "p": "entendeu?",
+     "ini": 53.51,
+     "fim": 53.71,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 54.05,
+   "fim": 54.47,
+   "texto": "Assim mesmo?",
+   "palavras": [
+    {
+     "p": "Assim",
+     "ini": 54.05,
+     "fim": 54.31,
+     "conf": 0.23
+    },
+    {
+     "p": "mesmo?",
+     "ini": 54.31,
+     "fim": 54.47,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 54.49,
+   "fim": 55.25,
+   "texto": "Pede pra ele...",
+   "palavras": [
+    {
+     "p": "Pede",
+     "ini": 54.49,
+     "fim": 54.65,
+     "conf": 0.89
+    },
+    {
+     "p": "pra",
+     "ini": 54.65,
+     "fim": 54.81,
+     "conf": 0.97
+    },
+    {
+     "p": "ele...",
+     "ini": 54.81,
+     "fim": 55.25,
+     "conf": 0.82
+    }
+   ]
+  },
+  {
+   "ini": 55.25,
+   "fim": 55.45,
+   "texto": "Pronto.",
+   "palavras": [
+    {
+     "p": "Pronto.",
+     "ini": 55.25,
+     "fim": 55.45,
+     "conf": 0.68
+    }
+   ]
+  }
+ ]
+}

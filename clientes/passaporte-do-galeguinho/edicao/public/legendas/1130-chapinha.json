@@ -1,0 +1,1574 @@
+[
+ {
+  "text": " eu",
+  "startMs": 0,
+  "endMs": 140,
+  "timestampMs": 70,
+  "confidence": null
+ },
+ {
+  "text": " tinha",
+  "startMs": 140,
+  "endMs": 180,
+  "timestampMs": 160,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " uma",
+  "startMs": 180,
+  "endMs": 360,
+  "timestampMs": 270,
+  "confidence": null,
+  "enfase": true,
+  "apoio": true
+ },
+ {
+  "text": " chapinha",
+  "startMs": 360,
+  "endMs": 880,
+  "timestampMs": 620,
+  "confidence": null,
+  "enfase": true,
+  "apoio": true
+ },
+ {
+  "text": " pequenininha",
+  "startMs": 880,
+  "endMs": 1460,
+  "timestampMs": 1170,
+  "confidence": null,
+  "enfase": true,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " em",
+  "startMs": 1460,
+  "endMs": 1540,
+  "timestampMs": 1500,
+  "confidence": null
+ },
+ {
+  "text": " casa",
+  "startMs": 1540,
+  "endMs": 1820,
+  "timestampMs": 1680,
+  "confidence": null,
+  "fimDeFrase": true,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " e",
+  "startMs": 1820,
+  "endMs": 2860,
+  "timestampMs": 2340,
+  "confidence": null
+ },
+ {
+  "text": " aí",
+  "startMs": 2860,
+  "endMs": 3660,
+  "timestampMs": 3260,
+  "confidence": null
+ },
+ {
+  "text": " acaba",
+  "startMs": 3660,
+  "endMs": 3880,
+  "timestampMs": 3770,
+  "confidence": null
+ },
+ {
+  "text": " aquela",
+  "startMs": 3880,
+  "endMs": 4120,
+  "timestampMs": 4000,
+  "confidence": null
+ },
+ {
+  "text": " questão",
+  "startMs": 4120,
+  "endMs": 4400,
+  "timestampMs": 4260,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " às",
+  "startMs": 4600,
+  "endMs": 5160,
+  "timestampMs": 4880,
+  "confidence": null
+ },
+ {
+  "text": " vezes",
+  "startMs": 5160,
+  "endMs": 5280,
+  "timestampMs": 5220,
+  "confidence": null
+ },
+ {
+  "text": " você",
+  "startMs": 5280,
+  "endMs": 5460,
+  "timestampMs": 5370,
+  "confidence": null
+ },
+ {
+  "text": " espera",
+  "startMs": 5460,
+  "endMs": 5900,
+  "timestampMs": 5680,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " fazer",
+  "startMs": 5900,
+  "endMs": 6300,
+  "timestampMs": 6100,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 6300,
+  "endMs": 6480,
+  "timestampMs": 6390,
+  "confidence": null
+ },
+ {
+  "text": " coisa",
+  "startMs": 6480,
+  "endMs": 6720,
+  "timestampMs": 6600,
+  "confidence": null
+ },
+ {
+  "text": " certa",
+  "startMs": 6720,
+  "endMs": 7060,
+  "timestampMs": 6890,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " só",
+  "startMs": 7060,
+  "endMs": 7300,
+  "timestampMs": 7180,
+  "confidence": null
+ },
+ {
+  "text": " quando",
+  "startMs": 7300,
+  "endMs": 7520,
+  "timestampMs": 7410,
+  "confidence": null
+ },
+ {
+  "text": " você",
+  "startMs": 7520,
+  "endMs": 7800,
+  "timestampMs": 7660,
+  "confidence": null
+ },
+ {
+  "text": " tiver",
+  "startMs": 7800,
+  "endMs": 8180,
+  "timestampMs": 7990,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " o",
+  "startMs": 8180,
+  "endMs": 8540,
+  "timestampMs": 8360,
+  "confidence": null
+ },
+ {
+  "text": " material",
+  "startMs": 8540,
+  "endMs": 9560,
+  "timestampMs": 9050,
+  "confidence": null
+ },
+ {
+  "text": " bom",
+  "startMs": 9560,
+  "endMs": 10100,
+  "timestampMs": 9830,
+  "confidence": null,
+  "fimDeFrase": true,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " uma",
+  "startMs": 10580,
+  "endMs": 10740,
+  "timestampMs": 10660,
+  "confidence": null
+ },
+ {
+  "text": " chapinha",
+  "startMs": 10740,
+  "endMs": 10987,
+  "timestampMs": 10863,
+  "confidence": null
+ },
+ {
+  "text": " pequena",
+  "startMs": 10987,
+  "endMs": 11233,
+  "timestampMs": 11110,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " acho",
+  "startMs": 11480,
+  "endMs": 11600,
+  "timestampMs": 11540,
+  "confidence": null,
+  "enfase": true,
+  "apoio": true
+ },
+ {
+  "text": " que",
+  "startMs": 11600,
+  "endMs": 11740,
+  "timestampMs": 11670,
+  "confidence": null,
+  "enfase": true,
+  "apoio": true
+ },
+ {
+  "text": " 30",
+  "startMs": 11740,
+  "endMs": 12220,
+  "timestampMs": 11980,
+  "confidence": null,
+  "enfase": true
+ },
+ {
+  "text": " por",
+  "startMs": 12220,
+  "endMs": 12600,
+  "timestampMs": 12410,
+  "confidence": null,
+  "enfase": true
+ },
+ {
+  "text": " 25",
+  "startMs": 12600,
+  "endMs": 12920,
+  "timestampMs": 12760,
+  "confidence": null,
+  "enfase": true,
+  "fimDeFrase": true,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " bem",
+  "startMs": 13460,
+  "endMs": 14520,
+  "timestampMs": 13990,
+  "confidence": null
+ },
+ {
+  "text": " fininha",
+  "startMs": 14520,
+  "endMs": 15160,
+  "timestampMs": 14840,
+  "confidence": null
+ },
+ {
+  "text": " ali",
+  "startMs": 15160,
+  "endMs": 15360,
+  "timestampMs": 15260,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " mas",
+  "startMs": 15460,
+  "endMs": 15660,
+  "timestampMs": 15560,
+  "confidence": null,
+  "enfase": true,
+  "apoio": true
+ },
+ {
+  "text": " eu",
+  "startMs": 15660,
+  "endMs": 15800,
+  "timestampMs": 15730,
+  "confidence": null,
+  "enfase": true,
+  "apoio": true
+ },
+ {
+  "text": " fui",
+  "startMs": 15800,
+  "endMs": 15940,
+  "timestampMs": 15870,
+  "confidence": null,
+  "enfase": true,
+  "apoio": true
+ },
+ {
+  "text": " testando",
+  "startMs": 15940,
+  "endMs": 16520,
+  "timestampMs": 16230,
+  "confidence": null,
+  "enfase": true,
+  "fimDeFrase": true,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " testando,",
+  "startMs": 16560,
+  "endMs": 17580,
+  "timestampMs": 17070,
+  "confidence": null
+ },
+ {
+  "text": " testando,",
+  "startMs": 17580,
+  "endMs": 17960,
+  "timestampMs": 17770,
+  "confidence": null
+ },
+ {
+  "text": " testando",
+  "startMs": 17960,
+  "endMs": 18340,
+  "timestampMs": 18150,
+  "confidence": null,
+  "fimDeFrase": true,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " eu",
+  "startMs": 18340,
+  "endMs": 18460,
+  "timestampMs": 18400,
+  "confidence": null
+ },
+ {
+  "text": " juro",
+  "startMs": 18460,
+  "endMs": 18860,
+  "timestampMs": 18660,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 18860,
+  "endMs": 18940,
+  "timestampMs": 18900,
+  "confidence": null
+ },
+ {
+  "text": " você",
+  "startMs": 18940,
+  "endMs": 19160,
+  "timestampMs": 19050,
+  "confidence": null,
+  "fimDeFrase": true,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " esse",
+  "startMs": 19280,
+  "endMs": 19480,
+  "timestampMs": 19380,
+  "confidence": null
+ },
+ {
+  "text": " galegão",
+  "startMs": 19480,
+  "endMs": 19920,
+  "timestampMs": 19700,
+  "confidence": null
+ },
+ {
+  "text": " aqui",
+  "startMs": 19920,
+  "endMs": 20080,
+  "timestampMs": 20000,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " ele",
+  "startMs": 20080,
+  "endMs": 20080,
+  "timestampMs": 20080,
+  "confidence": null
+ },
+ {
+  "text": " parece",
+  "startMs": 20080,
+  "endMs": 20360,
+  "timestampMs": 20220,
+  "confidence": null
+ },
+ {
+  "text": " ser",
+  "startMs": 20360,
+  "endMs": 20620,
+  "timestampMs": 20490,
+  "confidence": null
+ },
+ {
+  "text": " simples",
+  "startMs": 20620,
+  "endMs": 20980,
+  "timestampMs": 20800,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " mas",
+  "startMs": 21100,
+  "endMs": 21560,
+  "timestampMs": 21330,
+  "confidence": null
+ },
+ {
+  "text": " esse",
+  "startMs": 21560,
+  "endMs": 21780,
+  "timestampMs": 21670,
+  "confidence": null
+ },
+ {
+  "text": " lanche",
+  "startMs": 21780,
+  "endMs": 22200,
+  "timestampMs": 21990,
+  "confidence": null
+ },
+ {
+  "text": " aqui",
+  "startMs": 22200,
+  "endMs": 22360,
+  "timestampMs": 22280,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " eu",
+  "startMs": 22360,
+  "endMs": 22500,
+  "timestampMs": 22430,
+  "confidence": null
+ },
+ {
+  "text": " fiz",
+  "startMs": 22500,
+  "endMs": 22680,
+  "timestampMs": 22590,
+  "confidence": null
+ },
+ {
+  "text": " ele,",
+  "startMs": 22680,
+  "endMs": 22680,
+  "timestampMs": 22680,
+  "confidence": null
+ },
+ {
+  "text": " acho",
+  "startMs": 22680,
+  "endMs": 22960,
+  "timestampMs": 22820,
+  "confidence": null
+ },
+ {
+  "text": " que",
+  "startMs": 22960,
+  "endMs": 23280,
+  "timestampMs": 23120,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " umas",
+  "startMs": 23280,
+  "endMs": 23400,
+  "timestampMs": 23340,
+  "confidence": null,
+  "enfase": true,
+  "apoio": true
+ },
+ {
+  "text": " 12",
+  "startMs": 23400,
+  "endMs": 25280,
+  "timestampMs": 24340,
+  "confidence": null,
+  "enfase": true
+ },
+ {
+  "text": " ou",
+  "startMs": 25280,
+  "endMs": 25660,
+  "timestampMs": 25470,
+  "confidence": null,
+  "enfase": true
+ },
+ {
+  "text": " 14",
+  "startMs": 25660,
+  "endMs": 26040,
+  "timestampMs": 25850,
+  "confidence": null,
+  "enfase": true
+ },
+ {
+  "text": " vezes",
+  "startMs": 26040,
+  "endMs": 26440,
+  "timestampMs": 26240,
+  "confidence": null,
+  "enfase": true,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " porque",
+  "startMs": 27540,
+  "endMs": 27820,
+  "timestampMs": 27680,
+  "confidence": null
+ },
+ {
+  "text": " aí",
+  "startMs": 27820,
+  "endMs": 28100,
+  "timestampMs": 27960,
+  "confidence": null
+ },
+ {
+  "text": " eu",
+  "startMs": 28100,
+  "endMs": 28340,
+  "timestampMs": 28220,
+  "confidence": null
+ },
+ {
+  "text": " testei",
+  "startMs": 28340,
+  "endMs": 28780,
+  "timestampMs": 28560,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " altura",
+  "startMs": 28780,
+  "endMs": 30680,
+  "timestampMs": 29730,
+  "confidence": null,
+  "enfase": true,
+  "apoio": true
+ },
+ {
+  "text": " de",
+  "startMs": 30680,
+  "endMs": 31080,
+  "timestampMs": 30880,
+  "confidence": null,
+  "enfase": true,
+  "apoio": true
+ },
+ {
+  "text": " carne",
+  "startMs": 31080,
+  "endMs": 31460,
+  "timestampMs": 31270,
+  "confidence": null,
+  "enfase": true,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " diâmetro",
+  "startMs": 31600,
+  "endMs": 32840,
+  "timestampMs": 32220,
+  "confidence": null
+ },
+ {
+  "text": " de",
+  "startMs": 32840,
+  "endMs": 33060,
+  "timestampMs": 32950,
+  "confidence": null
+ },
+ {
+  "text": " carne",
+  "startMs": 33060,
+  "endMs": 33400,
+  "timestampMs": 33230,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " se",
+  "startMs": 33480,
+  "endMs": 33580,
+  "timestampMs": 33530,
+  "confidence": null
+ },
+ {
+  "text": " ia",
+  "startMs": 33580,
+  "endMs": 33700,
+  "timestampMs": 33640,
+  "confidence": null
+ },
+ {
+  "text": " casar",
+  "startMs": 33700,
+  "endMs": 34080,
+  "timestampMs": 33890,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " com",
+  "startMs": 34080,
+  "endMs": 34220,
+  "timestampMs": 34150,
+  "confidence": null
+ },
+ {
+  "text": " pão",
+  "startMs": 34220,
+  "endMs": 34660,
+  "timestampMs": 34440,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " qual",
+  "startMs": 36700,
+  "endMs": 37260,
+  "timestampMs": 36980,
+  "confidence": null
+ },
+ {
+  "text": " era",
+  "startMs": 37260,
+  "endMs": 37520,
+  "timestampMs": 37390,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 37520,
+  "endMs": 37600,
+  "timestampMs": 37560,
+  "confidence": null
+ },
+ {
+  "text": " hora",
+  "startMs": 37600,
+  "endMs": 37820,
+  "timestampMs": 37710,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " certa",
+  "startMs": 37820,
+  "endMs": 38140,
+  "timestampMs": 37980,
+  "confidence": null
+ },
+ {
+  "text": " de",
+  "startMs": 38140,
+  "endMs": 38300,
+  "timestampMs": 38220,
+  "confidence": null
+ },
+ {
+  "text": " eu",
+  "startMs": 38300,
+  "endMs": 38360,
+  "timestampMs": 38330,
+  "confidence": null
+ },
+ {
+  "text": " virar",
+  "startMs": 38360,
+  "endMs": 38760,
+  "timestampMs": 38560,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " essa",
+  "startMs": 38760,
+  "endMs": 38920,
+  "timestampMs": 38840,
+  "confidence": null
+ },
+ {
+  "text": " carne",
+  "startMs": 38920,
+  "endMs": 39240,
+  "timestampMs": 39080,
+  "confidence": null
+ },
+ {
+  "text": " lá",
+  "startMs": 39240,
+  "endMs": 39380,
+  "timestampMs": 39310,
+  "confidence": null
+ },
+ {
+  "text": " em",
+  "startMs": 39380,
+  "endMs": 39500,
+  "timestampMs": 39440,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " cima",
+  "startMs": 39500,
+  "endMs": 39620,
+  "timestampMs": 39560,
+  "confidence": null
+ },
+ {
+  "text": " da",
+  "startMs": 39620,
+  "endMs": 39820,
+  "timestampMs": 39720,
+  "confidence": null
+ },
+ {
+  "text": " chapa",
+  "startMs": 39820,
+  "endMs": 40120,
+  "timestampMs": 39970,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " maionese",
+  "startMs": 41080,
+  "endMs": 41540,
+  "timestampMs": 41310,
+  "confidence": null
+ },
+ {
+  "text": " na",
+  "startMs": 41540,
+  "endMs": 41720,
+  "timestampMs": 41630,
+  "confidence": null
+ },
+ {
+  "text": " base",
+  "startMs": 41720,
+  "endMs": 42100,
+  "timestampMs": 41910,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " maionese",
+  "startMs": 42360,
+  "endMs": 42920,
+  "timestampMs": 42640,
+  "confidence": null
+ },
+ {
+  "text": " não",
+  "startMs": 42920,
+  "endMs": 43200,
+  "timestampMs": 43060,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " maionese",
+  "startMs": 43780,
+  "endMs": 44340,
+  "timestampMs": 44060,
+  "confidence": null
+ },
+ {
+  "text": " na",
+  "startMs": 44340,
+  "endMs": 44540,
+  "timestampMs": 44440,
+  "confidence": null
+ },
+ {
+  "text": " parte",
+  "startMs": 44540,
+  "endMs": 44780,
+  "timestampMs": 44660,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " superior",
+  "startMs": 44780,
+  "endMs": 45080,
+  "timestampMs": 44930,
+  "confidence": null
+ },
+ {
+  "text": " do",
+  "startMs": 45080,
+  "endMs": 45280,
+  "timestampMs": 45180,
+  "confidence": null
+ },
+ {
+  "text": " pão,",
+  "startMs": 45280,
+  "endMs": 45640,
+  "timestampMs": 45460,
+  "confidence": null
+ },
+ {
+  "text": " não",
+  "startMs": 45720,
+  "endMs": 46260,
+  "timestampMs": 45990,
+  "confidence": null,
+  "fimDeFrase": true,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " enfim,",
+  "startMs": 46260,
+  "endMs": 46760,
+  "timestampMs": 46510,
+  "confidence": null
+ },
+ {
+  "text": " eu",
+  "startMs": 46760,
+  "endMs": 46860,
+  "timestampMs": 46810,
+  "confidence": null
+ },
+ {
+  "text": " saí",
+  "startMs": 46860,
+  "endMs": 47040,
+  "timestampMs": 46950,
+  "confidence": null
+ },
+ {
+  "text": " testando",
+  "startMs": 47040,
+  "endMs": 47420,
+  "timestampMs": 47230,
+  "confidence": null
+ },
+ {
+  "text": " de",
+  "startMs": 47420,
+  "endMs": 47700,
+  "timestampMs": 47560,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " todas",
+  "startMs": 47700,
+  "endMs": 48080,
+  "timestampMs": 47890,
+  "confidence": null
+ },
+ {
+  "text": " as",
+  "startMs": 48080,
+  "endMs": 48340,
+  "timestampMs": 48210,
+  "confidence": null
+ },
+ {
+  "text": " formas",
+  "startMs": 48340,
+  "endMs": 48800,
+  "timestampMs": 48570,
+  "confidence": null,
+  "fimDeFrase": true,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " e",
+  "startMs": 48800,
+  "endMs": 49440,
+  "timestampMs": 49120,
+  "confidence": null
+ },
+ {
+  "text": " aí",
+  "startMs": 49440,
+  "endMs": 49620,
+  "timestampMs": 49530,
+  "confidence": null
+ },
+ {
+  "text": " quando",
+  "startMs": 49620,
+  "endMs": 49780,
+  "timestampMs": 49700,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " eu",
+  "startMs": 49780,
+  "endMs": 49940,
+  "timestampMs": 49860,
+  "confidence": null
+ },
+ {
+  "text": " mordia,",
+  "startMs": 49940,
+  "endMs": 50420,
+  "timestampMs": 50180,
+  "confidence": null
+ },
+ {
+  "text": " eu",
+  "startMs": 50420,
+  "endMs": 50460,
+  "timestampMs": 50440,
+  "confidence": null
+ },
+ {
+  "text": " dizia",
+  "startMs": 50460,
+  "endMs": 50620,
+  "timestampMs": 50540,
+  "confidence": null
+ },
+ {
+  "text": " não",
+  "startMs": 50620,
+  "endMs": 50920,
+  "timestampMs": 50770,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " aí",
+  "startMs": 51100,
+  "endMs": 51340,
+  "timestampMs": 51220,
+  "confidence": null
+ },
+ {
+  "text": " eu",
+  "startMs": 51340,
+  "endMs": 51480,
+  "timestampMs": 51410,
+  "confidence": null
+ },
+ {
+  "text": " mudava",
+  "startMs": 51480,
+  "endMs": 51940,
+  "timestampMs": 51710,
+  "confidence": null,
+  "fimDeFrase": true,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " aí",
+  "startMs": 52320,
+  "endMs": 52680,
+  "timestampMs": 52500,
+  "confidence": null
+ },
+ {
+  "text": " teve",
+  "startMs": 52680,
+  "endMs": 52960,
+  "timestampMs": 52820,
+  "confidence": null
+ },
+ {
+  "text": " uma",
+  "startMs": 52960,
+  "endMs": 53100,
+  "timestampMs": 53030,
+  "confidence": null
+ },
+ {
+  "text": " vez",
+  "startMs": 53100,
+  "endMs": 53300,
+  "timestampMs": 53200,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " que",
+  "startMs": 53300,
+  "endMs": 53480,
+  "timestampMs": 53390,
+  "confidence": null
+ },
+ {
+  "text": " eu",
+  "startMs": 53480,
+  "endMs": 53600,
+  "timestampMs": 53540,
+  "confidence": null
+ },
+ {
+  "text": " mordi,",
+  "startMs": 53600,
+  "endMs": 54040,
+  "timestampMs": 53820,
+  "confidence": null
+ },
+ {
+  "text": " eu",
+  "startMs": 54040,
+  "endMs": 54100,
+  "timestampMs": 54070,
+  "confidence": null
+ },
+ {
+  "text": " disse",
+  "startMs": 54100,
+  "endMs": 54200,
+  "timestampMs": 54150,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " cara,",
+  "startMs": 54200,
+  "endMs": 54420,
+  "timestampMs": 54310,
+  "confidence": null,
+  "enfase": true,
+  "apoio": true
+ },
+ {
+  "text": " é",
+  "startMs": 54420,
+  "endMs": 54600,
+  "timestampMs": 54510,
+  "confidence": null,
+  "enfase": true,
+  "apoio": true
+ },
+ {
+  "text": " isso",
+  "startMs": 54600,
+  "endMs": 54680,
+  "timestampMs": 54640,
+  "confidence": null,
+  "enfase": true
+ },
+ {
+  "text": " aqui",
+  "startMs": 54680,
+  "endMs": 54780,
+  "timestampMs": 54730,
+  "confidence": null,
+  "enfase": true,
+  "fimDeFrase": true,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " o",
+  "startMs": 54870,
+  "endMs": 54950,
+  "timestampMs": 54910,
+  "confidence": null
+ },
+ {
+  "text": " que",
+  "startMs": 54950,
+  "endMs": 55110,
+  "timestampMs": 55030,
+  "confidence": null
+ },
+ {
+  "text": " foi",
+  "startMs": 55110,
+  "endMs": 55250,
+  "timestampMs": 55180,
+  "confidence": null
+ },
+ {
+  "text": " que",
+  "startMs": 55250,
+  "endMs": 55330,
+  "timestampMs": 55290,
+  "confidence": null
+ },
+ {
+  "text": " eu",
+  "startMs": 55330,
+  "endMs": 55370,
+  "timestampMs": 55350,
+  "confidence": null
+ },
+ {
+  "text": " fiz?",
+  "startMs": 55370,
+  "endMs": 55590,
+  "timestampMs": 55480,
+  "confidence": null,
+  "fimDeFrase": true,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " ah,",
+  "startMs": 56030,
+  "endMs": 56350,
+  "timestampMs": 56190,
+  "confidence": null
+ },
+ {
+  "text": " eu",
+  "startMs": 56450,
+  "endMs": 56570,
+  "timestampMs": 56510,
+  "confidence": null
+ },
+ {
+  "text": " selei",
+  "startMs": 56570,
+  "endMs": 56910,
+  "timestampMs": 56740,
+  "confidence": null
+ },
+ {
+  "text": " o",
+  "startMs": 56910,
+  "endMs": 56910,
+  "timestampMs": 56910,
+  "confidence": null
+ },
+ {
+  "text": " pão",
+  "startMs": 56910,
+  "endMs": 57330,
+  "timestampMs": 57120,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " eu",
+  "startMs": 57350,
+  "endMs": 57670,
+  "timestampMs": 57510,
+  "confidence": null
+ },
+ {
+  "text": " deixei",
+  "startMs": 57670,
+  "endMs": 57950,
+  "timestampMs": 57810,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 57950,
+  "endMs": 57990,
+  "timestampMs": 57970,
+  "confidence": null
+ },
+ {
+  "text": " carne",
+  "startMs": 57990,
+  "endMs": 58250,
+  "timestampMs": 58120,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " nesse",
+  "startMs": 58250,
+  "endMs": 58510,
+  "timestampMs": 58380,
+  "confidence": null
+ },
+ {
+  "text": " ponto",
+  "startMs": 58510,
+  "endMs": 59090,
+  "timestampMs": 58800,
+  "confidence": null
+ },
+ {
+  "text": " aqui",
+  "startMs": 59090,
+  "endMs": 59350,
+  "timestampMs": 59220,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " eu",
+  "startMs": 59470,
+  "endMs": 59570,
+  "timestampMs": 59520,
+  "confidence": null
+ },
+ {
+  "text": " botei",
+  "startMs": 59570,
+  "endMs": 59870,
+  "timestampMs": 59720,
+  "confidence": null
+ },
+ {
+  "text": " esse",
+  "startMs": 59870,
+  "endMs": 59930,
+  "timestampMs": 59900,
+  "confidence": null
+ },
+ {
+  "text": " queijo",
+  "startMs": 59930,
+  "endMs": 60350,
+  "timestampMs": 60140,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " eu",
+  "startMs": 60390,
+  "endMs": 60450,
+  "timestampMs": 60420,
+  "confidence": null
+ },
+ {
+  "text": " botei",
+  "startMs": 60450,
+  "endMs": 60650,
+  "timestampMs": 60550,
+  "confidence": null
+ },
+ {
+  "text": " essa",
+  "startMs": 60650,
+  "endMs": 60730,
+  "timestampMs": 60690,
+  "confidence": null
+ },
+ {
+  "text": " maionese",
+  "startMs": 60730,
+  "endMs": 61190,
+  "timestampMs": 60960,
+  "confidence": null,
+  "fimDeFrase": true,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " então",
+  "startMs": 61750,
+  "endMs": 62070,
+  "timestampMs": 61910,
+  "confidence": null
+ },
+ {
+  "text": " é",
+  "startMs": 62150,
+  "endMs": 62310,
+  "timestampMs": 62230,
+  "confidence": null
+ },
+ {
+  "text": " isso",
+  "startMs": 62310,
+  "endMs": 62470,
+  "timestampMs": 62390,
+  "confidence": null
+ },
+ {
+  "text": " aqui",
+  "startMs": 62470,
+  "endMs": 62650,
+  "timestampMs": 62560,
+  "confidence": null,
+  "fimDeFrase": true,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " aí",
+  "startMs": 62790,
+  "endMs": 62910,
+  "timestampMs": 62850,
+  "confidence": null
+ },
+ {
+  "text": " fui",
+  "startMs": 62910,
+  "endMs": 63050,
+  "timestampMs": 62980,
+  "confidence": null
+ },
+ {
+  "text": " lá",
+  "startMs": 63050,
+  "endMs": 63190,
+  "timestampMs": 63120,
+  "confidence": null
+ },
+ {
+  "text": " pro",
+  "startMs": 63330,
+  "endMs": 63430,
+  "timestampMs": 63380,
+  "confidence": null
+ },
+ {
+  "text": " papel",
+  "startMs": 63430,
+  "endMs": 63790,
+  "timestampMs": 63610,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " escrevi",
+  "startMs": 63950,
+  "endMs": 64410,
+  "timestampMs": 64180,
+  "confidence": null,
+  "enfase": true,
+  "apoio": true
+ },
+ {
+  "text": " tudo",
+  "startMs": 64410,
+  "endMs": 64570,
+  "timestampMs": 64490,
+  "confidence": null,
+  "enfase": true,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " e",
+  "startMs": 64570,
+  "endMs": 64670,
+  "timestampMs": 64620,
+  "confidence": null
+ },
+ {
+  "text": " pronto,",
+  "startMs": 64670,
+  "endMs": 64850,
+  "timestampMs": 64760,
+  "confidence": null
+ },
+ {
+  "text": " o",
+  "startMs": 65090,
+  "endMs": 65390,
+  "timestampMs": 65240,
+  "confidence": null
+ },
+ {
+  "text": " galeguinho",
+  "startMs": 65390,
+  "endMs": 65910,
+  "timestampMs": 65650,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " ele",
+  "startMs": 66010,
+  "endMs": 66290,
+  "timestampMs": 66150,
+  "confidence": null
+ },
+ {
+  "text": " tá",
+  "startMs": 66290,
+  "endMs": 66430,
+  "timestampMs": 66360,
+  "confidence": null
+ },
+ {
+  "text": " montado",
+  "startMs": 66430,
+  "endMs": 66870,
+  "timestampMs": 66650,
+  "confidence": null,
+  "fimDeFrase": true,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " agora",
+  "startMs": 67210,
+  "endMs": 67530,
+  "timestampMs": 67370,
+  "confidence": null
+ },
+ {
+  "text": " vamos",
+  "startMs": 67570,
+  "endMs": 67750,
+  "timestampMs": 67660,
+  "confidence": null
+ },
+ {
+  "text": " pro",
+  "startMs": 67750,
+  "endMs": 67983,
+  "timestampMs": 67867,
+  "confidence": null
+ },
+ {
+  "text": " outro",
+  "startMs": 67983,
+  "endMs": 68217,
+  "timestampMs": 68100,
+  "confidence": null,
+  "fimDeFrase": true,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " e",
+  "startMs": 68450,
+  "endMs": 68530,
+  "timestampMs": 68490,
+  "confidence": null
+ },
+ {
+  "text": " aí",
+  "startMs": 68530,
+  "endMs": 68650,
+  "timestampMs": 68590,
+  "confidence": null
+ },
+ {
+  "text": " eu",
+  "startMs": 68690,
+  "endMs": 68750,
+  "timestampMs": 68720,
+  "confidence": null
+ },
+ {
+  "text": " fui",
+  "startMs": 68750,
+  "endMs": 68850,
+  "timestampMs": 68800,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " fazendo",
+  "startMs": 68850,
+  "endMs": 69170,
+  "timestampMs": 69010,
+  "confidence": null
+ },
+ {
+  "text": " isso",
+  "startMs": 69170,
+  "endMs": 69530,
+  "timestampMs": 69350,
+  "confidence": null
+ },
+ {
+  "text": " com",
+  "startMs": 69530,
+  "endMs": 70330,
+  "timestampMs": 69930,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " todos",
+  "startMs": 70330,
+  "endMs": 70630,
+  "timestampMs": 70480,
+  "confidence": null,
+  "enfase": true,
+  "apoio": true
+ },
+ {
+  "text": " os",
+  "startMs": 70630,
+  "endMs": 70790,
+  "timestampMs": 70710,
+  "confidence": null,
+  "enfase": true,
+  "apoio": true
+ },
+ {
+  "text": " lanches",
+  "startMs": 70790,
+  "endMs": 71170,
+  "timestampMs": 70980,
+  "confidence": null,
+  "enfase": true,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " que",
+  "startMs": 71170,
+  "endMs": 71330,
+  "timestampMs": 71250,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 71330,
+  "endMs": 71430,
+  "timestampMs": 71380,
+  "confidence": null
+ },
+ {
+  "text": " gente",
+  "startMs": 71430,
+  "endMs": 71610,
+  "timestampMs": 71520,
+  "confidence": null
+ },
+ {
+  "text": " tem",
+  "startMs": 71610,
+  "endMs": 71790,
+  "timestampMs": 71700,
+  "confidence": null
+ },
+ {
+  "text": " no",
+  "startMs": 71790,
+  "endMs": 71890,
+  "timestampMs": 71840,
+  "confidence": null
+ },
+ {
+  "text": " cardápio",
+  "startMs": 71890,
+  "endMs": 72290,
+  "timestampMs": 72090,
+  "confidence": null,
+  "fimDeFrase": true,
+  "pageBreakAfter": true
+ }
+]
