@@ -42,8 +42,8 @@
 ## Em aberto
 - **Onde está (2026-12-07):** os 7 vídeos v3 esperam a aprovação da Talyta. Aprovados: separar o B-roll das duas diárias em
   `BRUTO/B-ROLL/` (e o que for sem paciente também no banco da TK), mandar o resto pra lixeira do Drive com a lista, e copiar os
-  finais pra `VÍDEOS EDITADOS/2026-12/`. Ela entra de recesso na semana de 14/12: gravar na quinta 10/12 as 4 falas dos feriados
-  (ceia e dentes, Feliz Natal, obrigada por 2026, a meta que ninguém escreve). Confirmar o início do recesso, a primeira quinta de
+  finais pra `VÍDEOS EDITADOS/2026-12/`. Ela entra de recesso na semana de 14/12: gravar na quinta 10/12 as 5 falas de dentista dos feriados
+  (ceia e dentes, doce de Natal e cárie, dente não é abridor de garrafa, a meta que ninguém escreve, doce de festa sem susto). Confirmar o início do recesso, a primeira quinta de
   janeiro e o nome da festa de 02/02. O vídeo do Natal precisa sair antes do recesso (sugestão: 11/12).
 - **Termos de imagem antes de publicar os vídeos de 19/11 e 03/12:** paciente de 19/11 (camisa mostarda), colega da foto do trio,
   responsável pela menina de 03/12 e a auxiliar (vídeo da comunicação). A cena da menina deitada na cadeira (vlog do atendimento,
