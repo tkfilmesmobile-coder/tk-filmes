@@ -15,8 +15,10 @@ $nomes = @{
   'quanto-custou' = 'Quanto custou a minha cirurgia'
   'meu-corpo' = 'Meu corpo não veio da cirurgia'
   'vlog-tatuagem' = 'Vlog · tatuagem nas costas'
+  'consulta-nutricionista' = 'Consulta com a nutricionista'
+  'looks-legbox' = 'Recebidos da Legbox · provando os looks'
 }
-$diaria = @{ 'caixinha-cirurgia' = '2026-11-03'; 'quanto-custou' = '2026-11-03'; 'meu-corpo' = '2026-11-03'; 'vlog-tatuagem' = '2026-11-05' }
+$diaria = @{ 'caixinha-cirurgia' = '2026-11-03'; 'quanto-custou' = '2026-11-03'; 'meu-corpo' = '2026-11-03'; 'vlog-tatuagem' = '2026-11-05'; 'consulta-nutricionista' = '2026-11-16'; 'looks-legbox' = '2026-11-03' }
 # 2026-11-04: depois da atualização do Windows o Remotion não achou o navegador dele; usa o Chrome instalado
 $ch = "C:\Program Files\Google\Chrome\Application\chrome.exe"
 $nav = $(if (Test-Path $ch) { @("--browser-executable", "`"$ch`"") } else { @() })

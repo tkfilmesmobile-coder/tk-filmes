@@ -1,0 +1,91 @@
+{
+ "arquivo": "IMG_1909",
+ "duracao": 12.18,
+ "segmentos": [
+  {
+   "ini": 2.83,
+   "fim": 5.55,
+   "texto": "Então, a gente vai fazer o que a gente vai fazer aqui, né?",
+   "palavras": [
+    {
+     "p": "Então,",
+     "ini": 2.83,
+     "fim": 3.33,
+     "conf": 0.05
+    },
+    {
+     "p": "a",
+     "ini": 3.55,
+     "fim": 3.63,
+     "conf": 0.11
+    },
+    {
+     "p": "gente",
+     "ini": 3.63,
+     "fim": 3.77,
+     "conf": 0.33
+    },
+    {
+     "p": "vai",
+     "ini": 3.77,
+     "fim": 3.77,
+     "conf": 0.45
+    },
+    {
+     "p": "fazer",
+     "ini": 3.77,
+     "fim": 3.79,
+     "conf": 0.23
+    },
+    {
+     "p": "o",
+     "ini": 3.79,
+     "fim": 3.97,
+     "conf": 0.34
+    },
+    {
+     "p": "que",
+     "ini": 3.97,
+     "fim": 4.09,
+     "conf": 0.41
+    },
+    {
+     "p": "a",
+     "ini": 4.09,
+     "fim": 4.17,
+     "conf": 0.12
+    },
+    {
+     "p": "gente",
+     "ini": 4.17,
+     "fim": 4.41,
+     "conf": 0.96
+    },
+    {
+     "p": "vai",
+     "ini": 4.41,
+     "fim": 4.75,
+     "conf": 0.79
+    },
+    {
+     "p": "fazer",
+     "ini": 4.75,
+     "fim": 4.99,
+     "conf": 0.47
+    },
+    {
+     "p": "aqui,",
+     "ini": 4.99,
+     "fim": 5.27,
+     "conf": 0.19
+    },
+    {
+     "p": "né?",
+     "ini": 5.41,
+     "fim": 5.55,
+     "conf": 0.51
+    }
+   ]
+  }
+ ]
+}

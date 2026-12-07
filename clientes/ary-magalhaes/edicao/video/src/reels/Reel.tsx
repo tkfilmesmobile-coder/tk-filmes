@@ -13,10 +13,13 @@ import planos from "./planos.json";
 // cartões com foto ao lado da cabeça seguindo o rosto, explicação técnica em animação na faixa de baixo.
 // Nada de gráfico em cima do rosto.
 
-type Trecho = { src: string; arq: string; inicio: number; dur: number; srcDe: number; tipo: string; zoom: number; track: [number, number, number, number][] };
+// centro: ponto do quadro original que fica parado no zoom (quando não há rosto rastreado; ex.: duas pessoas no quadro)
+type Trecho = { src: string; arq: string; inicio: number; dur: number; srcDe: number; tipo: string; zoom: number; track: [number, number, number, number][]; centro?: [number, number] | null };
 type Broll = { de: number; ate: number; src: string; video?: string; foto?: string; srcDe?: number; num?: string; titulo?: string; linha?: string; pos?: string; modo?: "post" };
 type Cartao = { de: number; ate: number; src: string | null; rotulo: string; lado: "esq" | "dir"; dy?: number; longe?: boolean; tam?: number };
-type Zoom = { de: number; ate: number; z: number };
+// zoom de ênfase (2026-11-22, consulta da nutricionista): cx/cy = rosto que vira o centro do zoom; seco = entra de
+// corte (reação), sem rampa; som: false = sem o whoosh. z < 1 num trecho já aproximado = zoom out.
+type Zoom = { de: number; ate: number; z: number; cx?: number; cy?: number; seco?: boolean; som?: boolean };
 type Sfx = { em: number; nome: string; vol?: number };
 export type Plano = {
   id: string;
@@ -50,14 +53,21 @@ function camera(pl: Plano, s: number) {
       cy = interpolate(local, ts, tr.track.map((k) => k[2]), clamp);
       fw = interpolate(local, ts, tr.track.map((k) => k[3]), clamp);
     } else [, cx, cy, fw] = tr.track[0];
-  }
+  } else if (tr.centro) [cx, cy] = tr.centro;
   // rampa de entrada/saída que se ajusta a zoom curto (a faixa de tempo precisa ser sempre crescente)
-  const enfase = pl.zooms.reduce((acc, z) => {
+  let enfase = 1;
+  for (const z of pl.zooms) {
     const meio = (z.de + z.ate) / 2;
-    const b = Math.min(z.de + 0.22, meio - 0.01);
-    const c = Math.max(z.ate - 0.25, meio + 0.01);
-    return acc * interpolate(s, [z.de, b, c, Math.max(z.ate, c + 0.01)], [1, z.z, z.z, 1], { ...clamp, easing: SUAVE });
-  }, 1);
+    const b = z.seco ? Math.min(z.de + 0.001, meio - 0.01) : Math.min(z.de + 0.22, meio - 0.01);
+    const c = z.seco ? Math.max(z.ate - 0.001, meio + 0.01) : Math.max(z.ate - 0.25, meio + 0.01);
+    const peso = interpolate(s, [z.de, b, c, Math.max(z.ate, c + 0.01)], [0, 1, 1, 0], { ...clamp, easing: SUAVE });
+    enfase *= 1 + (z.z - 1) * peso;
+    // o centro anda junto com a rampa até o rosto marcado
+    if (peso > 0 && z.cx !== undefined && z.cy !== undefined) {
+      cx += (z.cx - cx) * peso;
+      cy += (z.cy - cy) * peso;
+    }
+  }
   const respira = 1 + 0.018 * (0.5 - 0.5 * Math.cos((s / 7) * Math.PI));
   const z = tr.zoom * enfase * respira;
   // zoom com o rosto como centro (ele fica onde está; a imagem cresce em volta), sem mostrar borda
@@ -229,7 +239,7 @@ export const Reel: React.FC<{ id: string }> = ({ id }) => {
   const sons: Sfx[] = pl.semLegenda ? [] : [
     ...pl.brolls.map((b) => ({ em: b.de - 0.12, nome: "varrida", vol: 0.32 })),
     ...pl.cartoes.map((c) => ({ em: c.de, nome: c.src ? "pop" : "pop-agudo", vol: 0.42 })),
-    ...pl.zooms.map((z) => ({ em: z.de - 0.1, nome: "whoosh-curto", vol: 0.26 })),
+    ...pl.zooms.filter((z) => z.som !== false).map((z) => ({ em: z.de - 0.1, nome: "whoosh-curto", vol: 0.26 })),
     ...(pl.headline ? [{ em: pl.headline.de + 0.05, nome: "impacto", vol: 0.45 }] : []),
     ...(fio
       ? [

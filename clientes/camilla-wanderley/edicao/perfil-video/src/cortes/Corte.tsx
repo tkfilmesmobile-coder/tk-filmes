@@ -4,6 +4,7 @@ import { MONTSERRAT, PLAYFAIR } from "../periodontite/Bloco";
 import { Ancora, EstiloLegenda, Legendas } from "../periodontite/Legendas";
 import { ImplanteCirurgia, ImplantePartes } from "../motions/Implante3D";
 import { DiasEsquecidos, DoisJuntos, MedidorSensibilidade, PlanoCasamento, SemanaPlaca, VinteUmDias } from "../motions/Graficos";
+import { Calendario, Comparativo, DentePolpa, FAIXA_Y, Lista } from "../motions/Assets";
 import planos from "./planos.json";
 
 // Vídeos da diária de 2026-10-22 (vlog e unitários), montados a partir de src/cortes/planos.json
@@ -28,6 +29,8 @@ export type Plano = {
   fala: number[];
   motions: { tipo: string; de: number; ate: number; foco: number; [k: string]: number | string }[];
   headline: { caps: string; serifa: string; selo: string; ate: number };
+  chamadas?: TChamada[];
+  zooms?: { de: number; ate: number; z: number; ox?: number; oy?: number }[];
   trechos: Trecho[];
   fotoFinal: { src: string; dur: number } | null;
   assinatura: number;
@@ -90,6 +93,48 @@ const Headline: React.FC<{ h: Plano["headline"] }> = ({ h }) => {
             {h.selo}
           </span>
         </div>
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+// chamada no meio do vídeo (pedido de 2026-12-05: "mais headlines"): mesma família da headline "B" em tamanho menor,
+// numa faixa sem rosto ("baixo": entre o peito e a legenda; "alto": na parede, quando há rosto embaixo)
+type TChamada = { de: number; ate: number; caps: string; serifa?: string; selo?: string; pos?: string };
+const Chamada: React.FC<{ c: TChamada }> = ({ c }) => {
+  const s = useCurrentFrame() / 30;
+  const dur = c.ate - c.de;
+  const sai = interpolate(s, [dur - 0.3, dur], [0, 1], { ...clamp, easing: Easing.in(Easing.cubic) });
+  const p = (de: number) => interpolate(s, [de, de + 0.45], [0, 1], { ...clamp, easing: REVELA });
+  const alto = c.pos === "alto";
+  // "baixo" desce até 1110 (abaixo do queixo nos vídeos falados; a legenda fica em 1380)
+  const topo = alto ? FAIXA_Y.alto : 1110;
+  const tamSerifa = c.serifa ? Math.min(92, Math.round(1500 / Math.max(1, c.serifa.length))) : 0;
+  const linha = (de: number, conteudo: React.ReactNode, estilo: React.CSSProperties) => (
+    // folga embaixo pra descendente (o "j" de "corajosa" era cortado pela máscara da animação)
+    <div style={{ overflow: "hidden", paddingBottom: 16, marginBottom: -12 }}>
+      <div style={{ translate: `0px ${(1 - p(de)) * 100}%`, whiteSpace: "nowrap", ...estilo }}>{conteudo}</div>
+    </div>
+  );
+  return (
+    <AbsoluteFill style={{ opacity: 1 - sai, filter: `blur(${sai * 5}px)` }}>
+      <AbsoluteFill
+        style={{
+          // sombra só atrás do texto (nunca sobre rosto): faixa de topo-30 a topo+330 px
+          background: alto
+            ? `linear-gradient(to bottom, rgba(20,8,12,0.5) 0px, rgba(20,8,12,0.38) ${topo + 200}px, rgba(20,8,12,0) ${topo + 330}px)`
+            : `linear-gradient(to bottom, rgba(20,8,12,0) ${topo - 30}px, rgba(20,8,12,0.42) ${topo + 50}px, rgba(20,8,12,0.42) ${topo + 210}px, rgba(20,8,12,0) ${topo + 320}px)`,
+          opacity: p(0),
+        }}
+      />
+      <div style={{ position: "absolute", top: topo + 20, width: "100%", textAlign: "center", color: "#FFFFFF", textShadow: SOMBRA }}>
+        {linha(0.0, c.caps, { fontFamily: MONTSERRAT, fontWeight: 600, fontSize: c.serifa ? 32 : 54, letterSpacing: c.serifa ? 3 : 2, textTransform: "uppercase" })}
+        {c.serifa ? linha(0.12, c.serifa, { fontFamily: PLAYFAIR, fontWeight: 600, fontSize: tamSerifa, lineHeight: 1.05, letterSpacing: -1.5 }) : null}
+        {c.selo ? (
+          <div style={{ marginTop: 16, opacity: p(0.45), translate: `0px ${(1 - p(0.45)) * 12}px` }}>
+            <span style={{ display: "inline-block", background: "#8E2737", padding: "11px 22px", fontFamily: MONTSERRAT, fontWeight: 600, fontSize: 25, textTransform: "uppercase", letterSpacing: 1, textShadow: "none" }}>{c.selo}</span>
+          </div>
+        ) : null}
       </div>
     </AbsoluteFill>
   );
@@ -163,6 +208,10 @@ const MOTIONS: Record<string, React.FC<{ t: any }>> = {
   "plano-casamento": PlanoCasamento,
   "plano-comparacao": PlanoCasamento,
   "medidor-sensibilidade": MedidorSensibilidade,
+  lista: Lista,
+  "dente-polpa": DentePolpa,
+  comparativo: Comparativo,
+  calendario: Calendario,
 };
 
 export const Corte: React.FC<{ id: string }> = ({ id }) => {
@@ -181,11 +230,15 @@ export const Corte: React.FC<{ id: string }> = ({ id }) => {
     Math.max(0, ...pl.motions.map((m) => interpolate(f / 30, [m.de, m.de + 0.45, m.ate - 0.45, m.ate], [0, m.foco, m.foco, 0], clamp)));
   // abertura: zoom de ênfase no primeiro trecho
   const enfase = (f: number) => interpolate(f / 30, [0, 1.2, pl.headline.ate - 0.3, pl.headline.ate + 0.3], [1.0, 1.1, 1.12, 1.0], { ...clamp, easing: SUAVE });
+  // zooms de ênfase no meio (pedido de 2026-12-05): entra rápido, segura, sai devagar
+  const zoomExtra = (f: number) =>
+    (pl.zooms ?? []).reduce((acc, z) => acc * interpolate(f / 30, [z.de, z.de + 0.35, z.ate - 0.4, z.ate], [1, z.z, z.z, 1], { ...clamp, easing: SUAVE }), 1);
   const f = useCurrentFrame();
+  const zoomAtivo = (pl.zooms ?? []).find((z) => f / 30 >= z.de && f / 30 <= z.ate);
   const fo = foco(f);
   return (
     <AbsoluteFill style={{ backgroundColor: "#1a1012" }}>
-      <AbsoluteFill style={{ scale: enfase(f) * (1 + 0.03 * fo), transformOrigin: "540px 640px", filter: fo > 0.001 ? `brightness(${1 - 0.5 * fo}) blur(${7 * fo}px) saturate(${1 - 0.35 * fo})` : undefined }}>
+      <AbsoluteFill style={{ scale: enfase(f) * zoomExtra(f) * (1 + 0.03 * fo), transformOrigin: `${zoomAtivo?.ox ?? 540}px ${zoomAtivo?.oy ?? 640}px`, filter: fo > 0.001 ? `brightness(${1 - 0.5 * fo}) blur(${7 * fo}px) saturate(${1 - 0.35 * fo})` : undefined }}>
         {pl.trechos.map((tr, i) => (
           <Sequence key={i} name={`Trecho ${i + 1} · ${tr.arq} (${tr.tipo})`} from={F(tr.inicio)} durationInFrames={F(tr.inicio + tr.dur) - F(tr.inicio)}>
             <TrechoVideo tr={tr} alvo={pl.alvo} i={i} />
@@ -214,6 +267,14 @@ export const Corte: React.FC<{ id: string }> = ({ id }) => {
       <Sequence name="Headline" from={0} durationInFrames={F(pl.headline.ate)}>
         <Headline h={pl.headline} />
       </Sequence>
+      {(pl.chamadas ?? []).map((c, i) => (
+        <Sequence key={`c${i}`} name={`Chamada · ${c.caps}`} from={F(c.de)} durationInFrames={F(c.ate) - F(c.de)}>
+          <Chamada c={c} />
+        </Sequence>
+      ))}
+      {(pl.chamadas ?? []).map((c, i) => (
+        <Sfx key={`cs${i}`} em={c.de - 0.1} nome="whoosh-grave" volume={0.3} />
+      ))}
       <Sequence name="Assinatura" from={fim - F(pl.assinatura)} durationInFrames={F(pl.assinatura)}>
         <Assinatura dur={F(pl.assinatura)} />
       </Sequence>

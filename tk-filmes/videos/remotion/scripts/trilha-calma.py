@@ -35,7 +35,8 @@ mus = np.zeros(n)
 
 def env_adsr(L, a, r):
     e = np.ones(L)
-    na, nr = int(a * SR), int(r * SR)
+    # pedaço final mais curto que o ataque + soltura (fim do vídeo no meio do compasso): encolhe as duas rampas
+    na, nr = min(int(a * SR), L // 2), min(int(r * SR), L // 2)
     if na: e[:na] = np.linspace(0, 1, na)
     if nr: e[-nr:] *= np.linspace(1, 0, nr)
     return e

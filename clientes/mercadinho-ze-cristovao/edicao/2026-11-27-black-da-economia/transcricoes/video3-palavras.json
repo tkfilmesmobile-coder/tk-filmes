@@ -1,0 +1,497 @@
+{
+ "texto": "Acabei de chegar aqui no Mercadinho José Cristóvão, vou colher o máximo de informações e passar tudo pra vocês. E eu não tô exagerando não, viu? Coisa de louco vai acontecer por aqui. Fica ligado que já te passo mais informações. E eu acabei de saber por aqui que a maior black da economia do Mercadinho José Cristóvão acontece amanhã, dia 28 do 11. A informação era confidencial, mas já que vazou, espalha pra todo mundo. Todo mundo tem que ficar sabendo.",
+ "palavras": [
+  {
+   "p": "Acabei",
+   "ini": 0.0,
+   "fim": 0.66,
+   "prob": 0.93
+  },
+  {
+   "p": "de",
+   "ini": 0.66,
+   "fim": 0.78,
+   "prob": 1.0
+  },
+  {
+   "p": "chegar",
+   "ini": 0.78,
+   "fim": 0.96,
+   "prob": 1.0
+  },
+  {
+   "p": "aqui",
+   "ini": 0.96,
+   "fim": 1.18,
+   "prob": 0.94
+  },
+  {
+   "p": "no",
+   "ini": 1.18,
+   "fim": 1.3,
+   "prob": 0.98
+  },
+  {
+   "p": "Mercadinho",
+   "ini": 1.3,
+   "fim": 1.68,
+   "prob": 0.94
+  },
+  {
+   "p": "José",
+   "ini": 1.68,
+   "fim": 1.84,
+   "prob": 0.97
+  },
+  {
+   "p": "Cristóvão,",
+   "ini": 1.84,
+   "fim": 2.38,
+   "prob": 0.97
+  },
+  {
+   "p": "vou",
+   "ini": 2.4,
+   "fim": 2.5,
+   "prob": 0.98
+  },
+  {
+   "p": "colher",
+   "ini": 2.5,
+   "fim": 2.78,
+   "prob": 0.98
+  },
+  {
+   "p": "o",
+   "ini": 2.78,
+   "fim": 2.84,
+   "prob": 0.99
+  },
+  {
+   "p": "máximo",
+   "ini": 2.84,
+   "fim": 3.14,
+   "prob": 1.0
+  },
+  {
+   "p": "de",
+   "ini": 3.14,
+   "fim": 3.36,
+   "prob": 1.0
+  },
+  {
+   "p": "informações",
+   "ini": 3.36,
+   "fim": 3.72,
+   "prob": 0.96
+  },
+  {
+   "p": "e",
+   "ini": 3.72,
+   "fim": 3.96,
+   "prob": 0.99
+  },
+  {
+   "p": "passar",
+   "ini": 3.96,
+   "fim": 4.12,
+   "prob": 0.92
+  },
+  {
+   "p": "tudo",
+   "ini": 4.12,
+   "fim": 4.34,
+   "prob": 1.0
+  },
+  {
+   "p": "pra",
+   "ini": 4.34,
+   "fim": 4.5,
+   "prob": 0.68
+  },
+  {
+   "p": "vocês.",
+   "ini": 4.5,
+   "fim": 4.82,
+   "prob": 0.92
+  },
+  {
+   "p": "E",
+   "ini": 5.1,
+   "fim": 5.38,
+   "prob": 0.95
+  },
+  {
+   "p": "eu",
+   "ini": 5.38,
+   "fim": 5.5,
+   "prob": 0.98
+  },
+  {
+   "p": "não",
+   "ini": 5.5,
+   "fim": 5.58,
+   "prob": 1.0
+  },
+  {
+   "p": "tô",
+   "ini": 5.58,
+   "fim": 5.78,
+   "prob": 0.59
+  },
+  {
+   "p": "exagerando",
+   "ini": 5.78,
+   "fim": 6.26,
+   "prob": 1.0
+  },
+  {
+   "p": "não,",
+   "ini": 6.26,
+   "fim": 6.46,
+   "prob": 0.96
+  },
+  {
+   "p": "viu?",
+   "ini": 6.52,
+   "fim": 6.68,
+   "prob": 0.99
+  },
+  {
+   "p": "Coisa",
+   "ini": 6.82,
+   "fim": 7.22,
+   "prob": 1.0
+  },
+  {
+   "p": "de",
+   "ini": 7.22,
+   "fim": 7.32,
+   "prob": 1.0
+  },
+  {
+   "p": "louco",
+   "ini": 7.32,
+   "fim": 7.6,
+   "prob": 1.0
+  },
+  {
+   "p": "vai",
+   "ini": 7.6,
+   "fim": 7.7,
+   "prob": 1.0
+  },
+  {
+   "p": "acontecer",
+   "ini": 7.7,
+   "fim": 8.02,
+   "prob": 1.0
+  },
+  {
+   "p": "por",
+   "ini": 8.02,
+   "fim": 8.26,
+   "prob": 1.0
+  },
+  {
+   "p": "aqui.",
+   "ini": 8.26,
+   "fim": 8.48,
+   "prob": 1.0
+  },
+  {
+   "p": "Fica",
+   "ini": 8.6,
+   "fim": 8.82,
+   "prob": 1.0
+  },
+  {
+   "p": "ligado",
+   "ini": 8.82,
+   "fim": 9.22,
+   "prob": 1.0
+  },
+  {
+   "p": "que",
+   "ini": 9.22,
+   "fim": 9.32,
+   "prob": 0.99
+  },
+  {
+   "p": "já",
+   "ini": 9.32,
+   "fim": 9.44,
+   "prob": 0.95
+  },
+  {
+   "p": "te",
+   "ini": 9.44,
+   "fim": 9.54,
+   "prob": 0.97
+  },
+  {
+   "p": "passo",
+   "ini": 9.54,
+   "fim": 9.78,
+   "prob": 0.59
+  },
+  {
+   "p": "mais",
+   "ini": 9.78,
+   "fim": 9.96,
+   "prob": 0.96
+  },
+  {
+   "p": "informações.",
+   "ini": 9.96,
+   "fim": 10.32,
+   "prob": 1.0
+  },
+  {
+   "p": "E",
+   "ini": 10.7,
+   "fim": 10.8,
+   "prob": 0.99
+  },
+  {
+   "p": "eu",
+   "ini": 10.8,
+   "fim": 10.88,
+   "prob": 1.0
+  },
+  {
+   "p": "acabei",
+   "ini": 10.88,
+   "fim": 11.38,
+   "prob": 1.0
+  },
+  {
+   "p": "de",
+   "ini": 11.38,
+   "fim": 11.46,
+   "prob": 1.0
+  },
+  {
+   "p": "saber",
+   "ini": 11.46,
+   "fim": 11.66,
+   "prob": 1.0
+  },
+  {
+   "p": "por",
+   "ini": 11.66,
+   "fim": 11.84,
+   "prob": 1.0
+  },
+  {
+   "p": "aqui",
+   "ini": 11.84,
+   "fim": 12.06,
+   "prob": 1.0
+  },
+  {
+   "p": "que",
+   "ini": 12.06,
+   "fim": 12.18,
+   "prob": 0.99
+  },
+  {
+   "p": "a",
+   "ini": 12.18,
+   "fim": 12.24,
+   "prob": 0.99
+  },
+  {
+   "p": "maior",
+   "ini": 12.24,
+   "fim": 12.44,
+   "prob": 1.0
+  },
+  {
+   "p": "black",
+   "ini": 12.44,
+   "fim": 12.78,
+   "prob": 0.86
+  },
+  {
+   "p": "da",
+   "ini": 12.78,
+   "fim": 12.98,
+   "prob": 0.98
+  },
+  {
+   "p": "economia",
+   "ini": 12.98,
+   "fim": 13.44,
+   "prob": 1.0
+  },
+  {
+   "p": "do",
+   "ini": 13.44,
+   "fim": 13.54,
+   "prob": 1.0
+  },
+  {
+   "p": "Mercadinho",
+   "ini": 13.54,
+   "fim": 13.94,
+   "prob": 1.0
+  },
+  {
+   "p": "José",
+   "ini": 13.94,
+   "fim": 14.08,
+   "prob": 1.0
+  },
+  {
+   "p": "Cristóvão",
+   "ini": 14.08,
+   "fim": 14.56,
+   "prob": 1.0
+  },
+  {
+   "p": "acontece",
+   "ini": 14.56,
+   "fim": 14.8,
+   "prob": 0.97
+  },
+  {
+   "p": "amanhã,",
+   "ini": 14.8,
+   "fim": 15.42,
+   "prob": 1.0
+  },
+  {
+   "p": "dia",
+   "ini": 15.42,
+   "fim": 15.58,
+   "prob": 1.0
+  },
+  {
+   "p": "28",
+   "ini": 15.58,
+   "fim": 15.94,
+   "prob": 1.0
+  },
+  {
+   "p": "do",
+   "ini": 15.94,
+   "fim": 16.16,
+   "prob": 0.88
+  },
+  {
+   "p": "11.",
+   "ini": 16.16,
+   "fim": 16.36,
+   "prob": 0.99
+  },
+  {
+   "p": "A",
+   "ini": 16.64,
+   "fim": 16.82,
+   "prob": 1.0
+  },
+  {
+   "p": "informação",
+   "ini": 16.82,
+   "fim": 17.18,
+   "prob": 1.0
+  },
+  {
+   "p": "era",
+   "ini": 17.18,
+   "fim": 17.78,
+   "prob": 1.0
+  },
+  {
+   "p": "confidencial,",
+   "ini": 17.78,
+   "fim": 18.44,
+   "prob": 1.0
+  },
+  {
+   "p": "mas",
+   "ini": 18.44,
+   "fim": 18.68,
+   "prob": 1.0
+  },
+  {
+   "p": "já",
+   "ini": 18.68,
+   "fim": 18.8,
+   "prob": 1.0
+  },
+  {
+   "p": "que",
+   "ini": 18.8,
+   "fim": 18.94,
+   "prob": 1.0
+  },
+  {
+   "p": "vazou,",
+   "ini": 18.94,
+   "fim": 19.4,
+   "prob": 1.0
+  },
+  {
+   "p": "espalha",
+   "ini": 19.44,
+   "fim": 19.96,
+   "prob": 0.86
+  },
+  {
+   "p": "pra",
+   "ini": 19.96,
+   "fim": 20.04,
+   "prob": 1.0
+  },
+  {
+   "p": "todo",
+   "ini": 20.04,
+   "fim": 20.2,
+   "prob": 1.0
+  },
+  {
+   "p": "mundo.",
+   "ini": 20.2,
+   "fim": 20.5,
+   "prob": 1.0
+  },
+  {
+   "p": "Todo",
+   "ini": 20.5,
+   "fim": 20.8,
+   "prob": 1.0
+  },
+  {
+   "p": "mundo",
+   "ini": 20.8,
+   "fim": 21.12,
+   "prob": 1.0
+  },
+  {
+   "p": "tem",
+   "ini": 21.12,
+   "fim": 21.26,
+   "prob": 1.0
+  },
+  {
+   "p": "que",
+   "ini": 21.26,
+   "fim": 21.3,
+   "prob": 1.0
+  },
+  {
+   "p": "ficar",
+   "ini": 21.3,
+   "fim": 21.44,
+   "prob": 1.0
+  },
+  {
+   "p": "sabendo.",
+   "ini": 21.44,
+   "fim": 21.86,
+   "prob": 1.0
+  }
+ ]
+}

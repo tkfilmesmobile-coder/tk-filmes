@@ -1,0 +1,423 @@
+{
+ "fps": 24,
+ "etapa": "completo",
+ "grade": "H",
+ "estilo": "caps",
+ "fonte": "depoimento/bruto.mp4",
+ "legendaPos": "baixo",
+ "sombraBase": true,
+ "clipes": [
+  {
+   "id": "t01",
+   "trimBefore": 0,
+   "from": 0,
+   "durationInFrames": 102,
+   "zoom": 1.0
+  },
+  {
+   "id": "t02",
+   "trimBefore": 102,
+   "from": 102,
+   "durationInFrames": 64,
+   "zoom": 1.09
+  },
+  {
+   "id": "t03",
+   "trimBefore": 166,
+   "from": 166,
+   "durationInFrames": 75,
+   "zoom": 1.0
+  },
+  {
+   "id": "t04",
+   "trimBefore": 241,
+   "from": 241,
+   "durationInFrames": 120,
+   "zoom": 1.09
+  },
+  {
+   "id": "t05",
+   "trimBefore": 361,
+   "from": 361,
+   "durationInFrames": 60,
+   "zoom": 1.0
+  },
+  {
+   "id": "t06",
+   "trimBefore": 421,
+   "from": 421,
+   "durationInFrames": 11,
+   "zoom": 1.09
+  },
+  {
+   "id": "t07",
+   "trimBefore": 432,
+   "from": 432,
+   "durationInFrames": 27,
+   "zoom": 1.0
+  },
+  {
+   "id": "t08",
+   "trimBefore": 459,
+   "from": 459,
+   "durationInFrames": 128,
+   "zoom": 1.09
+  },
+  {
+   "id": "t09",
+   "trimBefore": 587,
+   "from": 587,
+   "durationInFrames": 109,
+   "zoom": 1.0
+  },
+  {
+   "id": "t10",
+   "trimBefore": 696,
+   "from": 696,
+   "durationInFrames": 75,
+   "zoom": 1.09
+  },
+  {
+   "id": "t11",
+   "trimBefore": 771,
+   "from": 771,
+   "durationInFrames": 35,
+   "zoom": 1.0
+  },
+  {
+   "id": "t12",
+   "trimBefore": 806,
+   "from": 806,
+   "durationInFrames": 29,
+   "zoom": 1.09
+  },
+  {
+   "id": "t13",
+   "trimBefore": 835,
+   "from": 835,
+   "durationInFrames": 37,
+   "zoom": 1.0
+  },
+  {
+   "id": "t14",
+   "trimBefore": 872,
+   "from": 872,
+   "durationInFrames": 244,
+   "zoom": 1.09
+  }
+ ],
+ "textos": [],
+ "figuras": [
+  {
+   "tipo": "capitulo",
+   "from": 179,
+   "durationInFrames": 43,
+   "texto": "O que vem [[depois]] da divulgação?",
+   "rotulo": "a pergunta",
+   "tamanho": 132
+  },
+  {
+   "tipo": "capitulo",
+   "from": 524,
+   "durationInFrames": 34,
+   "texto": "Quem entrega, [[recebe]].",
+   "rotulo": "parte 2"
+  },
+  {
+   "tipo": "capitulo",
+   "from": 804,
+   "durationInFrames": 36,
+   "texto": "O negócio [[mudou]].",
+   "rotulo": "o que fica"
+  },
+  {
+   "tipo": "logo",
+   "from": 1049,
+   "durationInFrames": 67
+  }
+ ],
+ "legendas": [
+  {
+   "from": 0,
+   "durationInFrames": 14,
+   "texto": "A gente diz,"
+  },
+  {
+   "from": 15,
+   "durationInFrames": 7,
+   "texto": "poxa,"
+  },
+  {
+   "from": 23,
+   "durationInFrames": 17,
+   "texto": "eu vou gastar"
+  },
+  {
+   "from": 41,
+   "durationInFrames": 17,
+   "texto": "com marketing,"
+  },
+  {
+   "from": 59,
+   "durationInFrames": 10,
+   "texto": "eu vou gastar"
+  },
+  {
+   "from": 70,
+   "durationInFrames": 11,
+   "texto": "com isso,"
+  },
+  {
+   "from": 82,
+   "durationInFrames": 8,
+   "texto": "eu vou gastar"
+  },
+  {
+   "from": 91,
+   "durationInFrames": 10,
+   "texto": "com aquilo."
+  },
+  {
+   "from": 102,
+   "durationInFrames": 8,
+   "texto": "Cara,"
+  },
+  {
+   "from": 111,
+   "durationInFrames": 13,
+   "texto": "mas você está"
+  },
+  {
+   "from": 125,
+   "durationInFrames": 24,
+   "texto": "pensando,"
+  },
+  {
+   "from": 153,
+   "durationInFrames": 13,
+   "texto": "pós isso,"
+  },
+  {
+   "from": 167,
+   "durationInFrames": 9,
+   "texto": "o"
+  },
+  {
+   "from": 226,
+   "durationInFrames": 12,
+   "texto": "dessa?"
+  },
+  {
+   "from": 242,
+   "durationInFrames": 10,
+   "texto": "Então,"
+  },
+  {
+   "from": 253,
+   "durationInFrames": 78,
+   "texto": "todos os investimentos,"
+  },
+  {
+   "from": 333,
+   "durationInFrames": 28,
+   "texto": "que são vários,"
+  },
+  {
+   "from": 362,
+   "durationInFrames": 30,
+   "texto": "que é implantado"
+  },
+  {
+   "from": 393,
+   "durationInFrames": 28,
+   "texto": "dentro da empresa,"
+  },
+  {
+   "from": 422,
+   "durationInFrames": 10,
+   "texto": "cara,"
+  },
+  {
+   "from": 433,
+   "durationInFrames": 10,
+   "texto": "ele vai ter"
+  },
+  {
+   "from": 444,
+   "durationInFrames": 15,
+   "texto": "um resultado."
+  },
+  {
+   "from": 460,
+   "durationInFrames": 11,
+   "texto": "Não tem como"
+  },
+  {
+   "from": 472,
+   "durationInFrames": 49,
+   "texto": "você entregar,"
+  },
+  {
+   "from": 563,
+   "durationInFrames": 18,
+   "texto": "não receber,"
+  },
+  {
+   "from": 588,
+   "durationInFrames": 23,
+   "texto": "não ter retorno,"
+  },
+  {
+   "from": 612,
+   "durationInFrames": 11,
+   "texto": "vai ter,"
+  },
+  {
+   "from": 624,
+   "durationInFrames": 39,
+   "texto": "então o marketing,"
+  },
+  {
+   "from": 664,
+   "durationInFrames": 13,
+   "texto": "depois que o"
+  },
+  {
+   "from": 678,
+   "durationInFrames": 10,
+   "texto": "Passaporte"
+  },
+  {
+   "from": 689,
+   "durationInFrames": 22,
+   "texto": "Galeguinho buscou um"
+  },
+  {
+   "from": 712,
+   "durationInFrames": 29,
+   "texto": "marketing a parte"
+  },
+  {
+   "from": 742,
+   "durationInFrames": 17,
+   "texto": "pra fazer esse"
+  },
+  {
+   "from": 760,
+   "durationInFrames": 11,
+   "texto": "serviço,"
+  },
+  {
+   "from": 772,
+   "durationInFrames": 4,
+   "texto": "é,"
+  },
+  {
+   "from": 775,
+   "durationInFrames": 9,
+   "texto": "eu vou dizer"
+  },
+  {
+   "from": 785,
+   "durationInFrames": 16,
+   "texto": "pra você,"
+  },
+  {
+   "from": 849,
+   "durationInFrames": 39,
+   "texto": "de verdade então,"
+  },
+  {
+   "from": 892,
+   "durationInFrames": 17,
+   "texto": "fica uma dica"
+  },
+  {
+   "from": 910,
+   "durationInFrames": 5,
+   "texto": "aí,"
+  },
+  {
+   "from": 916,
+   "durationInFrames": 4,
+   "texto": "né,"
+  },
+  {
+   "from": 918,
+   "durationInFrames": 15,
+   "texto": "você que ainda"
+  },
+  {
+   "from": 934,
+   "durationInFrames": 31,
+   "texto": "não contratou inclusive"
+  },
+  {
+   "from": 966,
+   "durationInFrames": 5,
+   "texto": "a"
+  },
+  {
+   "from": 972,
+   "durationInFrames": 17,
+   "texto": "Talyta aqui,"
+  },
+  {
+   "from": 990,
+   "durationInFrames": 22,
+   "texto": "ó ela tem"
+  },
+  {
+   "from": 1013,
+   "durationInFrames": 17,
+   "texto": "a agenda aberta"
+  },
+  {
+   "from": 1031,
+   "durationInFrames": 6,
+   "texto": "aí,"
+  },
+  {
+   "from": 1038,
+   "durationInFrames": 6,
+   "texto": "viu,"
+  }
+ ],
+ "zooms": [
+  {
+   "from": 43,
+   "durationInFrames": 22,
+   "escala": 1.06
+  },
+  {
+   "from": 293,
+   "durationInFrames": 29,
+   "escala": 1.05
+  },
+  {
+   "from": 445,
+   "durationInFrames": 22,
+   "escala": 1.07
+  },
+  {
+   "from": 836,
+   "durationInFrames": 22,
+   "escala": 1.07
+  },
+  {
+   "from": 1020,
+   "durationInFrames": 22,
+   "escala": 1.07
+  }
+ ],
+ "reenquadramentos": [],
+ "inserts": [
+  {
+   "from": 969,
+   "durationInFrames": 47,
+   "src": "depoimento/br-talyta.mp4",
+   "modo": "cheio"
+  }
+ ],
+ "trilha": "depoimento/trilha.wav"
+}

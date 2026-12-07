@@ -1,0 +1,397 @@
+{
+ "arquivo": "IMG_1917",
+ "duracao": 25.98,
+ "segmentos": [
+  {
+   "ini": 0.11,
+   "fim": 5.49,
+   "texto": "Vai colocar na boca, primeiro o fio, depois a escovação, depois o bochecho.",
+   "palavras": [
+    {
+     "p": "Vai",
+     "ini": 0.11,
+     "fim": 0.59,
+     "conf": 0.28
+    },
+    {
+     "p": "colocar",
+     "ini": 0.59,
+     "fim": 0.99,
+     "conf": 0.99
+    },
+    {
+     "p": "na",
+     "ini": 0.99,
+     "fim": 1.19,
+     "conf": 0.98
+    },
+    {
+     "p": "boca,",
+     "ini": 1.19,
+     "fim": 1.57,
+     "conf": 0.95
+    },
+    {
+     "p": "primeiro",
+     "ini": 1.57,
+     "fim": 2.91,
+     "conf": 0.96
+    },
+    {
+     "p": "o",
+     "ini": 2.91,
+     "fim": 3.13,
+     "conf": 0.79
+    },
+    {
+     "p": "fio,",
+     "ini": 3.13,
+     "fim": 3.37,
+     "conf": 0.99
+    },
+    {
+     "p": "depois",
+     "ini": 3.63,
+     "fim": 3.87,
+     "conf": 0.99
+    },
+    {
+     "p": "a",
+     "ini": 3.87,
+     "fim": 4.03,
+     "conf": 0.67
+    },
+    {
+     "p": "escovação,",
+     "ini": 4.03,
+     "fim": 4.53,
+     "conf": 0.9
+    },
+    {
+     "p": "depois",
+     "ini": 4.61,
+     "fim": 4.85,
+     "conf": 0.94
+    },
+    {
+     "p": "o",
+     "ini": 4.85,
+     "fim": 4.99,
+     "conf": 0.43
+    },
+    {
+     "p": "bochecho.",
+     "ini": 4.99,
+     "fim": 5.49,
+     "conf": 0.75
+    }
+   ]
+  },
+  {
+   "ini": 6.01,
+   "fim": 11.17,
+   "texto": "Deixar um minutinho, fochichando, e joga durante 7 dias.",
+   "palavras": [
+    {
+     "p": "Deixar",
+     "ini": 6.01,
+     "fim": 6.57,
+     "conf": 0.93
+    },
+    {
+     "p": "um",
+     "ini": 6.57,
+     "fim": 6.67,
+     "conf": 0.96
+    },
+    {
+     "p": "minutinho,",
+     "ini": 6.67,
+     "fim": 7.27,
+     "conf": 0.94
+    },
+    {
+     "p": "fochichando,",
+     "ini": 8.41,
+     "fim": 9.39,
+     "conf": 0.74
+    },
+    {
+     "p": "e",
+     "ini": 9.65,
+     "fim": 9.91,
+     "conf": 0.97
+    },
+    {
+     "p": "joga",
+     "ini": 9.91,
+     "fim": 10.25,
+     "conf": 0.96
+    },
+    {
+     "p": "durante",
+     "ini": 10.25,
+     "fim": 10.57,
+     "conf": 0.97
+    },
+    {
+     "p": "7",
+     "ini": 10.57,
+     "fim": 10.83,
+     "conf": 0.62
+    },
+    {
+     "p": "dias.",
+     "ini": 10.83,
+     "fim": 11.17,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 11.67,
+   "fim": 14.63,
+   "texto": "Certo? O que acontece? O bochecho tem uma anestesia,",
+   "palavras": [
+    {
+     "p": "Certo?",
+     "ini": 11.67,
+     "fim": 11.95,
+     "conf": 0.91
+    },
+    {
+     "p": "O",
+     "ini": 12.17,
+     "fim": 12.27,
+     "conf": 0.92
+    },
+    {
+     "p": "que",
+     "ini": 12.27,
+     "fim": 12.29,
+     "conf": 0.99
+    },
+    {
+     "p": "acontece?",
+     "ini": 12.29,
+     "fim": 12.67,
+     "conf": 0.67
+    },
+    {
+     "p": "O",
+     "ini": 12.85,
+     "fim": 12.97,
+     "conf": 0.99
+    },
+    {
+     "p": "bochecho",
+     "ini": 12.97,
+     "fim": 13.31,
+     "conf": 1.0
+    },
+    {
+     "p": "tem",
+     "ini": 13.31,
+     "fim": 13.95,
+     "conf": 0.78
+    },
+    {
+     "p": "uma",
+     "ini": 13.95,
+     "fim": 14.13,
+     "conf": 0.82
+    },
+    {
+     "p": "anestesia,",
+     "ini": 14.13,
+     "fim": 14.63,
+     "conf": 0.81
+    }
+   ]
+  },
+  {
+   "ini": 14.71,
+   "fim": 17.79,
+   "texto": "então às vezes deixa uma sensação da língua anestesiada,",
+   "palavras": [
+    {
+     "p": "então",
+     "ini": 14.71,
+     "fim": 14.87,
+     "conf": 0.35
+    },
+    {
+     "p": "às",
+     "ini": 14.87,
+     "fim": 15.09,
+     "conf": 0.55
+    },
+    {
+     "p": "vezes",
+     "ini": 15.09,
+     "fim": 15.21,
+     "conf": 1.0
+    },
+    {
+     "p": "deixa",
+     "ini": 15.21,
+     "fim": 15.49,
+     "conf": 0.55
+    },
+    {
+     "p": "uma",
+     "ini": 15.49,
+     "fim": 15.59,
+     "conf": 0.87
+    },
+    {
+     "p": "sensação",
+     "ini": 15.59,
+     "fim": 16.05,
+     "conf": 0.99
+    },
+    {
+     "p": "da",
+     "ini": 16.05,
+     "fim": 16.31,
+     "conf": 0.4
+    },
+    {
+     "p": "língua",
+     "ini": 16.31,
+     "fim": 17.11,
+     "conf": 0.99
+    },
+    {
+     "p": "anestesiada,",
+     "ini": 17.11,
+     "fim": 17.79,
+     "conf": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 18.51,
+   "fim": 20.33,
+   "texto": "deixa um diferente, mas ela passa logo.",
+   "palavras": [
+    {
+     "p": "deixa",
+     "ini": 18.51,
+     "fim": 18.81,
+     "conf": 0.72
+    },
+    {
+     "p": "um",
+     "ini": 18.81,
+     "fim": 19.17,
+     "conf": 0.51
+    },
+    {
+     "p": "diferente,",
+     "ini": 19.17,
+     "fim": 19.43,
+     "conf": 0.47
+    },
+    {
+     "p": "mas",
+     "ini": 19.57,
+     "fim": 19.67,
+     "conf": 1.0
+    },
+    {
+     "p": "ela",
+     "ini": 19.67,
+     "fim": 19.81,
+     "conf": 0.99
+    },
+    {
+     "p": "passa",
+     "ini": 19.81,
+     "fim": 20.07,
+     "conf": 0.99
+    },
+    {
+     "p": "logo.",
+     "ini": 20.07,
+     "fim": 20.33,
+     "conf": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 21.63,
+   "fim": 24.05,
+   "texto": "Use isso aqui e você vai me descer melhor.",
+   "palavras": [
+    {
+     "p": "Use",
+     "ini": 21.63,
+     "fim": 22.19,
+     "conf": 0.43
+    },
+    {
+     "p": "isso",
+     "ini": 22.19,
+     "fim": 22.47,
+     "conf": 0.99
+    },
+    {
+     "p": "aqui",
+     "ini": 22.47,
+     "fim": 22.67,
+     "conf": 0.99
+    },
+    {
+     "p": "e",
+     "ini": 22.67,
+     "fim": 22.97,
+     "conf": 0.98
+    },
+    {
+     "p": "você",
+     "ini": 22.97,
+     "fim": 23.25,
+     "conf": 0.99
+    },
+    {
+     "p": "vai",
+     "ini": 23.25,
+     "fim": 23.39,
+     "conf": 0.97
+    },
+    {
+     "p": "me",
+     "ini": 23.39,
+     "fim": 23.49,
+     "conf": 0.59
+    },
+    {
+     "p": "descer",
+     "ini": 23.49,
+     "fim": 23.75,
+     "conf": 0.72
+    },
+    {
+     "p": "melhor.",
+     "ini": 23.75,
+     "fim": 24.05,
+     "conf": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 24.49,
+   "fim": 24.89,
+   "texto": "Certo?",
+   "palavras": [
+    {
+     "p": "Certo?",
+     "ini": 24.49,
+     "fim": 24.89,
+     "conf": 0.99
+    }
+   ]
+  }
+ ]
+}

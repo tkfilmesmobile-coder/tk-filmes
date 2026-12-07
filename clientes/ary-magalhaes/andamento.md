@@ -78,6 +78,31 @@
   fiz na vida", legenda.txt; cópia em `posts/2026-11/10-vlog-tatuagem-reel`). Brutos em `_ARQUIVO/BRUTOS JÁ EDITADOS/
   2026-11-05 · vlog tatuagem`. **Não agendado** (perfil pessoal).
 
+## Consulta com a nutricionista (gravada 2026-11-16)
+- Brutos IMG_1597–1600 (zip do Drive, 17/11) + IMG_2080 (avaliação física, Downloads, 22/11). Edição em
+  `edicao/2026-11-16-nutricionista/` (id `consulta-nutricionista`); a v1 só com 1597–1600 está em `cortes-v1.json`.
+- v1 (2min11, 17/11). Talyta pediu (22/11) as partes do IMG_2080 + zoom in/out em falas e caras. **v2 aprovada em
+  2026-11-22** (2min20): balança "hora da verdade" (1,1 kg a menos) → diva do chá → meia maratona → filho mangando →
+  "faz parte do processo" → proteína → melancia/"Peso, nega" → negociação (chia, azeite, "Negociado") → nunca senti
+  fome → "mais vida do que aos 20 / 20 e alguns". Com título e legenda; 19 zooms (punch seco nas reações, zoom out no
+  "Negociado" e no fim). Editor ganhou zoom com centro no rosto (`cx/cy`), `seco`, `som: false` e `centro` no trecho.
+- Drive: `CONTEÚDOS/2026-11 · NOVEMBRO/Reel · Consulta com a nutricionista/` (reel, capa "Consulta com a nutri · 1,1 kg
+  a menos e muita negociação", legenda; cópia em `posts/2026-11/11-consulta-nutricionista-reel`). Os brutos não estão
+  no Drive da Ary (vieram por download). **Não agendado** (perfil pessoal).
+
+## Looks da Legbox (diária de 2026-11-03)
+- Recebidos pagos da Legbox: 3 looks (verde de banana, vermelho e preto, oncinha) + preço. Brutos IMG_1020–1023,
+  1037–1039, 6705–6708 no BRUTO do Drive. Edição em `edicao/2026-11-03-looks-fitness/` (id `looks-legbox`), 3min11,
+  com título, legenda, zooms e B-roll dos takes de detalhe. Trecho em que ela sai do quadro (6705, 128–138 s) coberto
+  com o close da faixa LEGBOX. Capa "Provei os looks · da Legbox" e legenda prontas (`posts/2026-11/12-looks-legbox-reel`).
+  **Esperando aprovação da Talyta** (enviado 2026-11-22); aprovado, vai pro Drive e os brutos pro `_ARQUIVO`.
+
+## Instagram da Ary sem acesso pela API (2026-11-20)
+- O token do @cabelosmagalhaes foi invalidado ("sessão invalidada: senha trocada ou o Facebook mudou a sessão").
+  Não saíram: reel de 18/11 (salão em casa), post fixo de 19/11 e a Consciência Negra de 20/11 (arte e legenda
+  mandadas pra Talyta postar pelo celular). A conta não está na Post for Me. Pra voltar: conectar na Post for Me
+  ou gerar acesso novo, logada na conta da Ary.
+
 ## Resolvido
 - 2026-10-22: autorização de imagem confirmada pra todas as clientes que aparecem nos posts, inclusive a de 20/11 (IMG_3174). Posts agendados seguem como estão.
 

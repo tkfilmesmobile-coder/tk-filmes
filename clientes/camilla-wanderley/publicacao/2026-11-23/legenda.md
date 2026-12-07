@@ -1,12 +1,9 @@
-Aquele espacinho entre os dentes que incomoda na foto tem solução. 🤍
+Aquele espacinho entre os dentes tem solução.
 
-Em muitos casos, dá pra fechar com resina, ajustando o tamanho e a posição dos dentes pra deixar o sorriso mais harmônico.
+Com resina, dá pra fechar pequenos espaços e ajustar o tamanho e a posição dos dentes, quando faz sentido pro seu sorriso. Cada caso tem o seu plano, e ele começa na avaliação.
 
-Mas cada sorriso tem o seu plano, e ele começa na avaliação: é nela que eu vejo o que faz sentido pra você.
+Me chama no direct. 🤍
 
-Me chama no direct e vem conversar comigo.
+#resina #diastema #sorriso #uniaodospalmares
 
-Dra. Camilla Wanderley · Clínica Geral e Endodontia
-Às quintas na CIP, União dos Palmares
-
-#resina #sorrisoharmonico #odontologia #uniaodospalmares
+Dra. Camilla Wanderley · Clínica Geral e Endodontia · às quintas na CIP, União dos Palmares

@@ -31,8 +31,23 @@
   com as fotos na ordem certa (selfie = antes, 02 = pós aparelho, casamento em 1:19). A publicação automática deste PC
   no mesmo dia não achou o vídeo no Drive e não postou nada (`publicacao/2026-10-26/publicacao.log`).
 
+- 2026-12-05 · Mídias das diárias de 19/11 e 03/12 organizadas no Drive (`BRUTO/FOTOS|VÍDEOS/2026-11-19` e `2026-12-03 · Diária consultório`).
+- 2026-12-07 · 7 vídeos das diárias de 19/11 e 03/12 na v3 (`edicao/perfil-video/out/2026-12-03/`, edição em `edicao/2026-12-03/`,
+  cortes em `cortes.json`, a v1 em `cortes-v1.json`): dente que parou de doer, Natal antes do recesso, arrancar não é a única saída,
+  vlog 19/11, vlog 03/12 (atendimento), anestesia infantil e comunicação que acalma (os 3 últimos sem música). Página de aprovação:
+  https://claude.ai/artifact/7saEWTWwYUmY4aAeznF5Jf.
+- 2026-12-07 · Temas e resumo dos vídeos dos feriados de dez/2026 a 02/02/2027 (União dos Palmares, Decreto nº 089/2025), pro
+  recesso dela: doc https://claude.ai/artifact/PBCGhZxsYED4JQEngNMUa7 e `roteiros/2026-12-a-2027-01-datas-sazonais.md`.
+
 ## Em aberto
-- **Onde está (2026-10-28):** depoimento da Mari v4 no ar; publicação automática do calendário rodando (28/10 saiu sozinho).
+- **Onde está (2026-12-07):** os 7 vídeos v3 esperam a aprovação da Talyta. Aprovados: separar o B-roll das duas diárias em
+  `BRUTO/B-ROLL/` (e o que for sem paciente também no banco da TK), mandar o resto pra lixeira do Drive com a lista, e copiar os
+  finais pra `VÍDEOS EDITADOS/2026-12/`. Ela entra de recesso na semana de 14/12: gravar na quinta 10/12 as 4 falas dos feriados
+  (ceia e dentes, Feliz Natal, obrigada por 2026, a meta que ninguém escreve). Confirmar o início do recesso, a primeira quinta de
+  janeiro e o nome da festa de 02/02. O vídeo do Natal precisa sair antes do recesso (sugestão: 11/12).
+- **Termos de imagem antes de publicar os vídeos de 19/11 e 03/12:** paciente de 19/11 (camisa mostarda), colega da foto do trio,
+  responsável pela menina de 03/12 e a auxiliar (vídeo da comunicação). A cena da menina deitada na cadeira (vlog do atendimento,
+  ~45 s) ficou a pedido; não é procedimento. (2026-12-07)
 - Decidir com a Talyta:
   - se apaga pelo app o Reels v1 de 21/10, que tem a ordem errada das fotos;
   - se arquiva o carrossel de 22/10, cujo slide 3 chama a foto 02 (pós aparelho) de "ANTES".
@@ -48,7 +63,7 @@
   quintas 24/12 e 31/12, se o Dr. Jadson entra no post da família. (2026-10-24)
 - **Publicação automática (2026-10-24):** as 24 postagens saem sozinhas às 12h (Agendador do Windows neste PC, ver
   `_contexto/automacoes.md`). Situação em 2026-11-03: saíram 26/10 (Mari, fora do robô), 28/10 (vlog) e 30/10 (bastidores);
-  01/11 (Novembro Azul) não saiu (PC em suspensão) e foi publicado em 03/11 a pedido da Talyta; o reels da noiva foi pra 04/11. Robô
+  01/11 (Novembro Azul) não saiu (PC em suspensão) e foi publicado em 03/11 a pedido da Talyta; o reels da noiva foi pra 04/11. Em 2026-11-20: não saíram 11/11 (reels clareamento caseiro), 14/11 (Diabetes) e 15/11 (feedback colaboradora; foi pra 21/11, espaço entre os dentes andou pra 23 e 25/11) porque o PC estava desligado. Robô
   reforçado no mesmo dia (repete até 22h, acorda o PC, não duplica). Termos de autorização dos pacientes e confirmações
   sobre o pai e a filha seguem pendentes.
 - **Calendário de postagens 26/10 a 31/12 (2026-10-24):** `calendarios/2026-11-12-calendario-postagens.md` (gerado por

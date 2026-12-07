@@ -19,7 +19,7 @@ conectada (posts dela aparecem na lista); toda publicação da TK vai com `--con
 | seg 16/11 | 14h | falado | reels "Viralizar não é o objetivo" | sp_B8hXWm9yd5e4xseUn29p |
 | ter 17/11 | 12h | post do vídeo | post "ser lembrado" | sp_H7rMDr2m5xH81nUs5u0z |
 | qua 18/11 | 14h | Bastidor | reels Start · pós-produção × resultado final | sp_kR1Yk4s9LSVNtUZhUGdd |
-| qui 19/11 | 12h | arte | conversa "Viral de quê, então?" | sp_e3heFboyPyFw6gFiAUif |
+| qui 19/11 | 14h | depoimento | reels "Depoimento sobre o marketing" (fornecedor do Galeguinho; autorizado 17/11) · TikTok sp_ymf9ztB58jp4Bu9YwruDt | sp_yRZR7a8Q22KtTogSeZSqk |
 | sex 20/11 | — | — | sem post (Consciência Negra) | — |
 | seg 23/11 | 14h | falado | reels "Postar por postar é barulho" | sp_N0h8iW7t8Qoj0JtPbglQv |
 | ter 24/11 | 12h | post do vídeo | post "barulho" | sp_uEwvyzZG7UhTDPD0gUfe |
@@ -53,3 +53,33 @@ A mesma chave tem outro TikTok (tamarachagas.prev): sempre escolher pelo id. Scr
 - **Frases em b-roll = rascunho** (ela põe o áudio em alta no app e publica): 01 a 05 enviadas em 04/11, 06 em 06/11 9h,
   07 a 14 às 9h do dia delas. O TikTok segura no máximo 5 rascunhos pendentes: se ela não publicar, os próximos falham.
 - Fora: tweet Dia das Crianças e carrossel 195 anos (datados); Amador, Vídeo solto e Pode ou não pode (arquivos só no PC do escritório).
+
+Mudança de 17/11: a conversa "Viral de quê, então?" (IG sp_e3heFboyPyFw6gFiAUif, TikTok sp_wKvIo3cgKdsd7gv5k2h7) foi pra dom 13/12 12h, pra abrir 19/11 pro depoimento.
+
+## Grade a partir de 23/11 (remanejada em 22/11 pra entrada dos 10 vlogs) · Instagram + TikTok
+Vlogs às 14h (ids em `agendados-vlogs.jsonl`), artes às 12h (remanejadas com `remanejar-vlogs.js`, log em `remanejar-vlogs.log`).
+| dia | post |
+|---|---|
+| seg 23/11 | **Vlog Serra da Barriga** (Consciência Negra) |
+| ter 24/11 | **Vlog Arrastão da Negritude** (Consciência Negra) |
+| qua 25/11 | tweet "Não sei falar na câmera" |
+| qui 26/11 | reel Barulho (14h) |
+| sex 27/11 | post Barulho |
+| sáb 28/11 | **Vlog Rotina de produção** |
+| dom 29/11 | carrossel Planta |
+| seg 30/11 | Bastidor Anna pós-produção (14h) |
+| ter 01/12 | conversa "bombar escondido" |
+| qua 02/12 | **Vlog Feira de Empreendedorismo** |
+| qui 03/12 | frase boleto |
+| sex 04/12 | **Vlog Açougue + Ary** |
+| sáb 05/12 | conversa "sarado" |
+| dom 06/12 | **Vlog Corrida + Natal da Tamara** |
+| seg 07/12 | frase "um vídeo explica pra cem" |
+| ter 08/12 | **Vlog Moda no Parque Bliss** |
+| qua 09/12 | carrossel Repetição |
+| qui 10/12 | **Vlog Apaixonada pelo marketing** |
+| sex 11/12 | tweet Coragem |
+| sáb 12/12 | **Vlog Gratidão** (menina da Pingo de Gente no fim) |
+| dom 13/12 | frase "Dia bom" |
+| seg 14/12 | **Vlog Gravar com criança** (Pingo de Gente) |
+| 15 a 23/12 | malabarista · custa sozinho · grama · lembrado · talento parado · regra de aparecer · videozinho · só postando · conversa "Viral de quê" |

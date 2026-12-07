@@ -61,3 +61,4 @@ Ficha criada em 2026-10-28, a partir do pedido da Talyta no chat e do vídeo da 
 - **Curadoria de toda edição (2026-10-24):** vale. `edicao/2026-10-corrida-2a-edicao/curadoria.py` retranscreve o áudio
   final e compara palavra por palavra, mede a trilha e o pico. Não há corte (o vídeo chega cortado), então a
   checagem principal é a trilha não engolir palavra.
+- **Antes de apagar bruto, B-roll pro banco da TK (2026-12-06):** o vídeo chega pronto, então só vale quando houver bruto (ex.: os de 28/10 no Drive): antes de apagar, análise de B-roll; pro banco da TK só cena sem participante identificado sem autorização (academia, equipamento, largada de longe, percurso). Descartado vai pra lixeira do Drive, com a lista pra Talyta.

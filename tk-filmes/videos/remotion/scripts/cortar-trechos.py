@@ -118,6 +118,28 @@ for a0, b0 in cortes:
     if uni and a0 <= uni[-1][1] + 0.01: uni[-1][1] = max(uni[-1][1], b0)
     else: uni.append([a0, b0])
 
+# silêncio longo DENTRO de um trecho (pausa de efeito que a transcrição colou numa palavra só):
+# {"silencio_max": 0.45} encurta todo silêncio medido (energia < 10% da voz) maior que isso pra 2 x 0,12 s.
+SM = C.get("silencio_max")
+if SM:
+    FOLGA = 0.12
+    q = rms < QUIETO
+    novo_uni = []
+    for a0, b0 in uni:
+        ini = a0
+        k, k1 = int(a0 * 100) + 1, int(b0 * 100) - 1
+        while k < k1:
+            if q[k]:
+                j = k
+                while j < k1 and q[j]: j += 1
+                if (j - k) / 100 >= SM:
+                    novo_uni.append([round(ini, 3), round(k / 100 + FOLGA, 3)]); ini = j / 100 - FOLGA
+                k = j
+            else: k += 1
+        novo_uni.append([round(ini, 3), round(b0, 3)])
+    print(f"  silêncios encurtados: {len(novo_uni) - len(uni)} ({sum(b - a for a, b in uni) - sum(b - a for a, b in novo_uni):.1f}s a menos)")
+    uni = novo_uni
+
 # conferência pelo ÁUDIO: cada ponta de corte tem que cair em silêncio (energia baixa nos 40 ms em volta).
 # Referência = nível típico da voz (percentil 80 da energia dentro das palavras mantidas).
 voz = np.concatenate([rms[int(P[i]["ini"] * 100):int(P[i]["fim"] * 100) + 1] for b in manter for i in b]) if manter else rms
@@ -184,6 +206,9 @@ for bloco in manter:
         base = p["texto"].strip(".,!?").lower()
         if base in CORR: p["texto"] = p["texto"].replace(p["texto"].strip(".,!?"), CORR[base])
         p["ini"], p["fim"] = novo(P[i]["ini"]), novo(P[i]["fim"])
+        # fim marcado dentro de um silêncio que saiu (palavra esticada): fecha a palavra até 0,9 s depois do começo
+        if p["ini"] is not None and p["fim"] is None and SM:
+            p["fim"] = round(p["ini"] + min(0.9, P[i]["fim"] - P[i]["ini"]), 3)
         if p["ini"] is not None and p["fim"] is not None: Q.append(p)
 json.dump(Q, open(pjs, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
 # onde cada trecho começa no vídeo cortado (pra alternar o plano a cada corte e esconder o pulo)

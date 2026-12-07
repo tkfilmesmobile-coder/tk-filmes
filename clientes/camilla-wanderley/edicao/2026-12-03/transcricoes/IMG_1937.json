@@ -1,0 +1,31 @@
+{
+ "arquivo": "IMG_1937",
+ "duracao": 6.95,
+ "segmentos": [
+  {
+   "ini": 2.8,
+   "fim": 5.42,
+   "texto": "Tchau, tchau, tchau.",
+   "palavras": [
+    {
+     "p": "Tchau,",
+     "ini": 2.8,
+     "fim": 3.02,
+     "conf": 0.27
+    },
+    {
+     "p": "tchau,",
+     "ini": 3.02,
+     "fim": 3.32,
+     "conf": 0.77
+    },
+    {
+     "p": "tchau.",
+     "ini": 5.02,
+     "fim": 5.42,
+     "conf": 0.96
+    }
+   ]
+  }
+ ]
+}

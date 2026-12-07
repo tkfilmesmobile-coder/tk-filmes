@@ -1,0 +1,31 @@
+{
+ "arquivo": "IMG_1921",
+ "duracao": 23.1,
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 0.9,
+   "texto": "Tchau, tchau, tchau.",
+   "palavras": [
+    {
+     "p": "Tchau,",
+     "ini": 0.0,
+     "fim": 0.3,
+     "conf": 0.1
+    },
+    {
+     "p": "tchau,",
+     "ini": 0.32,
+     "fim": 0.74,
+     "conf": 0.85
+    },
+    {
+     "p": "tchau.",
+     "ini": 0.74,
+     "fim": 0.9,
+     "conf": 0.96
+    }
+   ]
+  }
+ ]
+}

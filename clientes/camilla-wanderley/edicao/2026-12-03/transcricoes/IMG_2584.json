@@ -1,0 +1,165 @@
+{
+ "arquivo": "IMG_2584",
+ "duracao": 54.27,
+ "segmentos": [
+  {
+   "ini": 3.18,
+   "fim": 10.9,
+   "texto": "Esse é o chatinho, não foi? Consegue?",
+   "palavras": [
+    {
+     "p": "Esse",
+     "ini": 3.18,
+     "fim": 4.06,
+     "conf": 0.17
+    },
+    {
+     "p": "é",
+     "ini": 4.06,
+     "fim": 4.18,
+     "conf": 0.85
+    },
+    {
+     "p": "o",
+     "ini": 4.18,
+     "fim": 4.24,
+     "conf": 0.89
+    },
+    {
+     "p": "chatinho,",
+     "ini": 4.24,
+     "fim": 4.8,
+     "conf": 0.65
+    },
+    {
+     "p": "não",
+     "ini": 7.42,
+     "fim": 9.54,
+     "conf": 0.44
+    },
+    {
+     "p": "foi?",
+     "ini": 9.54,
+     "fim": 10.04,
+     "conf": 0.93
+    },
+    {
+     "p": "Consegue?",
+     "ini": 10.36,
+     "fim": 10.9,
+     "conf": 0.87
+    }
+   ]
+  },
+  {
+   "ini": 18.82,
+   "fim": 41.77,
+   "texto": "Melhorou? Esse é o outro, o outro é mais rápido.",
+   "palavras": [
+    {
+     "p": "Melhorou?",
+     "ini": 18.82,
+     "fim": 19.7,
+     "conf": 0.83
+    },
+    {
+     "p": "Esse",
+     "ini": 38.39,
+     "fim": 39.23,
+     "conf": 0.95
+    },
+    {
+     "p": "é",
+     "ini": 39.23,
+     "fim": 39.39,
+     "conf": 0.44
+    },
+    {
+     "p": "o",
+     "ini": 39.39,
+     "fim": 39.43,
+     "conf": 0.95
+    },
+    {
+     "p": "outro,",
+     "ini": 39.43,
+     "fim": 39.69,
+     "conf": 1.0
+    },
+    {
+     "p": "o",
+     "ini": 40.49,
+     "fim": 40.97,
+     "conf": 0.92
+    },
+    {
+     "p": "outro",
+     "ini": 40.97,
+     "fim": 41.11,
+     "conf": 1.0
+    },
+    {
+     "p": "é",
+     "ini": 41.11,
+     "fim": 41.19,
+     "conf": 0.99
+    },
+    {
+     "p": "mais",
+     "ini": 41.19,
+     "fim": 41.37,
+     "conf": 0.99
+    },
+    {
+     "p": "rápido.",
+     "ini": 41.37,
+     "fim": 41.77,
+     "conf": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 46.82,
+   "fim": 50.32,
+   "texto": "Não precisa chorar, tá terminando já.",
+   "palavras": [
+    {
+     "p": "Não",
+     "ini": 46.82,
+     "fim": 47.7,
+     "conf": 0.76
+    },
+    {
+     "p": "precisa",
+     "ini": 47.7,
+     "fim": 48.58,
+     "conf": 0.99
+    },
+    {
+     "p": "chorar,",
+     "ini": 48.58,
+     "fim": 49.18,
+     "conf": 1.0
+    },
+    {
+     "p": "tá",
+     "ini": 49.28,
+     "fim": 49.42,
+     "conf": 0.61
+    },
+    {
+     "p": "terminando",
+     "ini": 49.42,
+     "fim": 50.08,
+     "conf": 1.0
+    },
+    {
+     "p": "já.",
+     "ini": 50.08,
+     "fim": 50.32,
+     "conf": 0.9
+    }
+   ]
+  }
+ ]
+}

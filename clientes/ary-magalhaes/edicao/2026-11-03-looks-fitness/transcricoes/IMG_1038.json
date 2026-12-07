@@ -1,0 +1,265 @@
+{
+ "arquivo": "IMG_1038",
+ "duracao": 20.07,
+ "segmentos": [
+  {
+   "ini": 1.9,
+   "fim": 19.36,
+   "texto": "E dizem que o último, já disseram algumas línguas, né, que é de um, sim, eu li bregui, mas como diz Pablo, dizem que o amor é brega, brega é queiro, ah, meu amor, eu não sei, amei, meu amor, amei, amei.",
+   "palavras": [
+    {
+     "p": "E",
+     "ini": 1.9,
+     "fim": 2.32,
+     "conf": 0.44
+    },
+    {
+     "p": "dizem",
+     "ini": 2.32,
+     "fim": 3.56,
+     "conf": 0.93
+    },
+    {
+     "p": "que",
+     "ini": 3.56,
+     "fim": 3.8,
+     "conf": 0.98
+    },
+    {
+     "p": "o",
+     "ini": 3.8,
+     "fim": 3.9,
+     "conf": 0.98
+    },
+    {
+     "p": "último,",
+     "ini": 3.9,
+     "fim": 4.4,
+     "conf": 0.94
+    },
+    {
+     "p": "já",
+     "ini": 4.68,
+     "fim": 4.94,
+     "conf": 0.95
+    },
+    {
+     "p": "disseram",
+     "ini": 4.94,
+     "fim": 5.62,
+     "conf": 0.75
+    },
+    {
+     "p": "algumas",
+     "ini": 5.62,
+     "fim": 5.84,
+     "conf": 0.97
+    },
+    {
+     "p": "línguas,",
+     "ini": 5.84,
+     "fim": 6.48,
+     "conf": 0.93
+    },
+    {
+     "p": "né,",
+     "ini": 6.48,
+     "fim": 6.64,
+     "conf": 0.93
+    },
+    {
+     "p": "que",
+     "ini": 6.76,
+     "fim": 7.54,
+     "conf": 0.87
+    },
+    {
+     "p": "é",
+     "ini": 7.54,
+     "fim": 7.7,
+     "conf": 0.93
+    },
+    {
+     "p": "de",
+     "ini": 7.7,
+     "fim": 7.86,
+     "conf": 0.83
+    },
+    {
+     "p": "um,",
+     "ini": 7.86,
+     "fim": 7.98,
+     "conf": 0.81
+    },
+    {
+     "p": "sim,",
+     "ini": 8.02,
+     "fim": 8.36,
+     "conf": 0.92
+    },
+    {
+     "p": "eu",
+     "ini": 8.44,
+     "fim": 8.6,
+     "conf": 0.54
+    },
+    {
+     "p": "li",
+     "ini": 8.6,
+     "fim": 8.74,
+     "conf": 0.41
+    },
+    {
+     "p": "bregui,",
+     "ini": 8.74,
+     "fim": 9.16,
+     "conf": 0.58
+    },
+    {
+     "p": "mas",
+     "ini": 9.26,
+     "fim": 9.5,
+     "conf": 0.99
+    },
+    {
+     "p": "como",
+     "ini": 9.5,
+     "fim": 10.0,
+     "conf": 0.76
+    },
+    {
+     "p": "diz",
+     "ini": 10.0,
+     "fim": 10.2,
+     "conf": 0.71
+    },
+    {
+     "p": "Pablo,",
+     "ini": 10.2,
+     "fim": 10.6,
+     "conf": 0.67
+    },
+    {
+     "p": "dizem",
+     "ini": 10.8,
+     "fim": 11.7,
+     "conf": 1.0
+    },
+    {
+     "p": "que",
+     "ini": 11.7,
+     "fim": 11.88,
+     "conf": 1.0
+    },
+    {
+     "p": "o",
+     "ini": 11.88,
+     "fim": 11.96,
+     "conf": 0.99
+    },
+    {
+     "p": "amor",
+     "ini": 11.96,
+     "fim": 12.36,
+     "conf": 1.0
+    },
+    {
+     "p": "é",
+     "ini": 12.36,
+     "fim": 12.76,
+     "conf": 1.0
+    },
+    {
+     "p": "brega,",
+     "ini": 12.76,
+     "fim": 13.34,
+     "conf": 0.95
+    },
+    {
+     "p": "brega",
+     "ini": 13.34,
+     "fim": 14.1,
+     "conf": 0.96
+    },
+    {
+     "p": "é",
+     "ini": 14.1,
+     "fim": 14.12,
+     "conf": 0.95
+    },
+    {
+     "p": "queiro,",
+     "ini": 14.12,
+     "fim": 14.7,
+     "conf": 0.49
+    },
+    {
+     "p": "ah,",
+     "ini": 14.7,
+     "fim": 15.28,
+     "conf": 0.44
+    },
+    {
+     "p": "meu",
+     "ini": 15.52,
+     "fim": 15.8,
+     "conf": 0.4
+    },
+    {
+     "p": "amor,",
+     "ini": 15.8,
+     "fim": 16.08,
+     "conf": 0.81
+    },
+    {
+     "p": "eu",
+     "ini": 16.1,
+     "fim": 16.28,
+     "conf": 0.4
+    },
+    {
+     "p": "não",
+     "ini": 16.28,
+     "fim": 16.36,
+     "conf": 0.61
+    },
+    {
+     "p": "sei,",
+     "ini": 16.36,
+     "fim": 16.66,
+     "conf": 0.97
+    },
+    {
+     "p": "amei,",
+     "ini": 16.86,
+     "fim": 18.24,
+     "conf": 0.99
+    },
+    {
+     "p": "meu",
+     "ini": 18.24,
+     "fim": 18.62,
+     "conf": 1.0
+    },
+    {
+     "p": "amor,",
+     "ini": 18.62,
+     "fim": 19.02,
+     "conf": 1.0
+    },
+    {
+     "p": "amei,",
+     "ini": 19.16,
+     "fim": 19.36,
+     "conf": 0.98
+    },
+    {
+     "p": "amei.",
+     "ini": 19.36,
+     "fim": 19.36,
+     "conf": 0.91
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "arquivo": "IMG_2609",
+ "duracao": 17.34,
+ "segmentos": [
+  {
+   "ini": 13.78,
+   "fim": 15.06,
+   "texto": "Tá bem secado.",
+   "palavras": [
+    {
+     "p": "Tá",
+     "ini": 13.78,
+     "fim": 14.1,
+     "conf": 0.26
+    },
+    {
+     "p": "bem",
+     "ini": 14.1,
+     "fim": 14.42,
+     "conf": 0.41
+    },
+    {
+     "p": "secado.",
+     "ini": 14.42,
+     "fim": 15.06,
+     "conf": 0.9
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,181 @@
+{
+ "arquivo": "IMG_2593",
+ "duracao": 28.84,
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 1.18,
+   "texto": "Tencinho, pronto.",
+   "palavras": [
+    {
+     "p": "Tencinho,",
+     "ini": 0.0,
+     "fim": 0.58,
+     "conf": 0.66
+    },
+    {
+     "p": "pronto.",
+     "ini": 0.76,
+     "fim": 1.18,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 2.58,
+   "fim": 4.12,
+   "texto": "Quando bate água, dói.",
+   "palavras": [
+    {
+     "p": "Quando",
+     "ini": 2.58,
+     "fim": 3.2,
+     "conf": 0.96
+    },
+    {
+     "p": "bate",
+     "ini": 3.2,
+     "fim": 3.5,
+     "conf": 0.85
+    },
+    {
+     "p": "água,",
+     "ini": 3.5,
+     "fim": 3.74,
+     "conf": 0.45
+    },
+    {
+     "p": "dói.",
+     "ini": 3.8,
+     "fim": 4.12,
+     "conf": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 4.72,
+   "fim": 6.66,
+   "texto": "E quando você toma água em casa, dói?",
+   "palavras": [
+    {
+     "p": "E",
+     "ini": 4.72,
+     "fim": 5.34,
+     "conf": 0.98
+    },
+    {
+     "p": "quando",
+     "ini": 5.34,
+     "fim": 5.5,
+     "conf": 0.96
+    },
+    {
+     "p": "você",
+     "ini": 5.5,
+     "fim": 5.62,
+     "conf": 0.99
+    },
+    {
+     "p": "toma",
+     "ini": 5.62,
+     "fim": 5.82,
+     "conf": 0.58
+    },
+    {
+     "p": "água",
+     "ini": 5.82,
+     "fim": 6.0,
+     "conf": 1.0
+    },
+    {
+     "p": "em",
+     "ini": 6.0,
+     "fim": 6.14,
+     "conf": 1.0
+    },
+    {
+     "p": "casa,",
+     "ini": 6.14,
+     "fim": 6.32,
+     "conf": 1.0
+    },
+    {
+     "p": "dói?",
+     "ini": 6.46,
+     "fim": 6.66,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 8.26,
+   "fim": 9.16,
+   "texto": "Vou colocar.",
+   "palavras": [
+    {
+     "p": "Vou",
+     "ini": 8.26,
+     "fim": 8.88,
+     "conf": 0.04
+    },
+    {
+     "p": "colocar.",
+     "ini": 8.88,
+     "fim": 9.16,
+     "conf": 0.35
+    }
+   ]
+  },
+  {
+   "ini": 21.61,
+   "fim": 22.43,
+   "texto": "Você quer notar?",
+   "palavras": [
+    {
+     "p": "Você",
+     "ini": 21.61,
+     "fim": 21.95,
+     "conf": 0.11
+    },
+    {
+     "p": "quer",
+     "ini": 21.95,
+     "fim": 22.11,
+     "conf": 0.39
+    },
+    {
+     "p": "notar?",
+     "ini": 22.11,
+     "fim": 22.43,
+     "conf": 0.89
+    }
+   ]
+  },
+  {
+   "ini": 25.01,
+   "fim": 25.63,
+   "texto": "55.",
+   "palavras": [
+    {
+     "p": "55.",
+     "ini": 25.01,
+     "fim": 25.63,
+     "conf": 0.71
+    }
+   ]
+  },
+  {
+   "ini": 27.37,
+   "fim": 27.97,
+   "texto": "55.",
+   "palavras": [
+    {
+     "p": "55.",
+     "ini": 27.37,
+     "fim": 27.97,
+     "conf": 0.03
+    }
+   ]
+  }
+ ]
+}

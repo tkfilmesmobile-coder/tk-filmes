@@ -41,6 +41,29 @@
 | BR-023 | Notebook aberto numa mesa clara, com uma aula online na tela (professor em vídeo). Gravado em 13/10. Cuidado: a tela mostra conteúdo e rosto de terceiros; usar desfocado ou de longe. | médio, tela | 47 s | estudo, atualização, aprender sempre | IMG_6420.MOV |
 | BR-024 | Close baixo dos dedos da Talyta no touchpad do notebook, site na tela ao fundo, desfocado. Gravado em 13/10. | close, tela | 34 s | detalhe, pesquisa, estudo, tecnologia | IMG_6421.MOV |
 
+## 04 Decoração - Chácara Flor de Mandacaru
+
+Do bruto da decoração das Bodas de Esmeralda (IMG_2668.MOV, 4K, filmado em 06/12/2026), separado antes de
+apagar o bruto do Drive da cliente. Espaço vazio, sem pessoas. Fora do banco: o porta-retrato do casal e as
+lembrancinhas com os nomes (sem autorização). Cor original (sem tratamento), em pé (2160x3840).
+
+| código | o que mostra | plano | duração | bom para frases sobre | nome original |
+|---|---|---|---|---|---|
+| BR-025 | Muro branco com árvore; o portão abre e revela o pátio, céu azul com nuvens. | aberto, caminhando | 5.0 s | chegada, abrir as portas, começo, primeiro passo | IMG_2668.MOV (0:00,3) |
+| BR-026 | Salão coberto com mesas de toalha branca e lilás e cadeiras brancas, câmera andando entre as mesas. | aberto, caminhando | 5.7 s | preparação, antes do evento, tudo pronto, organização | IMG_2668.MOV (0:05,8) |
+| BR-027 | Corredor de tapete verde sob o voal branco, plantas nos vasos, céu azul. | aberto, caminhando | 5.6 s | caminho, entrada, expectativa, cenário | IMG_2668.MOV (0:17,4) |
+| BR-028 | Cadeiras com capa branca dos dois lados do tapete verde até o altar de flores. | aberto, aproximando | 5.8 s | o momento chegando, foco, direção, propósito | IMG_2668.MOV (0:23,4) |
+| BR-029 | Altar: cortina branca com flores vermelhas, mesa dourada com buquê, almofadas. | médio | 1.4 s | detalhe, cuidado, o centro da cena | IMG_2668.MOV (0:29,5) |
+| BR-030 | Samambaia em frente ao pallet de madeira e ao muro verde de folhagem. | médio-close | 5.0 s | textura, natureza, detalhe, decoração | IMG_2668.MOV (0:40,0) |
+| BR-031 | Close em rosas brancas e pêssego; desliza pela mesa de madeira com espelho e folhas. | close, deslizando | 4.1 s | delicadeza, acabamento, o que ninguém repara | IMG_2668.MOV (0:48,8) |
+| BR-032 | Lounge: sofá preto, muro verde com flores brancas penduradas e arranjo rosa. | médio, aproximando | 6.0 s | conforto, espaço instagramável, cenário pronto | IMG_2668.MOV (1:05,8) |
+
+Fotos (subpasta `fotos`, originais da câmera): FT-001 lounge com sofá preto e flores brancas (IMG_2669) ·
+FT-002 altar com voal e flores (IMG_2671) · FT-003 tapete verde até o altar (IMG_2673) · FT-004 folhagem em
+vaso, fundo desfocado (IMG_2674) · FT-005 corredor sob o voal, céu azul (IMG_2675) · FT-006 voal com cacto
+em primeiro plano (IMG_2676) · FT-007 mesa redonda e cadeiras do salão (IMG_2677) · FT-008 salão de festas
+com mesas (IMG_2678) · FT-009 buquê branco com laço verde (IMG_2685) · FT-010 buquê rosa e mesa dourada (IMG_2686).
+
 ## Saiu do banco
 
 - `fb63af698b6a4cb3a80215e4917bb3b9.mov`: Vídeo da Tamara Chagas (60 s, 'aumentar a aposentadoria'): não é b-roll, é conteúdo de cliente; saiu do banco.

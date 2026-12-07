@@ -1,0 +1,273 @@
+{
+ "arquivo": "IMG_2628",
+ "duracao": 11.95,
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 5.04,
+   "texto": "Já recebi aqui no consultório muitos pacientes querendo arrancar o dente porque estava simplesmente doendo.",
+   "palavras": [
+    {
+     "p": "Já",
+     "ini": 0.0,
+     "fim": 0.14,
+     "conf": 0.73
+    },
+    {
+     "p": "recebi",
+     "ini": 0.14,
+     "fim": 0.54,
+     "conf": 0.99
+    },
+    {
+     "p": "aqui",
+     "ini": 0.54,
+     "fim": 0.68,
+     "conf": 0.99
+    },
+    {
+     "p": "no",
+     "ini": 0.68,
+     "fim": 0.82,
+     "conf": 0.97
+    },
+    {
+     "p": "consultório",
+     "ini": 0.82,
+     "fim": 1.32,
+     "conf": 1.0
+    },
+    {
+     "p": "muitos",
+     "ini": 1.32,
+     "fim": 1.54,
+     "conf": 0.9
+    },
+    {
+     "p": "pacientes",
+     "ini": 1.54,
+     "fim": 2.04,
+     "conf": 1.0
+    },
+    {
+     "p": "querendo",
+     "ini": 2.04,
+     "fim": 2.38,
+     "conf": 0.99
+    },
+    {
+     "p": "arrancar",
+     "ini": 2.38,
+     "fim": 2.72,
+     "conf": 1.0
+    },
+    {
+     "p": "o",
+     "ini": 2.72,
+     "fim": 2.9,
+     "conf": 0.97
+    },
+    {
+     "p": "dente",
+     "ini": 2.9,
+     "fim": 3.16,
+     "conf": 1.0
+    },
+    {
+     "p": "porque",
+     "ini": 3.16,
+     "fim": 3.42,
+     "conf": 0.82
+    },
+    {
+     "p": "estava",
+     "ini": 3.42,
+     "fim": 3.62,
+     "conf": 0.62
+    },
+    {
+     "p": "simplesmente",
+     "ini": 3.62,
+     "fim": 4.12,
+     "conf": 1.0
+    },
+    {
+     "p": "doendo.",
+     "ini": 4.12,
+     "fim": 5.04,
+     "conf": 0.88
+    }
+   ]
+  },
+  {
+   "ini": 5.4,
+   "fim": 10.58,
+   "texto": "A gente sabe que a dor de dente não é uma dor legal, não é uma dor boa, não é uma dor...",
+   "palavras": [
+    {
+     "p": "A",
+     "ini": 5.4,
+     "fim": 5.48,
+     "conf": 1.0
+    },
+    {
+     "p": "gente",
+     "ini": 5.48,
+     "fim": 5.6,
+     "conf": 1.0
+    },
+    {
+     "p": "sabe",
+     "ini": 5.6,
+     "fim": 5.98,
+     "conf": 1.0
+    },
+    {
+     "p": "que",
+     "ini": 5.98,
+     "fim": 6.14,
+     "conf": 1.0
+    },
+    {
+     "p": "a",
+     "ini": 6.14,
+     "fim": 6.28,
+     "conf": 1.0
+    },
+    {
+     "p": "dor",
+     "ini": 6.28,
+     "fim": 6.4,
+     "conf": 1.0
+    },
+    {
+     "p": "de",
+     "ini": 6.4,
+     "fim": 6.56,
+     "conf": 0.98
+    },
+    {
+     "p": "dente",
+     "ini": 6.56,
+     "fim": 6.8,
+     "conf": 1.0
+    },
+    {
+     "p": "não",
+     "ini": 6.8,
+     "fim": 6.98,
+     "conf": 1.0
+    },
+    {
+     "p": "é",
+     "ini": 6.98,
+     "fim": 7.12,
+     "conf": 1.0
+    },
+    {
+     "p": "uma",
+     "ini": 7.12,
+     "fim": 7.24,
+     "conf": 1.0
+    },
+    {
+     "p": "dor",
+     "ini": 7.24,
+     "fim": 7.52,
+     "conf": 1.0
+    },
+    {
+     "p": "legal,",
+     "ini": 7.52,
+     "fim": 8.32,
+     "conf": 1.0
+    },
+    {
+     "p": "não",
+     "ini": 8.58,
+     "fim": 8.64,
+     "conf": 1.0
+    },
+    {
+     "p": "é",
+     "ini": 8.64,
+     "fim": 8.8,
+     "conf": 1.0
+    },
+    {
+     "p": "uma",
+     "ini": 8.8,
+     "fim": 8.92,
+     "conf": 1.0
+    },
+    {
+     "p": "dor",
+     "ini": 8.92,
+     "fim": 9.14,
+     "conf": 1.0
+    },
+    {
+     "p": "boa,",
+     "ini": 9.14,
+     "fim": 9.52,
+     "conf": 1.0
+    },
+    {
+     "p": "não",
+     "ini": 9.66,
+     "fim": 9.76,
+     "conf": 1.0
+    },
+    {
+     "p": "é",
+     "ini": 9.76,
+     "fim": 9.9,
+     "conf": 1.0
+    },
+    {
+     "p": "uma",
+     "ini": 9.9,
+     "fim": 10.06,
+     "conf": 1.0
+    },
+    {
+     "p": "dor...",
+     "ini": 10.06,
+     "fim": 10.58,
+     "conf": 0.96
+    }
+   ]
+  },
+  {
+   "ini": 10.58,
+   "fim": 11.74,
+   "texto": "Não, ela está ruim.",
+   "palavras": [
+    {
+     "p": "Não,",
+     "ini": 10.58,
+     "fim": 10.9,
+     "conf": 0.84
+    },
+    {
+     "p": "ela",
+     "ini": 11.04,
+     "fim": 11.24,
+     "conf": 0.44
+    },
+    {
+     "p": "está",
+     "ini": 11.24,
+     "fim": 11.54,
+     "conf": 0.54
+    },
+    {
+     "p": "ruim.",
+     "ini": 11.54,
+     "fim": 11.74,
+     "conf": 0.9
+    }
+   ]
+  }
+ ]
+}

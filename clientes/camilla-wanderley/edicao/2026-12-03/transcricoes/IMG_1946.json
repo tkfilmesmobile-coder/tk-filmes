@@ -1,0 +1,142 @@
+{
+ "arquivo": "IMG_1946",
+ "duracao": 19.84,
+ "segmentos": [
+  {
+   "ini": 1.2,
+   "fim": 2.66,
+   "texto": "Oi, oi, oi, agora que dá pra gente?",
+   "palavras": [
+    {
+     "p": "Oi,",
+     "ini": 1.2,
+     "fim": 1.56,
+     "conf": 0.4
+    },
+    {
+     "p": "oi,",
+     "ini": 1.58,
+     "fim": 1.86,
+     "conf": 0.73
+    },
+    {
+     "p": "oi,",
+     "ini": 1.88,
+     "fim": 1.9,
+     "conf": 0.53
+    },
+    {
+     "p": "agora",
+     "ini": 1.9,
+     "fim": 2.1,
+     "conf": 0.98
+    },
+    {
+     "p": "que",
+     "ini": 2.1,
+     "fim": 2.22,
+     "conf": 0.75
+    },
+    {
+     "p": "dá",
+     "ini": 2.22,
+     "fim": 2.34,
+     "conf": 0.15
+    },
+    {
+     "p": "pra",
+     "ini": 2.34,
+     "fim": 2.48,
+     "conf": 0.33
+    },
+    {
+     "p": "gente?",
+     "ini": 2.48,
+     "fim": 2.66,
+     "conf": 0.24
+    }
+   ]
+  },
+  {
+   "ini": 2.8,
+   "fim": 3.24,
+   "texto": "Minha mão",
+   "palavras": [
+    {
+     "p": "Minha",
+     "ini": 2.8,
+     "fim": 3.1,
+     "conf": 0.68
+    },
+    {
+     "p": "mão",
+     "ini": 3.1,
+     "fim": 3.24,
+     "conf": 0.34
+    }
+   ]
+  },
+  {
+   "ini": 16.49,
+   "fim": 18.03,
+   "texto": "Eu sei que...",
+   "palavras": [
+    {
+     "p": "Eu",
+     "ini": 16.49,
+     "fim": 16.85,
+     "conf": 0.13
+    },
+    {
+     "p": "sei",
+     "ini": 16.85,
+     "fim": 17.17,
+     "conf": 0.48
+    },
+    {
+     "p": "que...",
+     "ini": 17.17,
+     "fim": 18.03,
+     "conf": 0.41
+    }
+   ]
+  },
+  {
+   "ini": 18.03,
+   "fim": 18.99,
+   "texto": "Eu sei que vou agora",
+   "palavras": [
+    {
+     "p": "Eu",
+     "ini": 18.03,
+     "fim": 18.29,
+     "conf": 0.07
+    },
+    {
+     "p": "sei",
+     "ini": 18.29,
+     "fim": 18.49,
+     "conf": 0.99
+    },
+    {
+     "p": "que",
+     "ini": 18.49,
+     "fim": 18.61,
+     "conf": 0.7
+    },
+    {
+     "p": "vou",
+     "ini": 18.61,
+     "fim": 18.75,
+     "conf": 0.36
+    },
+    {
+     "p": "agora",
+     "ini": 18.75,
+     "fim": 18.99,
+     "conf": 0.15
+    }
+   ]
+  }
+ ]
+}

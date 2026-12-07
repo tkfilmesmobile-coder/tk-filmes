@@ -1,0 +1,146 @@
+{
+ "arquivo": "IMG_2596",
+ "duracao": 16.28,
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 12.58,
+   "texto": "Ah, tu gosta de gloss? Tu gosta? Deixa eu ver se tem outra cor. Acho que é igual. Gostou?",
+   "palavras": [
+    {
+     "p": "Ah,",
+     "ini": 0.17,
+     "fim": 0.56,
+     "conf": 0.12,
+     "ini_w": 0.0
+    },
+    {
+     "p": "tu",
+     "ini": 0.56,
+     "fim": 1.22,
+     "conf": 0.96,
+     "ini_w": 0.82
+    },
+    {
+     "p": "gosta",
+     "ini": 1.26,
+     "fim": 1.52,
+     "conf": 0.99,
+     "ini_w": 1.22
+    },
+    {
+     "p": "de",
+     "ini": 1.52,
+     "fim": 1.78,
+     "conf": 1.0,
+     "ini_w": 1.52
+    },
+    {
+     "p": "gloss?",
+     "ini": 1.78,
+     "fim": 2.0,
+     "conf": 0.98,
+     "ini_w": 1.78
+    },
+    {
+     "p": "Tu",
+     "ini": 2.0,
+     "fim": 2.56,
+     "conf": 0.84,
+     "ini_w": 2.26
+    },
+    {
+     "p": "gosta?",
+     "ini": 2.59,
+     "fim": 2.82,
+     "conf": 1.0,
+     "ini_w": 2.56
+    },
+    {
+     "p": "Deixa",
+     "ini": 3.4,
+     "fim": 4.22,
+     "conf": 1.0,
+     "ini_w": 3.7
+    },
+    {
+     "p": "eu",
+     "ini": 4.22,
+     "fim": 4.34,
+     "conf": 1.0,
+     "ini_w": 4.22
+    },
+    {
+     "p": "ver",
+     "ini": 4.34,
+     "fim": 4.44,
+     "conf": 1.0,
+     "ini_w": 4.34
+    },
+    {
+     "p": "se",
+     "ini": 4.44,
+     "fim": 4.48,
+     "conf": 1.0,
+     "ini_w": 4.44
+    },
+    {
+     "p": "tem",
+     "ini": 4.57,
+     "fim": 4.56,
+     "conf": 1.0,
+     "ini_w": 4.48
+    },
+    {
+     "p": "outra",
+     "ini": 4.57,
+     "fim": 4.74,
+     "conf": 1.0,
+     "ini_w": 4.56
+    },
+    {
+     "p": "cor.",
+     "ini": 4.8,
+     "fim": 5.04,
+     "conf": 1.0,
+     "ini_w": 4.74
+    },
+    {
+     "p": "Acho",
+     "ini": 6.04,
+     "fim": 6.64,
+     "conf": 0.86,
+     "ini_w": 6.12
+    },
+    {
+     "p": "que",
+     "ini": 6.81,
+     "fim": 6.78,
+     "conf": 1.0,
+     "ini_w": 6.64
+    },
+    {
+     "p": "é",
+     "ini": 6.81,
+     "fim": 6.96,
+     "conf": 0.88,
+     "ini_w": 6.78
+    },
+    {
+     "p": "igual.",
+     "ini": 7.08,
+     "fim": 9.42,
+     "conf": 1.0,
+     "ini_w": 6.96
+    },
+    {
+     "p": "Gostou?",
+     "ini": 11.91,
+     "fim": 12.58,
+     "conf": 0.99,
+     "ini_w": 12.06
+    }
+   ]
+  }
+ ]
+}

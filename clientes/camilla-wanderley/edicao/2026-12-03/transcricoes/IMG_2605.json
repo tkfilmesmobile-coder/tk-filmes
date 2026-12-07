@@ -1,0 +1,55 @@
+{
+ "arquivo": "IMG_2605",
+ "duracao": 3.24,
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 1.52,
+   "texto": "Eu já tava com a cabeça, né?",
+   "palavras": [
+    {
+     "p": "Eu",
+     "ini": 0.0,
+     "fim": 0.38,
+     "conf": 0.07
+    },
+    {
+     "p": "já",
+     "ini": 0.38,
+     "fim": 0.5,
+     "conf": 0.87
+    },
+    {
+     "p": "tava",
+     "ini": 0.5,
+     "fim": 0.66,
+     "conf": 0.43
+    },
+    {
+     "p": "com",
+     "ini": 0.66,
+     "fim": 0.82,
+     "conf": 0.44
+    },
+    {
+     "p": "a",
+     "ini": 0.82,
+     "fim": 0.9,
+     "conf": 0.18
+    },
+    {
+     "p": "cabeça,",
+     "ini": 0.9,
+     "fim": 1.28,
+     "conf": 0.69
+    },
+    {
+     "p": "né?",
+     "ini": 1.38,
+     "fim": 1.52,
+     "conf": 0.81
+    }
+   ]
+  }
+ ]
+}

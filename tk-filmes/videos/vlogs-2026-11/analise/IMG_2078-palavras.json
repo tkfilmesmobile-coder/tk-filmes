@@ -1,0 +1,847 @@
+[
+ {
+  "texto": "Carnaval",
+  "ini": 0.0,
+  "fim": 0.78
+ },
+ {
+  "texto": "no",
+  "ini": 0.78,
+  "fim": 0.96
+ },
+ {
+  "texto": "meio",
+  "ini": 0.96,
+  "fim": 1.18
+ },
+ {
+  "texto": "de",
+  "ini": 1.18,
+  "fim": 1.38
+ },
+ {
+  "texto": "novembro",
+  "ini": 1.38,
+  "fim": 1.9
+ },
+ {
+  "texto": "E",
+  "ini": 1.9,
+  "fim": 2.06
+ },
+ {
+  "texto": "hoje",
+  "ini": 2.06,
+  "fim": 2.26
+ },
+ {
+  "texto": "as",
+  "ini": 2.26,
+  "fim": 2.38
+ },
+ {
+  "texto": "gravações",
+  "ini": 2.38,
+  "fim": 2.98
+ },
+ {
+  "texto": "foram",
+  "ini": 2.98,
+  "fim": 3.38
+ },
+ {
+  "texto": "do",
+  "ini": 3.38,
+  "fim": 3.68
+ },
+ {
+  "texto": "Arrastão",
+  "ini": 3.68,
+  "fim": 4.52
+ },
+ {
+  "texto": "da",
+  "ini": 4.52,
+  "fim": 4.66
+ },
+ {
+  "texto": "Negritude",
+  "ini": 4.66,
+  "fim": 5.1
+ },
+ {
+  "texto": "O",
+  "ini": 5.1,
+  "fim": 5.28
+ },
+ {
+  "texto": "primeiro",
+  "ini": 5.28,
+  "fim": 5.7
+ },
+ {
+  "texto": "Arrastão",
+  "ini": 5.7,
+  "fim": 6.16
+ },
+ {
+  "texto": "da",
+  "ini": 6.16,
+  "fim": 6.28
+ },
+ {
+  "texto": "Negritude",
+  "ini": 6.28,
+  "fim": 6.72
+ },
+ {
+  "texto": "acontecendo",
+  "ini": 6.72,
+  "fim": 7.12
+ },
+ {
+  "texto": "aqui",
+  "ini": 7.12,
+  "fim": 7.44
+ },
+ {
+  "texto": "em",
+  "ini": 7.44,
+  "fim": 7.58
+ },
+ {
+  "texto": "União",
+  "ini": 7.58,
+  "fim": 7.92
+ },
+ {
+  "texto": "dos",
+  "ini": 7.92,
+  "fim": 8.08
+ },
+ {
+  "texto": "Palmares",
+  "ini": 8.08,
+  "fim": 8.3
+ },
+ {
+  "texto": "A",
+  "ini": 8.3,
+  "fim": 8.44
+ },
+ {
+  "texto": "gente",
+  "ini": 8.44,
+  "fim": 8.62
+ },
+ {
+  "texto": "fez",
+  "ini": 8.62,
+  "fim": 8.82
+ },
+ {
+  "texto": "uma",
+  "ini": 8.82,
+  "fim": 9.0
+ },
+ {
+  "texto": "cobertura",
+  "ini": 9.0,
+  "fim": 10.22
+ },
+ {
+  "texto": "em",
+  "ini": 10.22,
+  "fim": 10.76
+ },
+ {
+  "texto": "todo",
+  "ini": 10.76,
+  "fim": 11.18
+ },
+ {
+  "texto": "o",
+  "ini": 11.18,
+  "fim": 11.34
+ },
+ {
+  "texto": "Festival",
+  "ini": 11.34,
+  "fim": 11.58
+ },
+ {
+  "texto": "da",
+  "ini": 11.58,
+  "fim": 11.8
+ },
+ {
+  "texto": "Negritude",
+  "ini": 11.8,
+  "fim": 12.36
+ },
+ {
+  "texto": "E",
+  "ini": 12.36,
+  "fim": 12.56
+ },
+ {
+  "texto": "esse",
+  "ini": 12.56,
+  "fim": 12.74
+ },
+ {
+  "texto": "já",
+  "ini": 12.74,
+  "fim": 12.92
+ },
+ {
+  "texto": "era",
+  "ini": 12.92,
+  "fim": 13.06
+ },
+ {
+  "texto": "o",
+  "ini": 13.06,
+  "fim": 13.18
+ },
+ {
+  "texto": "segundo",
+  "ini": 13.18,
+  "fim": 13.62
+ },
+ {
+  "texto": "dia,",
+  "ini": 13.62,
+  "fim": 13.9
+ },
+ {
+  "texto": "gente,",
+  "ini": 14.06,
+  "fim": 14.14
+ },
+ {
+  "texto": "eu",
+  "ini": 14.14,
+  "fim": 14.28
+ },
+ {
+  "texto": "ia",
+  "ini": 14.28,
+  "fim": 14.42
+ },
+ {
+  "texto": "caindo",
+  "ini": 14.42,
+  "fim": 14.8
+ },
+ {
+  "texto": "até",
+  "ini": 14.8,
+  "fim": 15.0
+ },
+ {
+  "texto": "do",
+  "ini": 15.0,
+  "fim": 15.2
+ },
+ {
+  "texto": "trio",
+  "ini": 15.2,
+  "fim": 15.38
+ },
+ {
+  "texto": "Que",
+  "ini": 15.38,
+  "fim": 15.48
+ },
+ {
+  "texto": "a",
+  "ini": 15.48,
+  "fim": 15.58
+ },
+ {
+  "texto": "gente",
+  "ini": 15.58,
+  "fim": 15.68
+ },
+ {
+  "texto": "teve",
+  "ini": 15.68,
+  "fim": 15.88
+ },
+ {
+  "texto": "que",
+  "ini": 15.88,
+  "fim": 16.02
+ },
+ {
+  "texto": "subir",
+  "ini": 16.02,
+  "fim": 16.28
+ },
+ {
+  "texto": "em",
+  "ini": 16.28,
+  "fim": 16.44
+ },
+ {
+  "texto": "movimento",
+  "ini": 16.44,
+  "fim": 16.94
+ },
+ {
+  "texto": "sem",
+  "ini": 16.94,
+  "fim": 17.22
+ },
+ {
+  "texto": "ter",
+  "ini": 17.22,
+  "fim": 17.4
+ },
+ {
+  "texto": "noção",
+  "ini": 17.4,
+  "fim": 17.5
+ },
+ {
+  "texto": "Essas",
+  "ini": 17.5,
+  "fim": 17.82
+ },
+ {
+  "texto": "coberturas",
+  "ini": 17.82,
+  "fim": 18.28
+ },
+ {
+  "texto": "foram",
+  "ini": 18.28,
+  "fim": 18.54
+ },
+ {
+  "texto": "pro",
+  "ini": 18.54,
+  "fim": 18.78
+ },
+ {
+  "texto": "Stories",
+  "ini": 18.78,
+  "fim": 19.22
+ },
+ {
+  "texto": "com",
+  "ini": 19.22,
+  "fim": 19.52
+ },
+ {
+  "texto": "muito",
+  "ini": 19.52,
+  "fim": 20.42
+ },
+ {
+  "texto": "entretenimento",
+  "ini": 20.42,
+  "fim": 21.84
+ },
+ {
+  "texto": "Pense",
+  "ini": 21.84,
+  "fim": 22.46
+ },
+ {
+  "texto": "em",
+  "ini": 22.46,
+  "fim": 22.98
+ },
+ {
+  "texto": "dias",
+  "ini": 22.98,
+  "fim": 23.36
+ },
+ {
+  "texto": "que",
+  "ini": 23.36,
+  "fim": 23.5
+ },
+ {
+  "texto": "foram",
+  "ini": 23.5,
+  "fim": 23.72
+ },
+ {
+  "texto": "muito",
+  "ini": 23.72,
+  "fim": 24.22
+ },
+ {
+  "texto": "divertidos",
+  "ini": 24.22,
+  "fim": 24.72
+ },
+ {
+  "texto": "de",
+  "ini": 24.72,
+  "fim": 24.84
+ },
+ {
+  "texto": "fazer",
+  "ini": 24.84,
+  "fim": 25.08
+ },
+ {
+  "texto": "captação",
+  "ini": 25.08,
+  "fim": 25.6
+ },
+ {
+  "texto": "Teve",
+  "ini": 25.6,
+  "fim": 25.74
+ },
+ {
+  "texto": "entrevista",
+  "ini": 25.74,
+  "fim": 26.0
+ },
+ {
+  "texto": "com",
+  "ini": 26.0,
+  "fim": 26.18
+ },
+ {
+  "texto": "o",
+  "ini": 26.18,
+  "fim": 26.32
+ },
+ {
+  "texto": "público,",
+  "ini": 26.32,
+  "fim": 26.54
+ },
+ {
+  "texto": "entrevista",
+  "ini": 26.6,
+  "fim": 27.3
+ },
+ {
+  "texto": "com",
+  "ini": 27.3,
+  "fim": 27.5
+ },
+ {
+  "texto": "o",
+  "ini": 27.5,
+  "fim": 27.6
+ },
+ {
+  "texto": "cantor",
+  "ini": 27.6,
+  "fim": 28.1
+ },
+ {
+  "texto": "Teve",
+  "ini": 28.1,
+  "fim": 28.78
+ },
+ {
+  "texto": "inovação",
+  "ini": 28.78,
+  "fim": 29.52
+ },
+ {
+  "texto": "nos",
+  "ini": 29.52,
+  "fim": 29.82
+ },
+ {
+  "texto": "roteiros",
+  "ini": 29.82,
+  "fim": 30.54
+ },
+ {
+  "texto": "e",
+  "ini": 30.54,
+  "fim": 30.78
+ },
+ {
+  "texto": "stories",
+  "ini": 30.78,
+  "fim": 31.0
+ },
+ {
+  "texto": "E",
+  "ini": 31.0,
+  "fim": 31.12
+ },
+ {
+  "texto": "o",
+  "ini": 31.12,
+  "fim": 31.24
+ },
+ {
+  "texto": "melhor,",
+  "ini": 31.24,
+  "fim": 31.52
+ },
+ {
+  "texto": "que",
+  "ini": 31.66,
+  "fim": 31.72
+ },
+ {
+  "texto": "os",
+  "ini": 31.72,
+  "fim": 31.86
+ },
+ {
+  "texto": "desafios",
+  "ini": 31.86,
+  "fim": 32.34
+ },
+ {
+  "texto": "que",
+  "ini": 32.34,
+  "fim": 32.46
+ },
+ {
+  "texto": "a",
+  "ini": 32.46,
+  "fim": 32.54
+ },
+ {
+  "texto": "Alexia",
+  "ini": 32.54,
+  "fim": 32.92
+ },
+ {
+  "texto": "ama",
+  "ini": 32.92,
+  "fim": 33.18
+ },
+ {
+  "texto": "me",
+  "ini": 33.18,
+  "fim": 33.38
+ },
+ {
+  "texto": "entregar",
+  "ini": 33.38,
+  "fim": 33.74
+ },
+ {
+  "texto": "Que",
+  "ini": 33.74,
+  "fim": 34.16
+ },
+ {
+  "texto": "é",
+  "ini": 34.16,
+  "fim": 34.26
+ },
+ {
+  "texto": "as",
+  "ini": 34.26,
+  "fim": 34.4
+ },
+ {
+  "texto": "gravações",
+  "ini": 34.4,
+  "fim": 35.1
+ },
+ {
+  "texto": "e",
+  "ini": 35.1,
+  "fim": 35.34
+ },
+ {
+  "texto": "entrega",
+  "ini": 35.34,
+  "fim": 35.68
+ },
+ {
+  "texto": "em",
+  "ini": 35.68,
+  "fim": 35.82
+ },
+ {
+  "texto": "tempo",
+  "ini": 35.82,
+  "fim": 36.16
+ },
+ {
+  "texto": "real",
+  "ini": 36.16,
+  "fim": 36.5
+ },
+ {
+  "texto": "As",
+  "ini": 36.5,
+  "fim": 36.78
+ },
+ {
+  "texto": "coisas",
+  "ini": 36.78,
+  "fim": 37.02
+ },
+ {
+  "texto": "acontecendo",
+  "ini": 37.02,
+  "fim": 37.7
+ },
+ {
+  "texto": "e",
+  "ini": 37.7,
+  "fim": 37.84
+ },
+ {
+  "texto": "a",
+  "ini": 37.84,
+  "fim": 37.96
+ },
+ {
+  "texto": "gente",
+  "ini": 37.96,
+  "fim": 38.08
+ },
+ {
+  "texto": "já",
+  "ini": 38.08,
+  "fim": 38.24
+ },
+ {
+  "texto": "postando",
+  "ini": 38.24,
+  "fim": 38.82
+ },
+ {
+  "texto": "tudo",
+  "ini": 38.82,
+  "fim": 39.1
+ },
+ {
+  "texto": "em",
+  "ini": 39.1,
+  "fim": 39.26
+ },
+ {
+  "texto": "tempo",
+  "ini": 39.26,
+  "fim": 39.48
+ },
+ {
+  "texto": "real",
+  "ini": 39.48,
+  "fim": 39.78
+ },
+ {
+  "texto": "Pro",
+  "ini": 39.78,
+  "fim": 40.24
+ },
+ {
+  "texto": "público",
+  "ini": 40.24,
+  "fim": 40.72
+ },
+ {
+  "texto": "dela",
+  "ini": 40.72,
+  "fim": 41.06
+ },
+ {
+  "texto": "acompanhar",
+  "ini": 41.06,
+  "fim": 42.04
+ },
+ {
+  "texto": "tudo",
+  "ini": 42.04,
+  "fim": 42.56
+ },
+ {
+  "texto": "muito",
+  "ini": 42.56,
+  "fim": 43.06
+ },
+ {
+  "texto": "rápido",
+  "ini": 43.06,
+  "fim": 43.6
+ },
+ {
+  "texto": "É",
+  "ini": 43.6,
+  "fim": 44.02
+ },
+ {
+  "texto": "sempre",
+  "ini": 44.02,
+  "fim": 44.26
+ },
+ {
+  "texto": "um",
+  "ini": 44.26,
+  "fim": 44.4
+ },
+ {
+  "texto": "prazer",
+  "ini": 44.4,
+  "fim": 44.76
+ },
+ {
+  "texto": "fazer",
+  "ini": 44.76,
+  "fim": 45.06
+ },
+ {
+  "texto": "trabalhos",
+  "ini": 45.06,
+  "fim": 45.56
+ },
+ {
+  "texto": "como",
+  "ini": 45.56,
+  "fim": 45.86
+ },
+ {
+  "texto": "esse",
+  "ini": 45.86,
+  "fim": 46.24
+ },
+ {
+  "texto": "com",
+  "ini": 46.24,
+  "fim": 46.46
+ },
+ {
+  "texto": "ela",
+  "ini": 46.46,
+  "fim": 46.82
+ },
+ {
+  "texto": "Foi",
+  "ini": 46.82,
+  "fim": 47.12
+ },
+ {
+  "texto": "muito",
+  "ini": 47.12,
+  "fim": 47.46
+ },
+ {
+  "texto": "divertido,",
+  "ini": 47.46,
+  "fim": 48.02
+ },
+ {
+  "texto": "eu",
+  "ini": 48.14,
+  "fim": 48.18
+ },
+ {
+  "texto": "amo",
+  "ini": 48.18,
+  "fim": 48.34
+ },
+ {
+  "texto": "viver",
+  "ini": 48.34,
+  "fim": 48.58
+ },
+ {
+  "texto": "experiências",
+  "ini": 48.58,
+  "fim": 49.2
+ },
+ {
+  "texto": "assim",
+  "ini": 49.2,
+  "fim": 49.64
+ },
+ {
+  "texto": "Pense",
+  "ini": 49.64,
+  "fim": 50.52
+ },
+ {
+  "texto": "em",
+  "ini": 50.52,
+  "fim": 50.68
+ },
+ {
+  "texto": "um",
+  "ini": 50.68,
+  "fim": 50.76
+ },
+ {
+  "texto": "evento",
+  "ini": 50.76,
+  "fim": 51.34
+ },
+ {
+  "texto": "com",
+  "ini": 51.34,
+  "fim": 51.76
+ },
+ {
+  "texto": "uma",
+  "ini": 51.76,
+  "fim": 52.26
+ },
+ {
+  "texto": "energia",
+  "ini": 52.26,
+  "fim": 52.94
+ },
+ {
+  "texto": "incrível",
+  "ini": 52.94,
+  "fim": 53.96
+ },
+ {
+  "texto": "e",
+  "ini": 53.96,
+  "fim": 54.48
+ },
+ {
+  "texto": "a",
+  "ini": 54.48,
+  "fim": 54.66
+ },
+ {
+  "texto": "gente",
+  "ini": 54.66,
+  "fim": 54.8
+ },
+ {
+  "texto": "conseguiu",
+  "ini": 54.8,
+  "fim": 55.22
+ },
+ {
+  "texto": "fazer",
+  "ini": 55.22,
+  "fim": 55.44
+ },
+ {
+  "texto": "captações",
+  "ini": 55.44,
+  "fim": 56.02
+ },
+ {
+  "texto": "incríveis",
+  "ini": 56.02,
+  "fim": 57.4
+ },
+ {
+  "texto": "e",
+  "ini": 57.4,
+  "fim": 57.66
+ },
+ {
+  "texto": "maravilhosas.",
+  "ini": 57.66,
+  "fim": 58.84
+ }
+]

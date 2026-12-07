@@ -1,0 +1,3914 @@
+{
+ "arquivo": "IMG_2625",
+ "duracao": 255.34,
+ "segmentos": [
+  {
+   "ini": 0.08,
+   "fim": 4.56,
+   "texto": "Sabe aquele dentinho, sei eu, que estava doendo, que de repente parou de doer?",
+   "palavras": [
+    {
+     "p": "Sabe",
+     "ini": 0.08,
+     "fim": 0.58,
+     "conf": 0.9
+    },
+    {
+     "p": "aquele",
+     "ini": 0.58,
+     "fim": 0.84,
+     "conf": 1.0
+    },
+    {
+     "p": "dentinho,",
+     "ini": 0.84,
+     "fim": 1.44,
+     "conf": 1.0
+    },
+    {
+     "p": "sei",
+     "ini": 1.6,
+     "fim": 1.86,
+     "conf": 0.96
+    },
+    {
+     "p": "eu,",
+     "ini": 1.86,
+     "fim": 2.02,
+     "conf": 0.87
+    },
+    {
+     "p": "que",
+     "ini": 2.08,
+     "fim": 2.14,
+     "conf": 1.0
+    },
+    {
+     "p": "estava",
+     "ini": 2.14,
+     "fim": 2.34,
+     "conf": 0.67
+    },
+    {
+     "p": "doendo,",
+     "ini": 2.34,
+     "fim": 2.86,
+     "conf": 1.0
+    },
+    {
+     "p": "que",
+     "ini": 2.88,
+     "fim": 3.24,
+     "conf": 1.0
+    },
+    {
+     "p": "de",
+     "ini": 3.24,
+     "fim": 3.36,
+     "conf": 0.99
+    },
+    {
+     "p": "repente",
+     "ini": 3.36,
+     "fim": 3.64,
+     "conf": 1.0
+    },
+    {
+     "p": "parou",
+     "ini": 3.64,
+     "fim": 4.06,
+     "conf": 1.0
+    },
+    {
+     "p": "de",
+     "ini": 4.06,
+     "fim": 4.2,
+     "conf": 1.0
+    },
+    {
+     "p": "doer?",
+     "ini": 4.2,
+     "fim": 4.56,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 5.12,
+   "fim": 6.58,
+   "texto": "Ele pode ser...",
+   "palavras": [
+    {
+     "p": "Ele",
+     "ini": 5.12,
+     "fim": 5.58,
+     "conf": 0.98
+    },
+    {
+     "p": "pode",
+     "ini": 5.58,
+     "fim": 5.84,
+     "conf": 1.0
+    },
+    {
+     "p": "ser...",
+     "ini": 5.84,
+     "fim": 6.58,
+     "conf": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 6.58,
+   "fim": 7.68,
+   "texto": "Fique atento.",
+   "palavras": [
+    {
+     "p": "Fique",
+     "ini": 6.58,
+     "fim": 7.26,
+     "conf": 0.83
+    },
+    {
+     "p": "atento.",
+     "ini": 7.26,
+     "fim": 7.68,
+     "conf": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 8.38,
+   "fim": 9.12,
+   "texto": "Vamos lá.",
+   "palavras": [
+    {
+     "p": "Vamos",
+     "ini": 8.38,
+     "fim": 8.9,
+     "conf": 0.13
+    },
+    {
+     "p": "lá.",
+     "ini": 8.9,
+     "fim": 9.12,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 9.38,
+   "fim": 10.62,
+   "texto": "Um, dois, três.",
+   "palavras": [
+    {
+     "p": "Um,",
+     "ini": 9.38,
+     "fim": 9.62,
+     "conf": 0.86
+    },
+    {
+     "p": "dois,",
+     "ini": 9.92,
+     "fim": 10.06,
+     "conf": 1.0
+    },
+    {
+     "p": "três.",
+     "ini": 10.44,
+     "fim": 10.62,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 11.26,
+   "fim": 14.58,
+   "texto": "Sabe aquele seu dentinho que estava doendo e que parou de doer de repente?",
+   "palavras": [
+    {
+     "p": "Sabe",
+     "ini": 11.26,
+     "fim": 11.76,
+     "conf": 1.0
+    },
+    {
+     "p": "aquele",
+     "ini": 11.76,
+     "fim": 11.98,
+     "conf": 1.0
+    },
+    {
+     "p": "seu",
+     "ini": 11.98,
+     "fim": 12.14,
+     "conf": 1.0
+    },
+    {
+     "p": "dentinho",
+     "ini": 12.14,
+     "fim": 12.56,
+     "conf": 1.0
+    },
+    {
+     "p": "que",
+     "ini": 12.56,
+     "fim": 12.7,
+     "conf": 0.99
+    },
+    {
+     "p": "estava",
+     "ini": 12.7,
+     "fim": 12.88,
+     "conf": 1.0
+    },
+    {
+     "p": "doendo",
+     "ini": 12.88,
+     "fim": 13.24,
+     "conf": 1.0
+    },
+    {
+     "p": "e",
+     "ini": 13.24,
+     "fim": 13.34,
+     "conf": 0.98
+    },
+    {
+     "p": "que",
+     "ini": 13.34,
+     "fim": 13.44,
+     "conf": 1.0
+    },
+    {
+     "p": "parou",
+     "ini": 13.44,
+     "fim": 13.72,
+     "conf": 1.0
+    },
+    {
+     "p": "de",
+     "ini": 13.72,
+     "fim": 13.86,
+     "conf": 1.0
+    },
+    {
+     "p": "doer",
+     "ini": 13.86,
+     "fim": 14.04,
+     "conf": 1.0
+    },
+    {
+     "p": "de",
+     "ini": 14.04,
+     "fim": 14.16,
+     "conf": 0.95
+    },
+    {
+     "p": "repente?",
+     "ini": 14.16,
+     "fim": 14.58,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 14.94,
+   "fim": 15.74,
+   "texto": "Fique atento.",
+   "palavras": [
+    {
+     "p": "Fique",
+     "ini": 14.94,
+     "fim": 15.32,
+     "conf": 1.0
+    },
+    {
+     "p": "atento.",
+     "ini": 15.32,
+     "fim": 15.74,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 15.82,
+   "fim": 18.4,
+   "texto": "Ele pode ser mais do que uma sensibilidade.",
+   "palavras": [
+    {
+     "p": "Ele",
+     "ini": 15.82,
+     "fim": 15.9,
+     "conf": 1.0
+    },
+    {
+     "p": "pode",
+     "ini": 15.9,
+     "fim": 16.14,
+     "conf": 1.0
+    },
+    {
+     "p": "ser",
+     "ini": 16.14,
+     "fim": 16.46,
+     "conf": 1.0
+    },
+    {
+     "p": "mais",
+     "ini": 16.46,
+     "fim": 17.28,
+     "conf": 0.99
+    },
+    {
+     "p": "do",
+     "ini": 17.28,
+     "fim": 17.44,
+     "conf": 1.0
+    },
+    {
+     "p": "que",
+     "ini": 17.44,
+     "fim": 17.52,
+     "conf": 1.0
+    },
+    {
+     "p": "uma",
+     "ini": 17.52,
+     "fim": 17.66,
+     "conf": 1.0
+    },
+    {
+     "p": "sensibilidade.",
+     "ini": 17.66,
+     "fim": 18.4,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 18.64,
+   "fim": 19.48,
+   "texto": "É isso?",
+   "palavras": [
+    {
+     "p": "É",
+     "ini": 18.64,
+     "fim": 18.72,
+     "conf": 0.13
+    },
+    {
+     "p": "isso?",
+     "ini": 18.72,
+     "fim": 19.48,
+     "conf": 0.89
+    }
+   ]
+  },
+  {
+   "ini": 20.22,
+   "fim": 21.84,
+   "texto": "Ou ele pode ser...",
+   "palavras": [
+    {
+     "p": "Ou",
+     "ini": 20.22,
+     "fim": 20.74,
+     "conf": 0.32
+    },
+    {
+     "p": "ele",
+     "ini": 20.74,
+     "fim": 21.26,
+     "conf": 0.93
+    },
+    {
+     "p": "pode",
+     "ini": 21.26,
+     "fim": 21.48,
+     "conf": 1.0
+    },
+    {
+     "p": "ser...",
+     "ini": 21.48,
+     "fim": 21.84,
+     "conf": 0.96
+    }
+   ]
+  },
+  {
+   "ini": 21.84,
+   "fim": 23.22,
+   "texto": "Pode ser...",
+   "palavras": [
+    {
+     "p": "Pode",
+     "ini": 21.84,
+     "fim": 21.84,
+     "conf": 0.85
+    },
+    {
+     "p": "ser...",
+     "ini": 21.84,
+     "fim": 23.22,
+     "conf": 0.82
+    }
+   ]
+  },
+  {
+   "ini": 23.22,
+   "fim": 24.8,
+   "texto": "Mais do que uma sensibilidade.",
+   "palavras": [
+    {
+     "p": "Mais",
+     "ini": 23.22,
+     "fim": 23.7,
+     "conf": 0.8
+    },
+    {
+     "p": "do",
+     "ini": 23.7,
+     "fim": 23.98,
+     "conf": 0.95
+    },
+    {
+     "p": "que",
+     "ini": 23.98,
+     "fim": 23.98,
+     "conf": 1.0
+    },
+    {
+     "p": "uma",
+     "ini": 23.98,
+     "fim": 23.98,
+     "conf": 1.0
+    },
+    {
+     "p": "sensibilidade.",
+     "ini": 23.98,
+     "fim": 24.8,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 25.0,
+   "fim": 26.1,
+   "texto": "Não, você tinha falado outra coisa.",
+   "palavras": [
+    {
+     "p": "Não,",
+     "ini": 25.0,
+     "fim": 25.0,
+     "conf": 0.24
+    },
+    {
+     "p": "você",
+     "ini": 25.04,
+     "fim": 25.16,
+     "conf": 0.57
+    },
+    {
+     "p": "tinha",
+     "ini": 25.16,
+     "fim": 25.3,
+     "conf": 0.48
+    },
+    {
+     "p": "falado",
+     "ini": 25.3,
+     "fim": 25.62,
+     "conf": 0.87
+    },
+    {
+     "p": "outra",
+     "ini": 25.62,
+     "fim": 25.82,
+     "conf": 0.27
+    },
+    {
+     "p": "coisa.",
+     "ini": 25.82,
+     "fim": 26.1,
+     "conf": 0.73
+    }
+   ]
+  },
+  {
+   "ini": 26.14,
+   "fim": 26.4,
+   "texto": "Foi.",
+   "palavras": [
+    {
+     "p": "Foi.",
+     "ini": 26.14,
+     "fim": 26.4,
+     "conf": 0.48
+    }
+   ]
+  },
+  {
+   "ini": 26.68,
+   "fim": 27.96,
+   "texto": "Pode ser...",
+   "palavras": [
+    {
+     "p": "Pode",
+     "ini": 26.68,
+     "fim": 26.88,
+     "conf": 1.0
+    },
+    {
+     "p": "ser...",
+     "ini": 26.88,
+     "fim": 27.96,
+     "conf": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 30.74,
+   "fim": 32.7,
+   "texto": "Mais do que uma sensibilidade.",
+   "palavras": [
+    {
+     "p": "Mais",
+     "ini": 30.74,
+     "fim": 31.32,
+     "conf": 0.99
+    },
+    {
+     "p": "do",
+     "ini": 31.32,
+     "fim": 31.52,
+     "conf": 1.0
+    },
+    {
+     "p": "que",
+     "ini": 31.52,
+     "fim": 31.68,
+     "conf": 1.0
+    },
+    {
+     "p": "uma",
+     "ini": 31.68,
+     "fim": 31.8,
+     "conf": 1.0
+    },
+    {
+     "p": "sensibilidade.",
+     "ini": 31.8,
+     "fim": 32.7,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 39.3,
+   "fim": 42.36,
+   "texto": "Sabe aquele seu dentinho que doía e parou de doer de repente?",
+   "palavras": [
+    {
+     "p": "Sabe",
+     "ini": 39.3,
+     "fim": 39.7,
+     "conf": 0.52
+    },
+    {
+     "p": "aquele",
+     "ini": 39.7,
+     "fim": 39.96,
+     "conf": 0.92
+    },
+    {
+     "p": "seu",
+     "ini": 39.96,
+     "fim": 40.12,
+     "conf": 0.95
+    },
+    {
+     "p": "dentinho",
+     "ini": 40.12,
+     "fim": 40.48,
+     "conf": 0.99
+    },
+    {
+     "p": "que",
+     "ini": 40.48,
+     "fim": 40.72,
+     "conf": 0.92
+    },
+    {
+     "p": "doía",
+     "ini": 40.72,
+     "fim": 41.04,
+     "conf": 0.7
+    },
+    {
+     "p": "e",
+     "ini": 41.04,
+     "fim": 41.1,
+     "conf": 0.91
+    },
+    {
+     "p": "parou",
+     "ini": 41.1,
+     "fim": 41.42,
+     "conf": 0.95
+    },
+    {
+     "p": "de",
+     "ini": 41.42,
+     "fim": 41.54,
+     "conf": 0.99
+    },
+    {
+     "p": "doer",
+     "ini": 41.54,
+     "fim": 41.74,
+     "conf": 0.54
+    },
+    {
+     "p": "de",
+     "ini": 41.74,
+     "fim": 41.9,
+     "conf": 0.95
+    },
+    {
+     "p": "repente?",
+     "ini": 41.9,
+     "fim": 42.36,
+     "conf": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 42.62,
+   "fim": 45.4,
+   "texto": "Fique atento que ele pode ser mais do que uma sensibilidade.",
+   "palavras": [
+    {
+     "p": "Fique",
+     "ini": 42.62,
+     "fim": 42.88,
+     "conf": 0.94
+    },
+    {
+     "p": "atento",
+     "ini": 42.88,
+     "fim": 43.22,
+     "conf": 0.95
+    },
+    {
+     "p": "que",
+     "ini": 43.22,
+     "fim": 43.36,
+     "conf": 0.71
+    },
+    {
+     "p": "ele",
+     "ini": 43.36,
+     "fim": 43.46,
+     "conf": 0.95
+    },
+    {
+     "p": "pode",
+     "ini": 43.46,
+     "fim": 43.66,
+     "conf": 1.0
+    },
+    {
+     "p": "ser",
+     "ini": 43.66,
+     "fim": 43.82,
+     "conf": 0.99
+    },
+    {
+     "p": "mais",
+     "ini": 43.82,
+     "fim": 44.08,
+     "conf": 0.99
+    },
+    {
+     "p": "do",
+     "ini": 44.08,
+     "fim": 44.24,
+     "conf": 0.99
+    },
+    {
+     "p": "que",
+     "ini": 44.24,
+     "fim": 44.42,
+     "conf": 0.99
+    },
+    {
+     "p": "uma",
+     "ini": 44.42,
+     "fim": 44.58,
+     "conf": 0.9
+    },
+    {
+     "p": "sensibilidade.",
+     "ini": 44.58,
+     "fim": 45.4,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 46.2,
+   "fim": 47.74,
+   "texto": "Isso. Vamos lá para a próxima próxima.",
+   "palavras": [
+    {
+     "p": "Isso.",
+     "ini": 46.2,
+     "fim": 46.26,
+     "conf": 0.34
+    },
+    {
+     "p": "Vamos",
+     "ini": 46.84,
+     "fim": 46.94,
+     "conf": 0.44
+    },
+    {
+     "p": "lá",
+     "ini": 46.94,
+     "fim": 47.16,
+     "conf": 1.0
+    },
+    {
+     "p": "para",
+     "ini": 47.16,
+     "fim": 47.28,
+     "conf": 0.23
+    },
+    {
+     "p": "a",
+     "ini": 47.28,
+     "fim": 47.54,
+     "conf": 0.97
+    },
+    {
+     "p": "próxima",
+     "ini": 47.54,
+     "fim": 47.6,
+     "conf": 1.0
+    },
+    {
+     "p": "próxima.",
+     "ini": 47.6,
+     "fim": 47.74,
+     "conf": 0.33
+    }
+   ]
+  },
+  {
+   "ini": 47.94,
+   "fim": 48.34,
+   "texto": "Caramba.",
+   "palavras": [
+    {
+     "p": "Caramba.",
+     "ini": 47.94,
+     "fim": 48.34,
+     "conf": 0.35
+    }
+   ]
+  },
+  {
+   "ini": 49.0,
+   "fim": 49.4,
+   "texto": "Caramba.",
+   "palavras": [
+    {
+     "p": "Caramba.",
+     "ini": 49.0,
+     "fim": 49.4,
+     "conf": 0.51
+    }
+   ]
+  },
+  {
+   "ini": 50.26,
+   "fim": 52.08,
+   "texto": "É porque também é a roupa de vocês.",
+   "palavras": [
+    {
+     "p": "É",
+     "ini": 50.26,
+     "fim": 50.48,
+     "conf": 0.92
+    },
+    {
+     "p": "porque",
+     "ini": 50.48,
+     "fim": 50.66,
+     "conf": 0.91
+    },
+    {
+     "p": "também",
+     "ini": 50.66,
+     "fim": 51.04,
+     "conf": 0.72
+    },
+    {
+     "p": "é",
+     "ini": 51.04,
+     "fim": 51.22,
+     "conf": 0.75
+    },
+    {
+     "p": "a",
+     "ini": 51.22,
+     "fim": 51.3,
+     "conf": 0.64
+    },
+    {
+     "p": "roupa",
+     "ini": 51.3,
+     "fim": 51.48,
+     "conf": 0.67
+    },
+    {
+     "p": "de",
+     "ini": 51.48,
+     "fim": 51.64,
+     "conf": 1.0
+    },
+    {
+     "p": "vocês.",
+     "ini": 51.64,
+     "fim": 52.08,
+     "conf": 0.53
+    }
+   ]
+  },
+  {
+   "ini": 52.58,
+   "fim": 52.74,
+   "texto": "É.",
+   "palavras": [
+    {
+     "p": "É.",
+     "ini": 52.58,
+     "fim": 52.74,
+     "conf": 0.47
+    }
+   ]
+  },
+  {
+   "ini": 54.14,
+   "fim": 55.62,
+   "texto": "Vamos lá. Próxima próxima.",
+   "palavras": [
+    {
+     "p": "Vamos",
+     "ini": 54.14,
+     "fim": 54.54,
+     "conf": 0.63
+    },
+    {
+     "p": "lá.",
+     "ini": 54.54,
+     "fim": 54.94,
+     "conf": 1.0
+    },
+    {
+     "p": "Próxima",
+     "ini": 55.06,
+     "fim": 55.4,
+     "conf": 0.99
+    },
+    {
+     "p": "próxima.",
+     "ini": 55.4,
+     "fim": 55.62,
+     "conf": 0.58
+    }
+   ]
+  },
+  {
+   "ini": 56.4,
+   "fim": 58.92,
+   "texto": "Em alguns casos a dor desaparece porque é a roupa do dente,",
+   "palavras": [
+    {
+     "p": "Em",
+     "ini": 56.4,
+     "fim": 56.74,
+     "conf": 0.95
+    },
+    {
+     "p": "alguns",
+     "ini": 56.74,
+     "fim": 56.98,
+     "conf": 0.98
+    },
+    {
+     "p": "casos",
+     "ini": 56.98,
+     "fim": 57.2,
+     "conf": 1.0
+    },
+    {
+     "p": "a",
+     "ini": 57.2,
+     "fim": 57.34,
+     "conf": 0.91
+    },
+    {
+     "p": "dor",
+     "ini": 57.34,
+     "fim": 57.4,
+     "conf": 0.96
+    },
+    {
+     "p": "desaparece",
+     "ini": 57.4,
+     "fim": 57.9,
+     "conf": 0.99
+    },
+    {
+     "p": "porque",
+     "ini": 57.9,
+     "fim": 58.06,
+     "conf": 0.99
+    },
+    {
+     "p": "é",
+     "ini": 58.06,
+     "fim": 58.14,
+     "conf": 0.55
+    },
+    {
+     "p": "a",
+     "ini": 58.14,
+     "fim": 58.2,
+     "conf": 1.0
+    },
+    {
+     "p": "roupa",
+     "ini": 58.2,
+     "fim": 58.4,
+     "conf": 0.91
+    },
+    {
+     "p": "do",
+     "ini": 58.4,
+     "fim": 58.52,
+     "conf": 0.84
+    },
+    {
+     "p": "dente,",
+     "ini": 58.52,
+     "fim": 58.92,
+     "conf": 0.95
+    }
+   ]
+  },
+  {
+   "ini": 59.36,
+   "fim": 61.86,
+   "texto": "que é a parte onde fica o nervo, perdeu a sua vitalidade.",
+   "palavras": [
+    {
+     "p": "que",
+     "ini": 59.36,
+     "fim": 59.44,
+     "conf": 0.99
+    },
+    {
+     "p": "é",
+     "ini": 59.44,
+     "fim": 59.5,
+     "conf": 1.0
+    },
+    {
+     "p": "a",
+     "ini": 59.5,
+     "fim": 59.6,
+     "conf": 0.99
+    },
+    {
+     "p": "parte",
+     "ini": 59.6,
+     "fim": 59.8,
+     "conf": 0.97
+    },
+    {
+     "p": "onde",
+     "ini": 59.8,
+     "fim": 59.98,
+     "conf": 0.74
+    },
+    {
+     "p": "fica",
+     "ini": 59.98,
+     "fim": 60.24,
+     "conf": 0.88
+    },
+    {
+     "p": "o",
+     "ini": 60.24,
+     "fim": 60.38,
+     "conf": 0.99
+    },
+    {
+     "p": "nervo,",
+     "ini": 60.38,
+     "fim": 60.64,
+     "conf": 0.95
+    },
+    {
+     "p": "perdeu",
+     "ini": 60.78,
+     "fim": 61.04,
+     "conf": 0.97
+    },
+    {
+     "p": "a",
+     "ini": 61.04,
+     "fim": 61.24,
+     "conf": 0.42
+    },
+    {
+     "p": "sua",
+     "ini": 61.24,
+     "fim": 61.26,
+     "conf": 1.0
+    },
+    {
+     "p": "vitalidade.",
+     "ini": 61.26,
+     "fim": 61.86,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 61.86,
+   "fim": 66.54,
+   "texto": "Aí eu quero que você dê contexto para a parte da sensibilidade, você começa assim.",
+   "palavras": [
+    {
+     "p": "Aí",
+     "ini": 61.86,
+     "fim": 62.42,
+     "conf": 0.06
+    },
+    {
+     "p": "eu",
+     "ini": 62.42,
+     "fim": 62.54,
+     "conf": 0.92
+    },
+    {
+     "p": "quero",
+     "ini": 62.54,
+     "fim": 62.7,
+     "conf": 1.0
+    },
+    {
+     "p": "que",
+     "ini": 62.7,
+     "fim": 62.86,
+     "conf": 0.99
+    },
+    {
+     "p": "você",
+     "ini": 62.86,
+     "fim": 62.92,
+     "conf": 0.99
+    },
+    {
+     "p": "dê",
+     "ini": 62.92,
+     "fim": 63.1,
+     "conf": 0.96
+    },
+    {
+     "p": "contexto",
+     "ini": 63.1,
+     "fim": 63.76,
+     "conf": 0.79
+    },
+    {
+     "p": "para",
+     "ini": 63.76,
+     "fim": 64.02,
+     "conf": 0.35
+    },
+    {
+     "p": "a",
+     "ini": 64.02,
+     "fim": 64.12,
+     "conf": 0.98
+    },
+    {
+     "p": "parte",
+     "ini": 64.12,
+     "fim": 64.28,
+     "conf": 0.98
+    },
+    {
+     "p": "da",
+     "ini": 64.28,
+     "fim": 64.44,
+     "conf": 0.98
+    },
+    {
+     "p": "sensibilidade,",
+     "ini": 64.44,
+     "fim": 65.06,
+     "conf": 1.0
+    },
+    {
+     "p": "você",
+     "ini": 65.16,
+     "fim": 65.3,
+     "conf": 0.84
+    },
+    {
+     "p": "começa",
+     "ini": 65.3,
+     "fim": 66.14,
+     "conf": 0.62
+    },
+    {
+     "p": "assim.",
+     "ini": 66.14,
+     "fim": 66.54,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 66.76,
+   "fim": 70.86,
+   "texto": "Em alguns casos, isso pode sim ser uma sensibilidade do seu dente.",
+   "palavras": [
+    {
+     "p": "Em",
+     "ini": 66.76,
+     "fim": 67.08,
+     "conf": 0.99
+    },
+    {
+     "p": "alguns",
+     "ini": 67.08,
+     "fim": 67.44,
+     "conf": 1.0
+    },
+    {
+     "p": "casos,",
+     "ini": 67.44,
+     "fim": 67.84,
+     "conf": 1.0
+    },
+    {
+     "p": "isso",
+     "ini": 67.94,
+     "fim": 68.12,
+     "conf": 0.93
+    },
+    {
+     "p": "pode",
+     "ini": 68.12,
+     "fim": 68.42,
+     "conf": 1.0
+    },
+    {
+     "p": "sim",
+     "ini": 68.42,
+     "fim": 68.78,
+     "conf": 0.53
+    },
+    {
+     "p": "ser",
+     "ini": 68.78,
+     "fim": 69.14,
+     "conf": 0.99
+    },
+    {
+     "p": "uma",
+     "ini": 69.14,
+     "fim": 69.34,
+     "conf": 0.99
+    },
+    {
+     "p": "sensibilidade",
+     "ini": 69.34,
+     "fim": 70.14,
+     "conf": 1.0
+    },
+    {
+     "p": "do",
+     "ini": 70.14,
+     "fim": 70.36,
+     "conf": 0.83
+    },
+    {
+     "p": "seu",
+     "ini": 70.36,
+     "fim": 70.52,
+     "conf": 1.0
+    },
+    {
+     "p": "dente.",
+     "ini": 70.52,
+     "fim": 70.86,
+     "conf": 0.88
+    }
+   ]
+  },
+  {
+   "ini": 71.7,
+   "fim": 75.56,
+   "texto": "Em melhorar, mas pode ser a perda da vitalidade do seu dente.",
+   "palavras": [
+    {
+     "p": "Em",
+     "ini": 71.7,
+     "fim": 72.14,
+     "conf": 0.48
+    },
+    {
+     "p": "melhorar,",
+     "ini": 72.14,
+     "fim": 72.58,
+     "conf": 0.99
+    },
+    {
+     "p": "mas",
+     "ini": 72.8,
+     "fim": 73.18,
+     "conf": 0.96
+    },
+    {
+     "p": "pode",
+     "ini": 73.18,
+     "fim": 74.08,
+     "conf": 0.98
+    },
+    {
+     "p": "ser",
+     "ini": 74.08,
+     "fim": 74.22,
+     "conf": 1.0
+    },
+    {
+     "p": "a",
+     "ini": 74.22,
+     "fim": 74.34,
+     "conf": 1.0
+    },
+    {
+     "p": "perda",
+     "ini": 74.34,
+     "fim": 74.54,
+     "conf": 1.0
+    },
+    {
+     "p": "da",
+     "ini": 74.54,
+     "fim": 74.66,
+     "conf": 1.0
+    },
+    {
+     "p": "vitalidade",
+     "ini": 74.66,
+     "fim": 75.14,
+     "conf": 1.0
+    },
+    {
+     "p": "do",
+     "ini": 75.14,
+     "fim": 75.3,
+     "conf": 1.0
+    },
+    {
+     "p": "seu",
+     "ini": 75.3,
+     "fim": 75.4,
+     "conf": 1.0
+    },
+    {
+     "p": "dente.",
+     "ini": 75.4,
+     "fim": 75.56,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 75.9,
+   "fim": 76.3,
+   "texto": "Isso, pronto.",
+   "palavras": [
+    {
+     "p": "Isso,",
+     "ini": 75.9,
+     "fim": 75.94,
+     "conf": 0.24
+    },
+    {
+     "p": "pronto.",
+     "ini": 76.12,
+     "fim": 76.3,
+     "conf": 0.86
+    }
+   ]
+  },
+  {
+   "ini": 76.54,
+   "fim": 77.24,
+   "texto": "Em volta atrás.",
+   "palavras": [
+    {
+     "p": "Em",
+     "ini": 76.54,
+     "fim": 76.7,
+     "conf": 0.34
+    },
+    {
+     "p": "volta",
+     "ini": 76.7,
+     "fim": 76.86,
+     "conf": 0.06
+    },
+    {
+     "p": "atrás.",
+     "ini": 76.86,
+     "fim": 77.24,
+     "conf": 0.72
+    }
+   ]
+  },
+  {
+   "ini": 77.52,
+   "fim": 77.88,
+   "texto": "Vamos lá?",
+   "palavras": [
+    {
+     "p": "Vamos",
+     "ini": 77.52,
+     "fim": 77.66,
+     "conf": 0.12
+    },
+    {
+     "p": "lá?",
+     "ini": 77.66,
+     "fim": 77.88,
+     "conf": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 78.1,
+   "fim": 79.32,
+   "texto": "Um, dois, três.",
+   "palavras": [
+    {
+     "p": "Um,",
+     "ini": 78.1,
+     "fim": 78.3,
+     "conf": 0.74
+    },
+    {
+     "p": "dois,",
+     "ini": 78.58,
+     "fim": 78.76,
+     "conf": 1.0
+    },
+    {
+     "p": "três.",
+     "ini": 79.1,
+     "fim": 79.32,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 79.74,
+   "fim": 84.68,
+   "texto": "Em alguns casos, pode ser apenas uma sensibilidade que ela vai melhorando com o tempo.",
+   "palavras": [
+    {
+     "p": "Em",
+     "ini": 79.74,
+     "fim": 80.02,
+     "conf": 0.99
+    },
+    {
+     "p": "alguns",
+     "ini": 80.02,
+     "fim": 80.28,
+     "conf": 1.0
+    },
+    {
+     "p": "casos,",
+     "ini": 80.28,
+     "fim": 80.86,
+     "conf": 1.0
+    },
+    {
+     "p": "pode",
+     "ini": 81.08,
+     "fim": 81.48,
+     "conf": 1.0
+    },
+    {
+     "p": "ser",
+     "ini": 81.48,
+     "fim": 81.66,
+     "conf": 1.0
+    },
+    {
+     "p": "apenas",
+     "ini": 81.66,
+     "fim": 82.04,
+     "conf": 1.0
+    },
+    {
+     "p": "uma",
+     "ini": 82.04,
+     "fim": 82.22,
+     "conf": 1.0
+    },
+    {
+     "p": "sensibilidade",
+     "ini": 82.22,
+     "fim": 83.12,
+     "conf": 1.0
+    },
+    {
+     "p": "que",
+     "ini": 83.12,
+     "fim": 83.42,
+     "conf": 0.85
+    },
+    {
+     "p": "ela",
+     "ini": 83.42,
+     "fim": 83.54,
+     "conf": 0.99
+    },
+    {
+     "p": "vai",
+     "ini": 83.54,
+     "fim": 83.7,
+     "conf": 1.0
+    },
+    {
+     "p": "melhorando",
+     "ini": 83.7,
+     "fim": 84.16,
+     "conf": 1.0
+    },
+    {
+     "p": "com",
+     "ini": 84.16,
+     "fim": 84.38,
+     "conf": 1.0
+    },
+    {
+     "p": "o",
+     "ini": 84.38,
+     "fim": 84.46,
+     "conf": 1.0
+    },
+    {
+     "p": "tempo.",
+     "ini": 84.46,
+     "fim": 84.68,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 84.98,
+   "fim": 88.62,
+   "texto": "Mas também pode ser a perda da vitalidade do seu dente, uma necrose.",
+   "palavras": [
+    {
+     "p": "Mas",
+     "ini": 84.98,
+     "fim": 85.36,
+     "conf": 1.0
+    },
+    {
+     "p": "também",
+     "ini": 85.36,
+     "fim": 85.62,
+     "conf": 1.0
+    },
+    {
+     "p": "pode",
+     "ini": 85.62,
+     "fim": 85.86,
+     "conf": 1.0
+    },
+    {
+     "p": "ser",
+     "ini": 85.86,
+     "fim": 86.02,
+     "conf": 1.0
+    },
+    {
+     "p": "a",
+     "ini": 86.02,
+     "fim": 86.16,
+     "conf": 1.0
+    },
+    {
+     "p": "perda",
+     "ini": 86.16,
+     "fim": 86.4,
+     "conf": 1.0
+    },
+    {
+     "p": "da",
+     "ini": 86.4,
+     "fim": 86.54,
+     "conf": 1.0
+    },
+    {
+     "p": "vitalidade",
+     "ini": 86.54,
+     "fim": 87.1,
+     "conf": 1.0
+    },
+    {
+     "p": "do",
+     "ini": 87.1,
+     "fim": 87.28,
+     "conf": 1.0
+    },
+    {
+     "p": "seu",
+     "ini": 87.28,
+     "fim": 87.46,
+     "conf": 1.0
+    },
+    {
+     "p": "dente,",
+     "ini": 87.46,
+     "fim": 87.78,
+     "conf": 1.0
+    },
+    {
+     "p": "uma",
+     "ini": 87.94,
+     "fim": 88.1,
+     "conf": 1.0
+    },
+    {
+     "p": "necrose.",
+     "ini": 88.1,
+     "fim": 88.62,
+     "conf": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 89.36,
+   "fim": 90.68,
+   "texto": "Gostei, vamos fazer mais uma vez",
+   "palavras": [
+    {
+     "p": "Gostei,",
+     "ini": 89.36,
+     "fim": 89.82,
+     "conf": 0.67
+    },
+    {
+     "p": "vamos",
+     "ini": 89.92,
+     "fim": 90.0,
+     "conf": 0.91
+    },
+    {
+     "p": "fazer",
+     "ini": 90.0,
+     "fim": 90.2,
+     "conf": 0.99
+    },
+    {
+     "p": "mais",
+     "ini": 90.2,
+     "fim": 90.42,
+     "conf": 0.99
+    },
+    {
+     "p": "uma",
+     "ini": 90.42,
+     "fim": 90.52,
+     "conf": 1.0
+    },
+    {
+     "p": "vez",
+     "ini": 90.52,
+     "fim": 90.68,
+     "conf": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 90.68,
+   "fim": 92.2,
+   "texto": "Só porque a voz deu uma falhadinha",
+   "palavras": [
+    {
+     "p": "Só",
+     "ini": 90.68,
+     "fim": 90.82,
+     "conf": 0.1
+    },
+    {
+     "p": "porque",
+     "ini": 90.82,
+     "fim": 90.96,
+     "conf": 0.91
+    },
+    {
+     "p": "a",
+     "ini": 90.96,
+     "fim": 91.14,
+     "conf": 0.46
+    },
+    {
+     "p": "voz",
+     "ini": 91.14,
+     "fim": 91.32,
+     "conf": 0.88
+    },
+    {
+     "p": "deu",
+     "ini": 91.32,
+     "fim": 91.5,
+     "conf": 0.95
+    },
+    {
+     "p": "uma",
+     "ini": 91.5,
+     "fim": 91.7,
+     "conf": 0.99
+    },
+    {
+     "p": "falhadinha",
+     "ini": 91.7,
+     "fim": 92.2,
+     "conf": 0.71
+    }
+   ]
+  },
+  {
+   "ini": 95.06,
+   "fim": 95.98,
+   "texto": "Foi mesmo",
+   "palavras": [
+    {
+     "p": "Foi",
+     "ini": 95.06,
+     "fim": 95.52,
+     "conf": 0.75
+    },
+    {
+     "p": "mesmo",
+     "ini": 95.52,
+     "fim": 95.98,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 96.76,
+   "fim": 97.22,
+   "texto": "Respira",
+   "palavras": [
+    {
+     "p": "Respira",
+     "ini": 96.76,
+     "fim": 97.22,
+     "conf": 0.92
+    }
+   ]
+  },
+  {
+   "ini": 98.46,
+   "fim": 100.12,
+   "texto": "Só não pronuncia",
+   "palavras": [
+    {
+     "p": "Só",
+     "ini": 98.46,
+     "fim": 98.92,
+     "conf": 0.52
+    },
+    {
+     "p": "não",
+     "ini": 98.92,
+     "fim": 99.38,
+     "conf": 0.17
+    },
+    {
+     "p": "pronuncia",
+     "ini": 99.38,
+     "fim": 100.12,
+     "conf": 0.79
+    }
+   ]
+  },
+  {
+   "ini": 103.93,
+   "fim": 107.79,
+   "texto": "Ele pode ser sim",
+   "palavras": [
+    {
+     "p": "Ele",
+     "ini": 103.93,
+     "fim": 104.39,
+     "conf": 0.5
+    },
+    {
+     "p": "pode",
+     "ini": 104.39,
+     "fim": 104.85,
+     "conf": 0.97
+    },
+    {
+     "p": "ser",
+     "ini": 104.85,
+     "fim": 105.17,
+     "conf": 0.79
+    },
+    {
+     "p": "sim",
+     "ini": 105.17,
+     "fim": 107.79,
+     "conf": 0.8
+    }
+   ]
+  },
+  {
+   "ini": 109.71,
+   "fim": 110.97,
+   "texto": "Aumenta a sensibilidade",
+   "palavras": [
+    {
+     "p": "Aumenta",
+     "ini": 109.71,
+     "fim": 110.21,
+     "conf": 0.62
+    },
+    {
+     "p": "a",
+     "ini": 110.21,
+     "fim": 110.31,
+     "conf": 0.9
+    },
+    {
+     "p": "sensibilidade",
+     "ini": 110.31,
+     "fim": 110.97,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 110.97,
+   "fim": 112.45,
+   "texto": "Que ela foi melhorando com o tempo",
+   "palavras": [
+    {
+     "p": "Que",
+     "ini": 110.97,
+     "fim": 111.13,
+     "conf": 0.42
+    },
+    {
+     "p": "ela",
+     "ini": 111.13,
+     "fim": 111.21,
+     "conf": 1.0
+    },
+    {
+     "p": "foi",
+     "ini": 111.21,
+     "fim": 111.39,
+     "conf": 1.0
+    },
+    {
+     "p": "melhorando",
+     "ini": 111.39,
+     "fim": 111.91,
+     "conf": 1.0
+    },
+    {
+     "p": "com",
+     "ini": 111.91,
+     "fim": 112.17,
+     "conf": 0.93
+    },
+    {
+     "p": "o",
+     "ini": 112.17,
+     "fim": 112.25,
+     "conf": 0.99
+    },
+    {
+     "p": "tempo",
+     "ini": 112.25,
+     "fim": 112.45,
+     "conf": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 112.45,
+   "fim": 115.51,
+   "texto": "Mas também ele pode ser a perda da vitalidade do seu dente",
+   "palavras": [
+    {
+     "p": "Mas",
+     "ini": 112.45,
+     "fim": 112.85,
+     "conf": 1.0
+    },
+    {
+     "p": "também",
+     "ini": 112.85,
+     "fim": 113.13,
+     "conf": 1.0
+    },
+    {
+     "p": "ele",
+     "ini": 113.13,
+     "fim": 113.29,
+     "conf": 0.66
+    },
+    {
+     "p": "pode",
+     "ini": 113.29,
+     "fim": 113.49,
+     "conf": 1.0
+    },
+    {
+     "p": "ser",
+     "ini": 113.49,
+     "fim": 113.65,
+     "conf": 1.0
+    },
+    {
+     "p": "a",
+     "ini": 113.65,
+     "fim": 113.79,
+     "conf": 0.92
+    },
+    {
+     "p": "perda",
+     "ini": 113.79,
+     "fim": 114.07,
+     "conf": 1.0
+    },
+    {
+     "p": "da",
+     "ini": 114.07,
+     "fim": 114.19,
+     "conf": 0.94
+    },
+    {
+     "p": "vitalidade",
+     "ini": 114.19,
+     "fim": 114.77,
+     "conf": 1.0
+    },
+    {
+     "p": "do",
+     "ini": 114.77,
+     "fim": 114.97,
+     "conf": 0.63
+    },
+    {
+     "p": "seu",
+     "ini": 114.97,
+     "fim": 115.17,
+     "conf": 1.0
+    },
+    {
+     "p": "dente",
+     "ini": 115.17,
+     "fim": 115.51,
+     "conf": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 115.51,
+   "fim": 116.93,
+   "texto": "Que houve uma necrose pulpar",
+   "palavras": [
+    {
+     "p": "Que",
+     "ini": 115.51,
+     "fim": 115.81,
+     "conf": 0.99
+    },
+    {
+     "p": "houve",
+     "ini": 115.81,
+     "fim": 116.05,
+     "conf": 1.0
+    },
+    {
+     "p": "uma",
+     "ini": 116.05,
+     "fim": 116.15,
+     "conf": 0.92
+    },
+    {
+     "p": "necrose",
+     "ini": 116.15,
+     "fim": 116.51,
+     "conf": 0.95
+    },
+    {
+     "p": "pulpar",
+     "ini": 116.51,
+     "fim": 116.93,
+     "conf": 0.49
+    }
+   ]
+  },
+  {
+   "ini": 117.63,
+   "fim": 118.09,
+   "texto": "Isso",
+   "palavras": [
+    {
+     "p": "Isso",
+     "ini": 117.63,
+     "fim": 118.09,
+     "conf": 0.93
+    }
+   ]
+  },
+  {
+   "ini": 120.13,
+   "fim": 122.37,
+   "texto": "Fala sobre os sintomas",
+   "palavras": [
+    {
+     "p": "Fala",
+     "ini": 120.13,
+     "fim": 121.33,
+     "conf": 0.54
+    },
+    {
+     "p": "sobre",
+     "ini": 121.33,
+     "fim": 121.67,
+     "conf": 0.99
+    },
+    {
+     "p": "os",
+     "ini": 121.67,
+     "fim": 121.81,
+     "conf": 0.96
+    },
+    {
+     "p": "sintomas",
+     "ini": 121.81,
+     "fim": 122.37,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 123.75,
+   "fim": 126.05,
+   "texto": "Sendo a necrose por par",
+   "palavras": [
+    {
+     "p": "Sendo",
+     "ini": 123.75,
+     "fim": 124.95,
+     "conf": 0.51
+    },
+    {
+     "p": "a",
+     "ini": 124.95,
+     "fim": 125.07,
+     "conf": 0.94
+    },
+    {
+     "p": "necrose",
+     "ini": 125.07,
+     "fim": 125.53,
+     "conf": 0.96
+    },
+    {
+     "p": "por",
+     "ini": 125.53,
+     "fim": 125.75,
+     "conf": 0.83
+    },
+    {
+     "p": "par",
+     "ini": 125.75,
+     "fim": 126.05,
+     "conf": 0.38
+    }
+   ]
+  },
+  {
+   "ini": 126.05,
+   "fim": 128.45,
+   "texto": "Pode aparecer abscesso",
+   "palavras": [
+    {
+     "p": "Pode",
+     "ini": 126.05,
+     "fim": 127.13,
+     "conf": 0.88
+    },
+    {
+     "p": "aparecer",
+     "ini": 127.13,
+     "fim": 127.51,
+     "conf": 0.98
+    },
+    {
+     "p": "abscesso",
+     "ini": 127.51,
+     "fim": 128.45,
+     "conf": 0.76
+    }
+   ]
+  },
+  {
+   "ini": 130.21,
+   "fim": 131.41,
+   "texto": "Vermelidão",
+   "palavras": [
+    {
+     "p": "Vermelidão",
+     "ini": 130.21,
+     "fim": 131.41,
+     "conf": 0.87
+    }
+   ]
+  },
+  {
+   "ini": 132.87,
+   "fim": 134.07,
+   "texto": "Inchaço",
+   "palavras": [
+    {
+     "p": "Inchaço",
+     "ini": 132.87,
+     "fim": 134.07,
+     "conf": 0.87
+    }
+   ]
+  },
+  {
+   "ini": 134.07,
+   "fim": 135.99,
+   "texto": "Inchaço, abscesso",
+   "palavras": [
+    {
+     "p": "Inchaço,",
+     "ini": 134.07,
+     "fim": 135.15,
+     "conf": 0.95
+    },
+    {
+     "p": "abscesso",
+     "ini": 135.15,
+     "fim": 135.99,
+     "conf": 0.94
+    }
+   ]
+  },
+  {
+   "ini": 135.99,
+   "fim": 136.67,
+   "texto": "Fisto",
+   "palavras": [
+    {
+     "p": "Fisto",
+     "ini": 135.99,
+     "fim": 136.67,
+     "conf": 0.87
+    }
+   ]
+  },
+  {
+   "ini": 139.31,
+   "fim": 141.71,
+   "texto": "Fisto, abscesso",
+   "palavras": [
+    {
+     "p": "Fisto,",
+     "ini": 139.31,
+     "fim": 140.51,
+     "conf": 0.98
+    },
+    {
+     "p": "abscesso",
+     "ini": 140.51,
+     "fim": 141.71,
+     "conf": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 141.71,
+   "fim": 144.01,
+   "texto": "Eu acho que essas três",
+   "palavras": [
+    {
+     "p": "Eu",
+     "ini": 141.71,
+     "fim": 143.07,
+     "conf": 0.89
+    },
+    {
+     "p": "acho",
+     "ini": 143.07,
+     "fim": 143.35,
+     "conf": 1.0
+    },
+    {
+     "p": "que",
+     "ini": 143.35,
+     "fim": 143.45,
+     "conf": 1.0
+    },
+    {
+     "p": "essas",
+     "ini": 143.45,
+     "fim": 143.67,
+     "conf": 0.47
+    },
+    {
+     "p": "três",
+     "ini": 143.67,
+     "fim": 144.01,
+     "conf": 0.89
+    }
+   ]
+  },
+  {
+   "ini": 144.01,
+   "fim": 146.21,
+   "texto": "E aí você",
+   "palavras": [
+    {
+     "p": "E",
+     "ini": 144.01,
+     "fim": 144.61,
+     "conf": 0.56
+    },
+    {
+     "p": "aí",
+     "ini": 144.61,
+     "fim": 145.99,
+     "conf": 0.97
+    },
+    {
+     "p": "você",
+     "ini": 145.99,
+     "fim": 146.21,
+     "conf": 0.88
+    }
+   ]
+  },
+  {
+   "ini": 146.21,
+   "fim": 151.27,
+   "texto": "Nessa parte da fístula, você fala fístula e depois você fala que nem ela falou.",
+   "palavras": [
+    {
+     "p": "Nessa",
+     "ini": 146.21,
+     "fim": 146.87,
+     "conf": 0.57
+    },
+    {
+     "p": "parte",
+     "ini": 146.87,
+     "fim": 147.13,
+     "conf": 0.99
+    },
+    {
+     "p": "da",
+     "ini": 147.13,
+     "fim": 147.79,
+     "conf": 0.99
+    },
+    {
+     "p": "fístula,",
+     "ini": 147.79,
+     "fim": 148.27,
+     "conf": 0.74
+    },
+    {
+     "p": "você",
+     "ini": 148.39,
+     "fim": 148.63,
+     "conf": 0.99
+    },
+    {
+     "p": "fala",
+     "ini": 148.63,
+     "fim": 149.13,
+     "conf": 0.99
+    },
+    {
+     "p": "fístula",
+     "ini": 149.13,
+     "fim": 149.69,
+     "conf": 0.93
+    },
+    {
+     "p": "e",
+     "ini": 149.69,
+     "fim": 149.81,
+     "conf": 0.49
+    },
+    {
+     "p": "depois",
+     "ini": 149.81,
+     "fim": 149.97,
+     "conf": 0.98
+    },
+    {
+     "p": "você",
+     "ini": 149.97,
+     "fim": 150.09,
+     "conf": 0.83
+    },
+    {
+     "p": "fala",
+     "ini": 150.09,
+     "fim": 150.33,
+     "conf": 1.0
+    },
+    {
+     "p": "que",
+     "ini": 150.33,
+     "fim": 150.49,
+     "conf": 0.82
+    },
+    {
+     "p": "nem",
+     "ini": 150.49,
+     "fim": 150.65,
+     "conf": 0.96
+    },
+    {
+     "p": "ela",
+     "ini": 150.65,
+     "fim": 150.91,
+     "conf": 0.7
+    },
+    {
+     "p": "falou.",
+     "ini": 150.91,
+     "fim": 151.27,
+     "conf": 0.34
+    }
+   ]
+  },
+  {
+   "ini": 151.95,
+   "fim": 155.43,
+   "texto": "A fístula é como se fosse uma espirazinha para a imagem gírica.",
+   "palavras": [
+    {
+     "p": "A",
+     "ini": 151.95,
+     "fim": 152.01,
+     "conf": 0.96
+    },
+    {
+     "p": "fístula",
+     "ini": 152.01,
+     "fim": 152.39,
+     "conf": 1.0
+    },
+    {
+     "p": "é",
+     "ini": 152.39,
+     "fim": 152.55,
+     "conf": 0.65
+    },
+    {
+     "p": "como",
+     "ini": 152.55,
+     "fim": 152.63,
+     "conf": 0.99
+    },
+    {
+     "p": "se",
+     "ini": 152.63,
+     "fim": 152.77,
+     "conf": 1.0
+    },
+    {
+     "p": "fosse",
+     "ini": 152.77,
+     "fim": 153.05,
+     "conf": 1.0
+    },
+    {
+     "p": "uma",
+     "ini": 153.05,
+     "fim": 153.39,
+     "conf": 0.93
+    },
+    {
+     "p": "espirazinha",
+     "ini": 153.39,
+     "fim": 154.15,
+     "conf": 0.6
+    },
+    {
+     "p": "para",
+     "ini": 154.15,
+     "fim": 154.41,
+     "conf": 0.47
+    },
+    {
+     "p": "a",
+     "ini": 154.41,
+     "fim": 154.51,
+     "conf": 0.18
+    },
+    {
+     "p": "imagem",
+     "ini": 154.51,
+     "fim": 154.85,
+     "conf": 0.47
+    },
+    {
+     "p": "gírica.",
+     "ini": 154.85,
+     "fim": 155.43,
+     "conf": 0.69
+    }
+   ]
+  },
+  {
+   "ini": 155.71,
+   "fim": 157.47,
+   "texto": "É porque a fístula você...",
+   "palavras": [
+    {
+     "p": "É",
+     "ini": 155.71,
+     "fim": 155.95,
+     "conf": 0.85
+    },
+    {
+     "p": "porque",
+     "ini": 155.95,
+     "fim": 156.49,
+     "conf": 0.81
+    },
+    {
+     "p": "a",
+     "ini": 156.49,
+     "fim": 156.71,
+     "conf": 0.84
+    },
+    {
+     "p": "fístula",
+     "ini": 156.71,
+     "fim": 156.97,
+     "conf": 0.99
+    },
+    {
+     "p": "você...",
+     "ini": 156.97,
+     "fim": 157.47,
+     "conf": 0.67
+    }
+   ]
+  },
+  {
+   "ini": 157.47,
+   "fim": 159.79,
+   "texto": "Eu lembro que você viu que é uma fístula.",
+   "palavras": [
+    {
+     "p": "Eu",
+     "ini": 157.47,
+     "fim": 157.73,
+     "conf": 0.61
+    },
+    {
+     "p": "lembro",
+     "ini": 157.73,
+     "fim": 158.01,
+     "conf": 0.65
+    },
+    {
+     "p": "que",
+     "ini": 158.01,
+     "fim": 158.23,
+     "conf": 0.89
+    },
+    {
+     "p": "você",
+     "ini": 158.23,
+     "fim": 158.51,
+     "conf": 0.88
+    },
+    {
+     "p": "viu",
+     "ini": 158.51,
+     "fim": 158.81,
+     "conf": 0.57
+    },
+    {
+     "p": "que",
+     "ini": 158.81,
+     "fim": 158.97,
+     "conf": 0.86
+    },
+    {
+     "p": "é",
+     "ini": 158.97,
+     "fim": 159.07,
+     "conf": 0.99
+    },
+    {
+     "p": "uma",
+     "ini": 159.07,
+     "fim": 159.21,
+     "conf": 1.0
+    },
+    {
+     "p": "fístula.",
+     "ini": 159.21,
+     "fim": 159.79,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 160.69,
+   "fim": 161.85,
+   "texto": "E falava por lá.",
+   "palavras": [
+    {
+     "p": "E",
+     "ini": 160.69,
+     "fim": 160.77,
+     "conf": 0.56
+    },
+    {
+     "p": "falava",
+     "ini": 160.77,
+     "fim": 161.29,
+     "conf": 0.81
+    },
+    {
+     "p": "por",
+     "ini": 161.29,
+     "fim": 161.55,
+     "conf": 0.26
+    },
+    {
+     "p": "lá.",
+     "ini": 161.55,
+     "fim": 161.85,
+     "conf": 0.6
+    }
+   ]
+  },
+  {
+   "ini": 162.15,
+   "fim": 163.51,
+   "texto": "Você é uma criança.",
+   "palavras": [
+    {
+     "p": "Você",
+     "ini": 162.15,
+     "fim": 162.41,
+     "conf": 0.22
+    },
+    {
+     "p": "é",
+     "ini": 162.41,
+     "fim": 162.51,
+     "conf": 0.1
+    },
+    {
+     "p": "uma",
+     "ini": 162.51,
+     "fim": 163.03,
+     "conf": 0.61
+    },
+    {
+     "p": "criança.",
+     "ini": 163.03,
+     "fim": 163.51,
+     "conf": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 163.87,
+   "fim": 164.67,
+   "texto": "E do lado da família.",
+   "palavras": [
+    {
+     "p": "E",
+     "ini": 163.87,
+     "fim": 163.87,
+     "conf": 0.38
+    },
+    {
+     "p": "do",
+     "ini": 163.87,
+     "fim": 163.95,
+     "conf": 0.08
+    },
+    {
+     "p": "lado",
+     "ini": 163.95,
+     "fim": 164.11,
+     "conf": 0.54
+    },
+    {
+     "p": "da",
+     "ini": 164.11,
+     "fim": 164.37,
+     "conf": 0.52
+    },
+    {
+     "p": "família.",
+     "ini": 164.37,
+     "fim": 164.67,
+     "conf": 0.25
+    }
+   ]
+  },
+  {
+   "ini": 165.17,
+   "fim": 165.37,
+   "texto": "É.",
+   "palavras": [
+    {
+     "p": "É.",
+     "ini": 165.17,
+     "fim": 165.37,
+     "conf": 0.44
+    }
+   ]
+  },
+  {
+   "ini": 165.63,
+   "fim": 166.17,
+   "texto": "Vamos lá.",
+   "palavras": [
+    {
+     "p": "Vamos",
+     "ini": 165.63,
+     "fim": 165.85,
+     "conf": 0.43
+    },
+    {
+     "p": "lá.",
+     "ini": 165.85,
+     "fim": 166.17,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 166.55,
+   "fim": 167.39,
+   "texto": "Um, dois, três.",
+   "palavras": [
+    {
+     "p": "Um,",
+     "ini": 166.55,
+     "fim": 166.67,
+     "conf": 0.28
+    },
+    {
+     "p": "dois,",
+     "ini": 167.05,
+     "fim": 167.05,
+     "conf": 0.99
+    },
+    {
+     "p": "três.",
+     "ini": 167.27,
+     "fim": 167.39,
+     "conf": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 167.91,
+   "fim": 172.01,
+   "texto": "Se for uma necrose por pai, ela pode vir acompanhada de alguns sinais.",
+   "palavras": [
+    {
+     "p": "Se",
+     "ini": 167.91,
+     "fim": 168.33,
+     "conf": 0.99
+    },
+    {
+     "p": "for",
+     "ini": 168.33,
+     "fim": 168.53,
+     "conf": 1.0
+    },
+    {
+     "p": "uma",
+     "ini": 168.53,
+     "fim": 168.69,
+     "conf": 0.99
+    },
+    {
+     "p": "necrose",
+     "ini": 168.69,
+     "fim": 169.11,
+     "conf": 0.92
+    },
+    {
+     "p": "por",
+     "ini": 169.11,
+     "fim": 169.33,
+     "conf": 0.64
+    },
+    {
+     "p": "pai,",
+     "ini": 169.33,
+     "fim": 169.57,
+     "conf": 0.67
+    },
+    {
+     "p": "ela",
+     "ini": 169.71,
+     "fim": 169.79,
+     "conf": 1.0
+    },
+    {
+     "p": "pode",
+     "ini": 169.79,
+     "fim": 169.99,
+     "conf": 1.0
+    },
+    {
+     "p": "vir",
+     "ini": 169.99,
+     "fim": 170.13,
+     "conf": 1.0
+    },
+    {
+     "p": "acompanhada",
+     "ini": 170.13,
+     "fim": 170.75,
+     "conf": 1.0
+    },
+    {
+     "p": "de",
+     "ini": 170.75,
+     "fim": 170.91,
+     "conf": 1.0
+    },
+    {
+     "p": "alguns",
+     "ini": 170.91,
+     "fim": 171.31,
+     "conf": 0.89
+    },
+    {
+     "p": "sinais.",
+     "ini": 171.31,
+     "fim": 172.01,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 172.01,
+   "fim": 180.05,
+   "texto": "como um abscesso, um inchaço, uma fístula, que é aquela espinhazinha, zinhazinha, zinhazinha, zinhazinha.",
+   "palavras": [
+    {
+     "p": "como",
+     "ini": 172.01,
+     "fim": 172.59,
+     "conf": 0.62
+    },
+    {
+     "p": "um",
+     "ini": 172.59,
+     "fim": 172.89,
+     "conf": 0.6
+    },
+    {
+     "p": "abscesso,",
+     "ini": 172.89,
+     "fim": 173.59,
+     "conf": 0.9
+    },
+    {
+     "p": "um",
+     "ini": 174.27,
+     "fim": 174.49,
+     "conf": 0.98
+    },
+    {
+     "p": "inchaço,",
+     "ini": 174.49,
+     "fim": 175.31,
+     "conf": 1.0
+    },
+    {
+     "p": "uma",
+     "ini": 175.87,
+     "fim": 176.07,
+     "conf": 0.98
+    },
+    {
+     "p": "fístula,",
+     "ini": 176.07,
+     "fim": 176.61,
+     "conf": 0.83
+    },
+    {
+     "p": "que",
+     "ini": 176.69,
+     "fim": 176.73,
+     "conf": 0.93
+    },
+    {
+     "p": "é",
+     "ini": 176.73,
+     "fim": 176.81,
+     "conf": 0.98
+    },
+    {
+     "p": "aquela",
+     "ini": 176.81,
+     "fim": 177.11,
+     "conf": 0.97
+    },
+    {
+     "p": "espinhazinha,",
+     "ini": 177.11,
+     "fim": 178.11,
+     "conf": 0.86
+    },
+    {
+     "p": "zinhazinha,",
+     "ini": 178.27,
+     "fim": 179.01,
+     "conf": 0.77
+    },
+    {
+     "p": "zinhazinha,",
+     "ini": 179.13,
+     "fim": 179.39,
+     "conf": 0.97
+    },
+    {
+     "p": "zinhazinha.",
+     "ini": 179.47,
+     "fim": 180.05,
+     "conf": 0.95
+    }
+   ]
+  },
+  {
+   "ini": 187.32,
+   "fim": 192.94,
+   "texto": "Se for uma necrose por par, você tem que observar os sinais que vão aparecer na sua boca, não.",
+   "palavras": [
+    {
+     "p": "Se",
+     "ini": 187.32,
+     "fim": 187.7,
+     "conf": 0.98
+    },
+    {
+     "p": "for",
+     "ini": 187.7,
+     "fim": 187.88,
+     "conf": 1.0
+    },
+    {
+     "p": "uma",
+     "ini": 187.88,
+     "fim": 188.02,
+     "conf": 0.99
+    },
+    {
+     "p": "necrose",
+     "ini": 188.02,
+     "fim": 188.52,
+     "conf": 0.99
+    },
+    {
+     "p": "por",
+     "ini": 188.52,
+     "fim": 188.68,
+     "conf": 0.5
+    },
+    {
+     "p": "par,",
+     "ini": 188.68,
+     "fim": 188.84,
+     "conf": 0.61
+    },
+    {
+     "p": "você",
+     "ini": 188.98,
+     "fim": 189.1,
+     "conf": 1.0
+    },
+    {
+     "p": "tem",
+     "ini": 189.1,
+     "fim": 189.26,
+     "conf": 1.0
+    },
+    {
+     "p": "que",
+     "ini": 189.26,
+     "fim": 189.36,
+     "conf": 1.0
+    },
+    {
+     "p": "observar",
+     "ini": 189.36,
+     "fim": 190.1,
+     "conf": 1.0
+    },
+    {
+     "p": "os",
+     "ini": 190.1,
+     "fim": 190.5,
+     "conf": 1.0
+    },
+    {
+     "p": "sinais",
+     "ini": 190.5,
+     "fim": 190.86,
+     "conf": 1.0
+    },
+    {
+     "p": "que",
+     "ini": 190.86,
+     "fim": 190.96,
+     "conf": 1.0
+    },
+    {
+     "p": "vão",
+     "ini": 190.96,
+     "fim": 191.2,
+     "conf": 0.84
+    },
+    {
+     "p": "aparecer",
+     "ini": 191.2,
+     "fim": 192.06,
+     "conf": 0.99
+    },
+    {
+     "p": "na",
+     "ini": 192.06,
+     "fim": 192.24,
+     "conf": 1.0
+    },
+    {
+     "p": "sua",
+     "ini": 192.24,
+     "fim": 192.38,
+     "conf": 1.0
+    },
+    {
+     "p": "boca,",
+     "ini": 192.38,
+     "fim": 192.72,
+     "conf": 1.0
+    },
+    {
+     "p": "não.",
+     "ini": 192.8,
+     "fim": 192.94,
+     "conf": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 195.96,
+   "fim": 199.66,
+   "texto": "Se for uma necrose por par, você precisa observar os sinais que vão aparecer.",
+   "palavras": [
+    {
+     "p": "Se",
+     "ini": 195.96,
+     "fim": 196.2,
+     "conf": 1.0
+    },
+    {
+     "p": "for",
+     "ini": 196.2,
+     "fim": 196.36,
+     "conf": 1.0
+    },
+    {
+     "p": "uma",
+     "ini": 196.36,
+     "fim": 196.5,
+     "conf": 1.0
+    },
+    {
+     "p": "necrose",
+     "ini": 196.5,
+     "fim": 196.86,
+     "conf": 1.0
+    },
+    {
+     "p": "por",
+     "ini": 196.86,
+     "fim": 197.04,
+     "conf": 1.0
+    },
+    {
+     "p": "par,",
+     "ini": 197.04,
+     "fim": 197.32,
+     "conf": 1.0
+    },
+    {
+     "p": "você",
+     "ini": 197.5,
+     "fim": 197.6,
+     "conf": 1.0
+    },
+    {
+     "p": "precisa",
+     "ini": 197.6,
+     "fim": 197.94,
+     "conf": 1.0
+    },
+    {
+     "p": "observar",
+     "ini": 197.94,
+     "fim": 198.48,
+     "conf": 1.0
+    },
+    {
+     "p": "os",
+     "ini": 198.48,
+     "fim": 198.66,
+     "conf": 1.0
+    },
+    {
+     "p": "sinais",
+     "ini": 198.66,
+     "fim": 198.96,
+     "conf": 1.0
+    },
+    {
+     "p": "que",
+     "ini": 198.96,
+     "fim": 199.08,
+     "conf": 1.0
+    },
+    {
+     "p": "vão",
+     "ini": 199.08,
+     "fim": 199.22,
+     "conf": 1.0
+    },
+    {
+     "p": "aparecer.",
+     "ini": 199.22,
+     "fim": 199.66,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 200.1,
+   "fim": 204.48,
+   "texto": "Pode vir acompanhada de um inchaço, de um abscesso, de uma fístula.",
+   "palavras": [
+    {
+     "p": "Pode",
+     "ini": 200.1,
+     "fim": 200.32,
+     "conf": 1.0
+    },
+    {
+     "p": "vir",
+     "ini": 200.32,
+     "fim": 200.54,
+     "conf": 1.0
+    },
+    {
+     "p": "acompanhada",
+     "ini": 200.54,
+     "fim": 201.32,
+     "conf": 1.0
+    },
+    {
+     "p": "de",
+     "ini": 201.32,
+     "fim": 201.48,
+     "conf": 0.91
+    },
+    {
+     "p": "um",
+     "ini": 201.48,
+     "fim": 201.58,
+     "conf": 1.0
+    },
+    {
+     "p": "inchaço,",
+     "ini": 201.58,
+     "fim": 202.1,
+     "conf": 1.0
+    },
+    {
+     "p": "de",
+     "ini": 202.34,
+     "fim": 202.44,
+     "conf": 0.99
+    },
+    {
+     "p": "um",
+     "ini": 202.44,
+     "fim": 202.54,
+     "conf": 1.0
+    },
+    {
+     "p": "abscesso,",
+     "ini": 202.54,
+     "fim": 203.3,
+     "conf": 0.97
+    },
+    {
+     "p": "de",
+     "ini": 203.5,
+     "fim": 203.82,
+     "conf": 1.0
+    },
+    {
+     "p": "uma",
+     "ini": 203.82,
+     "fim": 203.96,
+     "conf": 1.0
+    },
+    {
+     "p": "fístula.",
+     "ini": 203.96,
+     "fim": 204.48,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 204.68,
+   "fim": 209.04,
+   "texto": "A fístula é aquela espinhazinha que aparece assim dentro da...",
+   "palavras": [
+    {
+     "p": "A",
+     "ini": 204.68,
+     "fim": 204.82,
+     "conf": 1.0
+    },
+    {
+     "p": "fístula",
+     "ini": 204.82,
+     "fim": 205.1,
+     "conf": 1.0
+    },
+    {
+     "p": "é",
+     "ini": 205.1,
+     "fim": 205.22,
+     "conf": 1.0
+    },
+    {
+     "p": "aquela",
+     "ini": 205.22,
+     "fim": 205.42,
+     "conf": 1.0
+    },
+    {
+     "p": "espinhazinha",
+     "ini": 205.42,
+     "fim": 206.42,
+     "conf": 0.99
+    },
+    {
+     "p": "que",
+     "ini": 206.42,
+     "fim": 206.92,
+     "conf": 0.73
+    },
+    {
+     "p": "aparece",
+     "ini": 206.92,
+     "fim": 207.32,
+     "conf": 1.0
+    },
+    {
+     "p": "assim",
+     "ini": 207.32,
+     "fim": 207.58,
+     "conf": 0.73
+    },
+    {
+     "p": "dentro",
+     "ini": 207.58,
+     "fim": 207.96,
+     "conf": 0.96
+    },
+    {
+     "p": "da...",
+     "ini": 207.96,
+     "fim": 209.04,
+     "conf": 0.94
+    }
+   ]
+  },
+  {
+   "ini": 209.04,
+   "fim": 210.76,
+   "texto": "Tem que falar espinha assim, viu?",
+   "palavras": [
+    {
+     "p": "Tem",
+     "ini": 209.04,
+     "fim": 209.56,
+     "conf": 0.5
+    },
+    {
+     "p": "que",
+     "ini": 209.56,
+     "fim": 209.64,
+     "conf": 1.0
+    },
+    {
+     "p": "falar",
+     "ini": 209.64,
+     "fim": 209.84,
+     "conf": 1.0
+    },
+    {
+     "p": "espinha",
+     "ini": 209.84,
+     "fim": 210.24,
+     "conf": 0.99
+    },
+    {
+     "p": "assim,",
+     "ini": 210.24,
+     "fim": 210.48,
+     "conf": 0.55
+    },
+    {
+     "p": "viu?",
+     "ini": 210.64,
+     "fim": 210.76,
+     "conf": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 210.96,
+   "fim": 214.2,
+   "texto": "Porque se sair espinha com o ficho lá, vai pegar mal.",
+   "palavras": [
+    {
+     "p": "Porque",
+     "ini": 210.96,
+     "fim": 211.18,
+     "conf": 0.99
+    },
+    {
+     "p": "se",
+     "ini": 211.18,
+     "fim": 211.38,
+     "conf": 1.0
+    },
+    {
+     "p": "sair",
+     "ini": 211.38,
+     "fim": 211.64,
+     "conf": 0.83
+    },
+    {
+     "p": "espinha",
+     "ini": 211.64,
+     "fim": 212.3,
+     "conf": 1.0
+    },
+    {
+     "p": "com",
+     "ini": 212.3,
+     "fim": 212.64,
+     "conf": 0.63
+    },
+    {
+     "p": "o",
+     "ini": 212.64,
+     "fim": 212.84,
+     "conf": 0.62
+    },
+    {
+     "p": "ficho",
+     "ini": 212.84,
+     "fim": 213.1,
+     "conf": 0.59
+    },
+    {
+     "p": "lá,",
+     "ini": 213.1,
+     "fim": 213.34,
+     "conf": 0.96
+    },
+    {
+     "p": "vai",
+     "ini": 213.48,
+     "fim": 213.66,
+     "conf": 0.62
+    },
+    {
+     "p": "pegar",
+     "ini": 213.66,
+     "fim": 213.94,
+     "conf": 0.98
+    },
+    {
+     "p": "mal.",
+     "ini": 213.94,
+     "fim": 214.2,
+     "conf": 0.68
+    }
+   ]
+  },
+  {
+   "ini": 217.4,
+   "fim": 220.9,
+   "texto": "Se for uma necrose por par, você tem que observar alguns sinais",
+   "palavras": [
+    {
+     "p": "Se",
+     "ini": 217.4,
+     "fim": 217.88,
+     "conf": 0.79
+    },
+    {
+     "p": "for",
+     "ini": 217.88,
+     "fim": 218.06,
+     "conf": 1.0
+    },
+    {
+     "p": "uma",
+     "ini": 218.06,
+     "fim": 218.2,
+     "conf": 0.99
+    },
+    {
+     "p": "necrose",
+     "ini": 218.2,
+     "fim": 218.64,
+     "conf": 0.99
+    },
+    {
+     "p": "por",
+     "ini": 218.64,
+     "fim": 218.86,
+     "conf": 0.69
+    },
+    {
+     "p": "par,",
+     "ini": 218.86,
+     "fim": 219.02,
+     "conf": 0.62
+    },
+    {
+     "p": "você",
+     "ini": 219.18,
+     "fim": 219.34,
+     "conf": 1.0
+    },
+    {
+     "p": "tem",
+     "ini": 219.34,
+     "fim": 219.52,
+     "conf": 1.0
+    },
+    {
+     "p": "que",
+     "ini": 219.52,
+     "fim": 219.64,
+     "conf": 1.0
+    },
+    {
+     "p": "observar",
+     "ini": 219.64,
+     "fim": 220.24,
+     "conf": 1.0
+    },
+    {
+     "p": "alguns",
+     "ini": 220.24,
+     "fim": 220.54,
+     "conf": 1.0
+    },
+    {
+     "p": "sinais",
+     "ini": 220.54,
+     "fim": 220.9,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 220.9,
+   "fim": 225.36,
+   "texto": "que aparecem geralmente aqui na sua boca, na região que o dente está incomodando.",
+   "palavras": [
+    {
+     "p": "que",
+     "ini": 220.9,
+     "fim": 221.02,
+     "conf": 1.0
+    },
+    {
+     "p": "aparecem",
+     "ini": 221.02,
+     "fim": 221.5,
+     "conf": 1.0
+    },
+    {
+     "p": "geralmente",
+     "ini": 221.5,
+     "fim": 222.16,
+     "conf": 0.94
+    },
+    {
+     "p": "aqui",
+     "ini": 222.16,
+     "fim": 222.96,
+     "conf": 1.0
+    },
+    {
+     "p": "na",
+     "ini": 222.96,
+     "fim": 223.22,
+     "conf": 0.95
+    },
+    {
+     "p": "sua",
+     "ini": 223.22,
+     "fim": 223.38,
+     "conf": 1.0
+    },
+    {
+     "p": "boca,",
+     "ini": 223.38,
+     "fim": 223.6,
+     "conf": 1.0
+    },
+    {
+     "p": "na",
+     "ini": 223.6,
+     "fim": 223.74,
+     "conf": 1.0
+    },
+    {
+     "p": "região",
+     "ini": 223.74,
+     "fim": 224.12,
+     "conf": 1.0
+    },
+    {
+     "p": "que",
+     "ini": 224.12,
+     "fim": 224.32,
+     "conf": 1.0
+    },
+    {
+     "p": "o",
+     "ini": 224.32,
+     "fim": 224.4,
+     "conf": 1.0
+    },
+    {
+     "p": "dente",
+     "ini": 224.4,
+     "fim": 224.58,
+     "conf": 1.0
+    },
+    {
+     "p": "está",
+     "ini": 224.58,
+     "fim": 224.74,
+     "conf": 0.6
+    },
+    {
+     "p": "incomodando.",
+     "ini": 224.74,
+     "fim": 225.36,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 229.14,
+   "fim": 233.88,
+   "texto": "Se for uma necrose por par, geralmente ela vai aparecer com alguns sinais.",
+   "palavras": [
+    {
+     "p": "Se",
+     "ini": 229.14,
+     "fim": 229.62,
+     "conf": 1.0
+    },
+    {
+     "p": "for",
+     "ini": 229.62,
+     "fim": 229.84,
+     "conf": 1.0
+    },
+    {
+     "p": "uma",
+     "ini": 229.84,
+     "fim": 230.0,
+     "conf": 1.0
+    },
+    {
+     "p": "necrose",
+     "ini": 230.0,
+     "fim": 230.38,
+     "conf": 1.0
+    },
+    {
+     "p": "por",
+     "ini": 230.38,
+     "fim": 230.62,
+     "conf": 1.0
+    },
+    {
+     "p": "par,",
+     "ini": 230.62,
+     "fim": 230.84,
+     "conf": 1.0
+    },
+    {
+     "p": "geralmente",
+     "ini": 231.2,
+     "fim": 231.66,
+     "conf": 1.0
+    },
+    {
+     "p": "ela",
+     "ini": 231.66,
+     "fim": 231.82,
+     "conf": 1.0
+    },
+    {
+     "p": "vai",
+     "ini": 231.82,
+     "fim": 232.2,
+     "conf": 1.0
+    },
+    {
+     "p": "aparecer",
+     "ini": 232.2,
+     "fim": 232.8,
+     "conf": 1.0
+    },
+    {
+     "p": "com",
+     "ini": 232.8,
+     "fim": 233.04,
+     "conf": 0.99
+    },
+    {
+     "p": "alguns",
+     "ini": 233.04,
+     "fim": 233.34,
+     "conf": 1.0
+    },
+    {
+     "p": "sinais.",
+     "ini": 233.34,
+     "fim": 233.88,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 234.38,
+   "fim": 237.98,
+   "texto": "E geralmente ela vai aparecer aqui pertinho do dente, onde está doente.",
+   "palavras": [
+    {
+     "p": "E",
+     "ini": 234.38,
+     "fim": 234.44,
+     "conf": 0.97
+    },
+    {
+     "p": "geralmente",
+     "ini": 234.44,
+     "fim": 234.78,
+     "conf": 1.0
+    },
+    {
+     "p": "ela",
+     "ini": 234.78,
+     "fim": 234.92,
+     "conf": 1.0
+    },
+    {
+     "p": "vai",
+     "ini": 234.92,
+     "fim": 235.16,
+     "conf": 1.0
+    },
+    {
+     "p": "aparecer",
+     "ini": 235.16,
+     "fim": 235.68,
+     "conf": 1.0
+    },
+    {
+     "p": "aqui",
+     "ini": 235.68,
+     "fim": 235.96,
+     "conf": 1.0
+    },
+    {
+     "p": "pertinho",
+     "ini": 235.96,
+     "fim": 236.52,
+     "conf": 0.89
+    },
+    {
+     "p": "do",
+     "ini": 236.52,
+     "fim": 236.64,
+     "conf": 1.0
+    },
+    {
+     "p": "dente,",
+     "ini": 236.64,
+     "fim": 237.02,
+     "conf": 1.0
+    },
+    {
+     "p": "onde",
+     "ini": 237.06,
+     "fim": 237.32,
+     "conf": 1.0
+    },
+    {
+     "p": "está",
+     "ini": 237.32,
+     "fim": 237.5,
+     "conf": 0.99
+    },
+    {
+     "p": "doente.",
+     "ini": 237.5,
+     "fim": 237.98,
+     "conf": 0.84
+    }
+   ]
+  },
+  {
+   "ini": 238.68,
+   "fim": 240.74,
+   "texto": "Então pode vir acompanhada de um abscesso,",
+   "palavras": [
+    {
+     "p": "Então",
+     "ini": 238.68,
+     "fim": 238.96,
+     "conf": 1.0
+    },
+    {
+     "p": "pode",
+     "ini": 238.96,
+     "fim": 239.2,
+     "conf": 0.79
+    },
+    {
+     "p": "vir",
+     "ini": 239.2,
+     "fim": 239.36,
+     "conf": 1.0
+    },
+    {
+     "p": "acompanhada",
+     "ini": 239.36,
+     "fim": 239.96,
+     "conf": 1.0
+    },
+    {
+     "p": "de",
+     "ini": 239.96,
+     "fim": 240.08,
+     "conf": 1.0
+    },
+    {
+     "p": "um",
+     "ini": 240.08,
+     "fim": 240.18,
+     "conf": 0.99
+    },
+    {
+     "p": "abscesso,",
+     "ini": 240.18,
+     "fim": 240.74,
+     "conf": 0.87
+    }
+   ]
+  },
+  {
+   "ini": 240.74,
+   "fim": 242.38,
+   "texto": "pode vir acompanhada de um",
+   "palavras": [
+    {
+     "p": "pode",
+     "ini": 240.74,
+     "fim": 241.02,
+     "conf": 0.71
+    },
+    {
+     "p": "vir",
+     "ini": 241.02,
+     "fim": 241.18,
+     "conf": 0.99
+    },
+    {
+     "p": "acompanhada",
+     "ini": 241.18,
+     "fim": 241.92,
+     "conf": 1.0
+    },
+    {
+     "p": "de",
+     "ini": 241.92,
+     "fim": 242.14,
+     "conf": 1.0
+    },
+    {
+     "p": "um",
+     "ini": 242.14,
+     "fim": 242.38,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 242.38,
+   "fim": 244.66,
+   "texto": "inchaço, pode vir acompanhada",
+   "palavras": [
+    {
+     "p": "inchaço,",
+     "ini": 242.38,
+     "fim": 243.18,
+     "conf": 1.0
+    },
+    {
+     "p": "pode",
+     "ini": 243.52,
+     "fim": 243.94,
+     "conf": 1.0
+    },
+    {
+     "p": "vir",
+     "ini": 243.94,
+     "fim": 244.1,
+     "conf": 1.0
+    },
+    {
+     "p": "acompanhada",
+     "ini": 244.1,
+     "fim": 244.66,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 244.66,
+   "fim": 246.9,
+   "texto": "de uma fístula, que é aquela espinhazinha",
+   "palavras": [
+    {
+     "p": "de",
+     "ini": 244.66,
+     "fim": 244.8,
+     "conf": 1.0
+    },
+    {
+     "p": "uma",
+     "ini": 244.8,
+     "fim": 244.94,
+     "conf": 0.99
+    },
+    {
+     "p": "fístula,",
+     "ini": 244.94,
+     "fim": 245.4,
+     "conf": 0.96
+    },
+    {
+     "p": "que",
+     "ini": 245.4,
+     "fim": 245.54,
+     "conf": 1.0
+    },
+    {
+     "p": "é",
+     "ini": 245.54,
+     "fim": 245.62,
+     "conf": 1.0
+    },
+    {
+     "p": "aquela",
+     "ini": 245.62,
+     "fim": 245.9,
+     "conf": 1.0
+    },
+    {
+     "p": "espinhazinha",
+     "ini": 245.9,
+     "fim": 246.9,
+     "conf": 0.91
+    }
+   ]
+  },
+  {
+   "ini": 246.9,
+   "fim": 248.42,
+   "texto": "que fica aqui na gengiva,",
+   "palavras": [
+    {
+     "p": "que",
+     "ini": 246.9,
+     "fim": 247.12,
+     "conf": 0.98
+    },
+    {
+     "p": "fica",
+     "ini": 247.12,
+     "fim": 247.44,
+     "conf": 1.0
+    },
+    {
+     "p": "aqui",
+     "ini": 247.44,
+     "fim": 247.7,
+     "conf": 0.98
+    },
+    {
+     "p": "na",
+     "ini": 247.7,
+     "fim": 247.86,
+     "conf": 1.0
+    },
+    {
+     "p": "gengiva,",
+     "ini": 247.86,
+     "fim": 248.42,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 248.64,
+   "fim": 250.48,
+   "texto": "saindo pus. Então, fique",
+   "palavras": [
+    {
+     "p": "saindo",
+     "ini": 248.64,
+     "fim": 248.92,
+     "conf": 1.0
+    },
+    {
+     "p": "pus.",
+     "ini": 248.92,
+     "fim": 249.32,
+     "conf": 0.55
+    },
+    {
+     "p": "Então,",
+     "ini": 249.66,
+     "fim": 250.06,
+     "conf": 1.0
+    },
+    {
+     "p": "fique",
+     "ini": 250.12,
+     "fim": 250.48,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 250.48,
+   "fim": 252.74,
+   "texto": "atento e procure um dentista",
+   "palavras": [
+    {
+     "p": "atento",
+     "ini": 250.48,
+     "fim": 251.18,
+     "conf": 1.0
+    },
+    {
+     "p": "e",
+     "ini": 251.18,
+     "fim": 251.8,
+     "conf": 0.99
+    },
+    {
+     "p": "procure",
+     "ini": 251.8,
+     "fim": 252.14,
+     "conf": 1.0
+    },
+    {
+     "p": "um",
+     "ini": 252.14,
+     "fim": 252.3,
+     "conf": 1.0
+    },
+    {
+     "p": "dentista",
+     "ini": 252.3,
+     "fim": 252.74,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 252.74,
+   "fim": 254.04,
+   "texto": "pra resolver da melhor forma.",
+   "palavras": [
+    {
+     "p": "pra",
+     "ini": 252.74,
+     "fim": 252.9,
+     "conf": 0.49
+    },
+    {
+     "p": "resolver",
+     "ini": 252.9,
+     "fim": 253.28,
+     "conf": 1.0
+    },
+    {
+     "p": "da",
+     "ini": 253.28,
+     "fim": 253.4,
+     "conf": 1.0
+    },
+    {
+     "p": "melhor",
+     "ini": 253.4,
+     "fim": 253.64,
+     "conf": 1.0
+    },
+    {
+     "p": "forma.",
+     "ini": 253.64,
+     "fim": 254.04,
+     "conf": 1.0
+    }
+   ]
+  }
+ ]
+}

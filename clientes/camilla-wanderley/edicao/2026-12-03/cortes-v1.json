@@ -1,0 +1,89 @@
+{
+ "_como": "Cortes das diárias de 2026-11-19 (IMG_18xx-19xx) e 2026-12-03 (IMG_25xx-26xx); os vídeos convertidos ficam juntos em public/midia/2026-12-03. Mesmo formato da diária de 22/10. tipo: voz (fala com legenda), natural (som ambiente baixo, sem legenda), musica (sem som original). foco: ponto aproximado do rosto (1080x1920); zoom: escala. Regra CFO 196/2019: nada de procedimento em andamento.",
+ "correcoes": {
+  "Camila": "Camilla",
+  "Camila,": "Camilla,",
+  "Camila.": "Camilla.",
+  "signo": "sentindo"
+ },
+ "frases": {
+  "por par": "pulpar",
+  "não pode não": "pode não"
+ },
+ "videos": [
+  {
+   "id": "dente-parou-de-doer",
+   "nome": "O dente que parou de doer",
+   "musica": "explicativo",
+   "headline": {"caps": "PAROU DE DOER", "serifa": "de repente?", "selo": "fique atento", "ate": 3.2},
+   "destaques": ["sensibilidade", "necrose", "abscesso", "inchaço", "fístula", "atento", "dentista"],
+   "trechos": [
+    {"arq": "IMG_2625", "de": 39.2, "ate": 45.5, "tipo": "voz", "foco": [540, 700], "zoom": 1.0},
+    {"arq": "IMG_2625", "de": 79.6, "ate": 88.7, "tipo": "voz", "foco": [540, 700], "zoom": 1.06},
+    {"arq": "IMG_2625", "de": 229.0, "ate": 254.1, "tipo": "voz", "foco": [540, 700], "zoom": 1.0},
+    {"arq": "IMG_2626", "de": 3.2, "ate": 19.8, "tipo": "voz", "foco": [540, 700], "zoom": 1.06}
+   ]
+  },
+  {
+   "id": "natal-antes-do-recesso",
+   "nome": "Final de ano: marque antes do recesso",
+   "musica": "explicativo",
+   "headline": {"caps": "FINAL DE ANO", "serifa": "e o recesso", "selo": "marque antes", "ate": 3.2},
+   "destaques": ["recesso", "limpeza", "avaliação", "antecedência", "Natal"],
+   "trechos": [
+    {"arq": "IMG_2627", "de": 13.7, "ate": 29.5, "tipo": "voz", "foco": [540, 650], "zoom": 1.0},
+    {"arq": "IMG_2627", "de": 38.2, "ate": 42.9, "tipo": "voz", "foco": [540, 650], "zoom": 1.06},
+    {"arq": "IMG_2627", "de": 44.3, "ate": 73.5, "tipo": "voz", "foco": [540, 650], "zoom": 1.0},
+    {"arq": "IMG_2627", "de": 105.7, "ate": 114.5, "tipo": "voz", "foco": [540, 650], "zoom": 1.06}
+   ]
+  },
+  {
+   "id": "arrancar-nao-e-a-unica-saida",
+   "nome": "Arrancar não é a única saída",
+   "musica": "explicativo",
+   "headline": {"caps": "ARRANCAR", "serifa": "não é a única saída", "selo": "o canal salva o dente", "ate": 3.2},
+   "destaques": ["extração", "canal", "radiografia", "implante", "arrancar", "avaliação"],
+   "trechos": [
+    {"arq": "IMG_2630", "de": 0.0, "ate": 12.0, "tipo": "voz", "foco": [540, 650], "zoom": 1.0},
+    {"arq": "IMG_2630", "de": 33.1, "ate": 44.0, "tipo": "voz", "foco": [540, 650], "zoom": 1.06},
+    {"arq": "IMG_2630", "de": 67.5, "ate": 100.4, "tipo": "voz", "foco": [540, 650], "zoom": 1.0},
+    {"arq": "IMG_2630", "de": 121.6, "ate": 141.8, "tipo": "voz", "foco": [540, 650], "zoom": 1.06, "_obs": "de 105 a 118 s a câmera abaixa; começa em 'Procura uma avaliação'"}
+   ]
+  },
+  {
+   "id": "vlog-2026-11-19",
+   "nome": "Vlog · uma quinta de novembro na CIP",
+   "musica": "vlog",
+   "headline": {"caps": "UMA QUINTA", "serifa": "de novembro", "selo": "na CIP · União dos Palmares", "ate": 3.2},
+   "destaques": ["bochecho", "anestesia", "sete"],
+   "trechos": [
+    {"arq": "IMG_1894", "de": 0.0, "ate": 4.5, "tipo": "musica", "zoom": 1.0},
+    {"arq": "IMG_1894", "de": 9.0, "ate": 15.5, "tipo": "musica", "zoom": 1.0},
+    {"arq": "IMG_1894", "de": 20.5, "ate": 26.0, "tipo": "musica", "zoom": 1.0},
+    {"arq": "IMG_1880", "de": 0.0, "ate": 4.0, "tipo": "musica", "zoom": 1.0},
+    {"arq": "IMG_1893", "de": 10.0, "ate": 16.0, "tipo": "natural", "zoom": 1.0},
+    {"arq": "IMG_1917", "de": 0.0, "ate": 24.6, "tipo": "voz", "zoom": 1.0},
+    {"arq": "IMG_1895", "de": 0.0, "ate": 5.0, "tipo": "musica", "zoom": 1.0},
+    {"arq": "IMG_1895", "de": 9.0, "ate": 14.0, "tipo": "musica", "zoom": 1.0},
+    {"arq": "IMG_1880", "de": 49.0, "ate": 56.0, "tipo": "musica", "zoom": 1.0}
+   ],
+   "fotoFinal": {"src": "midia/2026-12-03/fotos/IMG_1919.jpg", "dur": 3.0}
+  },
+  {
+   "id": "vlog-2026-12-03",
+   "nome": "Vlog · perdendo o medo",
+   "musica": "vlog",
+   "headline": {"caps": "PERDENDO", "serifa": "o medo", "selo": "uma quinta na CIP", "ate": 3.2},
+   "destaques": ["vacina", "corajosa", "medo", "chorar", "abraço"],
+   "trechos": [
+    {"arq": "IMG_2596", "de": 0.0, "ate": 7.3, "tipo": "voz", "zoom": 1.0},
+    {"arq": "IMG_2601", "de": 0.3, "ate": 28.3, "tipo": "voz", "zoom": 1.0},
+    {"arq": "IMG_2597", "de": 2.0, "ate": 9.0, "tipo": "musica", "zoom": 1.0},
+    {"arq": "IMG_2595", "de": 186.3, "ate": 206.8, "tipo": "voz", "zoom": 1.0},
+    {"arq": "IMG_2601", "de": 36.2, "ate": 50.8, "tipo": "voz", "zoom": 1.0},
+    {"arq": "IMG_2598", "de": 29.4, "ate": 34.4, "tipo": "voz", "zoom": 1.0}
+   ],
+   "fotoFinal": {"src": "midia/2026-12-03/fotos/IMG_2600.jpg", "dur": 3.0}
+  }
+ ]
+}

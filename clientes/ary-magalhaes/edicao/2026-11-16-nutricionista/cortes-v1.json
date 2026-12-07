@@ -1,0 +1,38 @@
+{
+ "_nota": "Primeira consulta com a nutricionista depois da cirurgia (gravada em 2026-11-16, brutos IMG_1597-1600 subiram em 2026-11-17). Pedido da Talyta: no máximo 2min30, falas escolhidas com muito cuidado pra fazer sentido e ficar gostoso de assistir. Perfil pessoal. Roteiro: proteína (gancho) → dieta carnívora não → falta das frutas → melancia sem pesar → por que pesar as frutas → 'Peso, nega' → fibra e gorduras → 'vamos conversar' → chia → azeite 'negociado' → chocolate → 'nunca senti fome' (1 ano de acompanhamento). Transcrição large-v3 (a turbo ficou em transcricoes/_turbo); palavras corrigidas no JSON: castanhas, usando chia, das frutas, porque. Rosto: dois rostos no quadro, rastreio desligado (midia/rosto/*-dois-rostos.json guarda o original).",
+ "correcoes": {},
+ "videos": [
+  {
+   "id": "consulta-nutricionista",
+   "nome": "Minha consulta com a nutricionista",
+   "headline": {"caps": "", "titulo": "Consulta com a nutri", "italico": "a primeira depois da *cirurgia*", "de": 4.4, "ate": 8.6, "arq": "IMG_1599"},
+   "destaques": ["proteína,", "carnívora,", "frutas.", "melancia.", "pesei.", "peso.", "fibra,", "gorduras", "chia", "azeite.", "peixe", "Negociado.", "chocolate.", "docinho.", "fome", "fome."],
+   "trechos": [
+    {"arq": "IMG_1599", "de": 4.3, "ate": 12.5, "tipo": "voz"},
+    {"arq": "IMG_1599", "de": 22.3, "ate": 26.85, "tipo": "voz", "zoom": 1.1},
+    {"arq": "IMG_1599", "de": 38.2, "ate": 42.7, "tipo": "voz"},
+    {"arq": "IMG_1599", "de": 48.4, "ate": 57.4, "tipo": "voz", "zoom": 1.1},
+    {"arq": "IMG_1597", "de": 71.2, "ate": 77.7, "tipo": "voz"},
+    {"arq": "IMG_1597", "de": 78.6, "ate": 85.3, "tipo": "voz", "zoom": 1.08},
+    {"arq": "IMG_1598", "de": 13.6, "ate": 31.1, "tipo": "voz"},
+    {"arq": "IMG_1597", "de": 104.28, "ate": 107.2, "tipo": "voz"},
+    {"arq": "IMG_1597", "de": 126.4, "ate": 138.75, "tipo": "voz", "zoom": 1.08},
+    {"arq": "IMG_1597", "de": 139.4, "ate": 143.0, "tipo": "voz"},
+    {"arq": "IMG_1597", "de": 156.73, "ate": 161.36, "tipo": "voz", "zoom": 1.08},
+    {"arq": "IMG_1597", "de": 174.2, "ate": 177.5, "tipo": "voz"},
+    {"arq": "IMG_1597", "de": 185.6, "ate": 188.1, "tipo": "voz", "zoom": 1.08, "inicioForcado": 185.67, "omitir": [185.65]},
+    {"arq": "IMG_1597", "de": 271.6, "ate": 275.9, "tipo": "voz"},
+    {"arq": "IMG_1597", "de": 294.19, "ate": 298.05, "tipo": "voz", "zoom": 1.1},
+    {"arq": "IMG_1597", "de": 315.6, "ate": 317.05, "tipo": "voz"},
+    {"arq": "IMG_1597", "de": 319.0, "ate": 321.0, "tipo": "voz", "zoom": 1.1},
+    {"arq": "IMG_1598", "de": 87.95, "ate": 95.3, "tipo": "voz"},
+    {"arq": "IMG_1598", "de": 107.2, "ate": 114.6, "tipo": "voz", "zoom": 1.1},
+    {"arq": "IMG_1599", "de": 199.6, "ate": 200.9, "tipo": "voz"},
+    {"arq": "IMG_1599", "de": 200.89, "ate": 210.4, "tipo": "voz", "zoom": 1.1},
+    {"arq": "IMG_1599", "de": 212.0, "ate": 227.3, "tipo": "voz"}
+   ],
+   "brolls": [], "cartoes": [], "textos": [], "motions": [], "sfx": [], "zooms": [],
+   "fotoFinal": null
+  }
+ ]
+}

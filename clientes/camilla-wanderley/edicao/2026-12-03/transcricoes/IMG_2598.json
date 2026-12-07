@@ -1,0 +1,604 @@
+{
+ "arquivo": "IMG_2598",
+ "duracao": 36.14,
+ "segmentos": [
+  {
+   "ini": 0.84,
+   "fim": 3.16,
+   "texto": "pra o procedimento que eu adicionar",
+   "palavras": [
+    {
+     "p": "pra",
+     "ini": 0.84,
+     "fim": 1.28,
+     "conf": 0.08
+    },
+    {
+     "p": "o",
+     "ini": 1.28,
+     "fim": 1.72,
+     "conf": 0.95
+    },
+    {
+     "p": "procedimento",
+     "ini": 1.72,
+     "fim": 2.18,
+     "conf": 1.0
+    },
+    {
+     "p": "que",
+     "ini": 2.18,
+     "fim": 2.34,
+     "conf": 0.97
+    },
+    {
+     "p": "eu",
+     "ini": 2.34,
+     "fim": 2.48,
+     "conf": 0.99
+    },
+    {
+     "p": "adicionar",
+     "ini": 2.48,
+     "fim": 3.16,
+     "conf": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 3.16,
+   "fim": 4.04,
+   "texto": "ele já fica gravado",
+   "palavras": [
+    {
+     "p": "ele",
+     "ini": 3.16,
+     "fim": 3.3,
+     "conf": 0.9
+    },
+    {
+     "p": "já",
+     "ini": 3.3,
+     "fim": 3.42,
+     "conf": 0.99
+    },
+    {
+     "p": "fica",
+     "ini": 3.42,
+     "fim": 3.6,
+     "conf": 0.93
+    },
+    {
+     "p": "gravado",
+     "ini": 3.6,
+     "fim": 4.04,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 5.0,
+   "fim": 6.94,
+   "texto": "só que o teu aparelhinho",
+   "palavras": [
+    {
+     "p": "só",
+     "ini": 5.0,
+     "fim": 5.44,
+     "conf": 0.49
+    },
+    {
+     "p": "que",
+     "ini": 5.44,
+     "fim": 5.88,
+     "conf": 1.0
+    },
+    {
+     "p": "o",
+     "ini": 5.88,
+     "fim": 5.98,
+     "conf": 1.0
+    },
+    {
+     "p": "teu",
+     "ini": 5.98,
+     "fim": 6.14,
+     "conf": 0.99
+    },
+    {
+     "p": "aparelhinho",
+     "ini": 6.14,
+     "fim": 6.94,
+     "conf": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 6.94,
+   "fim": 8.12,
+   "texto": "o dela é daquele que",
+   "palavras": [
+    {
+     "p": "o",
+     "ini": 6.94,
+     "fim": 7.32,
+     "conf": 0.76
+    },
+    {
+     "p": "dela",
+     "ini": 7.32,
+     "fim": 7.44,
+     "conf": 0.74
+    },
+    {
+     "p": "é",
+     "ini": 7.44,
+     "fim": 7.54,
+     "conf": 1.0
+    },
+    {
+     "p": "daquele",
+     "ini": 7.54,
+     "fim": 7.82,
+     "conf": 1.0
+    },
+    {
+     "p": "que",
+     "ini": 7.82,
+     "fim": 8.12,
+     "conf": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 8.98,
+   "fim": 9.86,
+   "texto": "as borrachinhas",
+   "palavras": [
+    {
+     "p": "as",
+     "ini": 8.98,
+     "fim": 9.42,
+     "conf": 0.92
+    },
+    {
+     "p": "borrachinhas",
+     "ini": 9.42,
+     "fim": 9.86,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 11.3,
+   "fim": 12.94,
+   "texto": "o dela é daquele que",
+   "palavras": [
+    {
+     "p": "o",
+     "ini": 11.3,
+     "fim": 11.74,
+     "conf": 0.81
+    },
+    {
+     "p": "dela",
+     "ini": 11.74,
+     "fim": 12.18,
+     "conf": 0.97
+    },
+    {
+     "p": "é",
+     "ini": 12.18,
+     "fim": 12.3,
+     "conf": 1.0
+    },
+    {
+     "p": "daquele",
+     "ini": 12.3,
+     "fim": 12.62,
+     "conf": 1.0
+    },
+    {
+     "p": "que",
+     "ini": 12.62,
+     "fim": 12.94,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 14.26,
+   "fim": 14.7,
+   "texto": "pronto",
+   "palavras": [
+    {
+     "p": "pronto",
+     "ini": 14.26,
+     "fim": 14.7,
+     "conf": 0.9
+    }
+   ]
+  },
+  {
+   "ini": 14.7,
+   "fim": 16.28,
+   "texto": "o teu vai ser desse também, tá vendo?",
+   "palavras": [
+    {
+     "p": "o",
+     "ini": 14.7,
+     "fim": 15.0,
+     "conf": 0.61
+    },
+    {
+     "p": "teu",
+     "ini": 15.0,
+     "fim": 15.12,
+     "conf": 1.0
+    },
+    {
+     "p": "vai",
+     "ini": 15.12,
+     "fim": 15.26,
+     "conf": 1.0
+    },
+    {
+     "p": "ser",
+     "ini": 15.26,
+     "fim": 15.4,
+     "conf": 0.96
+    },
+    {
+     "p": "desse",
+     "ini": 15.4,
+     "fim": 15.58,
+     "conf": 0.83
+    },
+    {
+     "p": "também,",
+     "ini": 15.58,
+     "fim": 15.94,
+     "conf": 1.0
+    },
+    {
+     "p": "tá",
+     "ini": 16.04,
+     "fim": 16.16,
+     "conf": 0.41
+    },
+    {
+     "p": "vendo?",
+     "ini": 16.16,
+     "fim": 16.28,
+     "conf": 0.7
+    }
+   ]
+  },
+  {
+   "ini": 17.36,
+   "fim": 18.24,
+   "texto": "é muito legal",
+   "palavras": [
+    {
+     "p": "é",
+     "ini": 17.36,
+     "fim": 17.6,
+     "conf": 1.0
+    },
+    {
+     "p": "muito",
+     "ini": 17.6,
+     "fim": 17.86,
+     "conf": 1.0
+    },
+    {
+     "p": "legal",
+     "ini": 17.86,
+     "fim": 18.24,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 18.24,
+   "fim": 20.44,
+   "texto": "fazer esses aparelhinhos, né?",
+   "palavras": [
+    {
+     "p": "fazer",
+     "ini": 18.24,
+     "fim": 19.08,
+     "conf": 0.56
+    },
+    {
+     "p": "esses",
+     "ini": 19.08,
+     "fim": 19.3,
+     "conf": 0.99
+    },
+    {
+     "p": "aparelhinhos,",
+     "ini": 19.3,
+     "fim": 20.1,
+     "conf": 0.99
+    },
+    {
+     "p": "né?",
+     "ini": 20.1,
+     "fim": 20.44,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 21.5,
+   "fim": 22.7,
+   "texto": "então fica normal",
+   "palavras": [
+    {
+     "p": "então",
+     "ini": 21.5,
+     "fim": 21.94,
+     "conf": 0.99
+    },
+    {
+     "p": "fica",
+     "ini": 21.94,
+     "fim": 22.38,
+     "conf": 0.78
+    },
+    {
+     "p": "normal",
+     "ini": 22.38,
+     "fim": 22.7,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 22.7,
+   "fim": 24.54,
+   "texto": "porque tu vai se acostumar, tu vai passar um bocado de dia",
+   "palavras": [
+    {
+     "p": "porque",
+     "ini": 22.7,
+     "fim": 22.92,
+     "conf": 0.73
+    },
+    {
+     "p": "tu",
+     "ini": 22.92,
+     "fim": 23.02,
+     "conf": 0.98
+    },
+    {
+     "p": "vai",
+     "ini": 23.02,
+     "fim": 23.12,
+     "conf": 1.0
+    },
+    {
+     "p": "se",
+     "ini": 23.12,
+     "fim": 23.22,
+     "conf": 0.96
+    },
+    {
+     "p": "acostumar,",
+     "ini": 23.22,
+     "fim": 23.58,
+     "conf": 0.98
+    },
+    {
+     "p": "tu",
+     "ini": 23.68,
+     "fim": 23.72,
+     "conf": 0.21
+    },
+    {
+     "p": "vai",
+     "ini": 23.72,
+     "fim": 23.76,
+     "conf": 0.97
+    },
+    {
+     "p": "passar",
+     "ini": 23.76,
+     "fim": 23.98,
+     "conf": 0.98
+    },
+    {
+     "p": "um",
+     "ini": 23.98,
+     "fim": 24.1,
+     "conf": 0.98
+    },
+    {
+     "p": "bocado",
+     "ini": 24.1,
+     "fim": 24.3,
+     "conf": 0.77
+    },
+    {
+     "p": "de",
+     "ini": 24.3,
+     "fim": 24.4,
+     "conf": 0.73
+    },
+    {
+     "p": "dia",
+     "ini": 24.4,
+     "fim": 24.54,
+     "conf": 0.88
+    }
+   ]
+  },
+  {
+   "ini": 24.54,
+   "fim": 26.74,
+   "texto": "mas não é filho, sim, tá certo?",
+   "palavras": [
+    {
+     "p": "mas",
+     "ini": 24.54,
+     "fim": 24.74,
+     "conf": 0.08
+    },
+    {
+     "p": "não",
+     "ini": 24.74,
+     "fim": 24.9,
+     "conf": 0.24
+    },
+    {
+     "p": "é",
+     "ini": 24.9,
+     "fim": 25.04,
+     "conf": 0.98
+    },
+    {
+     "p": "filho,",
+     "ini": 25.04,
+     "fim": 25.2,
+     "conf": 0.38
+    },
+    {
+     "p": "sim,",
+     "ini": 25.36,
+     "fim": 25.44,
+     "conf": 0.9
+    },
+    {
+     "p": "tá",
+     "ini": 25.44,
+     "fim": 26.5,
+     "conf": 1.0
+    },
+    {
+     "p": "certo?",
+     "ini": 26.5,
+     "fim": 26.74,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 29.52,
+   "fim": 30.28,
+   "texto": "perdeu o medo?",
+   "palavras": [
+    {
+     "p": "perdeu",
+     "ini": 29.52,
+     "fim": 29.96,
+     "conf": 0.92
+    },
+    {
+     "p": "o",
+     "ini": 29.96,
+     "fim": 30.08,
+     "conf": 0.99
+    },
+    {
+     "p": "medo?",
+     "ini": 30.08,
+     "fim": 30.28,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 30.28,
+   "fim": 31.92,
+   "texto": "Vai ficar com a água da gente, não?",
+   "palavras": [
+    {
+     "p": "Vai",
+     "ini": 30.28,
+     "fim": 30.92,
+     "conf": 0.65
+    },
+    {
+     "p": "ficar",
+     "ini": 30.92,
+     "fim": 31.08,
+     "conf": 1.0
+    },
+    {
+     "p": "com",
+     "ini": 31.08,
+     "fim": 31.24,
+     "conf": 0.94
+    },
+    {
+     "p": "a",
+     "ini": 31.24,
+     "fim": 31.3,
+     "conf": 0.45
+    },
+    {
+     "p": "água",
+     "ini": 31.3,
+     "fim": 31.38,
+     "conf": 0.61
+    },
+    {
+     "p": "da",
+     "ini": 31.38,
+     "fim": 31.5,
+     "conf": 1.0
+    },
+    {
+     "p": "gente,",
+     "ini": 31.5,
+     "fim": 31.72,
+     "conf": 1.0
+    },
+    {
+     "p": "não?",
+     "ini": 31.82,
+     "fim": 31.92,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 32.86,
+   "fim": 34.34,
+   "texto": "Pronto, já pegou um abraço.",
+   "palavras": [
+    {
+     "p": "Pronto,",
+     "ini": 32.86,
+     "fim": 33.18,
+     "conf": 0.53
+    },
+    {
+     "p": "já",
+     "ini": 33.34,
+     "fim": 33.54,
+     "conf": 0.25
+    },
+    {
+     "p": "pegou",
+     "ini": 33.54,
+     "fim": 33.98,
+     "conf": 0.6
+    },
+    {
+     "p": "um",
+     "ini": 33.98,
+     "fim": 34.08,
+     "conf": 0.96
+    },
+    {
+     "p": "abraço.",
+     "ini": 34.08,
+     "fim": 34.34,
+     "conf": 0.95
+    }
+   ]
+  }
+ ]
+}

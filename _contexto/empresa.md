@@ -27,6 +27,7 @@
 - Dra. Annalibya (Anna Libya Barbosa Duarte Galvão, dentista, União dos Palmares/AL): Plano Essencial, R$ 400/mês desde 19/10/2026, de 4 a 6 conteúdos por mês (vídeo ou post, 1 = 1), que a TK roteiriza, grava e edita e entrega no Drive, sem publicação. Instagram @draannalibyaduarte, CRO-AL 3773, Clínica Geral e Endodontista. Ficha em `clientes/annalibya-duarte/`. (2026-10-20; atualizado em 2026-10-29)
 - Start Fitness (academia): serviço avulso de edição de 2 vídeos (o vídeo chega cortado e com cor; a TK faz layout, headlines, assets e trilha). Valor, contato e cidade a definir. Ficha em `clientes/start-fitness/`. (2026-10-28)
 - Pingo de Gente (moda infantil): vídeo unitário por R$ 100 (gravação pela TK em 04/11/2026; o vídeo chega cortado e a TK faz os efeitos). Contato, cidade e @ a definir. Ficha em `clientes/pingo-de-gente/`. (2026-11-04)
+- Chácara Flor de Mandacaru (espaço de eventos em União dos Palmares-AL; dona Helena): fotos tratadas e vídeos de decoração de evento. @chacara.flordemandacaru · (82) 99637-6043. Drive: `Meu Drive\HELENA` (letra H:). Valor e plano a definir; ainda sem ficha (só `clientes/chacara-flor-de-mandacaru/edicao/`). (2026-12-06)
 - Marielly Makeup (maquiadora): edição de reels das noivas dela. Valor e contato a definir; ainda sem ficha (só `clientes/marielly-makeup/edicao/`). Drive: `Meu Drive\Marielly Makeup` da conta tkfilmesmobile (letra H: no computador principal), **só os conteúdos finais, soltos na pasta, sem subpastas e sem bruto** (pedido da Talyta). (2026-10-27)
 
 ## Preço

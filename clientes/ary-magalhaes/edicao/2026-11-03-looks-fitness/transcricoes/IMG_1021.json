@@ -1,0 +1,504 @@
+{
+ "arquivo": "IMG_1021",
+ "duracao": 31.1,
+ "segmentos": [
+  {
+   "ini": 0.11,
+   "fim": 4.79,
+   "texto": "Gente, que conjunto é esse? Pelo amor de Deus, eu estou amando, tá?",
+   "palavras": [
+    {
+     "p": "Gente,",
+     "ini": 0.11,
+     "fim": 0.79,
+     "conf": 0.24
+    },
+    {
+     "p": "que",
+     "ini": 0.79,
+     "fim": 1.39,
+     "conf": 0.93
+    },
+    {
+     "p": "conjunto",
+     "ini": 1.39,
+     "fim": 1.99,
+     "conf": 0.06
+    },
+    {
+     "p": "é",
+     "ini": 1.99,
+     "fim": 2.29,
+     "conf": 0.98
+    },
+    {
+     "p": "esse?",
+     "ini": 2.29,
+     "fim": 2.55,
+     "conf": 0.92
+    },
+    {
+     "p": "Pelo",
+     "ini": 2.67,
+     "fim": 2.77,
+     "conf": 0.48
+    },
+    {
+     "p": "amor",
+     "ini": 2.77,
+     "fim": 2.89,
+     "conf": 0.85
+    },
+    {
+     "p": "de",
+     "ini": 2.89,
+     "fim": 3.03,
+     "conf": 0.95
+    },
+    {
+     "p": "Deus,",
+     "ini": 3.03,
+     "fim": 3.11,
+     "conf": 0.81
+    },
+    {
+     "p": "eu",
+     "ini": 3.21,
+     "fim": 3.37,
+     "conf": 0.98
+    },
+    {
+     "p": "estou",
+     "ini": 3.37,
+     "fim": 3.51,
+     "conf": 0.68
+    },
+    {
+     "p": "amando,",
+     "ini": 3.51,
+     "fim": 4.21,
+     "conf": 0.99
+    },
+    {
+     "p": "tá?",
+     "ini": 4.29,
+     "fim": 4.79,
+     "conf": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 4.89,
+   "fim": 7.99,
+   "texto": "Só uma suspeitação, aqui eu não tenho o que falar.",
+   "palavras": [
+    {
+     "p": "Só",
+     "ini": 4.89,
+     "fim": 5.15,
+     "conf": 0.4
+    },
+    {
+     "p": "uma",
+     "ini": 5.15,
+     "fim": 5.47,
+     "conf": 0.5
+    },
+    {
+     "p": "suspeitação,",
+     "ini": 5.47,
+     "fim": 6.19,
+     "conf": 0.65
+    },
+    {
+     "p": "aqui",
+     "ini": 6.47,
+     "fim": 7.15,
+     "conf": 0.92
+    },
+    {
+     "p": "eu",
+     "ini": 7.15,
+     "fim": 7.35,
+     "conf": 0.95
+    },
+    {
+     "p": "não",
+     "ini": 7.35,
+     "fim": 7.43,
+     "conf": 1.0
+    },
+    {
+     "p": "tenho",
+     "ini": 7.43,
+     "fim": 7.63,
+     "conf": 1.0
+    },
+    {
+     "p": "o",
+     "ini": 7.63,
+     "fim": 7.75,
+     "conf": 0.97
+    },
+    {
+     "p": "que",
+     "ini": 7.75,
+     "fim": 7.81,
+     "conf": 0.99
+    },
+    {
+     "p": "falar.",
+     "ini": 7.81,
+     "fim": 7.99,
+     "conf": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 8.41,
+   "fim": 13.35,
+   "texto": "O meu tamanho é um tamanho P, aqui em cima, e aqui um tamanho P.",
+   "palavras": [
+    {
+     "p": "O",
+     "ini": 8.41,
+     "fim": 8.73,
+     "conf": 1.0
+    },
+    {
+     "p": "meu",
+     "ini": 8.73,
+     "fim": 8.95,
+     "conf": 1.0
+    },
+    {
+     "p": "tamanho",
+     "ini": 8.95,
+     "fim": 9.37,
+     "conf": 0.98
+    },
+    {
+     "p": "é",
+     "ini": 9.37,
+     "fim": 9.45,
+     "conf": 0.6
+    },
+    {
+     "p": "um",
+     "ini": 9.45,
+     "fim": 9.59,
+     "conf": 0.76
+    },
+    {
+     "p": "tamanho",
+     "ini": 9.59,
+     "fim": 9.87,
+     "conf": 1.0
+    },
+    {
+     "p": "P,",
+     "ini": 9.87,
+     "fim": 10.19,
+     "conf": 0.82
+    },
+    {
+     "p": "aqui",
+     "ini": 10.41,
+     "fim": 11.25,
+     "conf": 1.0
+    },
+    {
+     "p": "em",
+     "ini": 11.25,
+     "fim": 11.47,
+     "conf": 1.0
+    },
+    {
+     "p": "cima,",
+     "ini": 11.47,
+     "fim": 11.87,
+     "conf": 1.0
+    },
+    {
+     "p": "e",
+     "ini": 11.93,
+     "fim": 12.41,
+     "conf": 1.0
+    },
+    {
+     "p": "aqui",
+     "ini": 12.41,
+     "fim": 12.67,
+     "conf": 1.0
+    },
+    {
+     "p": "um",
+     "ini": 12.67,
+     "fim": 12.75,
+     "conf": 0.98
+    },
+    {
+     "p": "tamanho",
+     "ini": 12.75,
+     "fim": 13.09,
+     "conf": 1.0
+    },
+    {
+     "p": "P.",
+     "ini": 13.09,
+     "fim": 13.35,
+     "conf": 0.27
+    }
+   ]
+  },
+  {
+   "ini": 13.59,
+   "fim": 21.35,
+   "texto": "Pra quem gosta de um short um pouco maior, vai ser um pouco mais fácil que ela tenha essa perda na lateral.",
+   "palavras": [
+    {
+     "p": "Pra",
+     "ini": 13.59,
+     "fim": 14.11,
+     "conf": 0.36
+    },
+    {
+     "p": "quem",
+     "ini": 14.11,
+     "fim": 14.59,
+     "conf": 1.0
+    },
+    {
+     "p": "gosta",
+     "ini": 14.59,
+     "fim": 15.15,
+     "conf": 1.0
+    },
+    {
+     "p": "de",
+     "ini": 15.15,
+     "fim": 15.55,
+     "conf": 0.68
+    },
+    {
+     "p": "um",
+     "ini": 15.55,
+     "fim": 15.99,
+     "conf": 0.99
+    },
+    {
+     "p": "short",
+     "ini": 15.99,
+     "fim": 16.33,
+     "conf": 0.13
+    },
+    {
+     "p": "um",
+     "ini": 16.33,
+     "fim": 16.51,
+     "conf": 0.99
+    },
+    {
+     "p": "pouco",
+     "ini": 16.51,
+     "fim": 16.81,
+     "conf": 1.0
+    },
+    {
+     "p": "maior,",
+     "ini": 16.81,
+     "fim": 17.23,
+     "conf": 1.0
+    },
+    {
+     "p": "vai",
+     "ini": 17.67,
+     "fim": 17.87,
+     "conf": 0.99
+    },
+    {
+     "p": "ser",
+     "ini": 17.87,
+     "fim": 18.03,
+     "conf": 0.8
+    },
+    {
+     "p": "um",
+     "ini": 18.03,
+     "fim": 18.25,
+     "conf": 0.97
+    },
+    {
+     "p": "pouco",
+     "ini": 18.25,
+     "fim": 18.43,
+     "conf": 0.85
+    },
+    {
+     "p": "mais",
+     "ini": 18.43,
+     "fim": 18.77,
+     "conf": 0.69
+    },
+    {
+     "p": "fácil",
+     "ini": 18.77,
+     "fim": 19.11,
+     "conf": 0.98
+    },
+    {
+     "p": "que",
+     "ini": 19.11,
+     "fim": 19.27,
+     "conf": 0.22
+    },
+    {
+     "p": "ela",
+     "ini": 19.27,
+     "fim": 19.37,
+     "conf": 0.99
+    },
+    {
+     "p": "tenha",
+     "ini": 19.37,
+     "fim": 19.61,
+     "conf": 0.84
+    },
+    {
+     "p": "essa",
+     "ini": 19.61,
+     "fim": 19.81,
+     "conf": 0.52
+    },
+    {
+     "p": "perda",
+     "ini": 19.81,
+     "fim": 20.73,
+     "conf": 0.6
+    },
+    {
+     "p": "na",
+     "ini": 20.73,
+     "fim": 20.95,
+     "conf": 1.0
+    },
+    {
+     "p": "lateral.",
+     "ini": 20.95,
+     "fim": 21.35,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 21.89,
+   "fim": 25.09,
+   "texto": "Mas eu amei, tá? Não mostra com o coração, não dá.",
+   "palavras": [
+    {
+     "p": "Mas",
+     "ini": 21.89,
+     "fim": 22.41,
+     "conf": 1.0
+    },
+    {
+     "p": "eu",
+     "ini": 22.41,
+     "fim": 22.75,
+     "conf": 0.94
+    },
+    {
+     "p": "amei,",
+     "ini": 22.75,
+     "fim": 23.13,
+     "conf": 1.0
+    },
+    {
+     "p": "tá?",
+     "ini": 23.15,
+     "fim": 23.33,
+     "conf": 1.0
+    },
+    {
+     "p": "Não",
+     "ini": 23.51,
+     "fim": 23.81,
+     "conf": 1.0
+    },
+    {
+     "p": "mostra",
+     "ini": 23.81,
+     "fim": 24.09,
+     "conf": 0.6
+    },
+    {
+     "p": "com",
+     "ini": 24.09,
+     "fim": 24.23,
+     "conf": 0.44
+    },
+    {
+     "p": "o",
+     "ini": 24.23,
+     "fim": 24.33,
+     "conf": 0.94
+    },
+    {
+     "p": "coração,",
+     "ini": 24.33,
+     "fim": 24.55,
+     "conf": 0.86
+    },
+    {
+     "p": "não",
+     "ini": 24.69,
+     "fim": 24.89,
+     "conf": 0.99
+    },
+    {
+     "p": "dá.",
+     "ini": 24.89,
+     "fim": 25.09,
+     "conf": 0.86
+    }
+   ]
+  },
+  {
+   "ini": 26.03,
+   "fim": 29.15,
+   "texto": "Tá? Perfeito. Gostei muito, muito.",
+   "palavras": [
+    {
+     "p": "Tá?",
+     "ini": 26.03,
+     "fim": 26.55,
+     "conf": 0.98
+    },
+    {
+     "p": "Perfeito.",
+     "ini": 26.73,
+     "fim": 27.25,
+     "conf": 1.0
+    },
+    {
+     "p": "Gostei",
+     "ini": 27.73,
+     "fim": 28.25,
+     "conf": 1.0
+    },
+    {
+     "p": "muito,",
+     "ini": 28.25,
+     "fim": 28.71,
+     "conf": 0.9
+    },
+    {
+     "p": "muito.",
+     "ini": 29.01,
+     "fim": 29.15,
+     "conf": 1.0
+    }
+   ]
+  }
+ ]
+}
