@@ -1,0 +1,5 @@
+# trend: material de terceiros (áudio) e imagens da equipe; só o script vai pro GitHub
+*
+!.gitignore
+!montar.py
+!legenda.md

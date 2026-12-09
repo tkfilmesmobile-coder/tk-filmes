@@ -1,0 +1,5 @@
+# trend: material de terceiros (áudio) e cortes; nada desta pasta vai pro GitHub além do script
+*
+!.gitignore
+!montar.py
+!legenda.md
