@@ -40,6 +40,7 @@
   recesso dela: doc https://claude.ai/artifact/PBCGhZxsYED4JQEngNMUa7 e `roteiros/2026-12-a-2027-01-datas-sazonais.md`.
 
 ## Em aberto
+- **Reels prontos pro recesso (2026-12-10):** 14 em ordem de postagem sugerida (11/12 a 12/01) em https://claude.ai/artifact/Jt7obsSQXMbwaz5Jwbmx8T: 6 dos feriados (vieram editados pelo WhatsApp em 10/12; subir pro Drive em `VÍDEOS EDITADOS/2026-12`) + 7 das diárias de 19/11 e 03/12 + clareamento caseiro. Recesso dela: 14/12 a 14/01 (dito no vídeo das metas). A publicação automática está falhando desde 01/12: consertar antes de agendar.
 - **Onde está (2026-12-07):** os 7 vídeos v3 esperam a aprovação da Talyta. Aprovados: separar o B-roll das duas diárias em
   `BRUTO/B-ROLL/` (e o que for sem paciente também no banco da TK), mandar o resto pra lixeira do Drive com a lista, e copiar os
   finais pra `VÍDEOS EDITADOS/2026-12/`. Ela entra de recesso na semana de 14/12: gravar na quinta 10/12 as 5 falas de dentista dos feriados
