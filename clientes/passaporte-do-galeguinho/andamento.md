@@ -64,7 +64,7 @@
   com o truque do cardápio (30 s). Finais em `edicao/out/1130-final/`; escolhas e conferência em `edicao/scripts/1130/`
   (`trechos.py`, `REVISAR.md`). **No Drive desde 2026-12-05** (`VIDEO EDITADO/2026-11-24 · <título>`, um por pasta; carrosséis em `POSTS/2026-12`). Falta a Talyta aprovar a separação: o
   B-roll aproveitável vai pra `BRUTO/B-ROLL/2026-11-24 · noite na casa/` e o resto dos brutos sai (pedido dela).
-- 2026-12-05: a Talyta pediu pra postar já o vídeo do segredo (a Fernanda pergunta) e um carrossel de cada vídeo. Prontos em `posts/2026-12/`: o reels (`2026-12-05-video-segredo-do-hamburguer`, com legenda e 3 stories) e 6 carrosséis de 5 páginas (`2026-12-carrossel-*`, gerador `modelos/carrossel.py`). **Nada publicado:** o token do Instagram do Galeguinho não está no `.env` deste computador e a conta dele não está na Post for Me.
+- 2026-12-10: a conta do Galeguinho foi ligada na Post for Me (`spc_FORKU8NqK4UrTyfHVM6F`). Publicado o reels do segredo (https://www.instagram.com/reel/DgyVUiKh0KI/) + 3 stories. Agendada a semana de 11 a 16/12 (pedido da Talyta): 9h o carrossel do tema do vídeo da véspera, 19h o próximo vídeo, cada post com 3 stories (5, 10 e 15 min depois). Ordem: segredo, chapinha, cliente difícil, lanche simples, pedido chegou, dúvidas. Ids em `posts/2026-12/agendados.md`; script `posts/2026-12/agendar-semana.ps1`.
 
 **Capas de destaque (2026-09-30)**
 - 7 capas novas (Clientes, Carnaval2026, Melhores do Ano, Em Ação, Carnalaje, Molhos, Equipe), lettering
