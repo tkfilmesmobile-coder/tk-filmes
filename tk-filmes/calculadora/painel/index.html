@@ -92,11 +92,14 @@ const SECOES = [
     ['captacao.diaria4h', 'Diária de 4 horas', '', 'R$'],
     ['captacao.hora', 'Cada hora depois da quarta', 'No evento, também é o preço da hora até chegar na diária.', 'R$']]],
   ['Conteúdo avulso', '', 'avulso', [
-    ['avulso.video', 'Cada vídeo', 'Edição. A gravação soma à parte.', 'R$'],
+    ['avulso.edicaoDe', 'Vídeo com arquivos do cliente: edição simples', 'Começo da faixa.', 'R$'],
+    ['avulso.edicaoAte', 'Vídeo com arquivos do cliente: edição elaborada', 'Fim da faixa.', 'R$'],
+    ['avulso.video', 'Vídeo gravado por você', 'Só a edição. A hora de gravação soma à parte.', 'R$'],
     ['avulso.arte', 'Cada arte ou carrossel', '', 'R$'],
     ['avulso.primeiraHora', 'Primeira hora de gravação', 'Daí o valor sobe por igual até a diária de 4 horas. A locomoção não entra na conta: aparece como "mais a taxa de locomoção".', 'R$']]],
   ['Cobertura de evento', '', 'evento', [
-    ['evento.video', 'Cada vídeo editado na hora', '', 'R$'],
+    ['evento.video', 'Cada vídeo para o feed', '', 'R$'],
+    ['evento.stories', 'Story Maker junto com o vídeo', 'Soma quando o cliente quer os dois. Sozinho, o Story Maker custa só as horas de cobertura.', 'R$'],
     ['evento.deslocamento', 'Taxa de deslocamento', 'Soma quando o evento é em outra cidade.', 'R$']]],
   ['Gestão mensal', '', 'mensal', [
     ['mensal.video', 'Cada vídeo do mês', '', 'R$'],
@@ -110,15 +113,16 @@ const SECOES = [
     ['descontos.1.pct', 'Desconto', '', '%']]],
   ['Regras do orçamento', '', null, [
     ['minimo', 'Pedido mínimo', 'Só vale para gravação sozinha, sem vídeo nem arte. Com 1 vídeo ou 1 arte, o cliente já pode pedir.', 'R$'],
-    ['faixa.menos', 'A faixa começa abaixo do valor em', '', '%'],
+    ['faixa.menos', 'A faixa começa abaixo do valor em', 'Não vale para vídeo com arquivos do cliente, que já tem começo e fim próprios.', '%'],
     ['faixa.mais', 'E termina acima em', '', '%']]],
 ];
 const EXEMPLOS = [
   ['avulso', '2 vídeos com 1 hora de gravação', { videos: 2, gravar: 1, horas: 1 }],
-  ['avulso', '4 vídeos, cliente envia os arquivos', { videos: 4 }],
+  ['avulso', '2 vídeos, cliente envia os arquivos', { videos: 2 }],
   ['avulso', '10 vídeos com 4 horas de gravação', { videos: 10, gravar: 1, horas: 4 }],
-  ['evento', 'Evento de 2 horas com 1 vídeo', { horas: 2, videos: 1 }],
-  ['evento', 'Casamento fora, 6 horas, 7 vídeos', { horas: 6, videos: 7, fora: 1 }],
+  ['evento', 'Evento de 2 horas, só Story Maker', { servico: 1, horas: 2 }],
+  ['evento', 'Evento de 3 horas, stories e 1 vídeo', { servico: 2, horas: 3, videos: 1 }],
+  ['evento', 'Casamento fora, 6 horas, 7 vídeos', { servico: 0, horas: 6, videos: 7, fora: 1 }],
   ['mensal', 'Mês com 4 vídeos, 1 visita, sem artes', { videos: 4, artes: 0, diarias: 1 }],
   ['mensal', 'Mês com 12 vídeos, 8 artes, 2 visitas', { videos: 12, artes: 8, diarias: 2 }],
 ];
@@ -177,6 +181,7 @@ function problema() {
   });
   if (ruim) return ruim;
   if (cfg.avulso.primeiraHora > cfg.captacao.diaria4h) return 'A primeira hora de gravação não pode custar mais que a diária de 4 horas.';
+  if (cfg.avulso.edicaoDe > cfg.avulso.edicaoAte) return 'A edição simples não pode custar mais que a elaborada.';
   const [a, b] = cfg.descontos;
   if (b.acima <= a.acima || b.pct < a.pct) return 'O segundo desconto precisa começar em uma quantidade maior e ser igual ou maior que o primeiro.';
   for (const x of cfg.extras) {

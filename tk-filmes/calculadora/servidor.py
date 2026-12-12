@@ -4,12 +4,15 @@
 import functools
 import http.server
 import json
+import os
 import pathlib
+import re
 import shutil
 import sys
 
 PASTA = pathlib.Path(__file__).resolve().parent
 PRECOS = PASTA / "precos.json"
+PORTFOLIO = PASTA.parent / "site-prototipo-dez"  # o botão "Conheça nossos trabalhos" abre este site em /portfolio/
 PORTA = int(sys.argv[1]) if len(sys.argv) > 1 else 8124
 LOCAIS = {f"localhost:{PORTA}", f"127.0.0.1:{PORTA}"}
 
@@ -29,7 +32,42 @@ class Servidor(http.server.SimpleHTTPRequestHandler):
     extensions_map = {**http.server.SimpleHTTPRequestHandler.extensions_map,
                       ".js": "text/javascript", ".json": "application/json", ".svg": "image/svg+xml"}
 
+    def translate_path(self, path):
+        if re.match(r"/portfolio(/|$|[?#])", path):
+            self.directory, antes = str(PORTFOLIO), self.directory
+            try:
+                return super().translate_path(path[len("/portfolio"):] or "/")
+            finally:
+                self.directory = antes
+        return super().translate_path(path)
+
+    def do_GET(self):
+        # vídeo do portfólio: o navegador pede por pedaços (Range)
+        faixa = re.fullmatch(r"bytes=(\d+)-(\d*)", self.headers.get("Range", ""))
+        caminho = self.translate_path(self.path)
+        if not faixa or not os.path.isfile(caminho):
+            return super().do_GET()
+        total = os.path.getsize(caminho)
+        ini, fim = int(faixa[1]), min(int(faixa[2] or total - 1), total - 1)
+        if ini > fim:
+            return self.send_error(416)
+        self.send_response(206)
+        self.send_header("Content-Type", self.guess_type(caminho))
+        self.send_header("Content-Range", f"bytes {ini}-{fim}/{total}")
+        self.send_header("Content-Length", str(fim - ini + 1))
+        self.end_headers()
+        with open(caminho, "rb") as f:
+            f.seek(ini)
+            falta = fim - ini + 1
+            while falta > 0 and (bloco := f.read(min(65536, falta))):
+                try:
+                    self.wfile.write(bloco)
+                except ConnectionError:
+                    return
+                falta -= len(bloco)
+
     def end_headers(self):
+        self.send_header("Accept-Ranges", "bytes")
         self.send_header("Cache-Control", "no-cache")
         super().end_headers()
 
