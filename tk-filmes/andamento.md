@@ -21,7 +21,7 @@ A publicação da TK passou pra Post for Me (Instagram + TikTok). V10 saiu em 03
 - 2026-10-29 · Reels "Um dia na TK" (b-roll, 16 s; composição `UmDia`, cortes em `videos/remotion/scripts/cortar-dia.ps1`) e legenda no Drive (raiz) pra aprovação.
 - 2026-10-30 · Quadro "Bastidor TK" (`quadros/bastidor/`): 4 reels (Start e Anna Líbya, nos formatos "Sem direção × Com direção" e "Pós-produção × Resultado final") + legendas na raiz do Drive, esperando aprovação e autorização dos clientes.
 - 2026-12-12 · Calculadora de orçamento (`calculadora/`): 3 serviços com barras, desconto por quantidade, pedido mínimo, faixa de preço, pedido pelo WhatsApp e painel de preços. Só no computador por enquanto.
-- 2026-12-12 · Página do link da bio (`bio/`), primeira versão: topo com a foto da Talyta, 4 botões (orçamento, trabalhos, quem somos, WhatsApp) com o K da marca atrás do vidro e luz girando no toque, Quem somos, dúvidas e convite. Abre com `python bio/servidor.py` (http://localhost:8125). Só no computador por enquanto, esperando aprovação.
+- 2026-12-12 · Página do link da bio (`bio/`), segunda versão, refinada: topo com a foto da Talyta, 4 botões (orçamento, trabalhos, quem somos, WhatsApp) com o K da marca atrás do vidro e luz girando no toque, Quem somos, dúvidas e convite. Abre com `python bio/servidor.py` (http://localhost:8125). Só no computador por enquanto, esperando aprovação.
 
 ## Em aberto
 - Página da bio: completar o Quem somos (como a Talyta começou e anos de trabalho), link do TikTok no rodapé e publicar junto com a calculadora e o portfólio. (2026-12-12)
