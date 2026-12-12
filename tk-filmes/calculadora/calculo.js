@@ -5,23 +5,23 @@
 export const TRILHAS = {
   avulso: {
     nome: 'Conteúdo avulso',
-    resumo: 'Vídeos e artes por quantidade, sem contrato mensal.',
+    resumo: 'Vídeos e artes por quantidade.',
     controles: [
       { id: 'videos', tipo: 'barra', rotulo: 'Vídeos para Reels ou TikTok', min: 0, max: 20, passo: 1, un: ['vídeo', 'vídeos'] },
       { id: 'artes', tipo: 'barra', rotulo: 'Artes ou carrosséis', min: 0, max: 20, passo: 1, un: ['arte', 'artes'] },
-      { id: 'gravar', tipo: 'escolha', rotulo: 'Precisa de gravação presencial?', opcoes: ['Não, eu envio os arquivos', 'Sim, gravar no local'] },
+      { id: 'gravar', tipo: 'escolha', rotulo: 'Precisa de gravação presencial?', opcoes: ['Não, eu envio os arquivos', 'Sim, no local'] },
       { id: 'horas', tipo: 'barra', rotulo: 'Horas de gravação no local', min: 1, max: 12, passo: 1, un: ['hora', 'horas'], so: (e) => !!e.gravar },
-      { id: 'local', tipo: 'texto', rotulo: 'Onde vai ser a gravação?', ajuda: 'Cidade ou bairro. A taxa de locomoção depende do local.', so: (e) => !!e.gravar },
+      { id: 'local', tipo: 'texto', rotulo: 'Onde vai ser a gravação?', ajuda: 'Cidade ou bairro', so: (e) => !!e.gravar },
     ],
   },
   evento: {
     nome: 'Cobertura de evento',
-    resumo: 'Story Maker ao vivo, vídeo para o feed ou os dois.',
+    resumo: 'Story Maker, vídeo para o feed ou os dois.',
     controles: [
       { id: 'servico', tipo: 'escolha', rotulo: 'O que você precisa no evento?', semPadrao: true, opcoes: [
-        ['Só vídeo para o feed', 'Gravação do evento e vídeo editado com trilha, cortes e tratamento de cor. Fica no seu perfil depois que o evento passa.'],
-        ['Só Story Maker', 'Stories gravados e publicados ao vivo no seu perfil, durante o evento. Quem não foi acompanha em tempo real.'],
-        ['Os dois serviços', 'Stories ao vivo durante o evento e vídeo editado para o feed.'],
+        ['Só vídeo para o feed', 'Vídeo editado, que fica no seu perfil depois do evento.'],
+        ['Só Story Maker', 'Stories gravados e postados ao vivo, durante o evento.'],
+        ['Os dois serviços', 'Stories ao vivo e vídeo editado para o feed.'],
       ] },
       { id: 'horas', tipo: 'barra', rotulo: 'Duração da cobertura', min: 2, max: 12, passo: 1, un: ['hora', 'horas'] },
       { id: 'videos', tipo: 'barra', rotulo: 'Vídeos para o feed', min: 1, max: 10, passo: 1, un: ['vídeo', 'vídeos'], so: (e) => e.servico === 0 || e.servico === 2 },
@@ -30,7 +30,7 @@ export const TRILHAS = {
   },
   mensal: {
     nome: 'Gestão mensal',
-    resumo: 'Seu Instagram com conteúdo todo mês, do planejamento à postagem.',
+    resumo: 'Conteúdo todo mês no seu Instagram.',
     porMes: true,
     controles: [
       { id: 'videos', tipo: 'barra', rotulo: 'Vídeos por mês', min: 4, max: 30, passo: 2, un: ['vídeo', 'vídeos'] },
