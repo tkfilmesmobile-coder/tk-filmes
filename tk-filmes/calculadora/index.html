@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Calculadora de orçamento · TK Filmes</title>
+<meta name="description" content="Escolha o serviço, arraste as barras e veja na hora a média de valor.">
+<meta name="robots" content="noindex"><!-- protótipo: tirar quando for pro ar -->
+<meta name="theme-color" content="#1C130F">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@200;300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  /* mesmas cores e letra do site novo (site-prototipo-dez) */
+  :root { --noite: #1C130F; --fundo2: #261A14; --caramelo: #CD9365; --claro: #E3B48C; --off: #FAF6F3; --bege: #C4AE98; --verde: #A9D6A0;
+    --fio: rgba(227,180,140,.22); --alca: 34px; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { background: var(--noite); color: var(--off); font-family: Montserrat, system-ui, sans-serif; -webkit-font-smoothing: antialiased; -webkit-text-size-adjust: 100%; }
+  body { min-height: 100vh; min-height: 100dvh; background: radial-gradient(ellipse 90% 60% at 70% 0%, #33221a 0%, rgba(28,19,15,0) 70%) no-repeat; }
+  button, input { font: inherit; color: inherit; }
+  button { background: none; border: 0; cursor: pointer; }
+  a { color: inherit; }
+  :focus-visible { outline: 2px solid var(--claro); outline-offset: 4px; border-radius: 4px; }
+  [hidden] { display: none !important; }
+
+  .topo { display: flex; justify-content: space-between; align-items: center; gap: 20px; max-width: 1120px; margin: 0 auto; padding: 22px 24px; min-height: 100px; }
+  .topo img { height: 56px; width: auto; display: block; }
+  .voltar { font-size: 14px; font-weight: 500; color: var(--bege); padding: 12px 0; text-align: right; }
+  .voltar:hover { color: var(--off); }
+  main { max-width: 1120px; margin: 0 auto; padding: 4vh 24px 80px; }
+  h1, h2 { font-weight: 200; text-transform: uppercase; letter-spacing: .05em; line-height: 1.12; text-wrap: balance; }
+  h1:focus { outline: none; }
+  h1 { font-size: clamp(32px, 5.4vw, 64px); }
+  h1 b { font-weight: 500; color: var(--caramelo); }
+  .apoio { margin-top: 18px; font-size: 16px; line-height: 1.65; color: var(--bege); max-width: 46ch; }
+
+  /* etapa 1: os três serviços */
+  .trilhas { margin-top: clamp(36px, 7vh, 72px); border-top: 1px solid var(--fio); }
+  .trilhas button { display: grid; grid-template-columns: 1fr auto; gap: 6px 24px; align-items: center; width: 100%; text-align: left; padding: 28px 0; border-bottom: 1px solid var(--fio); transition: padding .35s cubic-bezier(.2,.8,.2,1), background .35s; }
+  .trilhas .nome { font-size: clamp(21px, 2.8vw, 32px); font-weight: 300; line-height: 1.2; }
+  .trilhas .resumo { font-size: 15px; line-height: 1.5; color: var(--bege); grid-column: 1; }
+  .trilhas svg { grid-column: 2; grid-row: 1 / 3; color: var(--caramelo); transition: transform .35s cubic-bezier(.2,.8,.2,1); }
+  @media (hover: hover) { .trilhas button:hover { padding-left: 20px; padding-right: 20px; background: rgba(227,180,140,.06); } .trilhas button:hover svg { transform: translateX(6px); } }
+
+  /* etapa 2: as barras */
+  .ajuste { display: grid; gap: 0 72px; }
+  .ajuste h1 { font-size: clamp(28px, 4vw, 46px); }
+  .controle { padding: 34px 0 30px; border-bottom: 1px solid var(--fio); }
+  .controle:last-child { border-bottom: 0; }
+  .controle .rot { display: block; font-size: 16px; font-weight: 500; line-height: 1.4; }
+  .controle.entra { animation: entra .45s cubic-bezier(.2,.8,.2,1); }
+  @keyframes entra { from { opacity: 0; transform: translateY(-10px); } }
+
+  /* a barra imita a régua do anel de foco: riscos finos e um marcador que corre sobre eles */
+  .visor { height: 76px; margin: 14px calc(var(--alca) / 2) 0; position: relative; user-select: none; -webkit-user-select: none; }
+  .visor .num { position: absolute; bottom: 0; white-space: nowrap; display: flex; align-items: baseline; gap: 8px; }
+  .visor b { font-size: 66px; font-weight: 200; line-height: 1; font-variant-numeric: tabular-nums; letter-spacing: -.02em; }
+  .visor i { font-style: normal; font-size: 15px; color: var(--bege); }
+  .regua { position: relative; height: 56px; }
+  .riscos { position: absolute; inset: 0 calc(var(--alca) / 2); display: flex; justify-content: space-between; align-items: center; pointer-events: none; }
+  .riscos s { width: 1px; margin: 0 -.5px; height: 14px; background: rgba(250,246,243,.3); transition: height .2s, background .2s; }
+  .riscos s.on { background: var(--caramelo); height: 24px; }
+  .regua input { position: absolute; inset: 0; width: 100%; height: 100%; appearance: none; -webkit-appearance: none; background: none; cursor: grab; touch-action: pan-y; }
+  .regua input:active { cursor: grabbing; }
+  .regua input::-webkit-slider-runnable-track { height: 56px; background: none; }
+  .regua input::-moz-range-track { height: 56px; background: none; }
+  .regua input::-webkit-slider-thumb { -webkit-appearance: none; width: var(--alca); height: 56px; background: linear-gradient(var(--off), var(--off)) center / 2px 100% no-repeat, radial-gradient(circle at center, var(--caramelo) 0 12px, rgba(205,147,101,.22) 12.5px 17px, transparent 17.5px); }
+  .regua input::-moz-range-thumb { border: 0; border-radius: 0; width: var(--alca); height: 56px; background: linear-gradient(var(--off), var(--off)) center / 2px 100% no-repeat, radial-gradient(circle at center, var(--caramelo) 0 12px, rgba(205,147,101,.22) 12.5px 17px, transparent 17.5px); }
+  .regua input:focus-visible { outline-offset: 2px; }
+  .pontas { display: flex; justify-content: space-between; margin: 2px calc(var(--alca) / 2) 0; font-size: 13px; color: var(--bege); font-variant-numeric: tabular-nums; }
+  .quase { font-size: 14px; color: var(--verde); line-height: 1.5; margin-top: 12px; }
+
+  .opcoes { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 18px; }
+  .opcoes label { position: relative; cursor: pointer; }
+  .opcoes input { position: absolute; inset: 0; opacity: 0; cursor: pointer; }
+  .opcoes span { display: flex; align-items: center; justify-content: center; text-align: center; min-height: 60px; height: 100%; padding: 12px 14px; font-size: 15px; line-height: 1.35; border: 1px solid var(--fio); border-radius: 10px; color: var(--bege); transition: background .2s, color .2s, border-color .2s; }
+  .opcoes input:checked + span { background: var(--caramelo); border-color: var(--caramelo); color: var(--noite); font-weight: 600; }
+  .opcoes input:focus-visible + span { outline: 2px solid var(--claro); outline-offset: 3px; }
+
+  /* o pedido: preso embaixo no celular, ao lado no computador */
+  .pedido { position: fixed; left: 0; right: 0; bottom: 0; z-index: 5; background: var(--fundo2); border-top: 1px solid var(--fio); padding: 14px 20px calc(14px + env(safe-area-inset-bottom)); }
+  .pedido h2, .pedido ul { display: none; }
+  .aviso { font-size: 14px; line-height: 1.45; color: var(--bege); min-height: 20px; margin-bottom: 12px; }
+  .etiqueta { display: inline-block; background: var(--verde); color: #16240f; font-weight: 600; font-size: 14px; line-height: 1.3; padding: 6px 12px; border-radius: 6px; margin-bottom: 10px; animation: entra .4s cubic-bezier(.2,.8,.2,1); }
+  .cta { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 56px; padding: 14px 26px; border-radius: 999px; background: var(--caramelo); color: var(--noite); font-size: 16px; font-weight: 600; text-decoration: none; text-align: center; transition: background .2s; }
+  .cta:hover { background: var(--claro); }
+  .cta:disabled { background: rgba(227,180,140,.14); color: rgba(250,246,243,.6); cursor: not-allowed; }
+  .tela-ajuste { padding-bottom: 190px; }
+  .lista { list-style: none; }
+  .lista li { padding: 13px 0; border-bottom: 1px solid var(--fio); font-size: 16px; line-height: 1.45; }
+
+  @media (min-width: 900px) {
+    .ajuste { grid-template-columns: minmax(0, 1fr) 340px; align-items: start; margin-top: 20px; }
+    .tela-ajuste { padding-bottom: 80px; }
+    .pedido { position: sticky; top: 32px; border: 1px solid var(--fio); border-radius: 14px; padding: 28px; }
+    .pedido h2 { display: block; font-size: 20px; font-weight: 400; text-transform: none; letter-spacing: 0; }
+    .pedido ul { display: block; margin: 10px 0 22px; }
+    .pedido li { font-size: 15px; } .pedido li:last-child { border-bottom: 0; }
+  }
+
+  /* etapa 3: a faixa de preço */
+  .valor { margin-top: 26px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 18px; font-size: clamp(42px, 9vw, 104px); font-weight: 200; line-height: 1.05; letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
+  .valor span { white-space: nowrap; }
+  .valor small { font-size: 18px; font-weight: 400; letter-spacing: 0; color: var(--bege); }
+  .rotulo { font-size: clamp(18px, 2.2vw, 24px); font-weight: 300; line-height: 1.4; text-transform: none; letter-spacing: 0; }
+  .resultado .etiqueta { margin: 20px 0 0; }
+  .partes { display: grid; gap: 40px 72px; margin-top: 44px; }
+  .partes h2 { font-size: 20px; font-weight: 400; text-transform: none; letter-spacing: 0; margin-bottom: 8px; }
+  .fecho p { font-size: 16px; line-height: 1.65; color: var(--bege); max-width: 48ch; }
+  .fecho .cta { margin-top: 24px; }
+  .fecho .ajustar { display: block; width: 100%; min-height: 52px; margin-top: 8px; font-size: 16px; font-weight: 500; color: var(--claro); }
+  .fecho .ajustar:hover { color: var(--off); }
+  @media (min-width: 900px) { .partes { grid-template-columns: 1fr 1fr; } }
+
+  .tela { animation: tela .5s cubic-bezier(.2,.8,.2,1); }
+  @keyframes tela { from { opacity: 0; transform: translateY(16px); } }
+  .tela-ajuste { animation-name: surge; } /* sem deslocar: senão o pedido preso embaixo pula */
+  @keyframes surge { from { opacity: 0; } }
+  @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+</style>
+</head>
+<body>
+<header class="topo">
+  <a href="#" aria-label="Começar de novo"><img src="logo.svg" alt="TK Filmes"></a>
+  <button class="voltar" type="button" hidden>Trocar de serviço</button>
+</header>
+<main id="app"><noscript><p class="apoio">Para calcular, ative o JavaScript do navegador. Se preferir, chame no WhatsApp: (82) 99120-2604.</p></noscript></main>
+
+<script type="module">
+import { TRILHAS, controlesDe, escolhasIniciais, calcular, proximoDesconto, reais, linkWhatsApp } from './calculo.js';
+
+const app = document.getElementById('app'), voltar = document.querySelector('.voltar');
+const escolhas = {}; // guarda o que foi arrastado em cada serviço, pra não perder ao voltar
+let cfg;
+
+const el = (html) => { const t = document.createElement('template'); t.innerHTML = html.trim(); return t.content.firstElementChild; };
+const limpo = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const lista = (itens) => itens.map((i) => `<li>${limpo(i)}</li>`).join('');
+const ir = (h) => { location.hash = h; };
+
+function telaInicio() {
+  const ativas = Object.keys(TRILHAS).filter((t) => cfg[t].ativo);
+  const tela = el(`<section class="tela">
+    <h1 tabindex="-1">Monte seu <b>orçamento</b></h1>
+    <p class="apoio">Escolha o serviço, arraste as barras e veja na hora a média de valor. Sem cadastro.</p>
+    <div class="trilhas">${ativas.map((t) => `<button type="button" data-t="${t}"><span class="nome">${TRILHAS[t].nome}</span><span class="resumo">${TRILHAS[t].resumo}</span>
+      <svg width="30" height="30" viewBox="0 0 30 30" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M4 15h21M17 7l8 8-8 8"/></svg></button>`).join('')}</div>
+  </section>`);
+  tela.querySelectorAll('[data-t]').forEach((b) => b.addEventListener('click', () => ir(b.dataset.t)));
+  return tela;
+}
+
+function barra(c, e, mudou) {
+  const passos = (c.max - c.min) / c.passo;
+  const no = el(`<div class="controle"><label class="rot" for="c-${c.id}">${c.rotulo}</label>
+    <div class="visor" aria-hidden="true"><div class="num"><b></b><i></i></div></div>
+    <div class="regua"><div class="riscos">${'<s></s>'.repeat(passos + 1)}</div>
+      <input id="c-${c.id}" type="range" min="${c.min}" max="${c.max}" step="${c.passo}" value="${e[c.id]}"></div>
+    <div class="pontas" aria-hidden="true"><span>${c.min}</span><span>${c.max}</span></div>
+    <p class="quase" hidden></p></div>`);
+  const input = no.querySelector('input'), num = no.querySelector('.num'), riscos = no.querySelectorAll('s'), quase = no.querySelector('.quase');
+  const pintar = () => {
+    const v = +input.value, pct = ((v - c.min) / (c.max - c.min)) * 100, un = c.un[v === 1 ? 0 : 1];
+    e[c.id] = v;
+    num.querySelector('b').textContent = v; num.querySelector('i').textContent = un;
+    num.style.left = pct + '%'; num.style.transform = `translateX(-${pct}%)`; // acompanha o marcador sem sair da tela
+    riscos.forEach((r, i) => r.classList.toggle('on', i * c.passo + c.min <= v && v > 0));
+    input.setAttribute('aria-valuetext', `${v} ${un}`);
+    // avisa quando falta pouco pro próximo desconto (só em vídeos e artes)
+    const prox = c.id === 'videos' || c.id === 'artes' ? proximoDesconto(cfg, v) : null;
+    const alvo = prox && Math.ceil((prox.acima + 1 - c.min) / c.passo) * c.passo + c.min;
+    const perto = prox && v > 0 && alvo <= c.max && alvo - v <= 3;
+    quase.hidden = !perto;
+    if (perto) quase.textContent = `Com ${alvo} ${c.un[1]}, o desconto nesse item vai a ${prox.pct}%.`;
+  };
+  input.addEventListener('input', () => { pintar(); mudou(); });
+  pintar();
+  return no;
+}
+
+function escolha(c, e, mudou) {
+  const no = el(`<div class="controle"><fieldset style="border:0"><legend class="rot">${limpo(c.rotulo)}</legend>
+    <div class="opcoes">${c.opcoes.map((o, i) => `<label><input type="radio" name="c-${limpo(c.id)}" value="${i}" ${e[c.id] === i ? 'checked' : ''}><span>${o}</span></label>`).join('')}</div></fieldset></div>`);
+  no.addEventListener('change', (ev) => { e[c.id] = +ev.target.value; mudou(); });
+  return no;
+}
+
+function telaAjuste(t) {
+  const e = (escolhas[t] ??= escolhasIniciais(cfg, t));
+  const tela = el(`<section class="tela tela-ajuste"><h1 tabindex="-1">${TRILHAS[t].nome}</h1>
+    <div class="ajuste"><div class="barras"></div>
+      <aside class="pedido" aria-label="Seu pedido"><h2>Seu pedido</h2><ul class="lista"></ul>
+        <div aria-live="polite"><span class="etiqueta" hidden>Desconto de pacote aplicado!</span><p class="aviso"></p></div>
+        <button class="cta" type="button">Ver orçamento</button></aside></div></section>`);
+  const barras = tela.querySelector('.barras'), aviso = tela.querySelector('.aviso'), cta = tela.querySelector('.cta'), etiqueta = tela.querySelector('.etiqueta');
+  const nos = controlesDe(cfg, t).map((c) => ({ c, no: (c.tipo === 'barra' ? barra : escolha)(c, e, () => atualizar(true)) }));
+  barras.append(...nos.map((x) => x.no));
+  function atualizar(tocou) {
+    for (const { c, no } of nos) if (c.so) {
+      const some = !e[c.so];
+      if (no.hidden && !some && tocou) { no.classList.add('entra'); }
+      no.hidden = some;
+    }
+    const r = calcular(cfg, t, e);
+    tela.querySelector('.lista').innerHTML = r.itens.length ? lista(r.itens) : '<li>Nada escolhido ainda.</li>';
+    cta.disabled = !r.liberado;
+    etiqueta.hidden = !r.descontoPct;
+    const texto = r.liberado ? (r.descontoPct ? '' : 'Tudo certo. Já dá para ver a média.')
+      : r.total ? 'Arraste para adicionar mais itens e atingir o pedido mínimo.' : 'Arraste as barras para montar o seu pedido.';
+    if (aviso.textContent !== texto) aviso.textContent = texto;
+    aviso.hidden = !texto;
+  }
+  cta.addEventListener('click', () => ir(`${t}/valor`));
+  atualizar(false);
+  return tela;
+}
+
+function telaValor(t) {
+  const e = escolhas[t], r = e && calcular(cfg, t, e);
+  if (!r?.liberado) { history.replaceState(null, '', '#' + t); return telaAjuste(t); }
+  const faltaVisita = t === 'avulso' && e.gravar;
+  const tela = el(`<section class="tela resultado">
+    <h1 class="rotulo" tabindex="-1">Seu pedido fica, em média, entre</h1>
+    <p class="valor"><span>${reais(r.de)}</span><small>e</small><span>${reais(r.ate)}</span>${r.porMes ? '<small>por mês</small>' : ''}</p>
+    ${r.descontoPct ? '<span class="etiqueta">Desconto de pacote aplicado!</span>' : ''}
+    <div class="partes">
+      <div><h2>${TRILHAS[t].nome}</h2><ul class="lista">${lista(r.itens)}</ul></div>
+      <div class="fecho"><h2>Próximo passo</h2>
+        <p>Esta é uma estimativa. O valor final sai depois de uma conversa rápida sobre data, local e o que você precisa.${faltaVisita ? ' Gravação fora de União dos Palmares soma o deslocamento.' : ''}</p>
+        <a class="cta" target="_blank" rel="noopener" href="${linkWhatsApp(cfg, t, r)}">Enviar pedido no WhatsApp</a>
+        <button class="ajustar" type="button">Ajustar o pedido</button></div>
+    </div></section>`);
+  tela.querySelector('.ajustar').addEventListener('click', () => ir(t));
+  return tela;
+}
+
+let primeira = true;
+function mostrar() {
+  const [t, etapa] = location.hash.slice(1).split('/');
+  const vale = Object.hasOwn(TRILHAS, t) && cfg[t].ativo;
+  app.replaceChildren(!vale ? telaInicio() : etapa === 'valor' ? telaValor(t) : telaAjuste(t));
+  voltar.hidden = !vale;
+  scrollTo(0, 0);
+  if (!primeira) app.querySelector('h1').focus({ preventScroll: true }); // leitor de tela acompanha a troca de etapa
+  primeira = false;
+}
+voltar.addEventListener('click', () => ir(''));
+
+try {
+  const r = await fetch('precos.json', { cache: 'no-cache' });
+  if (!r.ok) throw new Error(r.status);
+  cfg = await r.json();
+  addEventListener('hashchange', mostrar);
+  mostrar();
+} catch (erro) {
+  console.error(erro);
+  app.replaceChildren(el(`<section class="tela"><h1>A calculadora não abriu</h1><p class="apoio">Recarregue a página. Se continuar, peça o orçamento direto no WhatsApp.</p>
+    <p style="margin-top:28px;max-width:360px"><a class="cta" href="https://wa.me/5582991202604?text=Oi,%20Talyta!%20Quero%20um%20or%C3%A7amento.">Pedir no WhatsApp</a></p></section>`));
+}
+</script>
+</body>
+</html>

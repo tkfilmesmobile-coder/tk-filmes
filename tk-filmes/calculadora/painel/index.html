@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Painel de preços · TK Filmes</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#FAF6F3">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  /* fundo claro de propósito: aqui é mesa de trabalho da Talyta, não vitrine pro cliente */
+  :root { --papel: #FAF6F3; --branco: #fff; --tinta: #3E2820; --marrom: #7A5638; --fio: #E4D8CB; --caramelo: #CD9365; --alerta: #8A4B12; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { background: var(--papel); color: var(--tinta); font-family: Montserrat, system-ui, sans-serif; font-size: 16px; -webkit-font-smoothing: antialiased; }
+  button, input { font: inherit; color: inherit; }
+  :focus-visible { outline: 2px solid var(--marrom); outline-offset: 2px; }
+  [hidden] { display: none !important; }
+  .pagina { max-width: 1160px; margin: 0 auto; padding: 32px 20px 140px; display: grid; gap: 28px 56px; }
+  header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px 24px; }
+  h1 { font-size: 30px; font-weight: 500; letter-spacing: -.01em; }
+  header a { color: var(--marrom); font-weight: 500; padding: 10px 0; }
+  h2 { font-size: 19px; font-weight: 600; }
+  section { border-top: 1px solid var(--fio); padding: 24px 0 8px; }
+  section > p { font-size: 15px; line-height: 1.55; color: var(--marrom); margin: 6px 0 0; max-width: 60ch; }
+  .cab { display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+  .linha { display: grid; grid-template-columns: minmax(0, 1fr) 132px; gap: 4px 18px; align-items: center; padding: 11px 0; }
+  .linha label { font-size: 16px; line-height: 1.4; }
+  .linha small { display: block; font-size: 14px; line-height: 1.45; color: var(--marrom); }
+  .conf { grid-column: 1 / -1; font-size: 14px; color: var(--alerta); font-weight: 600; } .conf .texto { font-size: 14px; color: var(--alerta); min-height: 36px; }
+  .campo { display: flex; align-items: center; background: var(--branco); border: 1px solid var(--fio); border-radius: 8px; padding: 0 12px; }
+  .campo:focus-within { border-color: var(--marrom); outline: 2px solid var(--marrom); outline-offset: 1px; }
+  .campo span { color: var(--marrom); font-size: 15px; }
+  .campo input { width: 100%; min-width: 0; min-height: 46px; border: 0; background: none; text-align: right; font-variant-numeric: tabular-nums; font-weight: 500; outline: none; -moz-appearance: textfield; appearance: textfield; }
+  .campo input::-webkit-inner-spin-button, .campo input::-webkit-outer-spin-button { -webkit-appearance: none; margin: 0; }
+  .campo input[type=text] { text-align: left; }
+  .campo.ruim { border-color: #B3261E; }
+
+  .liga { display: inline-flex; align-items: center; gap: 10px; cursor: pointer; min-height: 44px; font-size: 15px; font-weight: 500; white-space: nowrap; }
+  .liga input { appearance: none; -webkit-appearance: none; width: 46px; height: 28px; border-radius: 14px; background: #CDBFAF; position: relative; transition: background .2s; cursor: pointer; flex: none; }
+  .liga input::after { content: ''; position: absolute; left: 3px; top: 3px; width: 22px; height: 22px; border-radius: 50%; background: #fff; transition: transform .2s; }
+  .liga input:checked { background: var(--marrom); }
+  .liga input:checked::after { transform: translateX(18px); }
+
+  .extra { border: 1px solid var(--fio); border-radius: 12px; padding: 16px; margin-top: 14px; background: rgba(255,255,255,.5); }
+  .extra .duo { display: grid; grid-template-columns: minmax(0, 1fr) 132px; gap: 10px; }
+  .extra .duo label { font-size: 14px; color: var(--marrom); display: block; margin-bottom: 4px; }
+  .onde { display: flex; flex-wrap: wrap; gap: 2px 20px; margin-top: 10px; }
+  .onde label { display: inline-flex; gap: 8px; align-items: center; min-height: 40px; font-size: 15px; cursor: pointer; }
+  .onde input { width: 19px; height: 19px; accent-color: var(--marrom); }
+  .pe { display: flex; justify-content: space-between; align-items: center; margin-top: 4px; }
+  .texto { background: none; border: 0; cursor: pointer; color: var(--marrom); font-weight: 600; min-height: 44px; font-size: 15px; text-decoration: underline; text-underline-offset: 4px; }
+
+  .exemplos { background: var(--branco); border: 1px solid var(--fio); border-radius: 14px; padding: 22px; }
+  .exemplos p { font-size: 15px; line-height: 1.5; color: var(--marrom); margin-top: 6px; }
+  .exemplos dl { margin-top: 12px; }
+  .exemplos dl div { padding: 12px 0; border-top: 1px solid var(--fio); }
+  .exemplos dt { font-size: 15px; line-height: 1.4; }
+  .exemplos dd { font-size: 18px; font-weight: 600; font-variant-numeric: tabular-nums; margin-top: 3px; }
+  .exemplos dd s { display: inline-block; font-size: 15px; font-weight: 400; color: var(--marrom); margin-right: 6px; }
+  .exemplos dd em { font-style: normal; font-weight: 500; font-size: 14px; color: var(--marrom); }
+
+  .barra { position: fixed; left: 0; right: 0; bottom: 0; background: var(--tinta); color: var(--papel); z-index: 3; }
+  .barra div { max-width: 1160px; margin: 0 auto; padding: 14px 20px calc(14px + env(safe-area-inset-bottom)); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px 20px; }
+  .barra p { font-size: 15px; line-height: 1.45; flex: 1 1 240px; }
+  .barra button { min-height: 48px; padding: 0 26px; border-radius: 999px; border: 0; cursor: pointer; background: var(--caramelo); color: #2B1A14; font-weight: 600; }
+  .barra button:disabled { background: rgba(250,246,243,.18); color: rgba(250,246,243,.7); cursor: default; }
+  .barra :focus-visible { outline-color: #fff; }
+  @media (min-width: 960px) { .pagina { grid-template-columns: minmax(0, 1fr) 380px; align-items: start; } header { grid-column: 1 / -1; } .exemplos { position: sticky; top: 24px; } }
+  @media (max-width: 520px) { .extra .duo { grid-template-columns: 1fr; } }
+  @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+</head>
+<body>
+<div class="pagina">
+  <header><h1>Painel de preços</h1><a href="../" target="_blank">Abrir a calculadora</a></header>
+  <form id="form" novalidate></form>
+  <aside class="exemplos"><h2>Como fica para o cliente</h2><p>Muda enquanto você digita. O valor riscado é o que está salvo.</p><dl id="exemplos"></dl></aside>
+</div>
+<div class="barra"><div><p id="estado" role="status">Nada mudou.</p><button id="salvar" type="button" disabled>Salvar preços</button></div></div>
+
+<script type="module">
+import { TRILHAS, calcular, escolhasIniciais, reais } from '../calculo.js';
+
+const form = document.getElementById('form'), estado = document.getElementById('estado'), salvar = document.getElementById('salvar');
+let cfg, salvo;
+
+// [título, texto, chave do liga/desliga, campos: [caminho, nome, explicação, unidade]]
+const SECOES = [
+  ['Hora técnica', 'Vale para gravação avulsa e para evento.', null, [
+    ['captacao.hora', 'Hora de gravação', 'Também é o preço de cada hora depois da quarta.', 'R$'],
+    ['captacao.diaria4h', 'Diária de 4 horas', 'A conta usa a diária quando ela sai mais barata que hora por hora.', 'R$']]],
+  ['Conteúdo avulso', '', 'avulso', [
+    ['avulso.video', 'Cada vídeo', 'Edição. A gravação soma à parte.', 'R$'],
+    ['avulso.arte', 'Cada arte ou carrossel', '', 'R$']]],
+  ['Cobertura de evento', '', 'evento', [
+    ['evento.video', 'Cada vídeo editado na hora', '', 'R$'],
+    ['evento.deslocamento', 'Taxa de deslocamento', 'Soma quando o evento é em outra cidade.', 'R$']]],
+  ['Gestão mensal', '', 'mensal', [
+    ['mensal.video', 'Cada vídeo do mês', '', 'R$'],
+    ['mensal.arte', 'Cada arte ou carrossel do mês', '', 'R$'],
+    ['mensal.diaria', 'Cada visita para gravar', '', 'R$'],
+    ['mensal.gestao', 'Taxa fixa de gestão', 'Planejamento, legendas e postagem. Com zero, não cobra à parte.', 'R$']]],
+  ['Desconto de pacote', 'Vale para vídeos e artes, cada um pela sua quantidade. Hora, visita e deslocamento não têm desconto.', null, [
+    ['descontos.0.acima', 'Primeiro desconto: acima de', '', 'un.'],
+    ['descontos.0.pct', 'Desconto', '', '%'],
+    ['descontos.1.acima', 'Segundo desconto: acima de', '', 'un.'],
+    ['descontos.1.pct', 'Desconto', '', '%']]],
+  ['Regras do orçamento', '', null, [
+    ['minimo', 'Pedido mínimo', 'Abaixo disso o botão "Ver orçamento" fica travado.', 'R$'],
+    ['faixa.menos', 'A faixa começa abaixo do valor em', '', '%'],
+    ['faixa.mais', 'E termina acima em', '', '%']]],
+];
+const EXEMPLOS = [
+  ['avulso', '4 vídeos, cliente envia os arquivos', { videos: 4 }],
+  ['avulso', '10 vídeos com 4 horas de gravação', { videos: 10, gravar: 1, horas: 4 }],
+  ['evento', 'Evento de 2 horas com 1 vídeo', { horas: 2, videos: 1 }],
+  ['evento', 'Casamento fora, 6 horas, 7 vídeos', { horas: 6, videos: 7, fora: 1 }],
+  ['mensal', 'Mês com 4 vídeos, 4 artes, 1 visita', { videos: 4, artes: 4, diarias: 1 }],
+  ['mensal', 'Mês com 12 vídeos, 8 artes, 2 visitas', { videos: 12, artes: 8, diarias: 2 }],
+];
+
+const ler = (o, c) => c.split('.').reduce((x, k) => x[k], o);
+const gravar = (o, c, v) => { const k = c.split('.'), fim = k.pop(); k.reduce((x, y) => x[y], o)[fim] = v; };
+const limpo = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const campo = (id, valor, un, confere) => `<div class="campo"><span>${un}</span><input id="${id}" data-c="${confere}" type="number" inputmode="decimal" min="0" step="any" value="${valor}"></div>`;
+
+// valor que eu estimei, sem orçamento antigo pra comparar: fica marcado até a Talyta mudar ou confirmar
+const provisorio = (c) => (cfg.confirmar.includes(c) ? `<p class="conf">Valor provisório. <button class="texto" type="button" data-certo="${c}">Está certo</button></p>` : '');
+
+function montar() {
+  form.innerHTML = SECOES.map(([titulo, texto, liga, campos]) => `<section><div class="cab"><h2>${titulo}</h2>${liga ? `<label class="liga"><input type="checkbox" role="switch" data-liga="${liga}.ativo" ${cfg[liga].ativo ? 'checked' : ''}><span></span></label>` : ''}</div>${texto ? `<p>${texto}</p>` : ''}
+    ${campos.map(([c, nome, ajuda, un]) => `<div class="linha"><label for="${c}">${nome}${ajuda ? `<small>${ajuda}</small>` : ''}</label>${campo(c, ler(cfg, c), un, c)}${provisorio(c)}</div>`).join('')}</section>`).join('')
+  + `<section><h2>Serviços extras</h2><p>Cada extra ligado vira uma pergunta de sim ou não na calculadora e soma um valor fixo.</p><div id="extras"></div><button class="texto" type="button" id="novo">Adicionar serviço extra</button></section>`;
+  document.getElementById('extras').innerHTML = cfg.extras.map((x, i) => `<div class="extra">
+    <div class="duo"><div><label for="x${i}n">Nome que o cliente vê</label><div class="campo"><input id="x${i}n" type="text" maxlength="60" data-nome="${i}" value="${limpo(x.nome)}"></div></div>
+      <div><label for="x${i}p">Preço</label>${campo(`x${i}p`, x.preco, 'R$', `extras.${i}.preco`)}</div></div>
+    ${provisorio('extras.' + x.id)}
+    <div class="onde" role="group" aria-label="Onde aparece">${Object.keys(TRILHAS).map((t) => `<label><input type="checkbox" data-onde="${i}" value="${t}" ${x.trilhas.includes(t) ? 'checked' : ''}>${TRILHAS[t].nome}</label>`).join('')}</div>
+    <div class="pe"><label class="liga"><input type="checkbox" role="switch" data-liga="extras.${i}.ativo" ${x.ativo ? 'checked' : ''}><span></span></label><button class="texto" type="button" data-tira="${i}">Excluir</button></div></div>`).join('');
+  document.getElementById('novo').onclick = () => {
+    cfg.extras.push({ id: 'x' + Date.now().toString(36), nome: '', preco: 0, trilhas: ['avulso'], ativo: false });
+    montar(); document.getElementById(`x${cfg.extras.length - 1}n`).focus();
+  };
+  form.querySelectorAll('[data-certo]').forEach((b) => { b.onclick = () => { cfg.confirmar = cfg.confirmar.filter((x) => x !== b.dataset.certo); b.parentElement.remove(); conferir(); }; });
+  form.querySelectorAll('[data-tira]').forEach((b) => { b.onclick = () => { cfg.extras.splice(+b.dataset.tira, 1); montar(); }; });
+  conferir();
+}
+
+form.addEventListener('submit', (ev) => ev.preventDefault());
+form.addEventListener('input', ({ target: t }) => {
+  const { c, liga, nome, onde } = t.dataset;
+  if (c) {
+    const v = t.value === '' ? NaN : +t.value;
+    gravar(cfg, c, v);
+    // mexeu no valor provisório: deixa de ser provisório
+    const chave = c.startsWith('extras.') ? 'extras.' + cfg.extras[+c.split('.')[1]].id : c;
+    cfg.confirmar = cfg.confirmar.filter((x) => x !== chave);
+  }
+  if (liga) gravar(cfg, liga, t.checked);
+  if (nome) cfg.extras[+nome].nome = t.value;
+  if (onde) { const x = cfg.extras[+onde]; x.trilhas = t.checked ? [...x.trilhas, t.value] : x.trilhas.filter((y) => y !== t.value); }
+  conferir();
+});
+
+// devolve o primeiro problema que impede salvar, em português
+function problema() {
+  let ruim = null;
+  form.querySelectorAll('input[data-c]').forEach((i) => {
+    const v = ler(cfg, i.dataset.c), pct = i.dataset.c.endsWith('pct') || i.dataset.c.startsWith('faixa');
+    const erro = !(v >= 0) || (pct && v > 90);
+    i.parentElement.classList.toggle('ruim', erro); i.setAttribute('aria-invalid', erro);
+    if (erro) ruim ??= 'Tem campo vazio ou com valor fora do normal, marcado em vermelho.';
+  });
+  if (ruim) return ruim;
+  const [a, b] = cfg.descontos;
+  if (b.acima <= a.acima || b.pct < a.pct) return 'O segundo desconto precisa começar em uma quantidade maior e ser igual ou maior que o primeiro.';
+  for (const x of cfg.extras) {
+    if (!x.nome.trim()) return 'Dê um nome ao serviço extra.';
+    if (x.ativo && !x.trilhas.length) return `Escolha onde "${x.nome}" aparece.`;
+  }
+  if (!Object.keys(TRILHAS).some((t) => cfg[t].ativo)) return 'Deixe pelo menos um serviço ligado.';
+  // desconto grande demais faz 9 vídeos custarem menos que 8
+  for (const d of cfg.descontos) {
+    const antes = calcular({ ...cfg, extras: [] }, 'avulso', { videos: d.acima, artes: 0, gravar: 0 }).total;
+    const depois = calcular({ ...cfg, extras: [] }, 'avulso', { videos: d.acima + 1, artes: 0, gravar: 0 }).total;
+    if (depois < antes) return `Com esse desconto, ${d.acima + 1} vídeos saem mais baratos que ${d.acima}. Diminua a porcentagem.`;
+  }
+  return null;
+}
+
+function conferir() {
+  form.querySelectorAll('.liga').forEach((l) => { l.lastElementChild.textContent = l.firstElementChild.checked ? 'Ligado' : 'Desligado'; });
+  const erro = problema(), mudou = JSON.stringify(cfg) !== JSON.stringify(salvo);
+  salvar.disabled = !!erro || !mudou;
+  estado.textContent = erro || (mudou ? 'Você tem mudanças que ainda não foram salvas.' : 'Nada mudou.');
+  if (erro?.startsWith('Tem campo')) return;
+  const faixa = (r) => (r.liberado ? `${reais(r.de)} a ${reais(r.ate)}${r.porMes ? ' por mês' : ''}` : 'Abaixo do mínimo');
+  document.getElementById('exemplos').innerHTML = EXEMPLOS.map(([t, nome, e]) => {
+    const x = (c) => faixa(calcular(c, t, { ...escolhasIniciais(c, t), ...e }));
+    const antes = x(salvo), agora = x(cfg);
+    return `<div><dt>${nome}</dt><dd>${cfg[t].ativo ? `${antes !== agora ? `<s>${antes}</s>` : ''}${agora}` : '<em>Serviço desligado</em>'}</dd></div>`;
+  }).join('');
+}
+
+salvar.addEventListener('click', async () => {
+  salvar.disabled = true; estado.textContent = 'Salvando…';
+  const enviado = structuredClone(cfg);
+  try {
+    const r = await fetch('/salvar', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(enviado) });
+    const { mensagem } = await r.json();
+    if (!r.ok) { conferir(); estado.textContent = mensagem; return; }
+    salvo = enviado;
+    const foco = document.activeElement?.id;
+    montar(); if (foco) document.getElementById(foco)?.focus();
+    if (salvar.disabled) estado.textContent = 'Preços salvos. A calculadora já usa os novos valores.';
+  } catch {
+    conferir(); estado.textContent = 'Não salvou: o servidor não respondeu. Suas mudanças continuam aqui na tela; tente de novo.';
+  }
+});
+addEventListener('beforeunload', (e) => { if (cfg && JSON.stringify(cfg) !== JSON.stringify(salvo)) e.preventDefault(); });
+
+try {
+  const r = await fetch('../precos.json', { cache: 'no-store' });
+  if (!r.ok) throw new Error(r.status);
+  salvo = await r.json(); cfg = structuredClone(salvo); montar();
+} catch (e) { console.error(e); estado.textContent = 'Não consegui ler os preços. Recarregue a página.'; }
+</script>
+</body>
+</html>

@@ -20,6 +20,7 @@ A publicação da TK passou pra Post for Me (Instagram + TikTok). V10 saiu em 03
 - 2026-10-28 · Site: tema marrom, abertura com a Talyta recortada e o K atrás, retrato do "Quem dirige" que olha pro mouse em 4 direções (detalhes no `site/LEIA-ME.md`).
 - 2026-10-29 · Reels "Um dia na TK" (b-roll, 16 s; composição `UmDia`, cortes em `videos/remotion/scripts/cortar-dia.ps1`) e legenda no Drive (raiz) pra aprovação.
 - 2026-10-30 · Quadro "Bastidor TK" (`quadros/bastidor/`): 4 reels (Start e Anna Líbya, nos formatos "Sem direção × Com direção" e "Pós-produção × Resultado final") + legendas na raiz do Drive, esperando aprovação e autorização dos clientes.
+- 2026-12-12 · Calculadora de orçamento (`calculadora/`): 3 serviços com barras, desconto por quantidade, pedido mínimo, faixa de preço, pedido pelo WhatsApp e painel de preços. Só no computador por enquanto.
 
 ## Em aberto
 - Republicar o reels "Voltei" (sugestão: sex 16/10, 14h).

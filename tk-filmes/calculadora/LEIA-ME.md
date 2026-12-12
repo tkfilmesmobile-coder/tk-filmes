@@ -1,0 +1,45 @@
+# Calculadora de orçamento da TK
+
+O cliente escolhe o serviço, arrasta as barras e vê uma faixa de preço, sem precisar chamar a Talyta.
+No fim, um botão abre o WhatsApp com o pedido já escrito. Projeto da Talyta, feito em 12/12/2026.
+
+**Abrir neste computador:** dois cliques em `abrir.cmd`. A calculadora abre em http://localhost:8124 e o painel em http://localhost:8124/painel/.
+
+## Arquivos
+
+| arquivo | o que é |
+|---|---|
+| `index.html` | a página do cliente |
+| `painel/index.html` | a página da Talyta, pra mudar preços e ligar ou desligar serviços |
+| `precos.json` | todos os preços, descontos e regras |
+| `calculo.js` | a conta e as barras de cada serviço (mínimo, máximo, passo) |
+| `testes.mjs` | confere a conta: `node testes.mjs` |
+| `servidor.py` | abre tudo no computador e salva o que o painel muda |
+
+## Como a conta é feita
+
+- Horas: até 4, vale o menor entre hora a hora e a diária; depois da quarta, soma por hora.
+- Desconto: 5% acima de 8 e 10% acima de 15, separado pra vídeos e pra artes. Hora, visita e deslocamento não têm desconto.
+- O botão "Ver orçamento" só abre com R$ 250 ou mais.
+- A faixa vai de 5% abaixo a 10% acima do valor, arredondada pra dezena.
+
+## De onde vieram os preços iniciais
+
+| preço | base |
+|---|---|
+| vídeo avulso R$ 100, hora R$ 100, diária de 4 horas R$ 300 | valor normal nos orçamentos da Alexia (11/2026) e do casamento da Cris (12/2026) |
+| mensal: vídeo R$ 60, visita R$ 100 | chega perto dos planos da AM Moda Praia (R$ 400, R$ 600 e R$ 800) |
+| artes (R$ 50 avulsa, R$ 30 no mês), deslocamento R$ 50, urgência R$ 100 | **estimativa, sem orçamento antigo pra comparar.** O painel marca como "Valor provisório" |
+
+## Pra pôr no ar
+
+O plano do site é o Cloudflare (`_contexto/agora.md`). Falta:
+
+1. Confirmar os valores provisórios.
+2. **Login do painel.** Hoje ele só funciona dentro do computador, então não tem senha. No ar, sugestão: Cloudflare Access na pasta
+   `/painel` e no endereço `/salvar` (entra só o email da Talyta, com código), e os preços guardados no Cloudflare KV.
+   Nunca pôr senha dentro da página: qualquer pessoa consegue ler. Nunca publicar o `/salvar` sem esse login.
+3. Não publicar `servidor.py`, `testes.mjs`, `package.json`, `abrir.cmd` nem este arquivo.
+4. Tirar a linha `noindex` do `index.html` e ligar a calculadora ao site novo e à bio.
+
+O `precos.json` fica legível pra quem souber procurar: o preço de cada item não é segredo, só não aparece na tela.
