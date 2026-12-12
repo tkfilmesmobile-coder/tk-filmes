@@ -29,7 +29,7 @@ export const TRILHAS = {
     porMes: true,
     controles: [
       { id: 'videos', tipo: 'barra', rotulo: 'Vídeos por mês', min: 4, max: 30, passo: 2, un: ['vídeo', 'vídeos'] },
-      { id: 'artes', tipo: 'barra', rotulo: 'Artes ou carrosséis por mês', min: 4, max: 30, passo: 2, un: ['arte', 'artes'] },
+      { id: 'artes', tipo: 'barra', rotulo: 'Artes ou carrosséis por mês', min: 0, max: 30, passo: 2, un: ['arte', 'artes'] },
       { id: 'diarias', tipo: 'barra', rotulo: 'Visitas para gravar no mês', min: 0, max: 4, passo: 1, un: ['visita', 'visitas'] },
     ],
   },
