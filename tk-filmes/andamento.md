@@ -24,7 +24,7 @@ A publicação da TK passou pra Post for Me (Instagram + TikTok). V10 saiu em 03
 - 2026-12-12 · Página do link da bio (`bio/`), terceira versão: título na frente da foto da Talyta, 4 botões grandes com imagem atrás (orçamento, trabalhos, quem somos, WhatsApp) sobre a foto e todos na primeira tela, luz girando no toque, Quem somos, dúvidas e convite. Ajustada no mesmo dia: frase do topo em Montserrat com complemento, botões menores com sombra, brilho sutil, fotos novas em tamanho maior e fundo marrom contínuo. Abre com `python bio/servidor.py` (http://localhost:8125). Aprovada em 12/12; pacote pronto pra Cloudflare (`bio/publicar.py`, zip no Drive em `TK FILMES/SITE`).
 
 ## Em aberto
-- Página da bio: link do TikTok no rodapé; a Talyta enviar o zip na Cloudflare; ampliar o portfólio (hoje 8 de 33 vídeos) conforme as autorizações, em `LIBERADOS` no `bio/publicar.py`. (2026-12-12)
+- Página da bio: link do TikTok no rodapé; ligar tkfilme.com.br no projeto `black-frog-db5f` da Cloudflare (o site já está no endereço provisório); ampliar o portfólio (hoje 8 de 33 vídeos) conforme as autorizações, em `LIBERADOS` no `bio/publicar.py`. (2026-12-12)
 - Republicar o reels "Voltei" (sugestão: sex 16/10, 14h).
 - Gravar os 6 vídeos: 13, 15, 20, 22, 27 e 29/10 (roteiros de 15 a 29 ainda sem o "ok").
 - Trocar os exemplos de iniciante nas legendas de 09, 12 e 21/10 e reler todas pelo DNA.

@@ -5,7 +5,7 @@
 
 | o quê | onde mora (serviço) | endereço | quem acessa e como | observações |
 |---|---|---|---|---|
-| domínio | Registro.br | tkfilme.com.br | Talyta | registrado; nameservers já na Cloudflare (ruben e eloise, conferido em 2026-12-12); sem site no ar. O site sai por envio de zip no Cloudflare Pages (`tk-filmes/bio/publicar.py` monta) |
+| domínio | Registro.br | tkfilme.com.br | Talyta | registrado; nameservers já na Cloudflare (ruben e eloise, conferido em 2026-12-12); sem site no ar. Site enviado em 2026-12-12 no projeto `black-frog-db5f` (Cloudflare Workers, https://black-frog-db5f.tkfilmesmobile.workers.dev), falta ligar o domínio. Atualiza por zip em New deployment (`tk-filmes/bio/publicar.py` monta) |
 | email | Gmail | tkfilmesmobile@gmail.com | Talyta | |
 | Instagram | Instagram | @tk.filmes (era @tkfilmesmobile até 2026-09-29) | Talyta | token no `.env` como `TK_FILMES` |
 | arquivos de clientes | Google Drive | conta tkfilmesmobile | Talyta | vídeos, fotos e entregas pesadas ficam aqui, não no git |
