@@ -24,7 +24,7 @@ A publicação da TK passou pra Post for Me (Instagram + TikTok). V10 saiu em 03
 - 2026-12-12 · Página do link da bio (`bio/`), terceira versão: título na frente da foto da Talyta, 4 botões grandes com imagem atrás (orçamento, trabalhos, quem somos, WhatsApp) sobre a foto e todos na primeira tela, luz girando no toque, Quem somos, dúvidas e convite. Ajustada no mesmo dia: frase do topo em Montserrat com complemento, botões menores com sombra, brilho sutil, fotos novas em tamanho maior e fundo marrom contínuo. Abre com `python bio/servidor.py` (http://localhost:8125). Só no computador por enquanto, esperando aprovação.
 
 ## Em aberto
-- Página da bio: completar o Quem somos (como a Talyta começou e anos de trabalho), link do TikTok no rodapé e publicar junto com a calculadora e o portfólio. (2026-12-12)
+- Página da bio: link do TikTok no rodapé e publicar junto com a calculadora e o portfólio. (2026-12-12)
 - Republicar o reels "Voltei" (sugestão: sex 16/10, 14h).
 - Gravar os 6 vídeos: 13, 15, 20, 22, 27 e 29/10 (roteiros de 15 a 29 ainda sem o "ok").
 - Trocar os exemplos de iniciante nas legendas de 09, 12 e 21/10 e reler todas pelo DNA.

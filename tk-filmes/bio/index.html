@@ -23,8 +23,11 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{background:var(--creme);color:var(--marrom);font:400 15.5px/1.7 Montserrat,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 img,svg{display:block}
 a{color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent}
-h1,h2,summary,.frase{font-family:var(--serifa);font-weight:400;letter-spacing:-.012em;color:var(--tinta)}
-h2{font-size:clamp(38px,10.6vw,60px);line-height:1;text-wrap:balance}
+.tit{font:500 1em/1 Montserrat,system-ui,sans-serif;text-transform:uppercase;color:var(--tinta);--c:clamp(2.9px,.88vw,4.6px)}
+.tit b,.tit span{display:block}
+.tit b{font-weight:500;font-size:calc(var(--c)*12.4);letter-spacing:.045em}
+.tit span{font-weight:400;font-size:calc(var(--c)*5.1);letter-spacing:.26em;margin-top:.5em;line-height:1.25;color:var(--medio)}
+.fio-curto{display:block;width:44px;height:1px;margin:26px 0;background:var(--caramelo)}
 .miolo{width:100%;max-width:1180px;margin:0 auto;padding:0 var(--lado)}
 .etiqueta{font-size:11px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;line-height:1.5;color:var(--medio)}
 .k-fio path{fill:none;stroke:var(--caramelo);stroke-width:1.6}
@@ -89,41 +92,58 @@ h1 span{display:block;font-weight:400;font-size:calc(var(--c)*5.5);letter-spacin
 
 /* ---------- quem somos ---------- */
 .quem{position:relative;margin-top:-1px;background:linear-gradient(180deg,#241813,var(--escuro));color:#DCCBBE;padding-top:72px;overflow:hidden}
-.quem .etiqueta{color:var(--claro)}
-.quem h2{margin-top:18px;color:var(--creme)}
-.quem p:not(.etiqueta){margin-top:22px;max-width:44ch}
-.figura{position:relative;margin:56px auto 0;width:min(100%,400px)}
-.figura::before{content:"";position:absolute;inset:13% 0 0;border:1px solid rgba(205,147,101,.5);border-bottom:0}
+.etiqueta.clara{color:var(--claro)}
+.etiqueta+.tit{margin-top:20px}
+.escuro .tit{color:#FFF9F3}
+.escuro .tit span{color:#F3D9C2}
+.quem .texto p:not(.etiqueta){margin-top:18px;max-width:46ch}
+.quem .texto .abre{font-size:1.2em;line-height:1.5;font-weight:500;color:#FFF9F3;margin-top:0}
+.anos{display:flex;align-items:center;gap:20px;margin-top:34px;padding-top:28px;border-top:1px solid rgba(227,180,140,.24);max-width:46ch}
+.anos b{flex:none;font-weight:500;font-size:54px;line-height:1;letter-spacing:-.03em;color:var(--claro)}
+.quem .texto .anos p{margin:0;line-height:1.6}
+.anos strong{display:block;font-weight:600;color:#FFF9F3}
+.figura{position:relative;margin:56px auto 0;width:min(100%,400px);-webkit-mask:linear-gradient(#000 80%,transparent 99%);mask:linear-gradient(#000 80%,transparent 99%)}
+.figura::before{content:"";position:absolute;inset:13% 0 0;border:1px solid rgba(205,147,101,.5);border-bottom:0;border-radius:15px 15px 0 0}
 .figura img{position:relative;width:88%;height:auto;margin:0 auto}
 
-/* ---------- frase e dúvidas ---------- */
-.frase{padding:84px 0 80px;text-align:center;font-size:clamp(34px,9.4vw,60px);line-height:1.04;text-wrap:balance}
-.frase svg{height:34px;width:auto;margin:0 auto 26px;fill:var(--caramelo)}
-.frase svg .fio{fill:none;stroke:var(--caramelo);stroke-width:10}
-.duvidas{padding:56px 0 76px;border-top:1px solid var(--fio)}
-.duvidas h2{margin:16px 0 30px}
-details{border-top:1px solid var(--fio)}
-details:last-child{border-bottom:1px solid var(--fio)}
-summary{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:20px 0;cursor:pointer;list-style:none;font-size:22px;line-height:1.2}
+/* ---------- como trabalhamos ---------- */
+.metodo{position:relative;margin-top:-1px;overflow:hidden;background:radial-gradient(90% 300px at 50% 60%,rgba(176,124,86,.5) 0,rgba(176,124,86,0) 100%),linear-gradient(180deg,var(--escuro),#4A3124 45%,#241813);color:#E9DACD}
+.metodo .mesa{position:absolute;left:0;top:0;width:100%;height:340px;object-fit:cover;object-position:60% 40%;-webkit-mask:linear-gradient(transparent,#000 34%,#000 46%,transparent 98%);mask:linear-gradient(transparent,#000 34%,#000 46%,transparent 98%)}
+.metodo .veu{position:absolute;inset:0 0 auto;height:340px;background:linear-gradient(180deg,rgba(40,25,18,0),rgba(40,25,18,.6) 70%,rgba(40,25,18,0))}
+.metodo .miolo{position:relative;padding-top:204px;padding-bottom:72px;text-align:center}
+.metodo .tit{text-shadow:0 1px 18px rgba(28,19,15,.5)}
+.passos{list-style:none;padding:0;margin:38px auto 0;display:grid;gap:12px;max-width:440px;text-align:left}
+.passos li{display:flex;align-items:center;gap:18px;padding:20px 20px 20px 16px;border-radius:15px;background:linear-gradient(100deg,rgba(107,71,51,.92),rgba(58,37,27,.92));box-shadow:inset 0 0 0 1.5px rgba(255,244,232,.3),0 18px 28px -12px rgba(18,9,5,.7)}
+.passos .selo{width:56px}
+.passos h3{font:600 15px/1.3 Montserrat,system-ui,sans-serif;letter-spacing:.02em;color:#FFF9F3}
+.passos p{margin-top:5px;font-size:13.5px;line-height:1.55}
+
+/* ---------- dúvidas ---------- */
+.duvidas{margin-top:-1px;background:linear-gradient(180deg,#241813,var(--escuro));color:#DCCBBE;padding:64px 0 84px}
+.duvidas .tit{text-align:center}
+.lista{display:grid;gap:12px;max-width:640px;margin:36px auto 0}
+details{border-radius:15px;background:linear-gradient(100deg,#5A3C2C,#35221A);box-shadow:inset 0 0 0 1.5px rgba(255,244,232,.28),0 16px 26px -14px rgba(0,0,0,.7);overflow:hidden;transition:background .35s}
+summary{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px;padding:14px 16px 14px 22px;cursor:pointer;list-style:none;font-size:15.5px;font-weight:500;line-height:1.35;color:#FFF9F3}
 summary::-webkit-details-marker{display:none}
-summary:focus-visible{outline:1px solid var(--caramelo);outline-offset:4px}
-summary i{flex:none;position:relative;width:15px;height:15px}
-summary i::before,summary i::after{content:"";position:absolute;background:var(--medio);transition:transform .35s}
-summary i::before{inset:7px 0}
-summary i::after{inset:0 7px}
-details[open] i::after{transform:scaleY(0)}
-details p{padding:0 30px 24px 0;max-width:58ch}
-details a{text-decoration:underline;text-decoration-color:var(--caramelo);text-underline-offset:4px}
+summary:focus-visible{outline:1.5px solid var(--claro);outline-offset:-4px;border-radius:15px}
+summary i{flex:none;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(160deg,#FFFCF8,#F1E3D5)}
+summary svg{width:13px;height:13px;fill:none;stroke:#6B4532;stroke-width:1.2;stroke-linecap:round}
+summary .v{transform-origin:center;transition:transform .35s}
+details[open] .v{transform:scaleY(0)}
+details p{padding:2px 26px 22px 22px;font-size:14.5px}
+details a{color:var(--claro);text-decoration:underline;text-underline-offset:4px}
 
 /* ---------- convite e rodapé ---------- */
 .convite{position:relative;background:var(--areia);overflow:hidden;text-align:center;border-top:1px solid var(--fio)}
 .convite .miolo{position:relative;padding-top:84px;padding-bottom:88px}
-.convite h2{margin-top:16px}
+.convite .tit{--c:clamp(2.9px,.84vw,4.4px)}
+.convite .tit span{margin:0 -.26em .45em 0}
+.convite .tit b{margin-right:-.045em}
 .convite p:not(.etiqueta){margin:18px auto 0;max-width:32ch}
 .convite .k-fio{position:absolute;left:50%;top:50%;height:520px;width:auto;transform:translate(-50%,-50%);opacity:.4}
 .pilula{width:fit-content;margin:32px auto 0;border-radius:99px}
 .pilula::before,.pilula::after{border-radius:99px}
-.pilula .vidro{display:flex;--tom:linear-gradient(100deg,#6B4733,#3A251B);height:56px;gap:18px;padding:0 26px 0 30px;border-radius:99px;font-size:14.5px;font-weight:500;letter-spacing:.01em}
+.pilula .vidro{display:flex;box-shadow:0 14px 24px -10px rgba(43,26,18,.5);--tom:linear-gradient(100deg,#6B4733,#3A251B);height:56px;gap:18px;padding:0 26px 0 30px;border-radius:99px;font-size:14.5px;font-weight:500;letter-spacing:.01em}
 footer{background:var(--rodape);color:#B9A492;padding:52px 0 calc(40px + env(safe-area-inset-bottom));font-size:12px;line-height:1.85;text-align:center}
 footer .marca{height:46px;width:auto;margin:0 auto}
 .redes{display:flex;justify-content:center;gap:12px;margin:30px 0}
@@ -170,9 +190,14 @@ footer span{display:inline-block}
   .quem .miolo{display:grid;grid-template-columns:minmax(0,1fr) 440px;column-gap:96px;align-items:center}
   .quem .texto{padding:96px 0}
   .figura{margin:72px 0 0;width:100%;align-self:end}
-  .frase{padding:128px 0 124px;max-width:780px;margin:0 auto}
-  .duvidas{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);column-gap:72px;padding:96px 0 112px}
-  summary{font-size:26px;padding:24px 0}
+  .metodo .mesa,.metodo .veu{height:520px}
+  .metodo .miolo{padding-top:300px;padding-bottom:104px}
+  .passos{grid-template-columns:repeat(3,minmax(0,1fr));max-width:1040px;gap:20px;margin-top:52px}
+  .passos li{display:block;padding:26px 26px 30px}
+  .passos h3{margin-top:22px;font-size:17px}
+  .passos p{font-size:15px}
+  .duvidas{padding:92px 0 120px}
+  .lista{margin-top:48px}
   .convite .miolo{padding-top:120px;padding-bottom:124px}
   .convite .k-fio{height:700px}
 }
@@ -200,35 +225,50 @@ footer span{display:inline-block}
 </header>
 
 <main>
-<section class="quem" id="quem-somos">
+<section class="quem escuro" id="quem-somos">
   <div class="miolo">
     <div class="texto">
-      <p class="etiqueta">Quem somos</p>
-      <h2>Pensar antes de produzir.</h2>
-      <p>A TK Filmes planeja, produz e acompanha a comunicação de negócios e profissionais que querem ser percebidos pelo valor que têm.</p>
-      <p>À frente da direção está Talyta Kumy, fundadora e diretora de conteúdo. Todo trabalho começa com uma conversa: o que você vende, pra quem e por que te escolhem.</p>
+      <p class="etiqueta clara">Quem somos</p>
+      <h2 class="tit"><b>Pensar</b> <span>antes de produzir</span></h2>
+      <i class="fio-curto"></i>
+      <p class="abre">Postar por postar ocupa o perfil. Conteúdo com intenção constrói uma marca.</p>
+      <p>Na TK Filmes, cada vídeo e cada arte nascem com um motivo: o que a sua marca precisa dizer, pra quem, e o que essa pessoa deve perceber quando terminar de ver.</p>
+      <p>Por isso o planejamento vem primeiro. Antes de ligar a câmera, estudamos o seu negócio, definimos o objetivo e escolhemos os temas. Assim, um conteúdo puxa o outro e todos apontam pra mesma direção.</p>
+      <div class="anos"><b>+7</b><p><strong>anos de marketing</strong>Talyta Kumy, fundadora da TK Filmes, trabalhando com grandes nomes da região.</p></div>
     </div>
     <div class="figura"><img src="img/talyta-quem.webp" width="670" height="1024" alt="Talyta Kumy, de braços cruzados, sorrindo" loading="lazy"></div>
   </div>
 </section>
 
-<div class="miolo">
-  <p class="frase"><svg class="k-cheio" viewBox="262 64 392 658" aria-hidden="true"><path d="M 633.35 627.11 L 459.48 531.71 C 418 508.95 395.73 465.43 397.37 421.17 L 397.37 366.37 C 392.46 319.42 415.48 271.91 459.48 247.78 L 633.35 152.39 C 665.48 210.92 644.07 284.41 585.52 316.54 L 452.08 389.75 L 585.52 462.97 C 644.07 495.09 665.48 568.58 633.35 627.11 Z M 391.65 189.69 L 395.95 387.96 L 395.91 387.96 C 329.13 389.41 273.79 336.44 272.34 269.69 L 268.03 71.34 L 268.08 71.34 C 334.84 69.89 390.2 122.93 391.65 189.69 Z M 395.3 591.5 L 390.99 393.22 L 390.94 393.22 C 324.17 394.67 271.18 450 272.63 516.75 L 276.93 715.1 L 276.98 715.1 C 343.74 713.65 396.75 658.25 395.3 591.5 Z"/><path class="fio" d="M 393.72 88 V 667"/></svg>Conteúdo bonito não substitui planejamento.</p>
-  <section class="duvidas">
-    <div><p class="etiqueta">Dúvidas</p><h2>Antes de você perguntar.</h2></div>
-    <div>
-      <details><summary>Como funciona?<i></i></summary><p>Você conta o que faz e o que quer melhorar. A TK analisa, apresenta a proposta por escrito e só então produz. Nada vai ao ar sem o seu ok.</p></details>
-      <details><summary>Quanto custa?<i></i></summary><p>Depende do que o seu negócio precisa. Em <a href="calculadora/">Monte seu orçamento</a> você escolhe o que quer e vê o valor estimado na hora.</p></details>
-      <details><summary>Vocês atendem outras cidades?<i></i></summary><p>Sim. Estratégia, marca e sites são feitos à distância. As gravações acontecem em União dos Palmares e região.</p></details>
+<section class="metodo escuro">
+  <img class="mesa" src="img/mesa.webp" width="1400" height="1024" alt="" loading="lazy"><i class="veu"></i>
+  <div class="miolo">
+    <p class="etiqueta clara">Como trabalhamos</p>
+    <h2 class="tit"><b>Intenção</b> <span>em cada conteúdo</span></h2>
+    <ol class="passos">
+    <li><span class="selo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.500h10.500L19.500 7.500v13H5zM15 3.500v4.500h4.500M8.500 12.500h7M8.500 16h4.500"/></svg></span><div><h3>Planejamento</h3><p>Objetivo, público e mensagem definidos antes da primeira gravação.</p></div></li>
+    <li><span class="selo"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.500" y="6.500" width="13" height="11" rx="2"/><path d="M15.500 10.700 21.500 7.500v9l-6-3.200"/></svg></span><div><h3>Produção</h3><p>Roteiro, gravação, edição e artes trabalhando pra essa mensagem.</p></div></li>
+    <li><span class="selo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.500 20.500h17M6.500 17v-4M12 17V9M17.500 17V4.500"/></svg></span><div><h3>Acompanhamento</h3><p>Os resultados observados dizem o que vem no mês seguinte.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="duvidas escuro">
+  <div class="miolo">
+    <h2 class="tit"><b>Dúvidas</b> <span>mais frequentes</span></h2>
+    <div class="lista">
+      <details><summary>Como funciona?<i><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6h8"/><path class="v" d="M6 2v8"/></svg></i></summary><p>Você conta o que faz e o que quer melhorar. A TK analisa, apresenta a proposta por escrito e só então produz. Nada vai ao ar sem o seu ok.</p></details>
+      <details><summary>Quanto custa?<i><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6h8"/><path class="v" d="M6 2v8"/></svg></i></summary><p>Depende do que o seu negócio precisa. Em <a href="calculadora/">Monte seu orçamento</a> você escolhe o que quer e vê o valor estimado na hora.</p></details>
+      <details><summary>Vocês atendem outras cidades?<i><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6h8"/><path class="v" d="M6 2v8"/></svg></i></summary><p>Sim. Estratégia, marca e sites são feitos à distância. As gravações acontecem em União dos Palmares e região.</p></details>
     </div>
-  </section>
-</div>
+  </div>
+</section>
 
 <section class="convite">
   <svg class="k-fio" viewBox="262 64 392 658" aria-hidden="true"><path d="M 633.35 627.11 L 459.48 531.71 C 418 508.95 395.73 465.43 397.37 421.17 L 397.37 366.37 C 392.46 319.42 415.48 271.91 459.48 247.78 L 633.35 152.39 C 665.48 210.92 644.07 284.41 585.52 316.54 L 452.08 389.75 L 585.52 462.97 C 644.07 495.09 665.48 568.58 633.35 627.11 Z M 391.65 189.69 L 395.95 387.96 L 395.91 387.96 C 329.13 389.41 273.79 336.44 272.34 269.69 L 268.03 71.34 L 268.08 71.34 C 334.84 69.89 390.2 122.93 391.65 189.69 Z M 395.3 591.5 L 390.99 393.22 L 390.94 393.22 C 324.17 394.67 271.18 450 272.63 516.75 L 276.93 715.1 L 276.98 715.1 C 343.74 713.65 396.75 658.25 395.3 591.5 Z"/><path class="fio" d="M 393.72 88 V 667"/></svg>
   <div class="miolo">
     <p class="etiqueta">Primeiro passo</p>
-    <h2>Vamos conversar?</h2>
+    <h2 class="tit"><span>Vamos</span> <b>conversar?</b></h2>
     <p>Conte o que você faz e o que quer melhorar. A primeira conversa é sem compromisso.</p>
     <a class="luz pilula" href="https://wa.me/5582991202604?text=Oi!%20Vim%20pelo%20Instagram%20da%20TK%20Filmes."><span class="vidro">Chamar no WhatsApp<svg class="seta" viewBox="0 0 22 10" aria-hidden="true"><path d="M0 5h21M17 1l4 4-4 4"/></svg></span></a>
   </div>
