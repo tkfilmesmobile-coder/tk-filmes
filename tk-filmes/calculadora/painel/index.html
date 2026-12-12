@@ -89,11 +89,12 @@ let cfg, salvo;
 // [título, texto, chave do liga/desliga, campos: [caminho, nome, explicação, unidade]]
 const SECOES = [
   ['Hora técnica', 'Vale para gravação avulsa e para evento.', null, [
-    ['captacao.hora', 'Hora de gravação', 'Também é o preço de cada hora depois da quarta.', 'R$'],
-    ['captacao.diaria4h', 'Diária de 4 horas', 'A conta usa a diária quando ela sai mais barata que hora por hora.', 'R$']]],
+    ['captacao.diaria4h', 'Diária de 4 horas', '', 'R$'],
+    ['captacao.hora', 'Cada hora depois da quarta', 'No evento, também é o preço da hora até chegar na diária.', 'R$']]],
   ['Conteúdo avulso', '', 'avulso', [
     ['avulso.video', 'Cada vídeo', 'Edição. A gravação soma à parte.', 'R$'],
-    ['avulso.arte', 'Cada arte ou carrossel', '', 'R$']]],
+    ['avulso.arte', 'Cada arte ou carrossel', '', 'R$'],
+    ['avulso.primeiraHora', 'Primeira hora de gravação', 'Daí o valor sobe por igual até a diária de 4 horas. A locomoção não entra na conta: aparece como "mais a taxa de locomoção".', 'R$']]],
   ['Cobertura de evento', '', 'evento', [
     ['evento.video', 'Cada vídeo editado na hora', '', 'R$'],
     ['evento.deslocamento', 'Taxa de deslocamento', 'Soma quando o evento é em outra cidade.', 'R$']]],
@@ -113,6 +114,7 @@ const SECOES = [
     ['faixa.mais', 'E termina acima em', '', '%']]],
 ];
 const EXEMPLOS = [
+  ['avulso', '2 vídeos com 1 hora de gravação', { videos: 2, gravar: 1, horas: 1 }],
   ['avulso', '4 vídeos, cliente envia os arquivos', { videos: 4 }],
   ['avulso', '10 vídeos com 4 horas de gravação', { videos: 10, gravar: 1, horas: 4 }],
   ['evento', 'Evento de 2 horas com 1 vídeo', { horas: 2, videos: 1 }],
@@ -174,6 +176,7 @@ function problema() {
     if (erro) ruim ??= 'Tem campo vazio ou com valor fora do normal, marcado em vermelho.';
   });
   if (ruim) return ruim;
+  if (cfg.avulso.primeiraHora > cfg.captacao.diaria4h) return 'A primeira hora de gravação não pode custar mais que a diária de 4 horas.';
   const [a, b] = cfg.descontos;
   if (b.acima <= a.acima || b.pct < a.pct) return 'O segundo desconto precisa começar em uma quantidade maior e ser igual ou maior que o primeiro.';
   for (const x of cfg.extras) {

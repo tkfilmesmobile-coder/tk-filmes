@@ -10,6 +10,7 @@
 |---|---|---|
 | diária avulsa de gravação (4 horas) | R$ 300 | cliente novo, sem contrato mensal |
 | diária de cobertura extra, para cliente com contrato | R$ 100 | despesas (deslocamento, alimentação) por conta do cliente |
+| 2 vídeos editados + 1 hora de gravação no local, avulso | até R$ 150 | com desconto; mais a taxa de locomoção, que varia com o local (Talyta, 2026-12-12) |
 | piso mensal praticado | R$ 550 | abaixo disso ainda não foi fechado nada |
 
 ## Contratos fechados

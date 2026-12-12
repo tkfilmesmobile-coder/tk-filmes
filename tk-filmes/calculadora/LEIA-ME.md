@@ -18,18 +18,20 @@ No fim, um botão abre o WhatsApp com o pedido já escrito. Projeto da Talyta, f
 
 ## Como a conta é feita
 
-- Horas: até 4, vale o menor entre hora a hora e a diária; depois da quarta, soma por hora.
+- Gravação avulsa: a primeira hora tem preço próprio e o valor sobe por igual até a diária de 4 horas; depois, soma por hora. A locomoção não entra na conta: o resultado mostra "mais a taxa de locomoção" e o local vai no pedido.
+- Evento: até 4 horas, vale o menor entre hora a hora e a diária; depois da quarta, soma por hora.
 - Desconto: 5% acima de 8 e 10% acima de 15, separado pra vídeos e pra artes. Hora, visita e deslocamento não têm desconto.
-- O botão "Ver orçamento" só abre com R$ 250 ou mais.
+- O botão "Ver orçamento" só abre com R$ 120 ou mais.
 - A faixa vai de 5% abaixo a 10% acima do valor, arredondada pra dezena.
 
 ## De onde vieram os preços iniciais
 
 | preço | base |
 |---|---|
-| vídeo avulso R$ 100, hora R$ 100, diária de 4 horas R$ 300 | valor normal nos orçamentos da Alexia (11/2026) e do casamento da Cris (12/2026) |
+| avulso: vídeo R$ 45, primeira hora R$ 45 | exemplo da Talyta (12/12/2026): 2 vídeos com 1 hora de gravação, no máximo R$ 150, mais locomoção. O fim da faixa (+10%) dá esse máximo |
+| evento: vídeo R$ 100, hora R$ 100; diária de 4 horas R$ 300 (evento e avulso) | valor normal nos orçamentos da Alexia (11/2026) e do casamento da Cris (12/2026) |
 | mensal: vídeo R$ 60, visita R$ 100 | chega perto dos planos da AM Moda Praia (R$ 400, R$ 600 e R$ 800) |
-| artes: mesmo valor do vídeo (R$ 100 avulsa, R$ 60 no mês) | definido pela Talyta em 12/12/2026 |
+| artes: mesmo valor do vídeo (R$ 45 avulsa, R$ 60 no mês) | definido pela Talyta em 12/12/2026 |
 | deslocamento R$ 50, urgência R$ 100 | **estimativa, sem orçamento antigo pra comparar.** O painel marca como "Valor provisório" |
 
 ## Pra pôr no ar

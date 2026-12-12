@@ -11,6 +11,7 @@ export const TRILHAS = {
       { id: 'artes', tipo: 'barra', rotulo: 'Artes ou carrosséis', min: 0, max: 20, passo: 1, un: ['arte', 'artes'] },
       { id: 'gravar', tipo: 'escolha', rotulo: 'Precisa de gravação presencial?', opcoes: ['Não, eu envio os arquivos', 'Sim, gravar no local'] },
       { id: 'horas', tipo: 'barra', rotulo: 'Horas de gravação no local', min: 1, max: 12, passo: 1, un: ['hora', 'horas'], so: 'gravar' },
+      { id: 'local', tipo: 'texto', rotulo: 'Onde vai ser a gravação?', ajuda: 'Cidade ou bairro. A taxa de locomoção depende do local.', so: 'gravar' },
     ],
   },
   evento: {
@@ -43,15 +44,21 @@ export function controlesDe(cfg, trilha) {
   ];
 }
 
-// Tudo começa no menor valor de cada barra e com as escolhas na primeira opção.
+// Tudo começa no menor valor de cada barra, com as escolhas na primeira opção e os textos vazios.
 export function escolhasIniciais(cfg, trilha) {
-  return Object.fromEntries(controlesDe(cfg, trilha).map((c) => [c.id, c.tipo === 'barra' ? c.min : 0]));
+  return Object.fromEntries(controlesDe(cfg, trilha).map((c) => [c.id, c.tipo === 'barra' ? c.min : c.tipo === 'texto' ? '' : 0]));
 }
 
-// Até 4 horas, vale o que for menor: hora a hora ou a diária. Depois da quarta, soma por hora.
+// Evento. Até 4 horas, vale o que for menor: hora a hora ou a diária. Depois da quarta, soma por hora.
 export function precoHoras(cfg, h) {
   const { hora, diaria4h } = cfg.captacao;
   return h <= 4 ? Math.min(h * hora, diaria4h) : diaria4h + (h - 4) * hora;
+}
+
+// Gravação avulsa: a primeira hora é barata e o valor sobe por igual até a diária de 4 horas. Depois, soma por hora.
+export function precoGravacao(cfg, h) {
+  const { hora, diaria4h } = cfg.captacao, primeira = cfg.avulso.primeiraHora;
+  return h <= 4 ? primeira + ((h - 1) * (diaria4h - primeira)) / 3 : diaria4h + (h - 4) * hora;
 }
 
 // Cada desconto vale "acima de N unidades"; pega o da maior quantidade alcançada.
@@ -81,8 +88,10 @@ export function calcular(cfg, trilha, e) {
   if (trilha === 'avulso') {
     porUnidade(e.videos, p.video, ['vídeo editado', 'vídeos editados']);
     porUnidade(e.artes, p.arte, ['arte ou carrossel', 'artes ou carrosséis']);
-    if (e.gravar) itens.push({ texto: `${conta(e.horas, ['hora', 'horas'])} de gravação no local`, valor: precoHoras(cfg, e.horas) });
-    else if (e.videos) itens.push({ texto: 'Edição com os arquivos que você envia', valor: 0 });
+    if (e.gravar) {
+      itens.push({ texto: `${conta(e.horas, ['hora', 'horas'])} de gravação no local`, valor: precoGravacao(cfg, e.horas) });
+      if (e.local?.trim()) itens.push({ texto: `Gravação em: ${e.local.trim()}`, valor: 0 });
+    } else if (e.videos) itens.push({ texto: 'Edição com os arquivos que você envia', valor: 0 });
   }
   if (trilha === 'evento') {
     itens.push({ texto: `${conta(e.horas, ['hora', 'horas'])} de cobertura`, valor: precoHoras(cfg, e.horas) });
@@ -113,6 +122,7 @@ export function calcular(cfg, trilha, e) {
     descontoPct,
     liberado: total > 0 && total >= cfg.minimo,
     porMes: !!TRILHAS[trilha].porMes,
+    locomocao: trilha === 'avulso' && !!e.gravar, // não entra na conta: varia conforme o lugar
   };
 }
 
@@ -125,7 +135,7 @@ export function linkWhatsApp(cfg, trilha, r) {
     `*${TRILHAS[trilha].nome}*`,
     ...r.itens.map((i) => `• ${i}`),
     '',
-    `Média: de ${reais(r.de)} a ${reais(r.ate)}${r.porMes ? ' por mês' : ''}`,
+    `Média: de ${reais(r.de)} a ${reais(r.ate)}${r.porMes ? ' por mês' : ''}${r.locomocao ? ', mais a taxa de locomoção' : ''}`,
   ].join('\n');
   return `https://wa.me/${cfg.whatsapp}?text=${encodeURIComponent(texto)}`;
 }

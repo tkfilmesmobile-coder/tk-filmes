@@ -77,6 +77,10 @@
   .opcoes input:checked + span { background: var(--caramelo); border-color: var(--caramelo); color: var(--noite); font-weight: 600; }
   .opcoes input:focus-visible + span { outline: 2px solid var(--claro); outline-offset: 3px; }
 
+  .ajuda { font-size: 14px; line-height: 1.5; color: var(--bege); margin-top: 6px; }
+  .campo-texto { width: 100%; min-height: 56px; margin-top: 16px; padding: 12px 16px; font-size: 16px; background: rgba(250,246,243,.05); border: 1px solid var(--fio); border-radius: 10px; }
+  .campo-texto:focus { outline: 2px solid var(--claro); outline-offset: 2px; }
+
   /* o pedido: preso embaixo no celular, ao lado no computador */
   .pedido { position: fixed; left: 0; right: 0; bottom: 0; z-index: 5; background: var(--fundo2); border-top: 1px solid var(--fio); padding: 14px 20px calc(14px + env(safe-area-inset-bottom)); }
   .pedido h2, .pedido ul { display: none; }
@@ -102,6 +106,7 @@
   .valor { margin-top: 26px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 18px; font-size: clamp(42px, 9vw, 104px); font-weight: 200; line-height: 1.05; letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
   .valor span { white-space: nowrap; }
   .valor small { font-size: 18px; font-weight: 400; letter-spacing: 0; color: var(--bege); }
+  .mais { font-size: 18px; line-height: 1.5; color: var(--claro); margin-top: 12px; }
   .rotulo { font-size: clamp(18px, 2.2vw, 24px); font-weight: 300; line-height: 1.4; text-transform: none; letter-spacing: 0; }
   .resultado .etiqueta { margin: 20px 0 0; }
   .partes { display: grid; gap: 40px 72px; margin-top: 44px; }
@@ -185,6 +190,15 @@ function escolha(c, e, mudou) {
   return no;
 }
 
+function texto(c, e, mudou) {
+  const no = el(`<div class="controle"><label class="rot" for="c-${c.id}">${c.rotulo}</label><p class="ajuda" id="a-${c.id}">${c.ajuda}</p>
+    <input class="campo-texto" id="c-${c.id}" type="text" maxlength="60" autocomplete="off" aria-describedby="a-${c.id}" value="${limpo(e[c.id])}"></div>`);
+  no.querySelector('input').addEventListener('input', (ev) => { e[c.id] = ev.target.value; mudou(); });
+  return no;
+}
+
+const TIPOS = { barra, escolha, texto };
+
 function telaAjuste(t) {
   const e = (escolhas[t] ??= escolhasIniciais(cfg, t));
   const tela = el(`<section class="tela tela-ajuste"><h1 tabindex="-1">${TRILHAS[t].nome}</h1>
@@ -193,7 +207,7 @@ function telaAjuste(t) {
         <div aria-live="polite"><span class="etiqueta" hidden>Desconto de pacote aplicado!</span><p class="aviso"></p></div>
         <button class="cta" type="button">Ver orçamento</button></aside></div></section>`);
   const barras = tela.querySelector('.barras'), aviso = tela.querySelector('.aviso'), cta = tela.querySelector('.cta'), etiqueta = tela.querySelector('.etiqueta');
-  const nos = controlesDe(cfg, t).map((c) => ({ c, no: (c.tipo === 'barra' ? barra : escolha)(c, e, () => atualizar(true)) }));
+  const nos = controlesDe(cfg, t).map((c) => ({ c, no: TIPOS[c.tipo](c, e, () => atualizar(true)) }));
   barras.append(...nos.map((x) => x.no));
   function atualizar(tocou) {
     for (const { c, no } of nos) if (c.so) {
@@ -218,15 +232,15 @@ function telaAjuste(t) {
 function telaValor(t) {
   const e = escolhas[t], r = e && calcular(cfg, t, e);
   if (!r?.liberado) { history.replaceState(null, '', '#' + t); return telaAjuste(t); }
-  const faltaVisita = t === 'avulso' && e.gravar;
   const tela = el(`<section class="tela resultado">
     <h1 class="rotulo" tabindex="-1">Seu pedido fica, em média, entre</h1>
     <p class="valor"><span>${reais(r.de)}</span><small>e</small><span>${reais(r.ate)}</span>${r.porMes ? '<small>por mês</small>' : ''}</p>
+    ${r.locomocao ? '<p class="mais">mais a taxa de locomoção, conforme o local da gravação</p>' : ''}
     ${r.descontoPct ? '<span class="etiqueta">Desconto de pacote aplicado!</span>' : ''}
     <div class="partes">
       <div><h2>${TRILHAS[t].nome}</h2><ul class="lista">${lista(r.itens)}</ul></div>
       <div class="fecho"><h2>Próximo passo</h2>
-        <p>Esta é uma estimativa. O valor final sai depois de uma conversa rápida sobre data, local e o que você precisa.${faltaVisita ? ' Gravação fora de União dos Palmares soma o deslocamento.' : ''}</p>
+        <p>Esta é uma estimativa. O valor final sai depois de uma conversa rápida sobre data, local e o que você precisa.</p>
         <a class="cta" target="_blank" rel="noopener" href="${linkWhatsApp(cfg, t, r)}">Enviar pedido no WhatsApp</a>
         <button class="ajustar" type="button">Ajustar o pedido</button></div>
     </div></section>`);

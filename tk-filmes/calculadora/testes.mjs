@@ -1,14 +1,14 @@
 // Confere a conta contra os preços reais já praticados. Rodar: node testes.mjs
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { calcular, escolhasIniciais, precoHoras, pctDesconto, TRILHAS } from './calculo.js';
+import { calcular, escolhasIniciais, precoHoras, precoGravacao, pctDesconto, TRILHAS } from './calculo.js';
 
 // valores fixos aqui, pra mudar preço no painel não quebrar o teste
 const cfg = {
   whatsapp: '0', minimo: 250, faixa: { menos: 5, mais: 10 },
   descontos: [{ acima: 8, pct: 5 }, { acima: 15, pct: 10 }],
   captacao: { hora: 100, diaria4h: 300 },
-  avulso: { ativo: true, video: 100, arte: 50 },
+  avulso: { ativo: true, video: 100, arte: 50, primeiraHora: 45 },
   evento: { ativo: true, video: 100, deslocamento: 50 },
   mensal: { ativo: true, video: 60, arte: 30, diaria: 100, gestao: 0 },
   extras: [{ id: 'u', nome: 'Urgência', preco: 80, trilhas: ['avulso'], ativo: true }],
@@ -23,6 +23,18 @@ assert.equal(total('evento', { horas: 6, videos: 7 }), 1200);
 assert.equal(precoHoras(cfg, 2), 200);
 // horas: nunca diminui quando aumenta
 for (let h = 3; h <= 12; h++) assert.ok(precoHoras(cfg, h) >= precoHoras(cfg, h - 1));
+
+// gravação avulsa: 1 hora pelo valor da primeira, 4 horas pela diária, e sempre subindo
+assert.deepEqual([1, 2, 3, 4, 5].map((h) => precoGravacao(cfg, h)), [45, 130, 215, 300, 400]);
+// o exemplo da Talyta (12/12/2026): 2 vídeos + 1 hora de gravação, no máximo 150, com a locomoção à parte
+{
+  const real = JSON.parse(readFileSync(new URL('./precos.json', import.meta.url), 'utf8'));
+  const x = calcular(real, 'avulso', { videos: 2, artes: 0, gravar: 1, horas: 1, local: 'Murici' });
+  console.log(`2 vídeos + 1 hora, com os preços de hoje: ${x.de} a ${x.ate} (liberado: ${x.liberado}, locomoção à parte: ${x.locomocao})`);
+  const dela = { ...cfg, minimo: 120, avulso: { ativo: true, video: 45, arte: 45, primeiraHora: 45 } };
+  const y = calcular(dela, 'avulso', { videos: 2, artes: 0, gravar: 1, horas: 1 });
+  assert.ok(y.liberado && y.ate === 150 && y.locomocao);
+}
 
 // desconto: só acima de 8 e acima de 15
 assert.deepEqual([8, 9, 15, 16].map((n) => pctDesconto(cfg, n)), [0, 5, 5, 10]);
