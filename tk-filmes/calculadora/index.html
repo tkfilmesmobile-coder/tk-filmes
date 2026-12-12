@@ -39,15 +39,15 @@
   .leve:hover { color: var(--off); text-decoration-color: currentColor; }
   .voltar { color: var(--bege); text-decoration: none; }
 
-  /* etapa 1: os três serviços dividem toda a altura que sobra: sem rolar e sem vazio */
+  /* etapa 1: os três serviços formam um grupo só, perto um do outro, no meio do espaço entre o título e o recado */
   body[data-etapa="inicio"] main, body[data-etapa="inicio"] .tela { display: flex; flex-direction: column; }
-  body[data-etapa="inicio"] .tela, .trilhas { flex: 1 0 auto; }
+  body[data-etapa="inicio"] .tela { flex: 1 0 auto; }
   body[data-etapa="inicio"] main { padding-bottom: 0; }
   body[data-etapa="inicio"] h1 { font-size: clamp(40px, min(6.3vw, 9vh), 66px); }
-  .trilhas { display: grid; grid-auto-rows: 1fr; margin-top: clamp(12px, 2.6vh, 40px); }
-  .trilhas button { display: grid; grid-template-columns: 1fr auto; align-content: center; align-items: center; gap: clamp(3px, .8vh, 8px) 24px; width: 100%; text-align: left; padding: 8px 0; border-bottom: 1px solid var(--fio); }
+  .trilhas { display: grid; margin: auto 0; padding: clamp(8px, 1.6vh, 20px) 0; }
+  .trilhas button { display: grid; grid-template-columns: 1fr auto; align-content: center; align-items: center; gap: clamp(3px, .8vh, 8px) 24px; width: 100%; text-align: left; padding: clamp(8px, calc(4.6vh - 21px), 22px) 0; border-bottom: 1px solid var(--fio); }
   .trilhas button:last-child { border-bottom: 0; }
-  .trilhas .nome { font-size: clamp(21px, min(3.8vh, 7vw), 36px); font-weight: 300; line-height: 1.2; transition: color .3s; }
+  .trilhas .nome { font-size: clamp(21px, min(4.2vh, 6.7vw), 40px); font-weight: 300; line-height: 1.2; transition: color .3s; }
   .trilhas .resumo { font-size: clamp(14px, 1.95vh, 17px); line-height: 1.4; color: var(--bege); grid-column: 1; }
   .trilhas svg { grid-column: 2; grid-row: 1 / 3; color: var(--caramelo); transition: transform .35s var(--suave); }
   @media (hover: hover) { .trilhas button:hover .nome { color: var(--claro); } .trilhas button:hover svg { transform: translateX(8px); } }
