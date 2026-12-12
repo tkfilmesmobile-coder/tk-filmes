@@ -120,7 +120,8 @@ export function calcular(cfg, trilha, e) {
     de: Math.floor((total * (1 - cfg.faixa.menos / 100)) / 10 + 1e-9) * 10,
     ate: Math.ceil((total * (1 + cfg.faixa.mais / 100)) / 10 - 1e-9) * 10,
     descontoPct,
-    liberado: total > 0 && total >= cfg.minimo,
+    // com 1 vídeo ou 1 arte já pode pedir; o mínimo só segura gravação sozinha, sem nada pra editar
+    liberado: e.videos > 0 || e.artes > 0 || (total > 0 && total >= cfg.minimo),
     porMes: !!TRILHAS[trilha].porMes,
     locomocao: trilha === 'avulso' && !!e.gravar, // não entra na conta: varia conforme o lugar
   };

@@ -44,11 +44,12 @@ assert.equal(total('avulso', { videos: 10, gravar: 1, horas: 4 }), 1250);
 // horas escolhidas não contam com a gravação desligada
 assert.equal(total('avulso', { videos: 3, gravar: 0, horas: 8 }), 300);
 
-// pedido mínimo
+// pedido mínimo: só segura gravação sozinha. Com 1 vídeo ou 1 arte, sempre libera
 const lib = (e) => calcular(cfg, 'avulso', { ...escolhasIniciais(cfg, 'avulso'), ...e }).liberado;
 assert.equal(lib({}), false);
-assert.equal(lib({ videos: 2 }), false);
-assert.equal(lib({ videos: 2, artes: 1 }), true); // exatamente 250
+for (let n = 1; n <= 20; n++) for (const gravar of [0, 1]) assert.ok(lib({ videos: n, gravar }) && lib({ artes: n, gravar }));
+assert.equal(lib({ gravar: 1, horas: 1 }), false);
+assert.equal(lib({ gravar: 1, horas: 4 }), true);
 
 // faixa: -5% e +10%, na dezena
 const r = calcular(cfg, 'evento', { ...escolhasIniciais(cfg, 'evento'), horas: 4, videos: 5 });

@@ -21,7 +21,7 @@ No fim, um botão abre o WhatsApp com o pedido já escrito. Projeto da Talyta, f
 - Gravação avulsa: a primeira hora tem preço próprio e o valor sobe por igual até a diária de 4 horas; depois, soma por hora. A locomoção não entra na conta: o resultado mostra "mais a taxa de locomoção" e o local vai no pedido.
 - Evento: até 4 horas, vale o menor entre hora a hora e a diária; depois da quarta, soma por hora.
 - Desconto: 5% acima de 8 e 10% acima de 15, separado pra vídeos e pra artes. Hora, visita e deslocamento não têm desconto.
-- O botão "Ver orçamento" só abre com R$ 120 ou mais.
+- O botão "Ver orçamento" abre com 1 vídeo ou 1 arte, seja qual for o valor. O pedido mínimo (R$ 120) só segura gravação sozinha, sem nada pra editar.
 - A faixa vai de 5% abaixo a 10% acima do valor, arredondada pra dezena.
 
 ## De onde vieram os preços iniciais

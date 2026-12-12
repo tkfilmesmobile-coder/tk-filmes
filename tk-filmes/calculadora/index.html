@@ -245,7 +245,7 @@ function telaAjuste(t) {
     cta.disabled = !r.liberado;
     etiqueta.hidden = !r.descontoPct;
     const texto = r.liberado ? (r.descontoPct ? '' : 'Tudo certo. Já dá para ver a média.')
-      : r.total ? 'Arraste para adicionar mais itens e atingir o pedido mínimo.' : 'Arraste as barras para montar o seu pedido.';
+      : r.total ? 'Adicione pelo menos 1 vídeo ou 1 arte, ou mais horas de gravação.' : 'Arraste as barras para montar o seu pedido.';
     if (aviso.textContent !== texto) aviso.textContent = texto;
     aviso.hidden = !texto;
   }
