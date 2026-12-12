@@ -103,7 +103,7 @@ doc https://claude.ai/artifact/PBCGhZxsYED4JQEngNMUa7; gravação única na quin
 - Rever a diária de cobertura extra de R$ 100: está bem abaixo da diária avulsa de R$ 300. (2026-09-17)
 - Decidir conectores: Notion e conferir se o conector do Google Drive da conta é o da TK (em 2026-09-29 ele não enxergou o Drive da TK; pasta compartilhada por link funciona pelo navegador). (2026-09-17)
 - Mapear as artes e peças visuais dos clientes (posts, stories, capas, peças de evento): ficou de fora do `/mapear`. (2026-09-17)
-- **Calculadora de orçamento (`tk-filmes/calculadora/`):** pronta no computador. Falta confirmar os preços provisórios (artes, deslocamento, urgência) no painel e publicar com login (Cloudflare Access). (2026-12-12)
+- **Calculadora de orçamento (`tk-filmes/calculadora/`):** pronta no computador. Falta confirmar os preços provisórios (deslocamento, urgência) no painel e publicar com login (Cloudflare Access). (2026-12-12)
 - **Site novo (protótipo de 11/12, `tk-filmes/site-prototipo-dez/`):** copiar a pasta `galeria/com-som` do outro computador pro Drive, porque faltam 17 vídeos com som neste PC; autorização das pessoas que aparecem antes de ir ao ar. (2026-12-12)
 - **Site tkfilme.com.br:** pronto localmente (`tk-filmes/site/`), não está no ar. Falta preencher o "Quem dirige", o vídeo de boas-vindas da abertura e publicar no Cloudflare. (2026-10-28)
 

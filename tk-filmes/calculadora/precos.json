@@ -7,11 +7,11 @@
     { "acima": 15, "pct": 10 }
   ],
   "captacao": { "hora": 100, "diaria4h": 300 },
-  "avulso": { "ativo": true, "video": 100, "arte": 50 },
+  "avulso": { "ativo": true, "video": 100, "arte": 100 },
   "evento": { "ativo": true, "video": 100, "deslocamento": 50 },
-  "mensal": { "ativo": true, "video": 60, "arte": 30, "diaria": 100, "gestao": 0 },
+  "mensal": { "ativo": true, "video": 60, "arte": 60, "diaria": 100, "gestao": 0 },
   "extras": [
     { "id": "urgencia", "nome": "Entrega com urgência", "preco": 100, "trilhas": ["avulso", "evento"], "ativo": false }
   ],
-  "confirmar": ["avulso.arte", "evento.deslocamento", "mensal.arte", "extras.urgencia"]
+  "confirmar": ["evento.deslocamento", "extras.urgencia"]
 }

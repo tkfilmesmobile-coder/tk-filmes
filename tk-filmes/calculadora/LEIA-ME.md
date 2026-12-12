@@ -29,7 +29,8 @@ No fim, um botão abre o WhatsApp com o pedido já escrito. Projeto da Talyta, f
 |---|---|
 | vídeo avulso R$ 100, hora R$ 100, diária de 4 horas R$ 300 | valor normal nos orçamentos da Alexia (11/2026) e do casamento da Cris (12/2026) |
 | mensal: vídeo R$ 60, visita R$ 100 | chega perto dos planos da AM Moda Praia (R$ 400, R$ 600 e R$ 800) |
-| artes (R$ 50 avulsa, R$ 30 no mês), deslocamento R$ 50, urgência R$ 100 | **estimativa, sem orçamento antigo pra comparar.** O painel marca como "Valor provisório" |
+| artes: mesmo valor do vídeo (R$ 100 avulsa, R$ 60 no mês) | definido pela Talyta em 12/12/2026 |
+| deslocamento R$ 50, urgência R$ 100 | **estimativa, sem orçamento antigo pra comparar.** O painel marca como "Valor provisório" |
 
 ## Pra pôr no ar
 
