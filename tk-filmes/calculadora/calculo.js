@@ -10,7 +10,7 @@ export const TRILHAS = {
       { id: 'videos', tipo: 'barra', rotulo: 'Vídeos para Reels ou TikTok', min: 0, max: 20, passo: 1, un: ['vídeo', 'vídeos'] },
       { id: 'artes', tipo: 'barra', rotulo: 'Artes ou carrosséis', min: 0, max: 20, passo: 1, un: ['arte', 'artes'] },
       { id: 'gravar', tipo: 'escolha', rotulo: 'Precisa de gravação presencial?', opcoes: ['Não, eu envio os arquivos', 'Sim, gravar no local'] },
-      { id: 'horas', tipo: 'barra', rotulo: 'Horas de gravação no local', min: 2, max: 8, passo: 1, un: ['hora', 'horas'], so: 'gravar' },
+      { id: 'horas', tipo: 'barra', rotulo: 'Horas de gravação no local', min: 1, max: 12, passo: 1, un: ['hora', 'horas'], so: 'gravar' },
     ],
   },
   evento: {
