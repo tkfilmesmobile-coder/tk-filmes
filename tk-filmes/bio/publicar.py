@@ -60,7 +60,8 @@ trocar(SITE / "calculadora/index.html", [('<meta name="robots" content="noindex"
 
 # 3. portfólio, só com o que está liberado
 copiar(PORT, SITE / "portfolio", ["index.html", "logo.svg", "som.js", "vendor"])
-trocar(SITE / "portfolio/index.html", [("<title>Site TK Filmes · protótipo</title>", "<title>Portfólio · TK Filmes</title>")])
+trocar(SITE / "portfolio/index.html", [("<title>Site TK Filmes · protótipo</title>", "<title>Portfólio · TK Filmes</title>"),
+    ("RAIO = Math.max(16, comp / 2.0);", "RAIO = Math.max(50, comp / 2.0);")])  # com poucos vídeos, a curva fechada escondia a próxima tela
 clipes = {c["v"]: c for c in json.loads((PORT / "galeria/clipes.json").read_text(encoding="utf-8"))}
 lista = [{"v": v, "cli": clipes[v]["cli"] if MOSTRAR_CLIENTE else "", "tipo": clipes[v]["tipo"]} for v in LIBERADOS]
 galeria = SITE / "portfolio/galeria"
