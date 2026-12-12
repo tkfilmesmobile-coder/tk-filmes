@@ -41,6 +41,8 @@ No fim, um botão abre o WhatsApp com o pedido já escrito. Projeto da Talyta, f
 
 ## Pra pôr no ar
 
+**2026-12-12:** o `../bio/publicar.py` monta a calculadora sem o painel, junto com a bio e o portfólio. Preço novo só aparece no ar depois de rodar ele e enviar o zip de novo. A lista abaixo vale pro dia em que o painel for pro ar.
+
 O plano do site é o Cloudflare (`_contexto/agora.md`). Falta:
 
 1. Confirmar os valores provisórios.
