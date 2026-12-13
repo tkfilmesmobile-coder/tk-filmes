@@ -230,6 +230,11 @@ def pedacos_do_trecho(tr):
             for a_, b_ in zip(novos, novos[1:]):
                 a_["fim"] = max(a_["ini"] + 0.05, b_["ini"])
             novos[-1]["fim"] = W[-1]["fim"]
+            # palavra que caiu no vão entre dois pedaços vai pro começo do seguinte (senão some da legenda)
+            for p, q in zip(ps, ps[1:]):
+                for w in novos:
+                    if p[1] <= w["ini"] < q[0] - 0.05:
+                        w["ini"] = q[0]; w["fim"] = max(w["fim"], q[0] + 0.1)
             for p in ps:
                 p[2] = [w for w in novos if p[0] - 0.05 <= w["ini"] < p[1]]
         return [tuple(p) for p in ps]
@@ -387,7 +392,8 @@ def monta(v):
     plano = {"id": v["id"], "nome": v["nome"], "total": round(total, 3), "musica": f"midia/musica/{arq_mus}",
              "ganhoMusica": round(ganho_mus, 4), "fala": envelope_fala(s), "headline": v["headline"],
              "trechos": trechos, "fotoFinal": v.get("fotoFinal"), "assinatura": v.get("assinatura", 3.0), "alvo": ALVO,
-             "motions": motions, "chamadas": chamadas, "zooms": zooms}
+             "motions": motions, "chamadas": chamadas, "zooms": zooms,
+             "legendaY": [tempos(x) for x in v.get("legendaY", [])]}
     with open(os.path.join(out, "texto.txt"), "w", encoding="utf-8") as ftxt:  # pra conferir o que ficou
         ftxt.write("".join(x["text"] for x in legenda).strip())
     print(f"{v['id']}: {total:.1f}s, {len(trechos)} trechos, {len(legenda)} palavras", flush=True)
