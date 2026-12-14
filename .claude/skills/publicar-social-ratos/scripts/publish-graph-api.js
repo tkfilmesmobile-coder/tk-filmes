@@ -30,7 +30,7 @@ const TOKEN = process.env[`INSTAGRAM_ACCESS_TOKEN${SUF}`];
 const USER_ID = process.env[`INSTAGRAM_USER_ID${SUF}`];
 const GRAPH = "https://graph.instagram.com/v21.0";
 
-// --- Upload imagem (catbox.moe com fallback pra uguu.se) ---
+// --- Upload do arquivo pra um link público (pomf2.lain.la, depois catbox.moe, depois uguu.se) ---
 // TK Filmes (22/10/2026): a rede do escritório derruba envios às vezes ("Connection was reset").
 // Repete o upload até 8 vezes antes de desistir.
 function uploadFile(filePath) {
@@ -45,7 +45,20 @@ function uploadFileUmaVez(filePath) {
   const abs = path.resolve(filePath);
   if (!fs.existsSync(abs)) throw new Error(`Arquivo nao encontrado: ${abs}`);
 
-  // Tenta catbox primeiro
+  // TK Filmes (10/12/2026): desde 01/12 o catbox recusa ("Invalid uploader", HTTP 412) e o uguu não responde, e
+  // toda publicação de dezembro falhou. O pomf2.lain.la devolve link direto (image/jpeg, video/mp4) e o Instagram
+  // processou um reels de 44 MB por ele no teste (container FINISHED). tmpfiles.org NÃO serve: o link redireciona
+  // pra uma página e o Instagram dá ERROR.
+  try {
+    const result = execSync(
+      `curl -s --max-time 600 -F "files[]=@${abs}" "https://pomf2.lain.la/upload.php"`,
+      { timeout: 620000 }
+    ).toString().trim();
+    const json = JSON.parse(result);
+    if (json.success && json.files && json.files[0] && json.files[0].url) return json.files[0].url;
+  } catch (e) { /* pomf2 falhou, tenta catbox */ }
+
+  // Depois catbox
   try {
     const result = execSync(
       `curl -s --max-time 80 -F "reqtype=fileupload" -F "fileToUpload=@${abs}" "https://catbox.moe/user/api.php"`,
@@ -54,16 +67,17 @@ function uploadFileUmaVez(filePath) {
     if (result.startsWith("https://")) return result;
   } catch (e) { /* catbox falhou, tenta uguu */ }
 
-  // Fallback: uguu.se
-  const result = execSync(
-    `curl -s -F "files[]=@${abs}" "https://uguu.se/upload"`,
-    { timeout: 600000 }
-  ).toString().trim();
+  // Por último: uguu.se
+  let result = "";
   try {
+    result = execSync(
+      `curl -s --max-time 120 -F "files[]=@${abs}" "https://uguu.se/upload"`,
+      { timeout: 130000 }
+    ).toString().trim();
     const json = JSON.parse(result);
     if (json.files && json.files[0] && json.files[0].url) return json.files[0].url;
   } catch (e) { /* parse falhou */ }
-  throw new Error(`Upload falhou (catbox + uguu): ${result}`);
+  throw new Error(`Upload falhou (pomf2 + catbox + uguu): ${result}`);
 }
 
 // --- Criar container de imagem (item de carrossel ou post unico) ---

@@ -6,7 +6,7 @@
 **O que faz:** agência de produção audiovisual e marketing, da estratégia de conteúdo à filmagem, edição, artes, sites e apps pros clientes.
 **Perfil:** agência (tocada por uma pessoa só)
 **Atende clientes:** os dois: clientes externos e o marketing da própria TK Filmes
-**Equipe:** só a Talyta
+**Equipe:** só a Talyta, na área de marketing há mais de 7 anos, trabalhando com grandes nomes da região (2026-12-12)
 **Principais entregas:** calendário editorial, artes, landing pages, sites, aplicativos, filmagem, edição, direção, roteiro, estratégia de conteúdo, análise de métricas, marketing interno, programação de conteúdo, legendas, capas de vídeo, cobertura de eventos.
 
 ## Contato

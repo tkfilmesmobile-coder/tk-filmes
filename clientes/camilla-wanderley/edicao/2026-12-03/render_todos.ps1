@@ -18,6 +18,8 @@ foreach ($id in $ids) {
   if (Test-Path "$out\$id-render.mp4") {
     & $ff -v error -y -i "$out\$id-render.mp4" -vf "scale=in_range=pc:out_range=tv,format=yuv420p" -color_range tv -c:v libx264 -profile:v high -crf 18 -preset medium -c:a aac -b:a 192k -movflags +faststart "$out\$id.mp4" 2>&1 | Out-File $log -Append -Encoding utf8
     & $py (Join-Path $PSScriptRoot 'conferir.py') "$out\$id.mp4" "$out\$id-conferir.jpg" 2>&1 | Out-File $log -Append -Encoding utf8
+    $modo = if ($id -match 'vlog|crianca|infantil') { '--vlog' } else { '' }
+    & $py (Join-Path $PSScriptRoot 'enquadramento.py') "$out\quadros" "$out\$id.mp4" $modo 2>$null | Out-File $log -Append -Encoding utf8  # 2026-12-13: vídeo inteiro, 1 quadro por segundo
     "[$(Get-Date -Format 'HH:mm:ss')] $id ok em $([int]((Get-Date) - $t).TotalSeconds)s" | Out-File $log -Append -Encoding utf8
   } else {
     "[$(Get-Date -Format 'HH:mm:ss')] $id FALHOU" | Out-File $log -Append -Encoding utf8
