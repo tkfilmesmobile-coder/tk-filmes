@@ -1,0 +1,6 @@
+# imagens e voz da equipe e trilha de terceiros: só o script vai pro GitHub
+*
+!.gitignore
+!montar.py
+!legenda.md
+!som.py
