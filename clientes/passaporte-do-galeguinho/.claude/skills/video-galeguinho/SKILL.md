@@ -144,6 +144,18 @@ Quando a gravação vem em muitos clipes (visita, bastidor), o fluxo é o de `sc
 - Bloco de legenda com menos de 0,55 s junta com o vizinho, nunca atravessando o fim de uma frase.
 - Gente da casa ou do fornecedor não tem card de números: o fornecedor ganha card com a logo filmada na visita.
 
+## 4c. Outdoor de LED, horizontal (2026-12-14, padrão pedido pela Talyta)
+
+1920x1080, 30 fps, 15 s, **sem som**, em loop (o último quadro emenda no primeiro). Aqui NÃO valem as regras 1.2 (vídeo
+inteiro sem reenquadrar), legenda, selo nem trilha do reels. Código: `src/Outdoor.tsx` + `scripts/outdoor/`.
+- **Linguagem (referências dela):** lanche recortado enorme sobre cor chapada (laranja, amarelo, creme, escuro), título
+  em Anton de tela cheia, camadas que caem e montam, closes de tela cheia, corte seco, contato final parado por ~2,5 s.
+- **Foto profissional primeiro** (`VIDEO EDITADO/JULHO 2026/POSTS/*/imagens`, até 24 MP): `recortar.py` (contorno à mão +
+  GrabCut) e `camadas.py` (X-Salada em 4 camadas, só o que existe na foto). Vídeo 4K do celular só em painel reduzido.
+- Título nunca encosta no lanche nem na borda; nome de lanche conferido no cardápio; sem preço.
+- Fora do quadro: marca de outra empresa (Coca, Heinz) e QR de Pix do cardápio. Sem clarão entre cortes (trânsito).
+- Conferir antes de entregar: emenda do loop, saltos de brilho (máx. 3 por segundo) e folha de quadros (`folha.py`).
+
 ## 5. O que já foi recusado (não repetir)
 
 - Mostrar as visualizações antes do perfil: a ordem é perfil primeiro.

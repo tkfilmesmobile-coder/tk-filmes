@@ -8,21 +8,18 @@ $pub = ".claude/skills/publicar-social-ratos/scripts/publish-postforme.js"
 $d = "clientes/passaporte-do-galeguinho/posts/2026-12"
 $conta = "spc_FORKU8NqK4UrTyfHVM6F"
 $reg = "$d/agendados.md"
+# Retomada de 2026-12-14: a 1ª execução parou em 13/12 (a sessão fechou). O carrossel do lanche simples (14/12, 9h)
+# não saiu; os três carrosséis que faltavam andaram um dia (15, 16 e 17/12, 9h). Os vídeos ficam nos dias combinados.
+# Item que já está em agendados.md é pulado: rodar de novo não duplica.
 $grade = @(
-  @("2026-12-11", "09:00", "carrossel", "2026-12-carrossel-segredo"),
-  @("2026-12-11", "19:00", "video", "2026-12-11-video-chapinha"),
-  @("2026-12-12", "09:00", "carrossel", "2026-12-carrossel-chapinha"),
-  @("2026-12-12", "19:00", "video", "2026-12-12-video-cliente-dificil"),
-  @("2026-12-13", "09:00", "carrossel", "2026-12-carrossel-cliente-dificil"),
-  @("2026-12-13", "19:00", "video", "2026-12-13-video-lanche-simples"),
-  @("2026-12-14", "09:00", "carrossel", "2026-12-carrossel-lanche-simples"),
   @("2026-12-14", "19:00", "video", "2026-12-14-video-pedido-chegou"),
-  @("2026-12-15", "09:00", "carrossel", "2026-12-carrossel-pedido-chegou"),
+  @("2026-12-15", "09:00", "carrossel", "2026-12-carrossel-lanche-simples"),
   @("2026-12-15", "19:00", "video", "2026-12-15-video-duvidas"),
-  @("2026-12-16", "09:00", "carrossel", "2026-12-carrossel-duvidas")
+  @("2026-12-16", "09:00", "carrossel", "2026-12-carrossel-pedido-chegou"),
+  @("2026-12-17", "09:00", "carrossel", "2026-12-carrossel-duvidas")
 )
-
 function Envia([string[]]$extra, [string]$rotulo) {
+  if ((Test-Path $reg) -and (Select-String -Path $reg -Pattern ("| " + $rotulo + " | sp_") -SimpleMatch -Quiet)) { Write-Output "$rotulo ja agendado"; return }
   for ($t = 1; $t -le 4; $t++) {
     $out = (& $node --env-file=.env $pub --platform instagram --account-id $conta @extra 2>&1 | Out-String)
     $id = [regex]::Match($out, "(sp_\w+)").Groups[1].Value

@@ -66,6 +66,15 @@
   B-roll aproveitável vai pra `BRUTO/B-ROLL/2026-11-24 · noite na casa/` e o resto dos brutos sai (pedido dela).
 - 2026-12-10: a conta do Galeguinho foi ligada na Post for Me (`spc_FORKU8NqK4UrTyfHVM6F`). Publicado o reels do segredo (https://www.instagram.com/reel/DgyVUiKh0KI/) + 3 stories. Agendada a semana de 11 a 16/12 (pedido da Talyta): 9h o carrossel do tema do vídeo da véspera, 19h o próximo vídeo, cada post com 3 stories (5, 10 e 15 min depois). Ordem: segredo, chapinha, cliente difícil, lanche simples, pedido chegou, dúvidas. Ids em `posts/2026-12/agendados.md`; script `posts/2026-12/agendar-semana.ps1`.
 
+**Outdoor de LED (2026-12-14)**
+- Vídeo horizontal 1920x1080, 15 s, sem som, em loop, a partir de 3 referências da Talyta. Final v1 em
+  `edicao/out/2026-12-14-outdoor-galeguinho-1920x1080-v1.mp4` (código `src/Outdoor.tsx`, `scripts/outdoor/`).
+  **Esperando a aprovação dela** pra ir pro Drive. Confirmar com a empresa do painel: duração do espaço e formato, e a
+  autorização de imagem das modelos pra mídia externa.
+
+**Agenda de dezembro, retomada (2026-12-14)**
+- A 1ª execução do agendamento parou em 13/12 (a sessão fechou): o carrossel do lanche simples, de 14/12 às 9h, não saiu.
+  Os 3 carrosséis que faltavam foram pra 15, 16 e 17/12, 9h; os vídeos de 14 e 15/12, 19h, ficaram nos dias combinados.
 **Capas de destaque (2026-09-30)**
 - 7 capas novas (Clientes, Carnaval2026, Melhores do Ano, Em Ação, Carnalaje, Molhos, Equipe), lettering
   manuscrito + Anton dourado com aro fino, em `IDENTIDADE VISUAL/PERFIL/CAPAS DE DESTAQUE` no Drive do cliente.
