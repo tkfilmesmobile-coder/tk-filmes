@@ -67,8 +67,8 @@
 - 2026-12-10: a conta do Galeguinho foi ligada na Post for Me (`spc_FORKU8NqK4UrTyfHVM6F`). Publicado o reels do segredo (https://www.instagram.com/reel/DgyVUiKh0KI/) + 3 stories. Agendada a semana de 11 a 16/12 (pedido da Talyta): 9h o carrossel do tema do vídeo da véspera, 19h o próximo vídeo, cada post com 3 stories (5, 10 e 15 min depois). Ordem: segredo, chapinha, cliente difícil, lanche simples, pedido chegou, dúvidas. Ids em `posts/2026-12/agendados.md`; script `posts/2026-12/agendar-semana.ps1`.
 
 **Outdoor de LED (2026-12-14)**
-- Vídeo horizontal 1920x1080, 15 s, sem som, em loop, a partir de 3 referências da Talyta. Final v1 em
-  `edicao/out/2026-12-14-outdoor-galeguinho-1920x1080-v1.mp4` (código `src/Outdoor.tsx`, `scripts/outdoor/`).
+- Vídeo horizontal 1920x1080, 15 s, sem som, em loop, a partir de 3 referências da Talyta. v2 (X-Salada cai inteiro, luz atrás do Passaporte) em
+  `edicao/out/2026-12-14-outdoor-galeguinho-1920x1080-v2.mp4` (código `src/Outdoor.tsx`, `scripts/outdoor/`).
   **Esperando a aprovação dela** pra ir pro Drive. Confirmar com a empresa do painel: duração do espaço e formato, e a
   autorização de imagem das modelos pra mídia externa.
 
