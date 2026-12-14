@@ -69,6 +69,7 @@
 **Outdoor de LED (2026-12-14)**
 - Vídeo horizontal 1920x1080, 15 s, sem som, em loop, a partir de 3 referências da Talyta. v2 (X-Salada cai inteiro, luz atrás do Passaporte) em
   `edicao/out/2026-12-14-outdoor-galeguinho-1920x1080-v2.mp4` (código `src/Outdoor.tsx`, `scripts/outdoor/`).
+  Ela gostou e pediu 1 minuto, com contato e localização repetidos: `edicao/out/2026-12-14-outdoor-galeguinho-1920x1080-1min-v1.mp4` (`src/OutdoorMinuto.tsx`), esperando aprovação.
   **Esperando a aprovação dela** pra ir pro Drive. Confirmar com a empresa do painel: duração do espaço e formato, e a
   autorização de imagem das modelos pra mídia externa.
 

@@ -9,6 +9,8 @@
 - **Telefone/WhatsApp:** (82) 9 9197-9141 (é o da bio do Instagram, conferido em 2026-09-30). O (81) 9 9352-9696 apareceu em 2026-09-17; pode ser pessoal do dono.
 - **Email:** [a definir]
 - **Cidade:** São José da Laje, AL (Zona da Mata alagoana)
+- **Endereço da lanchonete:** Praça Clarício Valença, box 10, São José da Laje/AL (lido no cardápio impresso filmado na diária de 24/11/2026).
+- **Peso do blend, a confirmar:** o cardápio impresso diz 180 g; as peças de outubro usaram 160 g.
 - **Horário:** terça a domingo, das 18h às 23h (bio do Instagram, 2026-09-30). Segunda fechado: post de segunda não chama pra loja no dia.
 - **Drive do cliente:** pasta `PASSAPORTE DO GALEGUINHO` no Drive da TK (https://drive.google.com/drive/folders/1EJKn28G8dBXMM7qxAUXe464RPVl2QFvi), montada em `G:\Meu Drive`. Entregas vão pra lá: `IDENTIDADE VISUAL/`, `POSTS/<ano-mês>/`.
 

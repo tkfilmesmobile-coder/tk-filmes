@@ -18,6 +18,7 @@ import { SomDaCasa } from "./Sons";
 import { DURACAO_6498, Edicao6498, FPS_6498 } from "./Edicao6498";
 import { DURACAO_1105, Edicao1105, FPS_1105 } from "./Edicao1105";
 import { DURACAO_OUTDOOR, FPS_OUTDOOR, Outdoor } from "./Outdoor";
+import { DURACAO_MINUTO, OutdoorMinuto } from "./OutdoorMinuto";
 import { EDLS_1130, Edicao1130, FPS_1130, duracao1130 } from "./Edicao1130";
 
 const FPS = 30;
@@ -224,6 +225,7 @@ export const MyComposition = () => {
       />
       {/* Outdoor de LED, horizontal, sem som (2026-12-14) */}
       <Composition id="Outdoor" component={Outdoor} durationInFrames={DURACAO_OUTDOOR} fps={FPS_OUTDOOR} width={1920} height={1080} />
+      <Composition id="OutdoorMinuto" component={OutdoorMinuto} durationInFrames={DURACAO_MINUTO} fps={FPS_OUTDOOR} width={1920} height={1080} />
     </>
   );
 };

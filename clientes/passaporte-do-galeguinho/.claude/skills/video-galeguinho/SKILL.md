@@ -154,6 +154,9 @@ inteiro sem reenquadrar), legenda, selo nem trilha do reels. Código: `src/Outdo
   GrabCut) e `camadas.py` (limpeza e bacon solto). Vídeo 4K do celular só em painel reduzido.
 - Título nunca encosta no lanche nem na borda; nome de lanche conferido no cardápio; sem preço.
 - Fora do quadro: marca de outra empresa (Coca, Heinz) e QR de Pix do cardápio. Sem clarão entre cortes (trânsito).
+- **Versão de 1 minuto (2026-12-14):** `src/OutdoorMinuto.tsx`, 4 blocos; cada um fecha com a tela de contato e localização (4,7 s),
+  sempre no mesmo desenho, mudando cor e lanche. Cenas prontas: palavra-janela com comida dentro, esteira, chuva de lanche, voo,
+  trio com luz, número gigante do delivery. Sem peso do blend até confirmar (160 g ou 180 g).
 - **Recusado (2026-12-14):** lanche dividido em camadas no ar. **Pedido dela:** luz atrás do Passaporte (clarão dourado e
   raios girando devagar, componente `Luz`).
 - Conferir antes de entregar: emenda do loop, saltos de brilho (máx. 3 por segundo) e folha de quadros (`folha.py`).

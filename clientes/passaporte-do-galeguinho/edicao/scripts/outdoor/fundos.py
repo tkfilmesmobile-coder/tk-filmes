@@ -24,5 +24,10 @@ def clipe(n,src,t0,q,caixa,W,H,bgr,contraste=1.06,sat=1.12):
 foto("close-queijo",r"fecha-o-mes\imagens\hero.jpg",1500,1330,2080,1938,1300)
 foto("galera",r"domingo-galera\imagens\hero.jpg",1480,0,2640,3100,1150)  # corta o cardápio: tem um QR de Pix legível
 foto("molho",r"o-segredo-do-molho\imagens\molho.jpg",0,850,4032,4733,1150)
+# versão de 1 minuto
+foto("close-file",r"o-segredo-do-molho\imagens\cta.jpg",1250,1850,2560,1440,2200)
+foto("close-passaporte",r"passaporte-classico\imagens\hero.jpg",950,2260,2300,1294,2200)
+foto("close-salada2",r"vem-viver-a-experiencia\imagens\capa-hero.jpg",1250,2150,3300,1856,2200)
+foto("oferta",r"vem-viver-a-experiencia\imagens\capa.jpg",0,700,4032,4838,1150)
 # O dono mordendo (IMG_2192) ficou de fora: a luz da rua esverdeia a pele e o painel corta o rosto.
 clipe("v-queijo","IMG_2181",5.4,45,(30,1530,1840,1740),1142,1080,(.86,1.0,1.04),1.10,1.16)  # sem as garrafas do fundo

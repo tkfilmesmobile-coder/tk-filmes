@@ -7,25 +7,25 @@ import { Video } from "@remotion/media";
 import { loadFont } from "@remotion/google-fonts/Anton";
 import { MARCA } from "./marca";
 
-const { fontFamily } = loadFont("normal", { weights: ["400"], subsets: ["latin", "latin-ext"] });
+export const { fontFamily } = loadFont("normal", { weights: ["400"], subsets: ["latin", "latin-ext"] });
 export const FPS_OUTDOOR = 30;
 export const DURACAO_OUTDOOR = 450;
-const T = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
-const SAI = Easing.bezier(0.16, 1, 0.3, 1);
-const ENTRA = Easing.bezier(0.7, 0, 0.84, 0);
-const A = (n: string) => staticFile(`outdoor/${n}`);
-const AMARELO = "#FFC223";
+export const T = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
+export const SAI = Easing.bezier(0.16, 1, 0.3, 1);
+export const ENTRA = Easing.bezier(0.7, 0, 0.84, 0);
+export const A = (n: string) => staticFile(`outdoor/${n}`);
+export const AMARELO = "#FFC223";
 // altura ÷ largura de cada recorte
-const PROP: Record<string, number> = { capiana: 1504 / 2041, salada: 1586 / 2069, file: 1685 / 2059, duplo: 1701 / 1987, passaporte: 2184 / 2003, bacon1: 268 / 870, bacon2: 443 / 588 };
-const mola = (f: number, de = 0, stiffness = 170, damping = 13) => spring({ frame: f - de, fps: 30, config: { stiffness, damping, mass: 0.8 } });
-const tremor = (f: number, em: number, forca = 16) => {
+export const PROP: Record<string, number> = { capiana: 1504 / 2041, salada: 1586 / 2069, file: 1685 / 2059, duplo: 1701 / 1987, passaporte: 2184 / 2003, bigbacon: 2305 / 2118, batata: 793 / 1005, bacon1: 268 / 870, bacon2: 443 / 588 };
+export const mola = (f: number, de = 0, stiffness = 170, damping = 13) => spring({ frame: f - de, fps: 30, config: { stiffness, damping, mass: 0.8 } });
+export const tremor = (f: number, em: number, forca = 16) => {
   const d = f - em;
   if (d < 0 || d > 10) return [0, 0] as const;
   const a = forca * Math.exp(-d / 3);
   return [Math.sin(d * 2.4) * a * 0.5, Math.cos(d * 2.9) * a] as const;
 };
 
-const Letra: React.FC<{ children: React.ReactNode; x: number; y: number; tam: number; cor: string; atraso?: number; de?: "esq" | "baixo"; origem?: "esq" | "centro" }> = ({ children, x, y, tam, cor, atraso = 0, de = "baixo", origem = "esq" }) => {
+export const Letra: React.FC<{ children: React.ReactNode; x: number; y: number; tam: number; cor: string; atraso?: number; de?: "esq" | "baixo"; origem?: "esq" | "centro" }> = ({ children, x, y, tam, cor, atraso = 0, de = "baixo", origem = "esq" }) => {
   const f = useCurrentFrame();
   const p = interpolate(f, [atraso, atraso + 9], [0, 1], { ...T, easing: SAI });
   // sobe de trás de uma máscara: a palavra aparece inteira e nítida, sem ficar meio transparente
@@ -36,14 +36,14 @@ const Letra: React.FC<{ children: React.ReactNode; x: number; y: number; tam: nu
   );
 };
 
-const Lanche: React.FC<{ nome: string; x: number; y: number; larg: number; giro?: number; sx?: number; sy?: number; sombra?: number; desfoque?: number }> = ({ nome, x, y, larg, giro = 0, sx = 1, sy = 1, sombra = 0.4, desfoque = 0 }) => {
+export const Lanche: React.FC<{ nome: string; x: number; y: number; larg: number; giro?: number; sx?: number; sy?: number; sombra?: number; desfoque?: number }> = ({ nome, x, y, larg, giro = 0, sx = 1, sy = 1, sombra = 0.4, desfoque = 0 }) => {
   const alt = larg * (PROP[nome] ?? 1);
   return (
     <Img src={A(`${nome}.png`)} style={{ position: "absolute", left: x - larg / 2, top: y - alt / 2, width: larg, height: alt, transformOrigin: "50% 100%", transform: `rotate(${giro}deg) scale(${sx},${sy})`, filter: `${desfoque ? `blur(${desfoque}px) ` : ""}drop-shadow(0 34px 30px rgba(50,14,0,${sombra}))` }} />
   );
 };
 
-const Migalhas: React.FC<{ em: number; x: number; y: number; n?: number; cores?: string[]; forca?: number }> = ({ em, x, y, n = 34, cores = ["#8A4A1C", "#B8692B", "#5E2D12", "#E0A04A"], forca = 1 }) => {
+export const Migalhas: React.FC<{ em: number; x: number; y: number; n?: number; cores?: string[]; forca?: number }> = ({ em, x, y, n = 34, cores = ["#8A4A1C", "#B8692B", "#5E2D12", "#E0A04A"], forca = 1 }) => {
   const f = useCurrentFrame() - em;
   if (f < 0 || f > 30) return null;
   return (
@@ -62,7 +62,7 @@ const Migalhas: React.FC<{ em: number; x: number; y: number; n?: number; cores?:
 };
 
 // Parede de letras andando (a da 1ª e da última cena é a mesma: é ela que fecha o loop)
-const Parede: React.FC<{ quadro: number; cor: string; texto?: string; tam?: number }> = ({ quadro, cor, texto = "BATEU A FOME? ", tam = 250 }) => {
+export const Parede: React.FC<{ quadro: number; cor: string; texto?: string; tam?: number }> = ({ quadro, cor, texto = "BATEU A FOME? ", tam = 250 }) => {
   const passo = tam * 1.02;
   return (
     <AbsoluteFill style={{ transform: "rotate(-5deg) scale(1.14)" }}>
@@ -74,7 +74,7 @@ const Parede: React.FC<{ quadro: number; cor: string; texto?: string; tam?: numb
 };
 
 // 1 · "Bateu a fome?": o Capiana cai e amassa
-const Fome: React.FC = () => {
+export const Fome: React.FC = () => {
   const f = useCurrentFrame();
   const bate = 7;
   const y = interpolate(f, [0, bate], [-620, 560], { ...T, easing: Easing.in(Easing.quad) });
@@ -95,7 +95,7 @@ const Fome: React.FC = () => {
 };
 
 // 2 · três closes de tela cheia: só comida
-const Close: React.FC<{ foto: string; dur: number; de: [number, number, number]; ate: [number, number, number] }> = ({ foto, dur, de, ate }) => {
+export const Close: React.FC<{ foto: string; dur: number; de: [number, number, number]; ate: [number, number, number] }> = ({ foto, dur, de, ate }) => {
   const f = useCurrentFrame();
   const p = interpolate(f, [0, dur], [0, 1], T);
   const soco = 0.1 * Math.exp(-f / 2.6);
@@ -109,7 +109,7 @@ const Close: React.FC<{ foto: string; dur: number; de: [number, number, number];
 };
 
 // o 1º close divide a tela: vídeo 4K do lanche na mesa + foto do Capiana
-const CloseDuplo: React.FC = () => {
+export const CloseDuplo: React.FC = () => {
   const f = useCurrentFrame();
   const z = 1.02 + 0.1 * Math.exp(-f / 2.6) + f * 0.002;
   const p = interpolate(f, [0, 5], [1, 0], { ...T, easing: SAI });
@@ -125,7 +125,7 @@ const CloseDuplo: React.FC = () => {
   );
 };
 // 3 · X-Salada: cai INTEIRO, girando, bate e quica (a Talyta recusou o lanche dividido em camadas, 2026-12-14)
-const Queda: React.FC = () => {
+export const Queda: React.FC = () => {
   const f = useCurrentFrame();
   const L = 1000;
   const bate = 17;
@@ -144,12 +144,13 @@ const Queda: React.FC = () => {
     { t: ["Pão", "brioche"], x: 70, y: 180, de: 20, tam: 128 },
     { t: ["Alface", "e tomate"], x: 1482, y: 180, de: 22, tam: 108 },
     { t: ["Queijo", "prato"], x: 70, y: 600, de: 24, tam: 128 },
-    { t: ["Blend", "160 g"], x: 1482, y: 600, de: 26, tam: 128 },
+    { t: ["Burguer", "suculento"], x: 1482, y: 600, de: 26, tam: 98 }, // sem peso: o cardápio da loja diz 180 g e a ficha dizia 160 g,
   ];
   return (
     <AbsoluteFill style={{ backgroundColor: AMARELO, overflow: "hidden" }}>
       <svg width="0" height="0" style={{ position: "absolute" }}><filter id="queda" y="-20%" height="140%"><feGaussianBlur stdDeviation={`0 ${f < bate ? f * 0.75 : 0}`} /></filter></svg>
       <AbsoluteFill style={{ transform: `translate(${tx + ux}px,${ty + uy}px)` }}>
+        <Migalhas em={bate} x={960} y={900} n={54} forca={1.1} cores={["#B8692B", "#E0A04A", "#6FA022", "#8A4A1C", "#FFF6E9"]} />
         {f < sai && rot.map((r, i) => (
           <React.Fragment key={i}>
             <Letra x={r.x} y={r.y} tam={r.tam} cor={MARCA.escuro} atraso={r.de}>{r.t[0]}</Letra>
@@ -157,7 +158,7 @@ const Queda: React.FC = () => {
           </React.Fragment>
         ))}
         {f >= sai && <Letra x={58} y={414} tam={232} cor="#B93405" atraso={sai + 2}>X-Salada</Letra>}
-        <Migalhas em={bate} x={960} y={900} n={54} forca={1.1} cores={["#B8692B", "#E0A04A", "#6FA022", "#8A4A1C", "#FFF6E9"]} />
+
         <div style={{ position: "absolute", inset: 0, filter: f < bate ? "url(#queda)" : undefined }}>
           <Lanche nome="salada" x={960 + 470 * vai} y={y} larg={L} giro={giro} sx={1 + 0.13 * m} sy={1 - 0.16 * m} />
         </div>
@@ -172,7 +173,7 @@ const ITENS = [
   { nome: "passaporte", linhas: ["o clássico", "Passa", "porte"], tams: [130, 345, 345], fundo: MARCA.laranja, cor: MARCA.creme, larg: 900, y: 548, lado: 1 },
 ];
 // Luz atrás do Passaporte: clarão dourado que acende, raios girando devagar e o laranja mais fechado nas bordas
-const Luz: React.FC<{ x: number; y: number; f: number }> = ({ x, y, f }) => {
+export const Luz: React.FC<{ x: number; y: number; f: number }> = ({ x, y, f }) => {
   const acende = interpolate(f, [0, 10], [0.25, 1], { ...T, easing: SAI });
   const pulsa = 1 + Math.sin(f * 0.16) * 0.03;
   const R = 1500;
@@ -187,11 +188,12 @@ const Luz: React.FC<{ x: number; y: number; f: number }> = ({ x, y, f }) => {
       <AbsoluteFill style={{ opacity: acende, background: `radial-gradient(circle at ${x}px ${y}px, rgba(255,250,225,1) 0%, rgba(255,232,150,0.96) ${31 * pulsa}%, rgba(255,200,70,0.62) ${39 * pulsa}%, rgba(255,160,30,0) ${56 * pulsa}%)` }} />
     </>
   );
-};const PASSO = 33;
-const Cardapio: React.FC = () => {
+};
+export const Cardapio: React.FC<{ passo?: number }> = ({ passo: PASSO = 33 }) => {
+  const K = [0, PASSO - 4, PASSO + 3, 2 * PASSO - 4, 2 * PASSO + 3, 3 * PASSO];
   const f = useCurrentFrame();
-  const pos = interpolate(f, [0, 29, 36, 62, 69, 99], [0, 0, 1, 1, 2, 2], { ...T, easing: Easing.bezier(0.6, 0, 0.2, 1) });
-  const ant = interpolate(f - 1, [0, 29, 36, 62, 69, 99], [0, 0, 1, 1, 2, 2], { ...T, easing: Easing.bezier(0.6, 0, 0.2, 1) });
+  const pos = interpolate(f, K, [0, 0, 1, 1, 2, 2], { ...T, easing: Easing.bezier(0.6, 0, 0.2, 1) });
+  const ant = interpolate(f - 1, K, [0, 0, 1, 1, 2, 2], { ...T, easing: Easing.bezier(0.6, 0, 0.2, 1) });
   const b = Math.min(70, Math.abs(pos - ant) * 1920 * 0.16);
   return (
     <AbsoluteFill style={{ overflow: "hidden", backgroundColor: MARCA.escuro }}>
@@ -229,7 +231,7 @@ const Cardapio: React.FC = () => {
 };
 
 // 5 · gente comendo: o melhor da cidade
-const Melhor: React.FC = () => {
+export const Melhor: React.FC = () => {
   const f = useCurrentFrame();
   const p1 = interpolate(f, [0, 9], [1, 0], { ...T, easing: SAI });
   const p2 = interpolate(f, [21, 28], [1, 0], { ...T, easing: SAI });
@@ -248,7 +250,7 @@ const Melhor: React.FC = () => {
   );
 };
 // 6 · a logo de verdade, na sacola: a câmera desce dela pro Capiana
-const Sacola: React.FC = () => {
+export const Sacola: React.FC = () => {
   const f = useCurrentFrame();
   const y = interpolate(f, [0, 9, 21, 30], [-20, -60, -1130, -1175], { ...T, easing: Easing.bezier(0.5, 0, 0.2, 1) });
   return (
