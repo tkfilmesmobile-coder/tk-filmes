@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Calculadora de orçamento · TK Filmes</title>
+<meta name="description" content="Escolha o serviço, arraste as barras e veja na hora a média de valor.">
+<meta name="robots" content="noindex"><!-- protótipo: tirar quando for pro ar -->
+<meta name="theme-color" content="#1C130F">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@200;300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  /* mesmas cores e letra do site novo (site-prototipo-dez). Regra desta página: uma ação principal por tela, sem caixas, sem peso.
+     Caramelo cheio só no botão principal; o resto é linha fina, letra leve e espaço. */
+  :root { --noite: #1C130F; --caramelo: #CD9365; --claro: #E3B48C; --off: #FAF6F3; --bege: #C4AE98; --verde: #A9D6A0;
+    --fio: rgba(227,180,140,.15); --bola: 22px; --larg: 1040px; --suave: cubic-bezier(.2,.8,.2,1); }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { background: var(--noite); color: var(--off); font-family: Montserrat, system-ui, sans-serif; -webkit-font-smoothing: antialiased; -webkit-text-size-adjust: 100%; }
+  body { display: flex; flex-direction: column; min-height: 100vh; min-height: 100dvh; }
+  button, input { font: inherit; color: inherit; }
+  button { background: none; border: 0; cursor: pointer; }
+  a { color: inherit; }
+  :focus-visible { outline: 2px solid var(--claro); outline-offset: 4px; border-radius: 4px; }
+  [hidden] { display: none !important; }
+  .so-leitor { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+  .topo { width: 100%; display: flex; justify-content: space-between; align-items: center; gap: 20px; max-width: calc(var(--larg) + 48px); margin: 0 auto; padding: clamp(10px, 2.6vh, 28px) 24px; }
+  .topo img { height: clamp(38px, 5.6vh, 48px); width: auto; display: block; }
+  main { flex: 1 0 auto; width: 100%; max-width: calc(var(--larg) + 48px); margin: 0 auto; padding: clamp(4px, 2.4vh, 32px) 24px clamp(16px, 4vh, 48px); }
+  h1 { font-weight: 200; text-transform: uppercase; letter-spacing: .05em; line-height: 1.12; text-wrap: balance; }
+  h1:focus { outline: none; }
+  h1 b { font-weight: 300; color: var(--caramelo); }
+  .apoio, .trilhas .resumo { text-wrap: balance; }
+  .apoio { margin-top: clamp(8px, 1.8vh, 18px); font-size: clamp(14px, 2.1vh, 18px); line-height: 1.55; color: var(--bege); }
+
+  /* ação secundária: só texto com um fio embaixo */
+  .leve { display: inline-flex; align-items: center; min-height: 44px; font-size: 14px; color: var(--claro); text-decoration: underline; text-decoration-color: rgba(227,180,140,.35); text-decoration-thickness: 1px; text-underline-offset: 7px; transition: color .2s, text-decoration-color .2s; }
+  .leve:hover { color: var(--off); text-decoration-color: currentColor; }
+  .voltar { color: var(--bege); text-decoration: none; }
+
+  /* etapa 1: os três serviços formam um grupo só, perto um do outro, no meio do espaço entre o título e o recado */
+  body[data-etapa="inicio"] main, body[data-etapa="inicio"] .tela { display: flex; flex-direction: column; }
+  body[data-etapa="inicio"] .tela { flex: 1 0 auto; }
+  body[data-etapa="inicio"] main { padding-bottom: 0; }
+  body[data-etapa="inicio"] h1 { font-size: clamp(40px, min(6.3vw, 9vh), 66px); }
+  .trilhas { display: grid; margin: auto 0; padding: clamp(8px, 1.6vh, 20px) 0; }
+  .trilhas button { display: grid; grid-template-columns: 1fr auto; align-content: center; align-items: center; gap: clamp(3px, .8vh, 8px) 24px; width: 100%; text-align: left; padding: clamp(8px, calc(4.6vh - 21px), 22px) 0; border-bottom: 1px solid var(--fio); }
+  .trilhas button:last-child { border-bottom: 0; }
+  .trilhas .nome { font-size: clamp(21px, min(4.2vh, 6.7vw), 40px); font-weight: 300; line-height: 1.2; transition: color .3s; }
+  .trilhas .resumo { font-size: clamp(14px, 1.95vh, 17px); line-height: 1.4; color: var(--bege); grid-column: 1; }
+  .trilhas svg { grid-column: 2; grid-row: 1 / 3; color: var(--caramelo); transition: transform .35s var(--suave); }
+  @media (hover: hover) { .trilhas button:hover .nome { color: var(--claro); } .trilhas button:hover svg { transform: translateX(8px); } }
+
+  /* etapa 2: as barras */
+  .ajuste { display: grid; margin-top: clamp(20px, 4.4vh, 40px); }
+  .tela-ajuste h1 { font-size: clamp(25px, 3.4vw, 38px); }
+  .controle { position: relative; padding-bottom: clamp(24px, 4vh, 36px); }
+  .controle:last-child { padding-bottom: 8px; }
+  .controle .rot { display: block; font-size: 16px; font-weight: 400; line-height: 1.4; }
+  .controle.entra { animation: entra .45s var(--suave); }
+  @keyframes entra { from { opacity: 0; transform: translateY(-8px); } }
+
+  /* linha com bolinha: a bolinha segue o dedo sem degraus; ao soltar, assenta no número mais próximo */
+  .cabeca { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; }
+  .num { white-space: nowrap; }
+  .num b { font-size: 44px; font-weight: 200; line-height: 1; font-variant-numeric: tabular-nums; letter-spacing: -.02em; }
+  .num i { font-style: normal; font-size: 14px; color: var(--bege); margin-left: 7px; }
+  .linha { position: relative; height: 44px; }
+  .linha::before { content: ''; position: absolute; left: 0; right: 0; top: 50%; height: 2px; margin-top: -1px; border-radius: 1px; pointer-events: none;
+    --ate: calc(var(--bola) / 2 + (100% - var(--bola)) * var(--p) / 100);
+    background: linear-gradient(90deg, var(--caramelo) var(--ate), rgba(250,246,243,.16) var(--ate)); }
+  .linha input { position: absolute; inset: 0; width: 100%; height: 100%; appearance: none; -webkit-appearance: none; background: none; cursor: grab; touch-action: pan-y; }
+  .linha input:active { cursor: grabbing; }
+  .linha input::-webkit-slider-runnable-track { height: 44px; background: none; }
+  .linha input::-moz-range-track { height: 44px; background: none; }
+  .linha input::-webkit-slider-thumb { -webkit-appearance: none; width: var(--bola); height: var(--bola); margin-top: calc((44px - var(--bola)) / 2); border: 0; border-radius: 50%; background: var(--claro); box-shadow: 0 0 0 0 rgba(227,180,140,.18); transition: box-shadow .2s; }
+  .linha input::-moz-range-thumb { border: 0; width: var(--bola); height: var(--bola); border-radius: 50%; background: var(--claro); box-shadow: 0 0 0 0 rgba(227,180,140,.18); transition: box-shadow .2s; }
+  .linha input:active::-webkit-slider-thumb, .linha input:focus-visible::-webkit-slider-thumb { box-shadow: 0 0 0 11px rgba(227,180,140,.18); }
+  .linha input:active::-moz-range-thumb, .linha input:focus-visible::-moz-range-thumb { box-shadow: 0 0 0 11px rgba(227,180,140,.18); }
+  .linha input:focus-visible { outline: none; }
+  .quase { position: absolute; left: 0; bottom: clamp(9px, 1.9vh, 18px); font-size: 13px; line-height: 1.4; color: var(--verde); } /* no respiro entre as barras: aparece sem empurrar nada */
+
+  /* escolhas: um anel fino que preenche, sem caixa */
+  fieldset { border: 0; }
+  .opcoes { display: flex; flex-wrap: wrap; gap: 0 36px; margin-top: 6px; }
+  .opcoes label { position: relative; display: flex; align-items: center; gap: 12px; min-height: 44px; cursor: pointer; font-size: 15px; line-height: 1.4; color: var(--bege); transition: color .2s; }
+  .opcoes label:hover, .opcoes label:has(:checked) { color: var(--off); }
+  .opcoes input { flex: none; appearance: none; -webkit-appearance: none; width: 18px; height: 18px; border: 1px solid rgba(227,180,140,.55); border-radius: 50%; cursor: pointer; transition: box-shadow .2s, background .2s; }
+  .opcoes input:checked { background: var(--claro); border-color: var(--claro); box-shadow: inset 0 0 0 4px var(--noite); }
+  .opcoes.explica { flex-direction: column; margin-top: 8px; }
+  .opcoes.explica label { align-items: flex-start; gap: 16px; padding: 8px 0; }
+  .opcoes.explica input { margin-top: 3px; }
+  .opcoes b { display: block; font-size: 17px; font-weight: 400; color: var(--off); }
+  .opcoes small { font-size: 14px; line-height: 1.45; color: var(--bege); }
+
+  .campo-texto { width: 100%; min-height: 46px; font-size: 16px; background: none; border: 0; border-bottom: 1px solid rgba(227,180,140,.35); border-radius: 0; }
+  .campo-texto::placeholder { color: var(--bege); opacity: 1; }
+  .campo-texto:focus { outline: none; border-bottom-color: var(--claro); box-shadow: 0 1px 0 var(--claro); }
+
+  /* o pedido: só o botão no celular; resumo ao lado no computador */
+  .pedido { position: sticky; bottom: 0; z-index: 5; margin: 0 -24px; padding: 22px 24px calc(16px + env(safe-area-inset-bottom)); background: linear-gradient(rgba(28,19,15,0), var(--noite) 18px); } /* acompanha a tela e para antes do rodapé */
+  .pedido .lista { display: none; }
+  .desconto { font-size: 14px; line-height: 1.4; color: var(--verde); }
+  .pedido .desconto { margin-bottom: 10px; text-align: center; animation: entra .4s var(--suave); }
+  .cta { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 54px; padding: 12px 26px; border: 1px solid var(--caramelo); border-radius: 999px; background: var(--caramelo); color: var(--noite); font-size: 16px; font-weight: 500; text-decoration: none; text-align: center; transition: background .25s, border-color .25s, color .25s; }
+  .cta:hover { background: var(--claro); border-color: var(--claro); }
+  .cta:disabled { background: none; border-color: rgba(227,180,140,.28); color: var(--bege); font-weight: 400; font-size: 15px; cursor: default; }
+  .lista { list-style: none; }
+  .lista li { padding: 5px 0; font-size: 15px; line-height: 1.5; color: var(--bege); }
+
+  @media (min-width: 900px) {
+    .ajuste { grid-template-columns: minmax(0, 1fr) 300px; gap: 0 96px; align-items: start; }
+    .pedido { top: 40px; bottom: auto; margin: 0; padding: 0; background: none; }
+    .controle { padding-bottom: clamp(20px, 3.3vh, 34px); } .opcoes.explica label { padding: 5px 0; }
+    .quase { bottom: clamp(5px, 1.2vh, 16px); }
+    .pedido .lista { display: block; margin-bottom: 22px; }
+    .pedido .desconto { text-align: left; margin-bottom: 18px; }
+  }
+  @media (max-width: 899px) { body[data-etapa="ajuste"] main { padding-bottom: 0; } }
+
+  /* etapa 3: a faixa de preço, sempre numa linha só */
+  .resultado h1 { font-size: clamp(16px, 2vw, 19px); font-weight: 400; color: var(--bege); text-transform: none; letter-spacing: 0; line-height: 1.4; }
+  .valor { margin-top: 10px; font-size: min(84px, calc((100vw - 48px) / (var(--n) * .57))); font-weight: 200; line-height: 1.15; letter-spacing: -.02em; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .valor small { font-size: .5em; letter-spacing: 0; color: var(--bege); margin: 0 .5em; }
+  .mais { font-size: 16px; line-height: 1.55; color: var(--bege); margin-top: 10px; text-wrap: balance; }
+  .resultado .desconto { margin-top: 10px; }
+  .partes { display: grid; gap: 34px 96px; margin-top: clamp(30px, 6vh, 64px); }
+  .partes h2 { font-size: 18px; font-weight: 400; margin-bottom: 8px; }
+  .fecho p { font-size: 15px; line-height: 1.6; color: var(--bege); }
+  .fecho .cta { margin-top: 20px; }
+  .fecho .links { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 20px; margin-top: 12px; }
+  .fecho .recado:empty { display: none; }
+  @media (min-width: 900px) { .partes { grid-template-columns: 1fr 400px; } }
+
+  /* fim da primeira tela: recado e dois caminhos; o rodapé é uma faixa só dele */
+  .base { width: 100%; max-width: calc(var(--larg) + 48px); margin: 0 auto; padding: clamp(8px, 1.6vh, 18px) 24px clamp(8px, 1.8vh, 20px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 40px; }
+  body:not([data-etapa="inicio"]) .base { display: none; }
+  .base p { font-size: 13px; line-height: 1.5; color: var(--bege); }
+  .base div { display: flex; gap: 0 32px; }
+  .rodape { background: #150E0B; color: var(--bege); }
+  .rodape > div { max-width: calc(var(--larg) + 48px); margin: 0 auto; padding: 13px 24px calc(13px + env(safe-area-inset-bottom)); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 24px; }
+  .rodape p { display: flex; flex-wrap: wrap; gap: 0 16px; font-size: 11.5px; line-height: 1.65; }
+  .rodape span { white-space: nowrap; }
+  .rodape a { text-decoration: none; } .rodape a:hover { color: var(--off); }
+
+  @media (max-width: 639px) {
+    body[data-etapa="inicio"] h1 { font-size: clamp(25px, calc(10vh - 37px), 10.4vw); }
+    .apoio { font-size: clamp(14px, 1.9vh, 15.5px); }
+    .trilhas .resumo { font-size: clamp(13.5px, 1.8vh, 15px); }
+    .base p { width: 100%; font-size: 12.5px; text-wrap: balance; }
+    .base div { width: 100%; justify-content: space-between; gap: 12px; }
+    .base .leve { font-size: clamp(12.5px, 3.5vw, 14px); }
+    .rodape > div { display: block; padding-top: 10px; padding-bottom: calc(10px + env(safe-area-inset-bottom)); }
+    .rodape p { font-size: 10.5px; line-height: 1.55; gap: 0 12px; }
+  }
+  @media (max-width: 639px) and (max-height: 720px) { .topo { padding-top: 10px; padding-bottom: 6px; } }
+  @media (max-width: 639px) and (max-height: 655px), (max-width: 372px) and (max-height: 690px) { body[data-etapa="inicio"] h1 { font-size: 5.8vw; letter-spacing: .03em; white-space: nowrap; } }
+
+  .tela { animation: tela .5s var(--suave); }
+  @keyframes tela { from { opacity: 0; transform: translateY(12px); } }
+  .tela-ajuste { animation-name: surge; } /* sem deslocar: senão o botão que acompanha a tela pula */
+  @keyframes surge { from { opacity: 0; } }
+  @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+</style>
+</head>
+<body>
+<header class="topo">
+  <a href="#" aria-label="Começar de novo"><img src="logo.svg" alt="TK Filmes"></a>
+  <button class="leve voltar" type="button" hidden>Trocar de serviço</button>
+</header>
+<main id="app"><noscript><p class="apoio">Para calcular, ative o JavaScript do navegador. Se preferir, chame no WhatsApp: (82) 99120-2604.</p></noscript></main>
+
+<div class="base">
+  <p>A simulação serve como base. Para um orçamento mais preciso, fale com a nossa equipe.</p>
+  <div><a class="leve" id="falar" target="_blank" rel="noopener" href="https://wa.me/5582991202604?text=Oi!%20Quero%20uma%20an%C3%A1lise%20da%20equipe%20para%20ter%20um%20or%C3%A7amento%20mais%20preciso.">Falar com a equipe</a>
+    <a class="leve" target="_blank" rel="noopener" href="../portfolio/">Conheça nossos trabalhos</a></div>
+</div>
+<footer class="rodape"><div>
+  <p><span>TK MOVIES</span> <span>Produção Audiovisual e Criativa</span> <span>CNPJ 62.942.423/0001-88</span></p>
+  <p><span><a href="mailto:tkfilmesmobile@gmail.com">tkfilmesmobile@gmail.com</a></span> <span><a href="tel:+5582991202604">(82) 9 9120-2604</a></span></p>
+</div></footer>
+
+<script type="module">
+import { TRILHAS, controlesDe, escolhasIniciais, calcular, proximoDesconto, reais, escreverPedido, linkWhatsApp } from './calculo.js';
+import { gerarPdf, baixar, hoje } from './orcamento/pdf.js';
+
+const app = document.getElementById('app'), voltar = document.querySelector('.voltar');
+const escolhas = {}; // guarda o que foi arrastado em cada serviço, pra não perder ao voltar
+let cfg;
+
+const el = (html) => { const t = document.createElement('template'); t.innerHTML = html.trim(); return t.content.firstElementChild; };
+const limpo = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const lista = (itens) => itens.map((i) => `<li>${limpo(i)}</li>`).join('');
+const ir = (h) => { location.hash = h; };
+
+function telaInicio() {
+  const ativas = Object.keys(TRILHAS).filter((t) => cfg[t].ativo);
+  const tela = el(`<section class="tela">
+    <h1 tabindex="-1">Monte seu <b>orçamento</b></h1>
+    <p class="apoio">Escolha o serviço e veja na hora a média de valor.</p>
+    <div class="trilhas">${ativas.map((t) => `<button type="button" data-t="${t}"><span class="nome">${TRILHAS[t].nome}</span><span class="resumo">${TRILHAS[t].resumo}</span>
+      <svg width="30" height="30" viewBox="0 0 30 30" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true"><path d="M4 15h21M17 7l8 8-8 8"/></svg></button>`).join('')}</div>
+  </section>`);
+  tela.querySelectorAll('[data-t]').forEach((b) => b.addEventListener('click', () => ir(b.dataset.t)));
+  return tela;
+}
+
+const semMovimento = matchMedia('(prefers-reduced-motion: reduce)');
+
+function barra(c, e, mudou) {
+  // step="any": a bolinha anda livre. O número do pedido é sempre o passo mais próximo dela.
+  const no = el(`<div class="controle"><div class="cabeca"><label class="rot" for="c-${c.id}">${c.rotulo}</label><div class="num" aria-hidden="true"><b></b><i></i></div></div>
+    <div class="linha"><input id="c-${c.id}" type="range" min="${c.min}" max="${c.max}" step="any" value="${e[c.id]}"></div>
+    <p class="quase" hidden></p></div>`);
+  const input = no.querySelector('input'), numero = no.querySelector('b'), unidade = no.querySelector('i'), quase = no.querySelector('.quase');
+  const noPasso = (x) => Math.min(c.max, Math.max(c.min, Math.round((x - c.min) / c.passo) * c.passo + c.min));
+  let quadro = 0, mostrado = null;
+
+  const pintar = () => {
+    no.style.setProperty('--p', ((input.value - c.min) / (c.max - c.min)) * 100);
+    const v = noPasso(+input.value);
+    if (v === mostrado) return;
+    const primeira = mostrado === null;
+    mostrado = e[c.id] = v;
+    const un = c.un[v === 1 ? 0 : 1];
+    numero.textContent = v; unidade.textContent = un;
+    input.setAttribute('aria-valuetext', `${v} ${un}`);
+    // avisa quando falta pouco pro próximo desconto (só em vídeos e artes)
+    const prox = c.id === 'videos' || c.id === 'artes' ? proximoDesconto(cfg, v) : null;
+    const alvo = prox && Math.ceil((prox.acima + 1 - c.min) / c.passo) * c.passo + c.min;
+    const perto = prox && v > 0 && alvo <= c.max && alvo - v <= 3;
+    quase.hidden = !perto;
+    if (perto) quase.textContent = `Com ${alvo} ${c.un[1]}, ${prox.pct}% de desconto.`;
+    if (!primeira) mudou();
+  };
+  const deslizarAte = (alvo) => {
+    cancelAnimationFrame(quadro);
+    const de = +input.value, t0 = performance.now(), dur = semMovimento.matches ? 0 : 220;
+    const andar = (agora) => {
+      const k = dur ? Math.min(1, Math.max(0, (agora - t0) / dur)) : 1;
+      input.value = k === 1 ? alvo : de + (alvo - de) * (1 - (1 - k) ** 3);
+      pintar();
+      if (k < 1) quadro = requestAnimationFrame(andar);
+    };
+    andar(t0);
+  };
+  input.addEventListener('input', () => { cancelAnimationFrame(quadro); pintar(); });
+  input.addEventListener('change', () => deslizarAte(noPasso(+input.value))); // soltou: assenta no número
+  input.addEventListener('keydown', (ev) => {
+    const v = e[c.id], alvo = { ArrowRight: v + c.passo, ArrowUp: v + c.passo, ArrowLeft: v - c.passo, ArrowDown: v - c.passo, PageUp: v + c.passo * 5, PageDown: v - c.passo * 5, Home: c.min, End: c.max }[ev.key];
+    if (alvo === undefined) return;
+    ev.preventDefault(); cancelAnimationFrame(quadro); input.value = noPasso(alvo); pintar();
+  });
+  pintar();
+  return no;
+}
+
+function escolha(c, e, mudou) {
+  const explica = Array.isArray(c.opcoes[0]); // [nome, explicação]
+  const no = el(`<div class="controle"><fieldset><legend class="rot">${limpo(c.rotulo)}</legend>
+    <div class="opcoes${explica ? ' explica' : ''}">${c.opcoes.map((o, i) => `<label><input type="radio" name="c-${limpo(c.id)}" value="${i}" ${e[c.id] === i ? 'checked' : ''}><span>${explica ? `<b>${o[0]}</b><small>${o[1]}</small>` : limpo(o)}</span></label>`).join('')}</div></fieldset></div>`);
+  no.addEventListener('change', (ev) => { e[c.id] = +ev.target.value; mudou(); });
+  return no;
+}
+
+function texto(c, e, mudou) {
+  const no = el(`<div class="controle"><label class="rot" for="c-${c.id}">${c.rotulo}</label>
+    <input class="campo-texto" id="c-${c.id}" type="text" maxlength="60" autocomplete="off" placeholder="${c.ajuda}" value="${limpo(e[c.id])}"></div>`);
+  no.querySelector('input').addEventListener('input', (ev) => { e[c.id] = ev.target.value; mudou(); });
+  return no;
+}
+
+const TIPOS = { barra, escolha, texto };
+
+function telaAjuste(t) {
+  const e = (escolhas[t] ??= escolhasIniciais(cfg, t));
+  const tela = el(`<section class="tela tela-ajuste"><h1 tabindex="-1">${TRILHAS[t].nome}</h1>
+    <div class="ajuste"><div class="barras"></div>
+      <aside class="pedido" aria-label="Seu pedido"><ul class="lista"></ul>
+        <div aria-live="polite"><p class="desconto" hidden>Desconto de pacote aplicado!</p><p class="so-leitor"></p></div>
+        <button class="cta" type="button"></button></aside></div></section>`);
+  const barras = tela.querySelector('.barras'), aviso = tela.querySelector('.so-leitor'), cta = tela.querySelector('.cta'), desconto = tela.querySelector('.desconto');
+  const nos = controlesDe(cfg, t).map((c) => ({ c, no: TIPOS[c.tipo](c, e, () => atualizar(true)) }));
+  barras.append(...nos.map((x) => x.no));
+  function atualizar(tocou) {
+    for (const { c, no } of nos) if (c.so) {
+      const some = !c.so(e);
+      if (no.hidden && !some && tocou) { no.classList.add('entra'); }
+      no.hidden = some;
+    }
+    const r = calcular(cfg, t, e);
+    tela.querySelector('.lista').innerHTML = lista(r.itens);
+    cta.disabled = !r.liberado;
+    desconto.hidden = !r.descontoPct;
+    // o próprio botão diz o que falta, em vez de um aviso a mais na tela
+    const falta = r.liberado ? '' : t === 'evento' ? 'Escolha o serviço' : 'Escolha um vídeo ou uma arte';
+    cta.textContent = falta || 'Ver orçamento';
+    if (aviso.textContent !== falta) aviso.textContent = falta;
+  }
+  cta.addEventListener('click', () => ir(`${t}/valor`));
+  atualizar(false);
+  return tela;
+}
+
+function telaValor(t) {
+  const e = escolhas[t], r = e && calcular(cfg, t, e);
+  if (!r?.liberado) { history.replaceState(null, '', '#' + t); return telaAjuste(t); }
+  const dia = hoje(), linkPdf = new URL(`orcamento/#${escreverPedido(cfg, t, e, dia)}`, location.href.split('#')[0]).href;
+  const notas = [r.locomocao && 'Mais a taxa de locomoção, conforme o local.', r.porEdicao && 'Da edição mais simples à mais elaborada.'].filter(Boolean).join(' ');
+  const tela = el(`<section class="tela resultado">
+    <h1 tabindex="-1">${r.porMes ? 'Por mês, seu pedido fica, em média, entre' : 'Seu pedido fica, em média, entre'}</h1>
+    <p class="valor" style="--n:${(reais(r.de) + reais(r.ate)).length + 3}">${reais(r.de)}<small>e</small>${reais(r.ate)}</p>
+    ${notas ? `<p class="mais">${notas}</p>` : ''}
+    ${r.descontoPct ? '<p class="desconto">Desconto de pacote aplicado!</p>' : ''}
+    <div class="partes">
+      <div><h2>${TRILHAS[t].nome}</h2><ul class="lista">${lista(r.itens)}</ul></div>
+      <div class="fecho">
+        <p>Fale com a nossa equipe para ter um orçamento mais preciso. Seu pedido já vai escrito na mensagem.</p>
+        <a class="cta" target="_blank" rel="noopener" href="${linkWhatsApp(cfg, t, r, linkPdf)}">Enviar pedido no WhatsApp</a>
+        <div class="links"><button class="leve pdf" type="button">Baixar em PDF</button><button class="leve ajustar" type="button">Ajustar</button><a class="leve" target="_blank" rel="noopener" href="../portfolio/">Nossos trabalhos</a></div>
+        <p class="recado" role="status"></p></div>
+    </div></section>`);
+  tela.querySelector('.pdf').addEventListener('click', async () => {
+    const recado = tela.querySelector('.recado');
+    try { baixar(await gerarPdf(cfg, t, e, dia)); recado.textContent = 'PDF baixado.'; }
+    catch (erro) { console.error(erro); recado.textContent = 'O PDF não foi gerado. Confira a internet e tente de novo.'; }
+  });
+  tela.querySelector('.ajustar').addEventListener('click', () => ir(t));
+  return tela;
+}
+
+const falar = document.getElementById('falar');
+let primeira = true;
+function mostrar() {
+  const [t, etapa] = location.hash.slice(1).split('/');
+  const vale = Object.hasOwn(TRILHAS, t) && cfg[t].ativo;
+  app.replaceChildren(!vale ? telaInicio() : etapa === 'valor' ? telaValor(t) : telaAjuste(t));
+  voltar.hidden = !vale;
+  document.body.dataset.etapa = !vale ? 'inicio' : app.querySelector('.resultado') ? 'valor' : 'ajuste';
+  scrollTo(0, 0);
+  if (!primeira) app.querySelector('h1').focus({ preventScroll: true }); // leitor de tela acompanha a troca de etapa
+  primeira = false;
+}
+voltar.addEventListener('click', () => ir(''));
+
+try {
+  const r = await fetch('precos.json', { cache: 'no-cache' });
+  if (!r.ok) throw new Error(r.status);
+  cfg = await r.json();
+  falar.href = falar.href.replace(/wa\.me\/\d+/, `wa.me/${cfg.whatsapp}`);
+  addEventListener('hashchange', mostrar);
+  mostrar();
+} catch (erro) {
+  console.error(erro);
+  app.replaceChildren(el(`<section class="tela"><h1>A calculadora não abriu</h1><p class="apoio">Recarregue a página. Se continuar, peça o orçamento direto no WhatsApp.</p>
+    <p style="margin-top:28px;max-width:360px"><a class="cta" href="https://wa.me/5582991202604?text=Oi,%20Talyta!%20Quero%20um%20or%C3%A7amento.">Pedir no WhatsApp</a></p></section>`));
+}
+</script>
+</body>
+</html>

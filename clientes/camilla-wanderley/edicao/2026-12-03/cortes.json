@@ -62,7 +62,7 @@
     {"arq": "IMG_2627", "de": 13.5, "ate": 19.3, "tipo": "voz", "foco": [540, 650], "zoom": 1.0},
     {"arq": "IMG_2627", "de": 18.7, "ate": 29.6, "tipo": "voz", "foco": [540, 650], "zoom": 1.08, "corteIni": 19.9, "fonte": "velha"},
     {"arq": "IMG_2627", "de": 38.2, "ate": 42.95, "tipo": "voz", "foco": [540, 650], "zoom": 1.0},
-    {"arq": "IMG_2627", "de": 43.8, "ate": 51.8, "tipo": "voz", "foco": [540, 650], "zoom": 1.08, "_obs": "primeira tomada da urgência (a segunda tem o tropeço em não pode não)"},
+    {"arq": "IMG_2627", "de": 52.6, "ate": 61.3, "tipo": "voz", "foco": [540, 600], "zoom": 1.08, "partes": [[53.31, 56.84], [57.08, 61.24]], "legendaManual": "Em casos de urgência, de muita dor, talvez um dente quebrado, você pode não encontrar um dentista disponível nessa época do ano.", "_obs": "v4 (2026-12-13): na primeira tomada (43,8 a 51,8 s) a câmera escorrega e corta o rosto; aqui sai só o não repetido (56,84 a 57,08)"},
     {"arq": "IMG_2627", "de": 61.2, "ate": 73.5, "tipo": "voz", "foco": [540, 650], "zoom": 1.0},
     {"arq": "IMG_2627", "de": 105.7, "ate": 114.5, "tipo": "voz", "foco": [540, 650], "zoom": 1.08}
    ],
@@ -86,12 +86,12 @@
    "nome": "Arrancar não é a única saída",
    "musica": "explicativo",
    "headline": {"caps": "ARRANCAR", "serifa": "não é a única saída", "selo": "o canal salva o dente", "ate": 3.2},
-   "frases": {"gente sabe que a": "a gente sabe que a", "hoje em dia não é": "hoje em dia não é", "é desesperadora para": "ela é desesperadora para"},
+   "frases": {"hoje em dia não é": "hoje em dia não é"},
    "destaques": ["extração", "canal", "radiografia", "implante", "arrancar", "avaliação", "desesperadora"],
    "trechos": [
     {"arq": "IMG_2630", "de": 0.0, "ate": 3.9, "tipo": "voz", "foco": [540, 650], "zoom": 1.0},
     {"arq": "IMG_2630", "de": 4.4, "ate": 12.0, "tipo": "voz", "foco": [540, 650], "zoom": 1.08},
-    {"arq": "IMG_2630", "de": 21.5, "ate": 26.0, "tipo": "voz", "foco": [540, 650], "zoom": 1.0, "corteIni": 21.62, "_obs": "antes disso o filmmaker comenta (gostei da carta do desesperador)"},
+    {"arq": "IMG_2629", "de": 8.2, "ate": 14.0, "tipo": "voz", "foco": [540, 600], "zoom": 1.0, "partes": [[8.77, 14.04]], "legendaManual": "A gente sabe que a dor de dente é uma dor desesperadora para alguns.", "_obs": "v4 (2026-12-13): a tomada da 2630 (21,6 a 26 s) tem a doutora cortada na borda; foi ao ar assim em 13/12"},
     {"arq": "IMG_2630", "de": 39.5, "ate": 43.9, "tipo": "voz", "foco": [540, 650], "zoom": 1.12, "partes": [[40.08, 40.96], [41.35, 43.92]], "_obs": "tira a repetição: não é, hoje em dia, não é (corte nos vales de energia 40,96 e 41,35)"},
     {"arq": "IMG_2630", "de": 67.4, "ate": 75.1, "tipo": "voz", "foco": [540, 650], "zoom": 1.0},
     {"arq": "IMG_2630", "de": 75.3, "ate": 82.1, "tipo": "voz", "foco": [540, 650], "zoom": 1.08},
@@ -142,18 +142,19 @@
      "itens": [{"em": "fio#1", "texto": "Fio dental"}, {"em": "escovação#1", "texto": "Escovação"}, {"em": "bochecho#1", "texto": "Bochecho", "sub": "um minutinho"}, {"em": "sete#1", "texto": "Por 7 dias"}]}
    ],
    "chamadas": [
-    {"de": "@1", "ate": "@2^-0.2", "caps": "Antes de atender", "serifa": "a paramentação", "pos": "alto"},
+    {"de": "@1", "ate": "@2^-0.2", "caps": "Antes de atender", "serifa": "a paramentação"},
     {"de": "@3", "ate": "@4^-0.2", "caps": "A consulta", "serifa": "começa na conversa", "pos": "alto"},
     {"de": "anestésico#1", "ate": "^logo#1", "caps": "Sensação diferente?", "serifa": "é normal e passa logo"},
     {"de": "@6", "ate": "@7^-0.2", "caps": "Tudo pronto", "serifa": "pra começar", "pos": "alto"},
     {"de": "@8", "ate": "@8^-0.2", "caps": "Cuidado", "serifa": "do começo ao fim"}
    ],
-   "fotoFinal": {"src": "midia/2026-12-03/fotos/IMG_1919.jpg", "dur": 3.0}
+   "fotoFinal": {"src": "midia/2026-12-03/fotos/IMG_1919.jpg", "dur": 3.0, "altura": 1440}
   },
   {
    "id": "vlog-2026-12-03",
    "nome": "Vlog · perdendo o medo",
    "musica": "vlog",
+   "legendaY": [{"de": "@3", "ate": "@3^", "y": 1570}],
    "headline": {"caps": "PERDENDO", "serifa": "o medo", "selo": "uma quinta na CIP", "ate": 3.2},
    "semMusica": true,
    "destaques": ["vacina", "corajosa", "medo", "chorar", "abraço"],
@@ -172,12 +173,13 @@
     {"de": "@4", "ate": "^corajosa#3+0.3", "caps": "Hoje", "serifa": "você foi muito corajosa", "pos": "alto"},
     {"de": "@5", "ate": "@5^-0.1", "caps": "Perdeu", "serifa": "o medo?"}
    ],
-   "fotoFinal": {"src": "midia/2026-12-03/fotos/IMG_2600.jpg", "dur": 3.0}
+   "fotoFinal": {"src": "midia/2026-12-03/fotos/IMG_2600.jpg", "dur": 3.0, "altura": 1150}
   },
   {
    "id": "anestesia-infantil",
    "nome": "Anestesia na criança: como a doutora explica",
    "musica": "explicativo",
+   "legendaY": [{"de": "@2", "ate": "@2^", "y": 1570}],
    "headline": {"caps": "ANESTESIA INFANTIL", "serifa": "sem trauma", "selo": "como a dra. explica", "ate": 3.2},
    "semMusica": true,
    "correcoes": {"Não.": ""},

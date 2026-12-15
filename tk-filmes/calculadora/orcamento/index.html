@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Orçamento em PDF · TK Filmes</title>
+<meta name="description" content="Orçamento estimado feito na calculadora da TK Filmes.">
+<meta property="og:title" content="Orçamento · TK Filmes">
+<meta property="og:description" content="Abra para ver e baixar o orçamento em PDF.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#FAF6F3">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  /* é pra onde vai o link da mensagem do WhatsApp: mostra o pedido e entrega o PDF */
+  :root { --fundo: #FAF6F3; --tinta: #5A3A2E; --cinza: #7D6B60; --caramelo: #CD9365; --linha: #EADDD2; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { background: var(--fundo); color: var(--tinta); font-family: Montserrat, system-ui, sans-serif; -webkit-font-smoothing: antialiased; -webkit-text-size-adjust: 100%; }
+  main { max-width: 560px; margin: 0 auto; padding: 40px 24px 56px; }
+  img { height: 64px; width: auto; display: block; }
+  h1 { font-size: clamp(30px, 8vw, 40px); font-weight: 400; line-height: 1.15; margin-top: 40px; }
+  .apoio { font-size: 16px; line-height: 1.6; color: var(--cinza); margin-top: 10px; }
+  .valor { background: #FBEFE4; border: 1px solid var(--caramelo); border-radius: 12px; padding: 22px 24px; margin-top: 28px; }
+  .valor b { display: block; font-size: clamp(24px, 7.4vw, 34px); font-weight: 500; line-height: 1.25; font-variant-numeric: tabular-nums; }
+  .valor span { font-size: 15px; line-height: 1.5; color: var(--cinza); }
+  ul { list-style: none; background: #fff; border: 1px solid var(--linha); border-radius: 12px; margin-top: 16px; padding: 6px 24px; }
+  li { padding: 14px 0; border-bottom: 1px solid var(--linha); font-size: 16px; line-height: 1.45; }
+  li:last-child { border-bottom: 0; }
+  button, .botao { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 56px; margin-top: 24px; padding: 14px 24px; border: 0; border-radius: 999px; background: var(--tinta); color: var(--fundo); font: 600 16px Montserrat, system-ui, sans-serif; text-decoration: none; cursor: pointer; }
+  button:hover, .botao:hover { background: #452b21; }
+  :focus-visible { outline: 2px solid var(--caramelo); outline-offset: 4px; }
+  footer { max-width: 560px; margin: 0 auto; padding: 20px 24px 32px; border-top: 1px solid var(--linha); font-size: 13px; line-height: 1.7; color: var(--cinza); }
+</style>
+</head>
+<body>
+<main><img src="../logo.svg" alt="TK Filmes"><div id="app"><p class="apoio">Abrindo o orçamento…</p></div></main>
+<footer><p>TK MOVIES · Produção Audiovisual e Criativa · CNPJ: 62.942.423/0001-88</p><p>Email: tkfilmesmobile@gmail.com · Telefone: (82) 9 9120-2604</p></footer>
+<script type="module">
+import { TRILHAS, calcular, lerPedido, reais } from '../calculo.js';
+import { gerarPdf, baixar, hoje } from './pdf.js';
+
+const app = document.getElementById('app');
+const limpo = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+
+async function mostrar() {
+  try {
+    const resposta = await fetch('../precos.json', { cache: 'no-cache' });
+    if (!resposta.ok) throw new Error(resposta.status);
+    const cfg = await resposta.json(), pedido = lerPedido(cfg, location.hash.slice(1));
+    const r = pedido && calcular(cfg, pedido.trilha, pedido.e);
+    if (!r?.liberado) {
+      app.innerHTML = '<h1>Orçamento não encontrado</h1><p class="apoio">O link chegou incompleto. Faça a simulação de novo, leva menos de um minuto.</p><a class="botao" href="../">Abrir a calculadora</a>';
+      return;
+    }
+    const data = pedido.data ?? hoje();
+    app.innerHTML = `<h1>${TRILHAS[pedido.trilha].nome}</h1>
+      <p class="apoio">Simulação de ${data.split('-').reverse().join('/')}.</p>
+      <div class="valor"><b>${reais(r.de)} a ${reais(r.ate)}${r.porMes ? ' por mês' : ''}</b><span>${r.locomocao ? 'Mais a taxa de locomoção, que depende do local da gravação.' : 'Valor estimado.'}</span></div>
+      <ul>${r.itens.map((i) => `<li>${limpo(i)}</li>`).join('')}</ul>
+      <button type="button">Baixar o PDF</button><p class="apoio" role="status"></p>`;
+    app.querySelector('button').addEventListener('click', async () => {
+      const recado = app.querySelector('[role=status]');
+      try { baixar(await gerarPdf(cfg, pedido.trilha, pedido.e, data)); recado.textContent = 'PDF baixado.'; }
+      catch (erro) { console.error(erro); recado.textContent = 'O PDF não foi gerado. Confira a internet e tente de novo.'; }
+    });
+  } catch (erro) {
+    console.error(erro);
+    app.innerHTML = '<h1>O orçamento não abriu</h1><p class="apoio">Confira a internet e recarregue a página.</p>';
+  }
+}
+addEventListener('hashchange', mostrar);
+mostrar();
+</script>
+</body>
+</html>

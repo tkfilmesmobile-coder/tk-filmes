@@ -27,3 +27,6 @@ __pycache__/
 **/public/fg*/
 **/cao/
 **/cao_fg/
+
+# Site montado pra enviar à Cloudflare: gerado por tk-filmes/bio/publicar.py
+tk-filmes/bio/publicar/

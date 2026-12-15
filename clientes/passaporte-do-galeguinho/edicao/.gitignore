@@ -22,3 +22,6 @@ public/sfx/
 
 scripts/1130/bruto/
 scripts/1130/analise/
+
+# recortes e closes do outdoor (gerados por scripts/outdoor)
+public/outdoor/

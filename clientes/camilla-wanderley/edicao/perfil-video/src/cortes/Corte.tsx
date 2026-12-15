@@ -32,7 +32,8 @@ export type Plano = {
   chamadas?: TChamada[];
   zooms?: { de: number; ate: number; z: number; ox?: number; oy?: number }[];
   trechos: Trecho[];
-  fotoFinal: { src: string; dur: number } | null;
+  fotoFinal: { src: string; dur: number; altura?: number } | null;
+  legendaY?: { de: number; ate: number; y: number }[];
   assinatura: number;
   alvo: [number, number];
 };
@@ -122,7 +123,7 @@ const Chamada: React.FC<{ c: TChamada }> = ({ c }) => {
         style={{
           // sombra só atrás do texto (nunca sobre rosto): faixa de topo-30 a topo+330 px
           background: alto
-            ? `linear-gradient(to bottom, rgba(20,8,12,0.5) 0px, rgba(20,8,12,0.38) ${topo + 200}px, rgba(20,8,12,0) ${topo + 330}px)`
+            ? `linear-gradient(to bottom, rgba(20,8,12,0.5) 0px, rgba(20,8,12,0.34) ${topo + 130}px, rgba(20,8,12,0) ${topo + 240}px)`
             : `linear-gradient(to bottom, rgba(20,8,12,0) ${topo - 30}px, rgba(20,8,12,0.42) ${topo + 50}px, rgba(20,8,12,0.42) ${topo + 210}px, rgba(20,8,12,0) ${topo + 320}px)`,
           opacity: p(0),
         }}
@@ -141,9 +142,21 @@ const Chamada: React.FC<{ c: TChamada }> = ({ c }) => {
 };
 
 // foto em tela cheia com movimento lento e entrada/saída suaves
-const FotoCheia: React.FC<{ src: string; dur: number }> = ({ src, dur }) => {
+// com "altura": a foto aparece na largura toda, sem cortar ninguém, abaixo da assinatura (2026-12-13: o nome cobria o rosto
+// do paciente e o corte 9:16 cortava a doutora); o fundo é a própria foto desfocada
+const FotoCheia: React.FC<{ src: string; dur: number; altura?: number }> = ({ src, dur, altura }) => {
   const f = useCurrentFrame();
   const vis = interpolate(f, [0, 8, dur - 2, dur], [0, 1, 1, 1], clamp);
+  if (altura) {
+    return (
+      <AbsoluteFill style={{ opacity: vis, backgroundColor: "#1a1012", overflow: "hidden" }}>
+        <Img src={staticFile(src)} style={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover", filter: "blur(36px) brightness(0.45)", scale: "1.15" }} />
+        <div style={{ position: "absolute", left: 0, top: 470, width: 1080, height: altura, overflow: "hidden" }}>
+          <Img src={staticFile(src)} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "center top", scale: interpolate(f, [0, dur], [1.0, 1.02], clamp), transformOrigin: "center top" }} />
+        </div>
+      </AbsoluteFill>
+    );
+  }
   return (
     <AbsoluteFill style={{ opacity: vis, backgroundColor: "#1a1012" }}>
       <Img src={staticFile(src)} style={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover", objectPosition: "center 35%", scale: interpolate(f, [0, dur], [1.0, 1.07], clamp) }} />
@@ -157,7 +170,7 @@ const Assinatura: React.FC<{ dur: number }> = ({ dur }) => {
   const sai = interpolate(f, [dur - 8, dur], [0, 1], clamp);
   return (
     <AbsoluteFill style={{ opacity: 1 - sai }}>
-      <AbsoluteFill style={{ background: "linear-gradient(to bottom, rgba(20,8,12,0.6) 0%, rgba(20,8,12,0.35) 20%, rgba(20,8,12,0) 34%)", opacity: p(0) }} />
+      <AbsoluteFill style={{ background: "linear-gradient(to bottom, rgba(20,8,12,0.6) 0%, rgba(20,8,12,0.35) 16%, rgba(20,8,12,0) 25%)", opacity: p(0) }} />
       <div style={{ position: "absolute", top: 190, width: "100%", textAlign: "center", color: "#FFFFFF", textShadow: SOMBRA }}>
         <div style={{ fontFamily: MONTSERRAT, fontWeight: 500, fontSize: 30, letterSpacing: 6, opacity: p(0), translate: `0px ${(1 - p(0)) * 14}px` }}>CONHEÇA A</div>
         <div style={{ fontFamily: PLAYFAIR, fontWeight: 600, fontSize: 92, lineHeight: 1.05, letterSpacing: -1.5, opacity: p(6), translate: `0px ${(1 - p(6)) * 20}px` }}>
@@ -181,7 +194,8 @@ const Sfx: React.FC<{ em: number; nome: string; volume: number }> = ({ em, nome,
 
 // legenda menor (pedido da Talyta em 2026-10-23: "ocupando muito espaço"): 40 px, até ~30 letras por página
 const LEGENDA: EstiloLegenda = { tamanho: 40, maxCaracteres: 30, largura: 760 };
-const ancora: Ancora = () => ({ x: 540, y: 1380, escura: false });
+// altura da legenda: 1380; "legendaY" no plano desce num trecho em que há rosto nessa altura
+const yLegenda = (pl: Plano, s: number) => (pl.legendaY ?? []).find((l) => s >= l.de && s < l.ate)?.y ?? 1380;
 
 // faixa da tela onde os gráficos ficam (abaixo do rosto, acima da legenda em 1380) e a caixa de cada gráfico
 // no desenho original (topo e altura em px), pra reduzir e encaixar nessa faixa
@@ -247,7 +261,7 @@ export const Corte: React.FC<{ id: string }> = ({ id }) => {
       </AbsoluteFill>
       {pl.fotoFinal ? (
         <Sequence name="Foto final" from={F(fimVideo)} durationInFrames={fim - F(fimVideo)}>
-          <FotoCheia src={pl.fotoFinal.src} dur={fim - F(fimVideo)} />
+          <FotoCheia src={pl.fotoFinal.src} dur={fim - F(fimVideo)} altura={pl.fotoFinal.altura} />
         </Sequence>
       ) : null}
       {pl.motions.map((m, i) => {
@@ -282,10 +296,11 @@ export const Corte: React.FC<{ id: string }> = ({ id }) => {
       <AbsoluteFill
         style={{
           background: "linear-gradient(to bottom, rgba(20,8,12,0) 64%, rgba(20,8,12,0.28) 70%, rgba(20,8,12,0.28) 77%, rgba(20,8,12,0) 83%)",
+          translate: `0px ${yLegenda(pl, f / 30) - 1380}px`,
           opacity: interpolate(f, [F(pl.headline.ate) - 6, F(pl.headline.ate) + 6, fim - F(pl.assinatura) - 6, fim - F(pl.assinatura) + 6], [0, 1, 1, 0], clamp),
         }}
       />
-      <Legendas arquivo={`cortes/${id}/legendas.json`} ancora={ancora} ocultar={[[0, pl.headline.ate], [pl.total - pl.assinatura, 9999]]} estilo={LEGENDA} />
+      <Legendas arquivo={`cortes/${id}/legendas.json`} ancora={((fr: number) => ({ x: 540, y: yLegenda(pl, fr / 30), escura: false })) as Ancora} ocultar={[[0, pl.headline.ate], [pl.total - pl.assinatura, 9999]]} estilo={LEGENDA} />
       <Audio name="Voz (montada e nivelada)" src={staticFile(`cortes/${id}/voz.wav`)} />
       <Audio name="Música (kit da cliente)" src={staticFile(pl.musica)} volume={volMusica} />
       <Sfx em={0.02} nome="whoosh-grave-impacto" volume={0.6} />

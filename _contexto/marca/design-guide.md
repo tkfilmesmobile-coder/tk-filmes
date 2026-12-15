@@ -29,6 +29,8 @@
 ## Brand Book 2.0 (2026-10-13): direção visual
 Estética clássica e sofisticada, com espaço, elegância e boa leitura; cores creme, caramelo e marrom (os HEX acima são a proposta inicial, a confirmar em prova de tela e impressão). Caramelo só em detalhe, divisor e destaque grande; texto pequeno em creme não, por contraste. **Evitar** brilho em excesso, ornamentos 3D e efeitos que concorram com a imagem: os foguetes dourados 3D e os cantos de papel dobrado dourado saem das peças novas. Elementos: linhas finas, grade discreta, margem generosa, moldura editorial, símbolo K aplicado com sutileza. Tipografia: serifa editorial pros títulos (Instrument Serif) e sans pro texto (Montserrat ou Lato), sujeito a teste. Logo: preservar o K; versões a criar: principal, horizontal, só K, fundo creme, fundo marrom, monocromática. Nome da empresa: **TK Filmes**; padronizar os documentos legais e comerciais (hoje "TK Movies") está pendente.
 
+**Site e link da bio (Talyta, 2026-12-12):** títulos em Montserrat, caixa alta, em duas linhas (palavra grande em cima, complemento menor e espaçado embaixo, em creme ou caramelo claro). Ela não gostou da Instrument Serif nos títulos da página; nos rótulos dos botões, aprovou.
+
 ## Estilo geral
 
 Clean, quente e elegante. Muito respiro, fundo claro, moldura branca com cantos arredondados pro conteúdo, toque premium com elementos dourados/prateados 3D (ex.: foguetes) e cantos de papel dobrado dourado. O símbolo em "K" aparece grande e bem clarinho como marca d'água.

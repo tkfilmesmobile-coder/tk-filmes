@@ -32,6 +32,15 @@ if (-not $Forcar -and -not $Teste) {
     exit 1
   }
 }
+# Vídeo com criança ou paciente sem o termo de imagem assinado: não publica (regra do cliente, 2026-12-10).
+# O arquivo aguarda-termo.txt na pasta do dia segura a publicação; termo chegou, apaga o arquivo.
+if ((Test-Path "$d/aguarda-termo.txt") -and -not $Teste) {
+  if (-not (NoLog "aguardando termo")) {
+    L "aguardando termo de imagem (aguarda-termo.txt na pasta); nada publicado"
+    Recado "O post de $Data não saiu porque o vídeo mostra criança ou paciente e o termo de autorização de imagem ainda não chegou. Com o termo assinado, apague clientes/camilla-wanderley/publicacao/$Data/aguarda-termo.txt e o robô publica na próxima tentativa (até as 22h do dia)."
+  }
+  exit 1
+}
 L "início$(if ($Teste) { ' (teste, não publica)' })$(if ($Forcar) { ' (forçado)' })"
 
 # 1. Renova o acesso do Instagram e grava no .env (o token nunca vai pro registro); se o arquivo estiver ocupado, insiste

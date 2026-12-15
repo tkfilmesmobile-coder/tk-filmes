@@ -144,6 +144,23 @@ Quando a gravação vem em muitos clipes (visita, bastidor), o fluxo é o de `sc
 - Bloco de legenda com menos de 0,55 s junta com o vizinho, nunca atravessando o fim de uma frase.
 - Gente da casa ou do fornecedor não tem card de números: o fornecedor ganha card com a logo filmada na visita.
 
+## 4c. Outdoor de LED, horizontal (2026-12-14, padrão pedido pela Talyta)
+
+1920x1080, 30 fps, 15 s, **sem som**, em loop (o último quadro emenda no primeiro). Aqui NÃO valem as regras 1.2 (vídeo
+inteiro sem reenquadrar), legenda, selo nem trilha do reels. Código: `src/Outdoor.tsx` + `scripts/outdoor/`.
+- **Linguagem (referências dela):** lanche recortado enorme sobre cor chapada (laranja, amarelo, creme, escuro), título
+  em Anton de tela cheia, lanche caindo INTEIRO (giro, batida, quique), closes de tela cheia, corte seco, contato final parado por ~2,5 s.
+- **Foto profissional primeiro** (`VIDEO EDITADO/JULHO 2026/POSTS/*/imagens`, até 24 MP): `recortar.py` (contorno à mão +
+  GrabCut) e `camadas.py` (limpeza e bacon solto). Vídeo 4K do celular só em painel reduzido.
+- Título nunca encosta no lanche nem na borda; nome de lanche conferido no cardápio; sem preço.
+- Fora do quadro: marca de outra empresa (Coca, Heinz) e QR de Pix do cardápio. Sem clarão entre cortes (trânsito).
+- **Versão de 1 minuto (2026-12-14):** `src/OutdoorMinuto.tsx`, 4 blocos; cada um fecha com a tela de contato e localização (4,7 s),
+  sempre no mesmo desenho, mudando cor e lanche. Cenas prontas: palavra-janela com comida dentro, esteira, chuva de lanche, voo,
+  trio com luz, número gigante do delivery. Sem peso do blend até confirmar (160 g ou 180 g).
+- **Recusado (2026-12-14):** lanche dividido em camadas no ar. **Pedido dela:** luz atrás do Passaporte (clarão dourado e
+  raios girando devagar, componente `Luz`).
+- Conferir antes de entregar: emenda do loop, saltos de brilho (máx. 3 por segundo) e folha de quadros (`folha.py`).
+
 ## 5. O que já foi recusado (não repetir)
 
 - Mostrar as visualizações antes do perfil: a ordem é perfil primeiro.
