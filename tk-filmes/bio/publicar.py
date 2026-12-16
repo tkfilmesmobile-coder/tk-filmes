@@ -61,7 +61,17 @@ trocar(SITE / "calculadora/index.html", [('<meta name="robots" content="noindex"
 # 3. portfólio, só com o que está liberado
 copiar(PORT, SITE / "portfolio", ["index.html", "logo.svg", "som.js", "vendor"])
 trocar(SITE / "portfolio/index.html", [("<title>Site TK Filmes · protótipo</title>", "<title>Portfólio · TK Filmes</title>"),
-    ("RAIO = Math.max(16, comp / 2.0);", "RAIO = Math.max(50, comp / 2.0);")])  # com poucos vídeos, a curva fechada escondia a próxima tela
+    ("RAIO = Math.max(16, comp / 2.0);", "RAIO = Math.max(50, comp / 2.0);"),  # com poucos vídeos, a curva fechada escondia a próxima tela
+    # celular: a faixa de rolagem (.trilho) fica por cima do canvas, então o dedo nunca chegava nele e o giro não funcionava
+    ("canvas.style.touchAction = 'pan-y';", "const trilhoEl = document.querySelector('.trilho'); trilhoEl.style.touchAction = 'pan-y';\n"
+     "const naCena = (e) => e.target === canvas || e.target === trilhoEl;"),
+    ("canvas.addEventListener('pointerdown', (e) => { if (P > FA && P < FG) arrastando",
+     "addEventListener('pointerdown', (e) => { if (naCena(e) && P > FA && P < FG) arrastando"),
+    ("addEventListener('pointerup', () => { setTimeout(() => { arrastando = null; }, 0); });",
+     "addEventListener('pointerup', () => { setTimeout(() => { arrastando = null; }, 0); });\n"
+     "addEventListener('pointercancel', () => { arrastando = null; });"),
+    ("canvas.addEventListener('click', () => { if (P > FA",
+     "addEventListener('click', (e) => { if (naCena(e) && P > FA")])
 clipes = {c["v"]: c for c in json.loads((PORT / "galeria/clipes.json").read_text(encoding="utf-8"))}
 lista = [{"v": v, "cli": clipes[v]["cli"] if MOSTRAR_CLIENTE else "", "tipo": clipes[v]["tipo"]} for v in LIBERADOS]
 galeria = SITE / "portfolio/galeria"
