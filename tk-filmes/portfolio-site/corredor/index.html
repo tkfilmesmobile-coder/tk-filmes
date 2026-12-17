@@ -117,7 +117,7 @@
   .som-bt[aria-pressed="true"] .ondas i:nth-child(2) { animation-delay: .18s; } .som-bt[aria-pressed="true"] .ondas i:nth-child(3) { animation-delay: .36s; }
   @keyframes onda { 50% { height: 12px; } }
   .caixa button { background: none; border: 0; color: var(--off); font: 500 11px Montserrat; letter-spacing: .38em; text-transform: uppercase; cursor: pointer; }
-  .encerra { position: fixed; inset: 0; background: radial-gradient(ellipse at 50% 45%, rgba(28,19,15,.82) 0%, rgba(18,12,9,.97) 70%); display: flex; align-items: center; justify-content: center; flex-direction: column; text-align: center; padding: 24px; opacity: 0; pointer-events: none; }
+  .encerra { position: fixed; inset: 0; z-index: 6; /* acima do trilho de rolagem, senão ele engole o toque nos botões */ background: radial-gradient(ellipse at 50% 45%, rgba(28,19,15,.82) 0%, rgba(18,12,9,.97) 70%); display: flex; align-items: center; justify-content: center; flex-direction: column; text-align: center; padding: 24px; opacity: 0; pointer-events: none; }
   .encerra img { height: clamp(140px, 22vh, 220px); width: auto; filter: drop-shadow(0 0 40px rgba(205,147,101,.35)); }
   .encerra .frase { margin-top: 36px; font-size: clamp(26px, 3.6vw, 54px); }
   .encerra .zap { margin-top: 34px; display: inline-flex; align-items: center; gap: 12px; padding: 18px 30px; border-radius: 999px; background: var(--caramelo); color: #2B1A14;
