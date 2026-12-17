@@ -4,7 +4,7 @@
 ## Onde paramos
 Em 2026-12-16: portfólio v2 (paredão 3D curvo, portais em carrossel, corredor legível, botões consertados) e Quem somos da bio
 refeito no celular (foto menor à direita, texto todo ao lado, cabe numa tela). Zip novo no Drive (`TK FILMES/SITE/site-tkfilme.zip`),
-esperando ela enviar em New deployment (`tk-filmes/andamento.md`).
+enviado e conferido no ar no mesmo dia (`tk-filmes/andamento.md`).
 
 Em 2026-10-10 o reels "Pode ou não pode?" ficou pronto e agendado pra quarta 14/10 às 14h, e saíram 7 stories na @tk.filmes
 (noite de estudo de IA, com o sumiço de passagem). O reels "Voltei" de sexta 09/10 **não foi publicado** (a conexão caiu no
@@ -110,7 +110,7 @@ doc https://claude.ai/artifact/PBCGhZxsYED4JQEngNMUa7; gravação única na quin
 - Mapear as artes e peças visuais dos clientes (posts, stories, capas, peças de evento): ficou de fora do `/mapear`. (2026-09-17)
 - **Calculadora de orçamento (`tk-filmes/calculadora/`):** pronta no computador. Falta confirmar os preços provisórios (Story Maker, deslocamento, urgência) no painel e publicar com login (Cloudflare Access); só no ar o link do PDF da mensagem abre no celular. (2026-12-12)
 - **Site novo (protótipo de 11/12, `tk-filmes/site-prototipo-dez/`):** copiar a pasta `galeria/com-som` do outro computador pro Drive, porque faltam 17 vídeos com som neste PC; autorização das pessoas que aparecem antes de ir ao ar. (2026-12-12)
-- **Site tkfilme.com.br (no ar):** enviar o zip de 16/12; www, desligar o workers.dev, Always Use HTTPS; testar num celular de verdade; ligar (só com o sim dela) a verificação diária do Drive com aviso a cada 10 entregas; confirmar as pessoas em dúvida no portfólio (corredor nº 117, mulher de blusa lilás, vendedora de gorro de Natal) e se o nicho fica "Marca pessoal". (2026-12-16)
+- **Site tkfilme.com.br (no ar):** www, desligar o workers.dev, Always Use HTTPS; testar num celular de verdade; ligar (só com o sim dela) a verificação diária do Drive com aviso a cada 10 entregas; confirmar as pessoas em dúvida no portfólio (corredor nº 117, mulher de blusa lilás, vendedora de gorro de Natal) e se o nicho fica "Marca pessoal". (2026-12-16)
 - **Planilha de gastos pessoais (set–nov/2026):** parada esperando ela dizer o que é de trabalho e mandar as faturas. Dados financeiros ficam fora do git. (2026-12-16)
 
 ## Quente agora

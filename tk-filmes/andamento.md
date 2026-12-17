@@ -1,7 +1,7 @@
 # TK Filmes · andamento
 
 ## Onde está (2026-12-16)
-Site no ar em https://tkfilme.com.br desde 12/12 (bio, calculadora e portfólio, montados por `bio/publicar.py`). Em 16/12 saiu o portfólio v2 (paredão 3D curvo, portais em carrossel, corredor legível, botões do fim do corredor consertados) e o Quem somos da bio foi refeito no celular (foto menor à direita, todo o texto ao lado, cabe numa tela). Zip novo no Drive (`TK FILMES/SITE/site-tkfilme.zip`), esperando ela enviar em New deployment. A publicação da TK segue pela Post for Me (Instagram + TikTok), tabela em `posts/2026-11/agenda/agendados.md`.
+Site no ar em https://tkfilme.com.br desde 12/12 (bio, calculadora e portfólio, montados por `bio/publicar.py`). Em 16/12 saiu o portfólio v2 (paredão 3D curvo, portais em carrossel, corredor legível, botões do fim do corredor consertados) e o Quem somos da bio foi refeito no celular (foto menor à direita, todo o texto ao lado, cabe numa tela). Enviado e conferido no ar no mesmo dia (797 arquivos: capas em pacotes por causa do limite de 1.000 do painel). A publicação da TK segue pela Post for Me (Instagram + TikTok), tabela em `posts/2026-11/agenda/agendados.md`.
 
 ## Entregue
 - 2026-09-29 · Instagram da TK conectado ao sistema (`--conta TK_FILMES`), @ trocado pra @tk.filmes, nome e bio novos no app.
@@ -27,7 +27,7 @@ Site no ar em https://tkfilme.com.br desde 12/12 (bio, calculadora e portfólio,
 - 2026-12-16 · Bio, Quem somos v3 no celular: foto menor à direita com a moldura dourada, todo o texto ao lado, cabe numa tela (tamanhos pela altura da tela); só a frase grande encosta no cabelo.
 
 ## Em aberto
-- Site (no ar em https://tkfilme.com.br): link do TikTok no rodapé; enviar o zip de 16/12; www, desligar o workers.dev, Always Use HTTPS; testar num celular de verdade; ligar (só com o sim dela) a verificação diária do Drive com aviso a cada 10 entregas (`portfolio-acervo/LEIA-ME.md`); confirmar as pessoas em dúvida no portfólio (corredor nº 117, mulher de blusa lilás, vendedora de gorro de Natal) e se o nicho fica "Marca pessoal"; confirmar os 3 preços provisórios da calculadora. (2026-12-16)
+- Site (no ar em https://tkfilme.com.br): link do TikTok no rodapé; www, desligar o workers.dev, Always Use HTTPS; testar num celular de verdade; ligar (só com o sim dela) a verificação diária do Drive com aviso a cada 10 entregas (`portfolio-acervo/LEIA-ME.md`); confirmar as pessoas em dúvida no portfólio (corredor nº 117, mulher de blusa lilás, vendedora de gorro de Natal) e se o nicho fica "Marca pessoal"; confirmar os 3 preços provisórios da calculadora. (2026-12-16)
 - Republicar o reels "Voltei" (sugestão: sex 16/10, 14h).
 - Gravar os 6 vídeos: 13, 15, 20, 22, 27 e 29/10 (roteiros de 15 a 29 ainda sem o "ok").
 - Trocar os exemplos de iniciante nas legendas de 09, 12 e 21/10 e reler todas pelo DNA.
