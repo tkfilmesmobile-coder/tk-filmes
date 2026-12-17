@@ -108,34 +108,59 @@
     .apoio { margin-left: 0; }
   }
   /* entrada nova (16/12/2026): saindo da lente, um paredão de trabalhos; descendo, as portas pros corredores */
-  .mosaico { position: fixed; inset: 0; overflow: hidden; opacity: 0; pointer-events: none; background: #0b0806; }
-  .mosaico video, .mosaico img.capa { position: absolute; left: 50%; top: 50%; width: max(100vw, calc(100vh * 0.9375)); height: auto; /* o paredão inteiro cobre a tela (1440x1536) */
-    transform: translate(-50%, -50%); object-fit: cover; will-change: transform; }
-  .mosaico .veu { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 50%, rgba(18,12,9,.25) 0%, rgba(18,12,9,.85) 100%); }
-  .mosaico .escuro { position: absolute; inset: 0; background: rgba(14,9,7,.9); opacity: 0; }
-  .contagem { position: fixed; left: 0; right: 0; top: 50%; transform: translateY(-50%); text-align: center; padding: 0 24px; opacity: 0; pointer-events: none; }
-  .contagem .frase { font-size: clamp(34px, 6vw, 88px); }
-  .portas { position: fixed; inset: 88px 0 0 0; z-index: 4; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 8px 22px 28px;
-    opacity: 0; pointer-events: none; text-align: center; overflow-y: auto; }
-  .portas .frase { font-size: clamp(28px, 4.2vw, 60px); margin-bottom: 30px; }
-  .opcoes { display: grid; gap: 14px; width: min(940px, 100%); grid-template-columns: repeat(3, 1fr); }
-  .porta { display: flex; flex-direction: column; gap: 10px; text-align: left; padding: 22px 22px 24px; border-radius: 18px; cursor: pointer; text-decoration: none;
-    color: var(--off); background: rgba(28,19,15,.62); border: 1px solid rgba(227,180,140,.35); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
-    font: inherit; transition: border-color .3s, background .3s, transform .3s; }
-  .porta:hover, .porta[aria-expanded="true"] { border-color: var(--caramelo); background: rgba(48,32,24,.72); transform: translateY(-2px); }
-  .porta .n { font-size: 10px; letter-spacing: .38em; color: var(--caramelo); }
-  .porta b { font-weight: 400; font-size: 17px; letter-spacing: .14em; text-transform: uppercase; }
-  .porta small { font-size: 13px; line-height: 1.6; color: var(--bege); }
-  .nichos { display: grid; gap: 10px; width: min(940px, 100%); grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); margin-top: 14px; }
-  .nichos[hidden] { display: none; }
-  .nichos a { padding: 16px 18px; border-radius: 14px; text-align: left; text-decoration: none; color: var(--off); background: rgba(20,13,10,.7);
-    border: 1px solid rgba(227,180,140,.25); transition: border-color .3s; }
-  .nichos a:hover { border-color: var(--caramelo); }
-  .nichos a b { display: block; font-weight: 500; font-size: 13px; letter-spacing: .16em; text-transform: uppercase; }
-  .nichos a span { display: block; margin-top: 6px; font-size: 12px; line-height: 1.5; color: var(--bege); }
-  .nichos a i { font-style: normal; font-size: 10px; letter-spacing: .3em; color: var(--caramelo); }
-  .direto { margin-top: 22px; color: var(--bege); font: 500 10px Montserrat; letter-spacing: .3em; text-transform: uppercase; text-decoration: none; border-bottom: 1px solid rgba(205,147,101,.5); padding-bottom: 4px; }
-  @media (max-width: 720px) { .opcoes { grid-template-columns: 1fr; } .porta { padding: 16px 18px 18px; } .portas { justify-content: flex-start; } }
+  /* v2 (16/12): o paredão é uma parede curva de telas em 3D (desenhada no canvas), com chão espelhado */
+  .contagem { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 0 24px; opacity: 0; pointer-events: none;
+    background: radial-gradient(ellipse 130% 40% at 50% 50%, rgba(10,7,5,.9) 0%, rgba(10,7,5,.7) 42%, rgba(10,7,5,0) 78%); }
+  .contagem .sobre { color: var(--caramelo-claro); text-shadow: 0 1px 10px #000; }
+  .contagem .num { font-weight: 500; font-size: clamp(84px, 16vw, 180px); line-height: .92; letter-spacing: -.01em; }
+  .contagem .num i { font-style: normal; background: linear-gradient(100deg, #b37845 0%, #F0C79E 30%, #FFEBD2 45%, #E3B48C 60%, #b37845 100%); background-size: 220% 100%;
+    -webkit-background-clip: text; background-clip: text; color: transparent; filter: drop-shadow(0 6px 26px rgba(0,0,0,.9)); }
+  .contagem h2 { margin-top: 14px; font-weight: 500; font-size: clamp(22px, 3.2vw, 40px); letter-spacing: .2em; text-transform: uppercase; color: var(--off); text-shadow: 0 2px 22px #000, 0 0 2px #000; }
+  .contagem .apoio { margin-top: 16px; color: #EDE2D6; font-size: 15px; text-shadow: 0 1px 12px #000; }
+  .contagem .apoio b { color: var(--caramelo-claro); }
+
+  /* os portais: telas de vidro em pé, num carrossel 3D, debaixo do paredão */
+  .portas { position: fixed; inset: 0; z-index: 4; display: flex; flex-direction: column; align-items: center; justify-content: flex-start; padding: 92px 0 18px;
+    opacity: 0; pointer-events: none; text-align: center; overflow: hidden;
+    background: linear-gradient(to bottom, rgba(10,7,5,.9) 0%, rgba(10,7,5,.6) 20%, rgba(10,7,5,0) 34%, rgba(10,7,5,0) 82%, rgba(10,7,5,.75) 100%); }
+  .portas .cab { padding: 0 24px; }
+  .portas .sobre { margin-bottom: 12px; color: var(--caramelo-claro); }
+  .portas .titulo { font-weight: 400; font-size: clamp(26px, 4vw, 52px); line-height: 1.1; letter-spacing: .1em; text-transform: uppercase; color: var(--off); text-shadow: 0 2px 20px #000; }
+  .portas .titulo em { font-style: normal; font-weight: 500; color: var(--caramelo-claro); }
+  .portas .instr { margin-top: 10px; font-size: 12px; letter-spacing: .08em; color: #E6D8CA; text-shadow: 0 1px 8px #000; }
+  .palco { position: relative; width: 100%; flex: 1; min-height: 0; max-height: 560px; margin-top: 18px; perspective: 1100px; perspective-origin: 50% 35%; touch-action: pan-y; user-select: none; -webkit-user-select: none; }
+  .portal { position: absolute; left: 50%; bottom: 58px; height: min(calc(100% - 58px), calc(var(--pw) * 1.72)); width: var(--pw); margin-left: calc(var(--pw) / -2); color: var(--off); text-decoration: none; cursor: pointer;
+    transition: transform .8s cubic-bezier(.2,.8,.2,1), opacity .6s, filter .6s; -webkit-tap-highlight-color: transparent; -webkit-user-drag: none; --pw: min(60vw, 280px); }
+  .palco.arrasta .portal { transition: none; }
+  .portal .tela { position: absolute; inset: 0; border-radius: 22px; overflow: hidden; background: #140d0a; border: 1px solid rgba(227,180,140,.6);
+    box-shadow: 0 0 0 4px rgba(20,13,10,.55), 0 0 0 5px rgba(227,180,140,.22), 0 0 40px rgba(240,162,87,.28), 0 34px 60px rgba(0,0,0,.65);
+    -webkit-box-reflect: below 22px linear-gradient(transparent 74%, rgba(255,255,255,.14)); }
+  .portal img, .portal video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .portal .tela::before { content: ''; position: absolute; inset: 0; z-index: 1; background: linear-gradient(to bottom, rgba(12,8,6,.1) 0%, rgba(12,8,6,0) 30%, rgba(12,8,6,.82) 60%, rgba(12,8,6,.97) 100%); }
+  .portal .info { position: absolute; left: 0; right: 0; bottom: 0; z-index: 2; padding: 18px 18px 20px; display: flex; flex-direction: column; align-items: flex-start; gap: 7px; text-align: left; }
+  .portal .n { font-size: 10px; font-weight: 600; letter-spacing: .3em; text-transform: uppercase; color: var(--caramelo-claro); }
+  .portal b { font-weight: 500; font-size: 20px; line-height: 1.15; letter-spacing: .08em; text-transform: uppercase; }
+  .portal small { font-size: 13px; line-height: 1.5; color: #E6D8CA; }
+  .portal .entrar { margin-top: 6px; display: inline-flex; align-items: center; gap: 8px; padding: 10px 18px; border-radius: 999px; background: var(--caramelo); color: #2B1A14;
+    font: 600 10px Montserrat, sans-serif; letter-spacing: .26em; text-transform: uppercase; opacity: 0; transform: translateY(6px); transition: opacity .4s, transform .4s; }
+  .portal.centro .entrar { opacity: 1; transform: none; }
+  .portal::after { content: ''; position: absolute; left: -14%; right: -14%; bottom: -46px; height: 40px; border-radius: 50%; pointer-events: none;
+    background: radial-gradient(ellipse at center, rgba(240,162,87,.5) 0%, rgba(240,162,87,.14) 42%, rgba(240,162,87,0) 70%); }
+  .palco .seta { position: absolute; top: 42%; z-index: 200; width: 44px; height: 44px; border-radius: 50%; border: 1px solid rgba(227,180,140,.6); background: rgba(16,10,8,.7);
+    color: var(--caramelo-claro); font: 300 28px/1 Montserrat; padding-bottom: 4px; cursor: pointer; }
+  .palco .seta.ant { left: 10px; } .palco .seta.prox { right: 10px; }
+  .palco .seta[disabled] { opacity: .25; cursor: default; }
+  .pontos { display: flex; gap: 8px; justify-content: center; margin-top: 2px; }
+  .pontos i { width: 6px; height: 6px; border-radius: 3px; background: rgba(250,246,243,.3); transition: width .4s, background .4s; }
+  .pontos i.on { width: 22px; background: var(--caramelo); }
+  .rodape-portas { display: flex; gap: 26px; align-items: center; justify-content: center; margin-top: 14px; flex-wrap: wrap; padding: 0 20px; }
+  .voltar { background: none; border: 0; cursor: pointer; color: var(--off); font: 500 10px Montserrat; letter-spacing: .3em; text-transform: uppercase; padding: 4px 0; }
+  .voltar[hidden] { display: none; }
+  .direto { color: var(--bege); font: 500 10px Montserrat; letter-spacing: .3em; text-transform: uppercase; text-decoration: none; border-bottom: 1px solid rgba(205,147,101,.5); padding-bottom: 4px; }
+  .abre { position: fixed; z-index: 20; border-radius: 22px; overflow: hidden; background: #140d0a center / cover no-repeat; pointer-events: none; }
+  .abre::after { content: ''; position: absolute; inset: 0; opacity: 0; background: radial-gradient(circle at 50% 50%, rgba(255,240,220,.98) 0%, rgba(240,162,87,.75) 40%, rgba(28,19,15,.95) 100%); animation: clarao .9s .35s ease-in forwards; }
+  @keyframes clarao { to { opacity: 1; } }
+  @media (min-width: 900px) { .portal { --pw: 290px; } .palco .seta.ant { left: calc(50% - 470px); } .palco .seta.prox { right: calc(50% - 470px); } }
   @media (prefers-reduced-motion: reduce) { .grao { animation: none; } }
 </style>
 <script type="importmap">{ "imports": { "three": "./vendor/three.module.min.js" } }</script>
@@ -143,7 +168,6 @@
 </head>
 <body>
 <canvas id="cena"></canvas>
-<div class="mosaico" aria-hidden="true"><img class="capa" src="galeria/mosaico.jpg" alt=""><video muted loop playsinline preload="none" poster="galeria/mosaico.jpg"></video><div class="veu"></div><div class="escuro"></div></div>
 <div class="brilho"></div>
 <div class="vinheta"></div>
 <div class="grao"></div>
@@ -172,18 +196,24 @@
   <div class="progresso"><i></i></div>
 </div>
 <section class="contagem"><div class="sobre"><span>Portfólio</span><span class="fio" style="width:48px"></span><span>2026</span></div>
-  <h2 class="frase"><span class="ouro"><i style="font-style:normal" class="qtd">Centenas</i></span><br>de entregas</h2>
-  <p class="apoio">Vídeos e artes feitos pra marcas de <b>União dos Palmares</b> e região.</p></section>
+  <div class="num"><i class="qtd">+600</i></div>
+  <h2>entregas em vídeo e arte</h2>
+  <p class="apoio">Feitas pra marcas de <b>União dos Palmares</b> e região.</p></section>
 <section class="portas" id="portas">
-  <div class="sobre"><span>Por onde começar</span></div>
-  <h2 class="frase">Escolha o seu <span class="ouro"><i style="font-style:normal">corredor</i></span></h2>
-  <div class="opcoes">
-    <a class="porta" href="corredor/?c=geral"><span class="n">01</span><b>Quero ver tudo</b><small>O melhor de cada nicho, vídeos e artes misturados.</small></a>
-    <button class="porta" type="button" aria-expanded="false" aria-controls="lista-nichos"><span class="n">02</span><b>Já sei meu nicho</b><small>Entre no corredor da sua área e veja só o que importa pra você.</small></button>
-    <a class="porta" href="corredor/?c=artes"><span class="n">03</span><b>Só as artes</b><small>Carrosséis, posts e capas feitos pra marca aparecer no feed.</small></a>
+  <div class="cab"><div class="sobre"><span class="passo">Por onde começar</span></div>
+  <h2 class="titulo">Escolha o seu <em>corredor</em></h2>
+  <p class="instr">Deslize pros lados e toque no portal pra entrar.</p></div>
+  <div class="palco">
+    <div class="portais">
+      <a class="portal" href="corredor/?c=geral"><span class="tela"><span class="info"><span class="n">Corredor geral</span><b>Quero ver tudo</b></span></span></a>
+      <a class="portal" href="#nichos" data-acao="nichos"><span class="tela"><span class="info"><span class="n">Por nicho</span><b>Já sei meu nicho</b></span></span></a>
+      <a class="portal" href="corredor/?c=artes"><span class="tela"><span class="info"><span class="n">Artes</span><b>Só as artes</b></span></span></a>
+    </div>
+    <button class="seta ant" type="button" aria-label="Portal anterior">‹</button><button class="seta prox" type="button" aria-label="Próximo portal">›</button>
   </div>
-  <div class="nichos" id="lista-nichos" hidden></div>
-  <a class="direto" href="https://wa.me/5582991202604?text=Oi%2C%20acabei%20de%20conhecer%20o%20seu%20trabalho%20e%20gostaria%20de%20montar%20um%20or%C3%A7amento%2C%20por%C3%A9m%20ainda%20n%C3%A3o%20tenho%20nicho%20segmentado." target="_blank" rel="noopener">prefiro conversar direto</a>
+  <div class="pontos" aria-hidden="true"></div>
+  <div class="rodape-portas"><button class="voltar" type="button" hidden>‹ voltar às opções</button>
+  <a class="direto" href="https://wa.me/5582991202604?text=Oi%2C%20acabei%20de%20conhecer%20o%20seu%20trabalho%20e%20gostaria%20de%20montar%20um%20or%C3%A7amento%2C%20por%C3%A9m%20ainda%20n%C3%A3o%20tenho%20nicho%20segmentado." target="_blank" rel="noopener">prefiro conversar direto</a></div>
 </section>
 <section class="encerra" id="fim" hidden>
   <img src="logo.svg" alt="TK Filmes">
@@ -518,20 +548,193 @@ function montarCorredor() {
   contTotal.textContent = String(n).padStart(2, '0');
   ajustarTrilho(n);
 }
-fetch('galeria/acervo.json').then((r) => r.json()).then((j) => {
-  document.querySelector('.contagem .qtd').textContent = `+ de ${Math.floor(j.total / 50) * 50}`;
-  const lista = document.getElementById('lista-nichos');
-  j.nichos.filter((n) => n.slug !== 'conteudo-tk').forEach((n) => {
-    const a = document.createElement('a'); a.href = `corredor/?c=${n.slug}`;
-    a.innerHTML = `<i>${n.n} trabalhos</i><b></b><span></span>`; a.querySelector('b').textContent = n.nome; a.querySelector('span').textContent = n.desc;
-    lista.append(a);
+// ---------- o paredão (v2, 16/12): as miniaturas do mosaico.mp4 viram telas numa parede curva, com chão espelhado ----------
+// uma decodificação de vídeo só (o mosaico 10x6); cada tela da parede pega um quadradinho dele, espalhados pra não repetir lado a lado
+const muro = new THREE.Scene(); const FUNDO_M = new THREE.Color(0x090605); muro.background = FUNDO_M;
+const camMuro = new THREE.PerspectiveCamera(60, innerWidth / innerHeight, 0.05, 200);
+const MC = 10, ML = 6, COLS = 34, ROWS = 7, CW = 0.9, CH = 1.6, VAO = 0.09, RM = 12;
+const PISO = -(ROWS * (CH + VAO)) / 2 - 0.25;
+const mosVid = Object.assign(document.createElement('video'), { muted: true, loop: true, playsInline: true, preload: 'none' }); mosVid.setAttribute('playsinline', '');
+const texCapa = new THREE.TextureLoader().load('galeria/mosaico.jpg'), texVid = new THREE.VideoTexture(mosVid);
+const unifMuro = { map: { value: texCapa }, luz: { value: 1 }, tempo: { value: 0 }, fundo: { value: FUNDO_M }, cam: { value: new THREE.Vector3() } };
+function matMuro(refl) {
+  return new THREE.ShaderMaterial({ uniforms: { ...unifMuro, refl: { value: refl }, piso: { value: PISO } }, transparent: true, depthWrite: false,
+    vertexShader: `#include <common>
+      #include <logdepthbuf_pars_vertex>
+      attribute vec2 loc; attribute float br; varying vec2 vUv; varying vec2 vLoc; varying float vBr; varying vec3 vW;
+      void main(){ vUv = uv; vLoc = loc; vBr = br; vec4 w = modelMatrix * vec4(position,1.0); vW = w.xyz; gl_Position = projectionMatrix * viewMatrix * w;
+      #include <logdepthbuf_vertex>
+      }`,
+    fragmentShader: `#include <common>
+      #include <logdepthbuf_pars_fragment>
+      uniform sampler2D map; uniform float luz; uniform float tempo; uniform vec3 fundo; uniform vec3 cam; uniform float refl; uniform float piso;
+      varying vec2 vUv; varying vec2 vLoc; varying float vBr; varying vec3 vW;
+      void main(){
+        #include <logdepthbuf_fragment>
+        vec2 q = abs(vLoc - 0.5) * vec2(0.9, 1.6); vec2 b = vec2(0.45, 0.8) - 0.07;
+        float d = length(max(q - b, 0.0)) - 0.07; float m = 1.0 - smoothstep(-0.006, 0.006, d);   // cantos arredondados
+        float borda = smoothstep(-0.03, -0.006, d) * m;                                           // filete de luz na borda
+        float pisca = 0.9 + 0.1 * sin(tempo * 0.8 + vBr * 40.0);
+        vec3 c = texture2D(map, vUv).rgb * vBr * pisca * luz + vec3(0.94, 0.63, 0.34) * borda * 0.35 * luz;
+        float dist = distance(vW, cam); c = mix(c, fundo, smoothstep(12.0, 34.0, dist));
+        if (refl > 0.5) c = mix(fundo, c, 0.32 * smoothstep(piso - 4.5, piso, vW.y));
+        gl_FragColor = vec4(c, m);
+      }` });
+}
+(function montarMuro() {
+  const pos = [], uv = [], loc = [], br = [], idx = []; let n = 0;
+  const passo = (CW + VAO) / RM, meia = CW / 2 / RM;
+  const P3 = (a, y) => [RM * Math.sin(a), y, -RM * Math.cos(a)];
+  for (let c = 0; c < COLS; c++) for (let r = 0; r < ROWS; r++) {
+    const a = (c - (COLS - 1) / 2) * passo, y = (r - (ROWS - 1) / 2) * (CH + VAO);
+    const src = (c * 13 + r * 29 + Math.floor(c / 10) * 7) % (MC * ML), sc = src % MC, sr = Math.floor(src / MC);
+    const u0 = sc / MC, u1 = (sc + 1) / MC, v0 = 1 - (sr + 1) / ML, v1 = 1 - sr / ML;
+    pos.push(...P3(a - meia, y - CH / 2), ...P3(a + meia, y - CH / 2), ...P3(a + meia, y + CH / 2), ...P3(a - meia, y + CH / 2));
+    uv.push(u0, v0, u1, v0, u1, v1, u0, v1); loc.push(0, 0, 1, 0, 1, 1, 0, 1);
+    const b = 0.62 + Math.random() * 0.38; br.push(b, b, b, b);
+    idx.push(n, n + 1, n + 2, n, n + 2, n + 3); n += 4;
+  }
+  const geo = new THREE.BufferGeometry();
+  geo.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); geo.setAttribute('uv', new THREE.Float32BufferAttribute(uv, 2));
+  geo.setAttribute('loc', new THREE.Float32BufferAttribute(loc, 2)); geo.setAttribute('br', new THREE.Float32BufferAttribute(br, 1)); geo.setIndex(idx);
+  const parede = new THREE.Mesh(geo, matMuro(0)); parede.frustumCulled = false; muro.add(parede);
+  const espelho = new THREE.Mesh(geo, matMuro(1)); espelho.frustumCulled = false; espelho.scale.y = -1; espelho.position.y = 2 * PISO; muro.add(espelho);
+  // LED no pé da parede e um brilho quente no chão
+  const pts = []; for (let c = 0; c <= 40; c++) { const a = (c / 40 - 0.5) * COLS * passo; pts.push(new THREE.Vector3(...P3(a, PISO + 0.02)).multiplyScalar(1).setY(PISO + 0.02)); }
+  pts.forEach((p) => { p.x *= 0.985; p.z *= 0.985; });
+  muro.add(new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), 160, 0.025, 6, false), new THREE.MeshBasicMaterial({ color: new THREE.Color(0xF0A257).multiplyScalar(1.8), toneMapped: false })));
+  const poca = new THREE.Mesh(new THREE.PlaneGeometry(34, 22), new THREE.MeshBasicMaterial({ map: radial(256, [[0, 'rgba(240,162,87,.2)'], [0.5, 'rgba(240,162,87,.05)'], [1, 'rgba(240,162,87,0)']]), transparent: true, depthWrite: false, blending: THREE.AdditiveBlending }));
+  poca.rotation.x = -Math.PI / 2; poca.position.set(0, PISO + 0.01, -RM + 4); muro.add(poca);
+})();
+mosVid.addEventListener('playing', () => { unifMuro.map.value = texVid; }, { once: true });
+// a câmera do paredão: colada na parede (imensidão) → recua de lado, mostrando a curva → sobe e se afasta pras portas
+const KM = [
+  { u: 0.00, p: [0, -0.2, -RM + 2.6], o: [0, -0.1, -RM], fov: 62 },
+  { u: 0.42, p: [3.4, PISO + 2.1, -RM + 6.4], o: [-5.5, PISO + 3.8, -RM + 0.4], fov: 64 },
+  { u: 0.62, p: [1.2, PISO + 2.6, 1.5], o: [-1, PISO + 4.6, -RM], fov: 62 },
+  { u: 1.00, p: [0, PISO + 2.2, 4.5], o: [0, PISO + 4.8, -RM], fov: 60 },
+];
+const _a = new THREE.Vector3(), _b = new THREE.Vector3();
+function cameraMuro(u, seg) {
+  let k = 0; while (k < KM.length - 2 && u > KM[k + 1].u) k++;
+  const A = KM[k], B = KM[k + 1], f = suave(faixa(u, A.u, B.u));
+  camMuro.position.set(...A.p).lerp(_a.set(...B.p), f);
+  _b.set(...A.o).lerp(_a.set(...B.o), f);
+  camMuro.position.x += Math.sin(seg * 0.13) * 0.5; camMuro.position.y += Math.sin(seg * 0.21) * 0.08;
+  camMuro.fov = A.fov + (B.fov - A.fov) * f; camMuro.aspect = innerWidth / innerHeight; camMuro.updateProjectionMatrix();
+  camMuro.lookAt(_b); unifMuro.cam.value.copy(camMuro.position); unifMuro.tempo.value = seg;
+}
+
+// ---------- os portais: carrossel 3D de telas em pé; o de nichos abre um segundo carrossel com um portal por nicho ----------
+const ZAP = '5582991202604';
+const palco = document.querySelector('.palco'), caixaPortais = palco.querySelector('.portais'), pontosEl = document.querySelector('.pontos');
+const btVoltar = document.querySelector('.voltar'), tituloPortas = document.querySelector('.portas .titulo'), passoPortas = document.querySelector('.portas .passo');
+let ACERVO = null, nivel = 1, cards = [], atual = 0;
+const primeiroVideo = (ids) => ids && (ids.find((id) => ACERVO.itens[id] && ACERVO.itens[id].t === 'v') || ids[0]);
+function capaDe(id) { if (!id) return null; const it = ACERVO.itens[id]; return it && it.t === 'a' ? `galeria/a/${id}-t.jpg` : `galeria/v/${id}.jpg`; }
+function cardPortal({ href, acao, rot, nome, desc, id, idVideo }) {
+  const a = document.createElement('a'); a.className = 'portal'; a.href = href; a.draggable = false; if (acao) a.dataset.acao = acao;
+  a.innerHTML = `<span class="tela">${id ? `<img alt="" loading="lazy" draggable="false" src="${capaDe(id)}">` : ''}<span class="info"><span class="n"></span><b></b><small></small><span class="entrar">${acao ? 'Ver os nichos' : 'Entrar'} ›</span></span></span>`;
+  a.querySelector('.n').textContent = rot; a.querySelector('b').textContent = nome; a.querySelector('small').textContent = desc;
+  if (idVideo) a.dataset.video = `galeria/v/${idVideo}.mp4`;
+  return a;
+}
+function montarPortais(lista, titulo, passo) {
+  caixaPortais.replaceChildren(...lista.map(cardPortal)); cards = [...caixaPortais.children]; atual = 0;
+  tituloPortas.innerHTML = titulo; passoPortas.textContent = passo; btVoltar.hidden = nivel === 1;
+  pontosEl.replaceChildren(...cards.map(() => document.createElement('i')));
+  cards.forEach((c, i) => { c.style.transition = 'none'; c.style.opacity = 0; c.style.transform = `translateZ(-600px) translateY(40px)`; });
+  requestAnimationFrame(() => requestAnimationFrame(() => { cards.forEach((c, i) => { c.style.transition = ''; c.style.transitionDelay = `${Math.abs(i) * 0.06}s`; }); posicionar(); setTimeout(() => cards.forEach((c) => { c.style.transitionDelay = ''; }), 900); }));
+}
+function nivel1() {
+  nivel = 1; const C = ACERVO.corredores, nichos = ACERVO.nichos.filter((n) => n.slug !== 'conteudo-tk');
+  const artes = C.artes || [], geral = C.geral || [];
+  montarPortais([
+    { href: 'corredor/?c=geral', rot: `Geral · ${geral.length} trabalhos`, nome: 'Quero ver tudo', desc: 'O melhor de cada nicho, vídeos e artes misturados.', id: primeiroVideo(geral), idVideo: primeiroVideo(geral) },
+    { href: '#nichos', acao: 'nichos', rot: `${nichos.length} corredores`, nome: 'Já sei meu nicho', desc: 'Escolha a sua área e entre no corredor dela.', id: primeiroVideo(C[nichos[1] ? nichos[1].slug : ''] || geral.slice(1)), idVideo: primeiroVideo(C[nichos[1] ? nichos[1].slug : ''] || geral.slice(1)) },
+    { href: 'corredor/?c=artes', rot: `Artes · ${artes.length} trabalhos`, nome: 'Só as artes', desc: 'Carrosséis, posts e capas feitos pra marca aparecer no feed.', id: artes[0] },
+  ], 'Escolha o seu <em>corredor</em>', 'Por onde começar');
+  atual = 0; posicionar();
+}
+function nivel2() {
+  nivel = 2; const C = ACERVO.corredores;
+  montarPortais(ACERVO.nichos.filter((n) => n.slug !== 'conteudo-tk' && C[n.slug]).map((n, i) => ({
+    href: `corredor/?c=${n.slug}`, rot: `${String(i + 1).padStart(2, '0')} · ${C[n.slug].length} trabalhos`, nome: n.nome, desc: n.desc,
+    id: primeiroVideo(C[n.slug]), idVideo: (ACERVO.itens[primeiroVideo(C[n.slug])] || {}).t === 'v' ? primeiroVideo(C[n.slug]) : null })), 'Qual é o seu <em>nicho?</em>', 'Corredores por nicho');
+}
+function posicionar(arr = 0) {
+  if (!cards.length) return;
+  const w = cards[0].offsetWidth || 260, W1 = w * 0.74, W2 = w * 0.36;
+  cards.forEach((c, i) => {
+    const d = i - atual + arr, ad = Math.abs(d), sg = Math.sign(d);
+    const x = sg * (Math.min(ad, 1) * W1 + Math.max(0, ad - 1) * W2);
+    c.style.transform = `translateX(${x}px) translateZ(${-ad * 230}px) rotateY(${-sg * Math.min(ad, 1) * 38}deg)`;
+    c.style.opacity = ad > 2.7 ? 0 : 1 - Math.min(ad, 2) * 0.12;
+    c.style.filter = `brightness(${1 - Math.min(ad, 2) * 0.3})`;
+    c.style.zIndex = 100 - Math.round(ad * 10);
+    c.style.pointerEvents = ad > 2.5 ? 'none' : '';
+    c.classList.toggle('centro', Math.round(ad) === 0 && !arr);
   });
-}).catch(() => {});
-const VH_MOSAICO = 420;
+  [...pontosEl.children].forEach((p, i) => p.classList.toggle('on', i === atual));
+  palco.querySelector('.ant').disabled = atual === 0; palco.querySelector('.prox').disabled = atual === cards.length - 1;
+  if (!arr) tocarCentro();
+}
+function tocarCentro() {
+  cards.forEach((c, i) => {
+    const v = c.querySelector('video');
+    if (i === atual && c.dataset.video && portasAntes) {
+      if (!v) { const nv = Object.assign(document.createElement('video'), { muted: true, loop: true, playsInline: true, src: c.dataset.video }); nv.setAttribute('playsinline', ''); nv.style.opacity = 0; nv.addEventListener('playing', () => { nv.style.transition = 'opacity .5s'; nv.style.opacity = 1; }); c.querySelector('.tela').insertBefore(nv, c.querySelector('.info')); nv.play().catch(() => {}); }
+      else if (v.paused) v.play().catch(() => {});
+    } else if (v && !v.paused) v.pause();
+  });
+}
+function ir(k) { const n = Math.max(0, Math.min(cards.length - 1, k)); if (n !== atual) { atual = n; som.sopro(0.45, 0.4, 600, 180); posicionar(); } }
+palco.querySelector('.ant').addEventListener('click', () => ir(atual - 1));
+palco.querySelector('.prox').addEventListener('click', () => ir(atual + 1));
+let arr0 = null, arrastou = false;
+palco.addEventListener('dragstart', (e) => e.preventDefault());
+palco.addEventListener('pointerdown', (e) => { if (e.target.closest('.seta')) return; arr0 = { x: e.clientX, y: e.clientY, id: e.pointerId }; arrastou = false; });
+addEventListener('pointermove', (e) => {
+  if (!arr0 || e.pointerId !== arr0.id) return; const dx = e.clientX - arr0.x;
+  if (!arrastou && Math.abs(dx) > 8 && Math.abs(dx) > Math.abs(e.clientY - arr0.y)) { arrastou = true; palco.classList.add('arrasta'); }
+  if (arrastou) posicionar(-dx / ((cards[0].offsetWidth || 260) * 0.74));
+});
+const soltar = (e) => {
+  if (!arr0) return; const dx = e.clientX - arr0.x; arr0 = null; palco.classList.remove('arrasta');
+  if (arrastou) { const passo = Math.round(-dx / ((cards[0].offsetWidth || 260) * 0.74)); if (passo) ir(atual + passo); else posicionar(); }
+};
+addEventListener('pointerup', soltar); addEventListener('pointercancel', (e) => { if (arr0) { arr0 = null; arrastou = false; palco.classList.remove('arrasta'); posicionar(); } });
+caixaPortais.addEventListener('click', (e) => {
+  const c = e.target.closest('.portal'); if (!c) return; e.preventDefault();
+  if (arrastou) { arrastou = false; return; }
+  const i = cards.indexOf(c);
+  if (i !== atual) { ir(i); return; }
+  som.clique();
+  if (c.dataset.acao === 'nichos') { nivel2(); return; }
+  entrar(c);
+});
+btVoltar.addEventListener('click', () => { som.clique(); nivel1(); });
+addEventListener('keydown', (e) => { if (portas.style.pointerEvents !== 'auto') return; if (e.key === 'ArrowLeft') ir(atual - 1); if (e.key === 'ArrowRight') ir(atual + 1); });
+function entrar(c) {
+  som.portal();
+  const tela = c.querySelector('.tela'), r = tela.getBoundingClientRect(), img = c.querySelector('img');
+  const ov = document.createElement('div'); ov.className = 'abre'; if (img) ov.style.backgroundImage = `url("${img.src}")`;
+  Object.assign(ov.style, { left: r.left + 'px', top: r.top + 'px', width: r.width + 'px', height: r.height + 'px' });
+  document.body.append(ov);
+  ov.animate([{ left: r.left + 'px', top: r.top + 'px', width: r.width + 'px', height: r.height + 'px', borderRadius: '22px' },
+    { left: '0px', top: '0px', width: innerWidth + 'px', height: innerHeight + 'px', borderRadius: '0px' }], { duration: 950, easing: 'cubic-bezier(.65,0,.25,1)', fill: 'forwards' });
+  cards.forEach((o) => { if (o !== c) { o.style.opacity = 0; } });
+  setTimeout(() => { location.href = c.href; }, 1050);
+}
+addEventListener('pageshow', () => { document.querySelectorAll('.abre').forEach((o) => o.remove()); if (ACERVO) posicionar(); });
+addEventListener('resize', () => posicionar());
+fetch('galeria/acervo.json').then((r) => r.json()).then((j) => {
+  ACERVO = j;
+  document.querySelector('.contagem .qtd').textContent = `+${Math.floor(j.total / 50) * 50}`;
+  if (location.hash === '#nichos') nivel2(); else nivel1();
+}).catch(() => { cards = [...caixaPortais.children]; posicionar(); });
+const VH_MOSAICO = 520;
 queueMicrotask(function trilhoDaEntrada() { const total = VH_ABERTURA + VH_MOSAICO; FA = VH_ABERTURA / total; FG = 1; document.querySelector('.trilho').style.height = total + 'vh'; lenis.resize(); }); // depois do resto do módulo (VH_ABERTURA e lenis vêm mais abaixo)
-const portaNichos = document.querySelector('.porta[aria-controls]');
-portaNichos.addEventListener('click', () => { som.clique(); const lista = document.getElementById('lista-nichos'); lista.hidden = !lista.hidden; portaNichos.setAttribute('aria-expanded', String(!lista.hidden)); portas.toggleAttribute('data-lenis-prevent', portas.scrollHeight > portas.clientHeight + 4); if (!lista.hidden) lista.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); });
-document.querySelectorAll('.portas a').forEach((a) => a.addEventListener('click', () => som.clique()));
 
 // ---- vídeos: os mais próximos tocam sozinhos o trecho escolhido, em loop e mudos ----
 function garantirVideo(x) {
@@ -735,29 +938,23 @@ function quadro(agora) {
     deslize.style.opacity = P < FA ? 1 - faixa(t, 0.9, 0.96) : 1 - faixa(P, FA + (1 - FA) * 0.5, FA + (1 - FA) * 0.6); deslize.style.pointerEvents = deslize.style.opacity > 0.5 ? 'auto' : 'none'; // no corredor quem guia é o HUD
   reguas.forEach((s, i) => s.classList.toggle('on', i === ativa));
 
-  if (P < FA) { brilho.style.background = ''; renderer.render(scene, camera); }
-  else brilho.style.opacity = (1 - faixa(P, FA, FA + 0.05)) * 0.9; // o clarão da saída da lente se desfaz no paredão
-  paredao(faixa(P, FA, 1), seg);
+  if (P < FA) { brilho.style.background = ''; renderer.render(scene, camera); if (!mosVid.paused) mosVid.pause(); }
+  else { brilho.style.opacity = (1 - faixa(P, FA, FA + 0.05)) * 0.9; paredao(faixa(P, FA, 1), seg); renderer.render(muro, camMuro); } // o clarão da saída da lente se desfaz no paredão
+  if (!mosVid.src && P > FA * 0.6) mosVid.src = 'galeria/mosaico.mp4';
   requestAnimationFrame(quadro);
 }
-// o paredão: aparece de dentro do clarão, se afasta (mostrando a quantidade) e escurece pras portas
-const mos = document.querySelector('.mosaico'), mosVid = mos.querySelector('video'), mosCapa = mos.querySelector('.capa'), mosEsc = mos.querySelector('.escuro');
+// o paredão: aparece de dentro do clarão, colado na parede; recua de lado (a frase da quantidade) e sobe pras portas
 const contagem = document.querySelector('.contagem'), portas = document.querySelector('.portas');
-let mosCarregado = false;
+let portasAntes = false;
 function paredao(u, seg) {
-  if (!mosCarregado && P > FA * 0.6) { mosCarregado = true; mosVid.src = 'galeria/mosaico.mp4'; mosVid.addEventListener('playing', () => { mosCapa.style.display = 'none'; }, { once: true }); }
-  const vis = faixa(P, FA - 0.01, FA + 0.004);
-  mos.style.opacity = vis;
-  if (vis > 0 && mosVid.paused && mosVid.src) mosVid.play().catch(() => {});
-  if (vis === 0 && !mosVid.paused) mosVid.pause();
-  const afasta = suave(faixa(u, 0, 0.5)), drift = Math.sin(seg * 0.07) * 1.5;
-  const esc = 2.3 - 1.25 * afasta, tf = `translate(-50%, -50%) translate(${drift}%, ${-drift * 0.6}%) scale(${esc})`;
-  mosVid.style.transform = tf; mosCapa.style.transform = tf;
-  const c = suave(faixa(u, 0.12, 0.3)) * (1 - suave(faixa(u, 0.48, 0.6)));
-  contagem.style.opacity = c; contagem.style.transform = `translateY(calc(-50% + ${(1 - c) * 14}px))`;
-  const pt = suave(faixa(u, 0.62, 0.86));
-  mosEsc.style.opacity = pt * 0.72;
-  portas.style.opacity = pt; portas.style.transform = `translateY(${(1 - pt) * 24}px)`; portas.style.pointerEvents = pt > 0.9 ? 'auto' : 'none';
+  if (mosVid.paused && mosVid.src) mosVid.play().catch(() => {});
+  cameraMuro(u, seg);
+  const pt = suave(faixa(u, 0.6, 0.84));
+  unifMuro.luz.value = 1 - pt * 0.3;
+  const c = suave(faixa(u, 0.14, 0.26)) * (1 - suave(faixa(u, 0.46, 0.56)));
+  contagem.style.opacity = c; contagem.style.transform = `translateY(${(1 - c) * 14}px)`;
+  portas.style.opacity = pt; portas.style.transform = `translateY(${(1 - pt) * 30}px)`; portas.style.pointerEvents = pt > 0.9 ? 'auto' : 'none';
+  if ((pt > 0.9) !== portasAntes) { portasAntes = pt > 0.9; tocarCentro(); }
 }
 const deslize = document.querySelector('.deslize');
 // paradas do botão (em P): cenas 02, 03, 04, cada tela da galeria e o encerramento
@@ -768,7 +965,7 @@ deslize.addEventListener('click', () => {
   lenis.scrollTo(prox * L, { duration: 2.2, easing: (x) => 1 - Math.pow(1 - x, 3) });
 });
 document.querySelector('.topo .ver').addEventListener('click', (e) => { e.preventDefault(); som.clique(); lenis.scrollTo(document.documentElement.scrollHeight - innerHeight, { duration: 3 }); });
-if (location.hash === '#portas') requestAnimationFrame(() => lenis.scrollTo(document.documentElement.scrollHeight, { immediate: true }));
+if (location.hash === '#portas' || location.hash === '#nichos') requestAnimationFrame(() => lenis.scrollTo(document.documentElement.scrollHeight, { immediate: true }));
 document.querySelector('.topo .marca').addEventListener('click', (e) => { e.preventDefault(); som.clique(); lenis.scrollTo(0, { duration: 2 }); });
 requestAnimationFrame(quadro);
 </script>

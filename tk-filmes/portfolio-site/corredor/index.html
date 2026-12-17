@@ -59,7 +59,10 @@
   .fim { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; flex-direction: column; gap: 22px;
     opacity: 0; pointer-events: none; text-align: center; padding: 24px; }
   .fim p { color: var(--bege); font-size: 13px; letter-spacing: .04em; max-width: 380px; line-height: 1.7; }
-  .legenda-gal { position: fixed; left: 0; right: 0; bottom: 104px; text-align: center; pointer-events: none; opacity: 0; padding: 0 24px; }
+  /* legenda do trabalho em foco: no alto, numa placa escura (16/12: embaixo ficava ilegível sobre a água) */
+  .legenda-gal { position: fixed; left: 50%; top: 96px; transform: translateX(-50%); width: min(calc(100vw - 32px), 520px); text-align: left; pointer-events: none; opacity: 0; z-index: 3;
+    padding: 14px 18px 16px; border-radius: 16px; background: rgba(14,9,7,.84); border: 1px solid rgba(227,180,140,.4); box-shadow: 0 18px 40px rgba(0,0,0,.5);
+    backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); }
   .iniciar { position: fixed; left: 0; top: 0; z-index: 5; display: flex; align-items: center; gap: 10px; padding: 13px 20px 13px 16px; border-radius: 999px; cursor: pointer;
     background: rgba(20,13,10,.42); color: var(--off); border: 1px solid rgba(227,180,140,.7); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
     font: 500 10px Montserrat, sans-serif; letter-spacing: .32em; text-transform: uppercase; opacity: 0; pointer-events: none; transition: opacity .35s; }
@@ -74,23 +77,33 @@
   .hud .cont .total { color: var(--bege); }
   .hud .progresso { width: 120px; height: 1px; background: rgba(250,246,243,.18); align-self: center; }
   .hud .progresso i { display: block; height: 100%; background: var(--caramelo); transform-origin: left; transform: scaleX(0); }
-  .legenda-gal .cli { margin-top: 8px; font: 300 clamp(18px, 2.2vw, 28px)/1.2 Montserrat, sans-serif; letter-spacing: .12em; text-transform: uppercase; }
-  .legenda-gal .tipo { font-size: 10px; letter-spacing: .38em; text-transform: uppercase; color: var(--caramelo); }
+  .legenda-gal .cli { margin-top: 6px; font: 400 15px/1.45 Montserrat, sans-serif; letter-spacing: .01em; color: var(--off); }
+  .legenda-gal .tipo { font-size: 10px; font-weight: 600; letter-spacing: .3em; text-transform: uppercase; color: var(--caramelo-claro); }
   .legenda-gal .toque { margin-top: 14px; font-size: 11px; letter-spacing: .12em; color: var(--bege); }
   .rot-gal { position: fixed; top: 92px; left: 0; right: 0; text-align: center; pointer-events: none; opacity: 0; }
-  .caixa { position: fixed; inset: 0; z-index: 10; background: rgba(12,8,6,.92); display: none; align-items: center; justify-content: center; flex-direction: column; gap: 18px; }
+  .caixa { position: fixed; inset: 0; z-index: 10; background: rgba(12,8,6,.95); display: none; align-items: center; justify-content: flex-start; flex-direction: column; gap: 14px; padding: 18px 16px 20px; overflow-y: auto; }
+  .caixa .info-cx { width: min(100%, 560px); padding: 4px 120px 0 4px; text-align: left; min-height: 44px; }
+  .caixa .fechar { position: fixed; top: 14px; right: 14px; z-index: 2; display: flex; align-items: center; gap: 8px; padding: 10px 14px; border-radius: 999px;
+    background: rgba(28,19,15,.9); border: 1px solid rgba(227,180,140,.6); color: var(--off); font: 600 10px Montserrat; letter-spacing: .26em; text-transform: uppercase; cursor: pointer; }
+  .caixa .fechar span { font-size: 15px; letter-spacing: 0; line-height: 1; color: var(--caramelo-claro); }
   .caixa.on { display: flex; }
   .caixa .slides { position: relative; display: flex; align-items: center; justify-content: center; }
   .caixa .slides .ant, .caixa .slides .prox { position: absolute; top: 50%; transform: translateY(-50%); z-index: 1; } .caixa .slides .ant { left: 8px; } .caixa .slides .prox { right: 8px; }
   .caixa .slides button { width: 40px; height: 40px; border-radius: 50%; border: 1px solid rgba(227,180,140,.5); background: rgba(20,13,10,.6); color: var(--caramelo); font: 300 26px/1 Montserrat; letter-spacing: 0; padding: 0 0 4px; }
   .caixa .slides button[hidden] { display: none; } .caixa .pos { font-size: 10px; letter-spacing: .3em; color: var(--bege); min-height: 12px; }
-  .caixa img { max-height: min(78vh, 150vw); max-width: 92vw; border-radius: 10px; box-shadow: 0 0 0 1px rgba(205,147,101,.6), 0 30px 80px rgba(0,0,0,.6); }
-  .titulo-cor { position: fixed; left: 0; right: 0; top: 24vh; text-align: center; padding: 0 28px; pointer-events: none; opacity: 0; }
-  .titulo-cor .frase { font-size: clamp(30px, 5vw, 64px); } .titulo-cor .apoio { margin-top: 16px; }
+  .caixa img { max-height: min(72vh, 150vw); max-width: 92vw; border-radius: 10px; box-shadow: 0 0 0 1px rgba(205,147,101,.6), 0 30px 80px rgba(0,0,0,.6); }
+  /* nome do corredor na chegada: placa escura por trás, texto cheio (16/12: o dourado fino sumia sobre as telas) */
+  .titulo-cor { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 0 26px; pointer-events: none; opacity: 0; z-index: 2;
+    background: radial-gradient(ellipse 140% 42% at 50% 50%, rgba(10,7,5,.92) 0%, rgba(10,7,5,.72) 45%, rgba(10,7,5,0) 80%); }
+  .titulo-cor .sobre { color: var(--caramelo-claro); margin-bottom: 16px; text-shadow: 0 1px 10px #000; letter-spacing: .3em; gap: 10px; white-space: nowrap; }
+  .titulo-cor .sobre .fio { width: 24px !important; }
+  .titulo-cor .nome { font-weight: 500; font-size: clamp(32px, 6vw, 72px); line-height: 1.05; letter-spacing: .08em; text-transform: uppercase; color: var(--off); text-shadow: 0 2px 24px #000; }
+  .titulo-cor .apoio { margin-top: 16px; font-size: 15px; color: #EDE2D6; text-shadow: 0 1px 12px #000; max-width: 420px; }
+  .titulo-cor .mix { margin-top: 18px; font-size: 10px; font-weight: 600; letter-spacing: .3em; text-transform: uppercase; color: var(--caramelo-claro); }
   .encerra .outro { margin-top: 22px; color: var(--bege); font: 500 10px Montserrat; letter-spacing: .32em; text-transform: uppercase; text-decoration: none; border-bottom: 1px solid rgba(205,147,101,.5); padding-bottom: 4px; }
-  .caixa video { height: min(82vh, 160vw); aspect-ratio: 9 / 16; border-radius: 14px; box-shadow: 0 0 0 1px rgba(205,147,101,.6), 0 30px 80px rgba(0,0,0,.6); background: #000; }
-  .caixa .tipo { font-size: 10px; letter-spacing: .38em; text-transform: uppercase; color: var(--caramelo); }
-  .caixa .cli { font: 300 20px Montserrat; letter-spacing: .12em; text-transform: uppercase; margin-top: -8px; text-align: center; padding: 0 24px; }
+  .caixa video { height: min(72vh, 150vw); max-width: 92vw; aspect-ratio: 9 / 16; border-radius: 14px; box-shadow: 0 0 0 1px rgba(205,147,101,.6), 0 30px 80px rgba(0,0,0,.6); background: #000; }
+  .caixa .tipo { font-size: 10px; font-weight: 600; letter-spacing: .3em; text-transform: uppercase; color: var(--caramelo-claro); }
+  .caixa .cli { margin-top: 6px; font: 400 16px/1.45 Montserrat; letter-spacing: .01em; color: var(--off); }
   .topo .direita { display: flex; align-items: center; gap: 26px; }
   @media (max-width: 600px) {
     .som-bt .rot { display: none; } .topo .direita { gap: 18px; } .topo { padding: 18px 20px; } .marca img { height: 52px; }
@@ -130,9 +143,9 @@
 <nav class="regua" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></nav>
 
 <section class="titulo-cor" aria-live="polite"><div class="sobre"><span>Corredor</span><span class="fio" style="width:48px"></span><span class="qtd"></span></div>
-  <h1 class="frase"><span class="ouro"><i style="font-style:normal" class="nome"></i></span></h1><p class="apoio"></p></section>
+  <h1 class="nome"></h1><p class="apoio"></p><p class="mix"></p></section>
 <div class="legenda-gal" aria-live="polite"><div class="tipo"></div><div class="cli"></div></div>
-<div class="caixa" role="dialog" aria-label="Trabalho"><div class="slides"><button class="ant" type="button" aria-label="Slide anterior">‹</button><img alt="" hidden><button class="prox" type="button" aria-label="Próximo slide">›</button></div><div class="pos"></div><video playsinline controls controlslist="nodownload noplaybackrate" disablepictureinpicture></video><div class="tipo"></div><div class="cli"></div><button type="button">fechar</button></div>
+<div class="caixa" role="dialog" aria-label="Trabalho"><button class="fechar" type="button"><span>✕</span>fechar</button><div class="info-cx"><div class="tipo"></div><div class="cli"></div></div><div class="slides"><button class="ant" type="button" aria-label="Slide anterior">‹</button><img alt="" hidden><button class="prox" type="button" aria-label="Próximo slide">›</button></div><div class="pos"></div><video playsinline controls controlslist="nodownload noplaybackrate" disablepictureinpicture></video></div>
 <button class="iniciar" type="button" aria-label="Iniciar o vídeo"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M7 4.5v15l12-7.5z" fill="currentColor"/></svg><span>toque pra iniciar</span></button>
 <div class="dica-olhar"><span class="seta">‹</span><span class="longo">arraste pros lados pra olhar as paredes</span><span class="curto">arraste pros lados</span><span class="seta">›</span></div>
 <div class="hud" aria-hidden="true">
@@ -143,7 +156,7 @@
   <div class="progresso"><i></i></div>
 </div>
 <section class="encerra" id="fim">
-  <img src="logo.svg" alt="TK Filmes">
+  <img src="../logo.svg" alt="TK Filmes">
   <h2 class="frase">Estratégia antes<br>da <span class="ouro"><i style="font-style:normal">execução.</i></span></h2>
   <a class="zap" href="https://wa.me/5582991202604" target="_blank" rel="noopener">Pedir orçamento no WhatsApp</a>
   <a class="outro" href="../#portas">ver outro corredor</a>
@@ -473,7 +486,7 @@ function montarCorredor() {
   feixe = new THREE.Mesh(new THREE.PlaneGeometry(6, 6), new THREE.MeshBasicMaterial({ map: radial(256, [[0, 'rgba(255,236,210,1)'], [0.18, 'rgba(240,162,87,.7)'], [1, 'rgba(240,162,87,0)']]), transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, opacity: 0.35, toneMapped: false }));
   feixe.position.copy(PONTO(SFIM + 0.3, 0, CHAO_G + 1.9)); feixe.lookAt(olhaPra); corredor.add(feixe);
   marcaFim = new THREE.Mesh(new THREE.PlaneGeometry(1.5, 2.45), new THREE.MeshBasicMaterial({ transparent: true, toneMapped: false }));
-  carregador.load('logo.svg', (t) => { t.colorSpace = THREE.SRGBColorSpace; marcaFim.material.map = t; marcaFim.material.needsUpdate = true; });
+  carregador.load('../logo.svg', (t) => { t.colorSpace = THREE.SRGBColorSpace; marcaFim.material.map = t; marcaFim.material.needsUpdate = true; });
   marcaFim.position.copy(pf); marcaFim.lookAt(olhaPra); corredor.add(marcaFim);
   const fundo = faixaCurva(SFIM + 0.6, SFIM + 0.61, -LARGURA / 2, CHAO_G - 0.1, LARGURA / 2, CHAO_G + 3.9, parede); corredor.add(fundo);
   contTotal.textContent = String(n).padStart(2, '0');
@@ -487,6 +500,8 @@ fetch(G + 'acervo.json').then((r) => r.json()).then((j) => {
   tit.querySelector('.nome').textContent = QUAL === 'geral' ? 'Todos os trabalhos' : QUAL === 'artes' ? 'Artes estáticas' : n ? n.nome : '';
   tit.querySelector('.apoio').textContent = QUAL === 'geral' ? 'O melhor de cada nicho, vídeos e artes misturados.' : QUAL === 'artes' ? 'Carrosséis, posts e capas feitos pra marca aparecer no feed.' : n ? n.desc : '';
   tit.querySelector('.qtd').textContent = `${TRABALHOS.length} trabalhos`;
+  const nv = TRABALHOS.filter((x) => x.t === 'v').length, na = TRABALHOS.length - nv;
+  tit.querySelector('.mix').textContent = [nv && `${nv} vídeo${nv > 1 ? 's' : ''}`, na && `${na} arte${na > 1 ? 's' : ''}`].filter(Boolean).join(' · ');
   document.querySelector('.encerra .zap').href = `https://wa.me/${ZAP}?text=${encodeURIComponent(mensagem(n ? n.nome : ''))}`;
   document.title = `${tit.querySelector('.nome').textContent} · TK Filmes`;
 }).catch(() => {}).finally(montarCorredor);
@@ -518,7 +533,7 @@ const hud = document.querySelector('.hud'), ponto = hud.querySelector('.bussola 
 const dica = document.querySelector('.dica-olhar'), botao = document.querySelector('.iniciar'), legenda = document.querySelector('.legenda-gal'), cliEl = legenda.querySelector('.cli'), tipoEl = legenda.querySelector('.tipo');
 const caixa = document.querySelector('.caixa'), caixaImg = caixa.querySelector('img'), caixaVid = caixa.querySelector('video'), caixaCli = caixa.querySelector('.cli'), caixaTipo = caixa.querySelector('.tipo');
 let emFoco = -1, mostrado = -1;
-const v = new THREE.Vector3(), frente = new THREE.Vector3(), normal = new THREE.Vector3();
+const v = new THREE.Vector3(), vp = new THREE.Vector3(), frente = new THREE.Vector3(), normal = new THREE.Vector3();
 function abrir(i) {
   const x = telas[i]; if (!x) return;
   som.abrir();
@@ -545,14 +560,15 @@ caixaImg.style.touchAction = 'pan-y';
 addEventListener('keydown', (e) => { if (!caixa.classList.contains('on')) return; if (e.key === 'Escape') fechar(); if (slides.length > 1 && e.key === 'ArrowRight') mostrarSlide(slideAt + 1); if (slides.length > 1 && e.key === 'ArrowLeft') mostrarSlide(slideAt - 1); });
 function fechar() { som.abaixar(false); som.sopro(0.5, 0.7, 700, 120); caixa.classList.remove('on'); caixaImg.removeAttribute('src'); caixaVid.pause(); caixaVid.removeAttribute('src'); caixaVid.load(); lenis.start(); }
 botao.addEventListener('click', (e) => { e.stopPropagation(); if (emFoco >= 0) abrir(emFoco); });
-caixa.querySelector('button').addEventListener('click', fechar);
+caixa.querySelector('.fechar').addEventListener('click', (e) => { e.stopPropagation(); fechar(); }); // (antes pegava o 1º botão da caixa: a seta do carrossel)
+caixa.addEventListener('click', (e) => { if (e.target === caixa) fechar(); });                       // tocar fora do vídeo também fecha
 addEventListener('click', (e) => { if (naCena(e) && P >= FA && P < FG && emFoco >= 0 && (!arrastando || arrastando.mov < 6)) abrir(emFoco); });
 
 function galeria(g, fe, seg, dt) {
   yaw += (yawAlvo - yaw) * (1 - Math.exp(-dt * 6));
   som.giro((yaw - yawAntes) / Math.max(dt, 0.001) * 0.12); yawAntes = yaw;
   const entra = suave(faixa(seg - T0, 0.2, 1.6));
-  tituloCor.style.opacity = entra * (1 - suave(faixa(g, 0.005, 0.045)));
+  const tit = entra * (1 - suave(faixa(g, 0.005, 0.045))); tituloCor.style.opacity = tit; // enquanto o nome do corredor está na tela, a legenda e o botão esperam
   const gz = g < 0.04 ? 0 : g > 0.96 ? 1 : (g - 0.04) / 0.92;
   // portal: passada a última tela, a câmera corre até a logo e entra nela (feixe de luz), rápido
   const portal = suave(faixa(fe, 0, 0.6));
@@ -575,7 +591,7 @@ function galeria(g, fe, seg, dt) {
   som.agua(entra * (1 - fe), vel * 0.45);
   if (estrelas) estrelas.material.uniforms.tempo.value = seg;
   // a tela em foco e os vídeos que tocam sozinhos
-  let melhor = -1, melhorNota = 0;
+  let melhor = -1, melhorNota = 0, visivel = -1, visivelD = 1e9; // em foco (olhando de frente) ou, sem foco, a tela mais perto que está na tela
   const perto = [];
   telas.forEach((x) => {
     const ds = Math.abs(x.s - sCam);
@@ -594,6 +610,7 @@ function galeria(g, fe, seg, dt) {
     const deFrente = -normal.dot(frente);
     const nota = alinh > 0.965 && deFrente > 0.5 && d < 6.6 ? alinh * deFrente / Math.max(1, d * 0.4) : 0;
     if (nota > melhorNota) { melhorNota = nota; melhor = i; }
+    if (alinh > 0.5 && d < 7.5 && d < visivelD) { x.tela.getWorldPosition(vp); vp.project(camGal); if (Math.abs(vp.x) < 0.85 && Math.abs(vp.y) < 0.9) { visivel = i; visivelD = d; } }
     x.mat.color.setScalar((0.55 + 0.45 * Math.max(0, (alinh - 0.6) / 0.4)) * entra * (x.mat.map ? 1 : 0.06)); // sem imagem ainda: tela apagada, não branca
     perto.push({ x, d });
   });
@@ -603,14 +620,15 @@ function galeria(g, fe, seg, dt) {
     if (k < 6 && entra > 0.1 && fe < 0.5) { garantirVideo(x); if (x.vid.paused) x.vid.play().catch(() => {}); }
     else if (x.vid && !x.vid.paused) x.vid.pause();
   });
-  emFoco = melhor;
+  emFoco = melhor >= 0 ? melhor : visivel;
   if (emFoco >= 0 && !caixa.classList.contains('on')) {
     const x = telas[emFoco]; x.tela.getWorldPosition(v); v.project(camGal);
-    botao.style.transform = `translate(-50%, -50%) translate(${(v.x * 0.5 + 0.5) * innerWidth}px, ${(-v.y * 0.5 + 0.5) * innerHeight}px)`;
+    const bw = botao.offsetWidth / 2 + 12, bx = Math.min(innerWidth - bw, Math.max(bw, (v.x * 0.5 + 0.5) * innerWidth)); // nunca sai da tela
+    botao.style.transform = `translate(-50%, -50%) translate(${bx}px, ${Math.min(innerHeight - 120, Math.max(220, (-v.y * 0.5 + 0.5) * innerHeight))}px)`;
     botao.classList.add('on');
-    if (mostrado !== emFoco) { mostrado = emFoco; cliEl.textContent = x.tr.cli; tipoEl.textContent = x.tr.tipo; legenda.animate([{ opacity: 0, transform: 'translateY(8px)' }, { opacity: 1, transform: 'none' }], { duration: 450, easing: 'ease-out' }); som.sopro(0.45, 0.35, 500, 160); }
-    legenda.style.opacity = entra;
-  } else { botao.classList.remove('on'); legenda.style.opacity = 0; mostrado = -1; }
+    if (mostrado !== emFoco) { mostrado = emFoco; cliEl.textContent = x.tr.cli; tipoEl.textContent = x.tr.tipo; legenda.animate([{ transform: 'translateX(-50%) translateY(-8px)', filter: 'brightness(.4)' }, { transform: 'translateX(-50%)', filter: 'none' }], { duration: 450, easing: 'ease-out' }); som.sopro(0.45, 0.35, 500, 160); }
+    legenda.style.opacity = entra * (1 - tit); botao.style.opacity = 1 - tit; botao.style.pointerEvents = tit > 0.5 ? 'none' : '';
+  } else { botao.classList.remove('on'); botao.style.opacity = ''; legenda.style.opacity = 0; mostrado = -1; }
   const alcance = Math.min(telas.length, Math.max(1, Math.floor((sCam - 3.5) / ESP) + 2));
   contAtual.textContent = String(emFoco >= 0 ? emFoco + 1 : alcance).padStart(2, '0');
   barra.style.transform = `scaleX(${gz})`;
