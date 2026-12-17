@@ -1,7 +1,7 @@
 # TK Filmes · andamento
 
-## Onde está (2026-11-04)
-A publicação da TK passou pra Post for Me (Instagram + TikTok). V10 saiu em 03/11 e "Um dia na TK" em 04/11. Calendário mesclado por estilo agendado até 12/12 (reels falados Tempo/Viralizar/Barulho, 4 Bastidor, 2 carrosséis, 3 posts editoriais, 6 artes de outubro e 17 posts feitos das referências), tudo também no TikTok, mais o que já saiu no Instagram às 19h. Tabela em `posts/2026-11/agenda/agendados.md`. O site (`site/`) segue pronto e fora do ar.
+## Onde está (2026-12-16)
+Site no ar em https://tkfilme.com.br desde 12/12 (bio, calculadora e portfólio, montados por `bio/publicar.py`). Em 16/12 saiu o portfólio v2 (paredão 3D curvo, portais em carrossel, corredor legível, botões do fim do corredor consertados) e o Quem somos da bio foi refeito no celular (foto menor à direita, todo o texto ao lado, cabe numa tela). Zip novo no Drive (`TK FILMES/SITE/site-tkfilme.zip`), esperando ela enviar em New deployment. A publicação da TK segue pela Post for Me (Instagram + TikTok), tabela em `posts/2026-11/agenda/agendados.md`.
 
 ## Entregue
 - 2026-09-29 · Instagram da TK conectado ao sistema (`--conta TK_FILMES`), @ trocado pra @tk.filmes, nome e bio novos no app.
@@ -22,9 +22,12 @@ A publicação da TK passou pra Post for Me (Instagram + TikTok). V10 saiu em 03
 - 2026-10-30 · Quadro "Bastidor TK" (`quadros/bastidor/`): 4 reels (Start e Anna Líbya, nos formatos "Sem direção × Com direção" e "Pós-produção × Resultado final") + legendas na raiz do Drive, esperando aprovação e autorização dos clientes.
 - 2026-12-12 · Calculadora de orçamento (`calculadora/`): 3 serviços com barras, desconto por quantidade, pedido mínimo, faixa de preço, pedido pelo WhatsApp e painel de preços. Só no computador por enquanto.
 - 2026-12-12 · Página do link da bio (`bio/`), terceira versão: título na frente da foto da Talyta, 4 botões grandes com imagem atrás (orçamento, trabalhos, quem somos, WhatsApp) sobre a foto e todos na primeira tela, luz girando no toque, Quem somos, dúvidas e convite. Ajustada no mesmo dia: frase do topo em Montserrat com complemento, botões menores com sombra, brilho sutil, fotos novas em tamanho maior e fundo marrom contínuo. Abre com `python bio/servidor.py` (http://localhost:8125). Aprovada em 12/12; pacote pronto pra Cloudflare (`bio/publicar.py`, zip no Drive em `TK FILMES/SITE`).
+- 2026-12-16 · Portfólio novo (`portfolio-site/` + `portfolio-acervo/`): 609 entregas do Drive em 10 corredores (geral, artes e 8 nichos), WhatsApp com mensagem por corredor.
+- 2026-12-16 · Portfólio v2: parede curva de telas em 3D com chão espelhado, frase "+600 entregas" em destaque, portais de vidro em carrossel (3 opções → 8 nichos) com entrada no portal; corredor com título e legenda no alto em placa escura; fechar e WhatsApp do fim consertados.
+- 2026-12-16 · Bio, Quem somos v3 no celular: foto menor à direita com a moldura dourada, todo o texto ao lado, cabe numa tela (tamanhos pela altura da tela); só a frase grande encosta no cabelo.
 
 ## Em aberto
-- Página da bio: link do TikTok no rodapé; no ar em https://tkfilme.com.br desde 12/12, falta www, desligar o workers.dev e Always Use HTTPS; portfólio novo pronto em 16/12 (609 entregas em 10 corredores, ver `portfolio-acervo/LEIA-ME.md`): falta enviar o zip de 923 MB e ligar a rotina de aviso. (2026-12-16)
+- Site (no ar em https://tkfilme.com.br): link do TikTok no rodapé; enviar o zip de 16/12; www, desligar o workers.dev, Always Use HTTPS; testar num celular de verdade; ligar (só com o sim dela) a verificação diária do Drive com aviso a cada 10 entregas (`portfolio-acervo/LEIA-ME.md`); confirmar as pessoas em dúvida no portfólio (corredor nº 117, mulher de blusa lilás, vendedora de gorro de Natal) e se o nicho fica "Marca pessoal"; confirmar os 3 preços provisórios da calculadora. (2026-12-16)
 - Republicar o reels "Voltei" (sugestão: sex 16/10, 14h).
 - Gravar os 6 vídeos: 13, 15, 20, 22, 27 e 29/10 (roteiros de 15 a 29 ainda sem o "ok").
 - Trocar os exemplos de iniciante nas legendas de 09, 12 e 21/10 e reler todas pelo DNA.
