@@ -631,7 +631,10 @@ const palco = document.querySelector('.palco'), caixaPortais = palco.querySelect
 const btVoltar = document.querySelector('.voltar'), tituloPortas = document.querySelector('.portas .titulo'), passoPortas = document.querySelector('.portas .passo');
 let ACERVO = null, nivel = 1, cards = [], atual = 0;
 const primeiroVideo = (ids) => ids && (ids.find((id) => ACERVO.itens[id] && ACERVO.itens[id].t === 'v') || ids[0]);
-function capaDe(id) { if (!id) return null; const it = ACERVO.itens[id]; return it && it.t === 'a' ? `galeria/a/${id}-t.jpg` : `galeria/v/${id}.jpg`; }
+// capas dos portais: no ar vêm num pacote só (galeria/capas/portas.json, do bio/publicar.py, limite de 1.000 arquivos
+// da Cloudflare); sem pacote (teste local com a mídia solta), usa o arquivo avulso
+let CAPAS_PORTAS = {};
+function capaDe(id) { if (!id) return null; if (CAPAS_PORTAS[id]) return CAPAS_PORTAS[id]; const it = ACERVO.itens[id]; return it && it.t === 'a' ? `galeria/a/${id}-t.jpg` : `galeria/v/${id}.jpg`; }
 function cardPortal({ href, acao, rot, nome, desc, id, idVideo }) {
   const a = document.createElement('a'); a.className = 'portal'; a.href = href; a.draggable = false; if (acao) a.dataset.acao = acao;
   a.innerHTML = `<span class="tela">${id ? `<img alt="" loading="lazy" draggable="false" src="${capaDe(id)}">` : ''}<span class="info"><span class="n"></span><b></b><small></small><span class="entrar">${acao ? 'Ver os nichos' : 'Entrar'} ›</span></span></span>`;
@@ -728,8 +731,11 @@ function entrar(c) {
 }
 addEventListener('pageshow', () => { document.querySelectorAll('.abre').forEach((o) => o.remove()); if (ACERVO) posicionar(); });
 addEventListener('resize', () => posicionar());
-fetch('galeria/acervo.json').then((r) => r.json()).then((j) => {
-  ACERVO = j;
+Promise.all([
+  fetch('galeria/acervo.json').then((r) => r.json()),
+  fetch('galeria/capas/portas.json').then((r) => (r.ok ? r.json() : {})).catch(() => ({})),
+]).then(([j, capas]) => {
+  ACERVO = j; CAPAS_PORTAS = capas;
   document.querySelector('.contagem .qtd').textContent = `+${Math.floor(j.total / 50) * 50}`;
   if (location.hash === '#nichos') nivel2(); else nivel1();
 }).catch(() => { cards = [...caixaPortais.children]; posicionar(); });

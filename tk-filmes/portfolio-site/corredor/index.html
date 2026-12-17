@@ -467,7 +467,7 @@ function montarCorredor() {
     const arco = new THREE.Mesh(new THREE.TorusGeometry(1.25, 0.014, 6, 64, Math.PI * 0.6), ledMat(1.8)); // arco de LED no chão, na frente da tela
     arco.rotation.x = -Math.PI / 2; arco.rotation.z = Math.PI * 0.2; arco.position.set(0, BASE - 0.54, 0.1); g.add(arco);
     corredor.add(g);
-    telas.push({ g, tela, mat, led, vaz, lado, tr, vid: null, tocando: false, s, src: tr.t === 'a' ? `${G}a/${tr.id}-t.jpg` : `${G}v/${tr.id}.jpg`, tex: null, pedido: false });
+    telas.push({ g, tela, mat, led, vaz, lado, tr, vid: null, tocando: false, s, tex: null, pedido: false });
   });
   // paredes curvas, um pouco inclinadas pra dentro no alto (abóbada), e as linhas de LED acompanhando a curva
   const parede = new THREE.MeshStandardMaterial({ color: 0x0c0907, metalness: 0.3, roughness: 0.85, side: THREE.DoubleSide });
@@ -492,8 +492,22 @@ function montarCorredor() {
   contTotal.textContent = String(n).padStart(2, '0');
   ajustarTrilho(n);
 }
+// Capas (imagem parada de cada tela): no ar vêm em pacotes de 40 por corredor, na ordem do corredor
+// (capas/<corredor>-<k>.json, montados pelo bio/publicar.py por causa do limite de 1.000 arquivos da Cloudflare).
+// Sem pacote (teste local com a mídia solta), usa o arquivo avulso.
+let ORDEM = [], CORR_CAPAS = 'geral';
+const pacotes = {};
+function capaDe(tr) {
+  const solta = tr.t === 'a' ? `${G}a/${tr.id}-t.jpg` : `${G}v/${tr.id}.jpg`;
+  const k = Math.floor(ORDEM.indexOf(tr.id) / 40);
+  if (k < 0) return Promise.resolve(solta);
+  const url = `${G}capas/${CORR_CAPAS}-${k}.json`;
+  pacotes[url] = pacotes[url] || fetch(url).then((r) => (r.ok ? r.json() : {})).catch(() => ({}));
+  return pacotes[url].then((p) => p[tr.id] || solta);
+}
 fetch(G + 'acervo.json').then((r) => r.json()).then((j) => {
   const ids = j.corredores[QUAL] || j.corredores.geral, nomes = Object.fromEntries(j.nichos.map((n) => [n.slug, n]));
+  ORDEM = ids; CORR_CAPAS = j.corredores[QUAL] ? QUAL : 'geral';
   const nomeN = (s) => (nomes[s] ? nomes[s].nome : s === 'conteudo-tk' ? 'Conteúdo da TK' : '');
   TRABALHOS = ids.map((id) => ({ id, ...j.itens[id], tipo: [nomeN(j.itens[id].nicho), j.itens[id].estilo].filter(Boolean).join(' · '), cli: j.itens[id].desc }));
   const tit = document.querySelector('.titulo-cor'), n = nomes[QUAL];
@@ -597,7 +611,7 @@ function galeria(g, fe, seg, dt) {
     const ds = Math.abs(x.s - sCam);
     x.g.visible = ds < 24;
     if (!x.g.visible && x.vid && !x.vid.paused) x.vid.pause();
-    if (ds < 30 && !x.tex && !x.pedido) { x.pedido = true; carregador.load(x.src, (t) => { t.colorSpace = THREE.SRGBColorSpace; x.tex = t; x.pedido = false; if (!x.vid) { x.mat.map = t; x.mat.needsUpdate = true; } }, undefined, () => { x.pedido = false; }); }
+    if (ds < 30 && !x.tex && !x.pedido) { x.pedido = true; capaDe(x.tr).then((src) => carregador.load(src, (t) => { t.colorSpace = THREE.SRGBColorSpace; x.tex = t; x.pedido = false; if (!x.vid) { x.mat.map = t; x.mat.needsUpdate = true; } }, undefined, () => { x.pedido = false; })); }
     if (ds > 55 && x.tex) { if (x.mat.map === x.tex) { x.mat.map = null; x.mat.needsUpdate = true; } x.tex.dispose(); x.tex = null; }
     if (ds > 32 && x.vid) { x.vid.pause(); x.vid.removeAttribute('src'); x.vid.load(); x.vid = null; x.mat.map = x.tex; x.mat.needsUpdate = true; }
   });

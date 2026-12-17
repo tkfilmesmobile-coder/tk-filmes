@@ -1,6 +1,7 @@
 # Monta o site que vai pra Cloudflare: página da bio + /calculadora/ + /portfolio/, num zip só.
 # Uso: python publicar.py     Resultado: tk-filmes/bio/publicar/ (pasta "site" pra conferir e o zip pra enviar)
 # Ficam de fora: painel de preços, servidores, testes, anotações internas e todo vídeo sem autorização.
+import base64
 import json
 import pathlib
 import re
@@ -65,12 +66,38 @@ galeria = SITE / "portfolio/galeria"
 LIBERADOS_SLIDES = set()
 for i in sorted(usados):
     if acervo["itens"][i]["t"] == "v":
-        copiar(MIDIA, galeria, [f"v/{i}.mp4", f"v/{i}.jpg", f"s/{i}.mp4"])
-    else:  # arte: a pequena (tela do corredor), a grande (abre no toque) e, se for carrossel, os outros slides
-        copiar(MIDIA, galeria, [f"a/{i}.jpg", f"a/{i}-t.jpg"] + [f"a/{k}.jpg" for k in acervo["itens"][i].get("sl", []) if k != i])
+        copiar(MIDIA, galeria, [f"v/{i}.mp4", f"s/{i}.mp4"])
+    else:  # arte: a grande (abre no toque) e, se for carrossel, os outros slides
+        copiar(MIDIA, galeria, [f"a/{i}.jpg"] + [f"a/{k}.jpg" for k in acervo["itens"][i].get("sl", []) if k != i])
         LIBERADOS_SLIDES.update(acervo["itens"][i].get("sl", []))
 copiar(MIDIA, galeria, ["mosaico.mp4", "mosaico.jpg", "acervo.json"])
-LIBERADOS = usados | LIBERADOS_SLIDES | {f"{i}-t" for i in usados}
+LIBERADOS = usados | LIBERADOS_SLIDES
+
+# 3b. capas (a imagem parada de cada tela: v/<id>.jpg e a/<id>-t.jpg) vão em pacotes, não soltas.
+#     O envio pelo painel da Cloudflare aceita no máximo 1.000 arquivos (16/12: o site tinha 1.166 e foi recusado).
+#     Pacote = capas/<corredor>-<k>.json com {id: imagem em base64}, 40 por pacote, na ordem do corredor
+#     (o corredor/index.html calcula o pacote pela posição: mudar POR_PACOTE exige mudar lá).
+#     capas/portas.json traz só as capas dos portais da entrada.
+POR_PACOTE = 40
+
+
+def capa(i):
+    arq = MIDIA / (f"v/{i}.jpg" if acervo["itens"][i]["t"] == "v" else f"a/{i}-t.jpg")
+    return "data:image/jpeg;base64," + base64.b64encode(arq.read_bytes()).decode("ascii")
+
+
+def primeiro_video(ids):  # mesma regra do primeiroVideo() da entrada
+    return next((i for i in ids if acervo["itens"][i]["t"] == "v"), ids[0] if ids else None)
+
+
+(galeria / "capas").mkdir(parents=True)
+for slug, ids in acervo["corredores"].items():
+    for k in range(0, len(ids), POR_PACOTE):
+        (galeria / f"capas/{slug}-{k // POR_PACOTE}.json").write_text(
+            json.dumps({i: capa(i) for i in ids[k:k + POR_PACOTE]}, separators=(",", ":")), encoding="utf-8")
+listas = list(acervo["corredores"].values()) + [acervo["corredores"]["geral"][1:]]
+portas = {i for i in (primeiro_video(ids) for ids in listas) if i}
+(galeria / "capas/portas.json").write_text(json.dumps({i: capa(i) for i in sorted(portas)}, separators=(",", ":")), encoding="utf-8")
 
 # 4. arquivos da hospedagem
 (SITE / "404.html").write_text('<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
@@ -90,7 +117,11 @@ for p in arquivos:
     if p.suffix in {".html", ".json", ".js"}:
         conteudo = p.read_text(encoding="utf-8")
         assert "Meu Drive" not in conteudo and "localhost" not in conteudo and "C:\\" not in conteudo, p
-assert len(arquivos) < 20000 and max(p.stat().st_size for p in arquivos) < 25 * 1024 * 1024  # limites da Cloudflare (Workers, plano grátis)
+assert max(p.stat().st_size for p in arquivos) < 25 * 1024 * 1024  # limite por arquivo da Cloudflare (Workers, plano grátis)
+# o envio pelo painel (Upload static files) recusa mais de 1.000 arquivos; pelo wrangler seriam 20.000
+assert len(arquivos) <= 1000, f"{len(arquivos)} arquivos: o painel da Cloudflare só aceita 1.000 por envio"
+if len(arquivos) > 900:
+    print(f"ATENÇÃO: {len(arquivos)} arquivos, perto do limite de 1.000 do painel da Cloudflare")
 
 ZIP.unlink(missing_ok=True)
 with zipfile.ZipFile(ZIP, "w", zipfile.ZIP_DEFLATED) as z:
