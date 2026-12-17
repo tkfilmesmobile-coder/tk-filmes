@@ -1,0 +1,776 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfólio · TK Filmes</title>
+<meta name="claude:search" content="Protótipo do site-portfólio de uma produtora audiovisual. A rolagem gira um celular em caramelo, atravessa a lente e entra num corredor escuro de exposição com telas de vídeo nas duas paredes, chão de água refletindo e teto estrelado. Arrastar pros lados vira o olhar; tocar numa tela abre o vídeo. Tem efeitos sonoros gerados no navegador.">
+<!-- Protótipo v2 das cenas 01 a 04 do site novo da TK (documentação aprovada em 11/12/2026).
+     v2 (11/12): rolagem com inércia (Lenis) e movimento amortecido; estúdio de produto (faixas de luz refletindo no
+     metal, acabamento acetinado, sombra de contato e reflexo no chão); travessia com dezenas de anéis finos;
+     títulos novos, grandes e finos, palavra por palavra. Celular genérico, sem logotipo. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@200;300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root { --noite: #1C130F; --caramelo: #CD9365; --caramelo-claro: #E3B48C; --off: #FAF6F3; --bege: #C4AE98; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { background: var(--noite); color: var(--off); font-family: Montserrat, sans-serif; -webkit-font-smoothing: antialiased; }
+  html.lenis, html.lenis body { height: auto; }
+  canvas#cena { position: fixed; inset: 0; width: 100vw; height: 100vh; display: block; }
+  .vinheta { position: fixed; inset: 0; pointer-events: none;
+    background: radial-gradient(ellipse 75% 70% at 55% 45%, rgba(28,19,15,0) 40%, rgba(16,10,8,.9) 100%); }
+  .brilho { position: fixed; inset: 0; pointer-events: none; opacity: 0; mix-blend-mode: screen;
+    background: radial-gradient(circle at 50% 50%, rgba(255,196,128,.55) 0%, rgba(205,147,101,.18) 28%, rgba(0,0,0,0) 60%); }
+  .grao { position: fixed; inset: -50%; pointer-events: none; opacity: .07; mix-blend-mode: overlay;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+    animation: grao 1.2s steps(6) infinite; }
+  @keyframes grao { 0% { transform: translate(0,0) } 33% { transform: translate(-3%,2%) } 66% { transform: translate(2%,-3%) } 100% { transform: translate(0,0) } }
+  .trilho { height: 2400vh; position: relative; } /* o corredor é longo: cada tela ganha o seu trecho de caminhada */
+
+  /* títulos: grandes, finos, palavra por palavra, a palavra-chave em caramelo metálico */
+  .cena-txt { position: fixed; left: 0; right: 0; bottom: calc(110px + 4vh); padding: 0 24px; text-align: center; pointer-events: none; }
+  .sobre { display: flex; align-items: center; justify-content: center; gap: 14px; margin-bottom: 22px;
+    font-weight: 500; font-size: 11px; letter-spacing: .42em; text-transform: uppercase; color: var(--bege); }
+  .sobre .fio { width: 0; height: 1px; background: var(--caramelo); }
+  .frase { font-family: Montserrat, sans-serif; font-weight: 200; font-size: clamp(30px, 4.6vw, 76px);
+    line-height: 1.08; letter-spacing: .07em; text-transform: uppercase; color: var(--off); text-shadow: 0 10px 40px rgba(0,0,0,.45); }
+  .frase .ouro > i { font-weight: 500; }
+  .apoio { margin: 22px auto 0; font-size: 14px; line-height: 1.7; letter-spacing: .03em; color: var(--bege); max-width: 380px; }
+  .apoio b { font-weight: 600; color: var(--off); }
+  .frase .l { display: block; }
+  .w { display: inline-block; overflow: hidden; vertical-align: top; padding: 0 .02em .08em; margin-bottom: -.08em; }
+  .w > i { display: inline-block; font-style: normal; will-change: transform, filter, opacity; }
+  .ouro > i { background: linear-gradient(100deg, #9a6236 0%, #E3B48C 28%, #FFE7C7 42%, #CD9365 58%, #8a5530 100%);
+    background-size: 220% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .topo { position: fixed; top: 0; left: 0; right: 0; display: flex; justify-content: space-between; align-items: center;
+    padding: 22px 28px; font-size: 11px; letter-spacing: .34em; text-transform: uppercase; font-weight: 500; z-index: 3; }
+  .topo a { color: var(--off); text-decoration: none; opacity: .75; }
+  .marca img { height: 64px; width: auto; display: block; }
+  .deslize { position: fixed; left: 50%; bottom: 26px; transform: translateX(-50%); z-index: 4; display: flex; flex-direction: column; align-items: center; gap: 10px;
+    background: none; border: 0; cursor: pointer; color: var(--off); font: 500 10px Montserrat, sans-serif; letter-spacing: .42em; text-transform: uppercase; padding: 6px 12px; }
+  .deslize .trilha { width: 26px; height: 42px; border: 1px solid rgba(250,246,243,.55); border-radius: 14px; position: relative; }
+  .deslize .ponto { position: absolute; left: 50%; top: 8px; width: 3px; height: 8px; margin-left: -1.5px; border-radius: 2px; background: var(--caramelo); animation: desce 1.8s cubic-bezier(.6,0,.4,1) infinite; }
+  @keyframes desce { 0% { transform: translateY(0); opacity: 0 } 20% { opacity: 1 } 80% { transform: translateY(16px); opacity: 1 } 100% { transform: translateY(18px); opacity: 0 } }
+  .deslize:hover .trilha { border-color: var(--caramelo); }
+  .regua { position: fixed; right: 24px; top: 50%; transform: translateY(-50%); display: flex; flex-direction: column; gap: 14px; z-index: 3; }
+  .regua span { width: 1px; height: 22px; background: rgba(250,246,243,.22); transition: background .4s, height .4s; }
+  .regua span.on { background: var(--caramelo); height: 40px; }
+  .fim { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; flex-direction: column; gap: 22px;
+    opacity: 0; pointer-events: none; text-align: center; padding: 24px; }
+  .fim p { color: var(--bege); font-size: 13px; letter-spacing: .04em; max-width: 380px; line-height: 1.7; }
+  .legenda-gal { position: fixed; left: 0; right: 0; bottom: 104px; text-align: center; pointer-events: none; opacity: 0; padding: 0 24px; }
+  .iniciar { position: fixed; left: 0; top: 0; z-index: 5; display: flex; align-items: center; gap: 10px; padding: 13px 20px 13px 16px; border-radius: 999px; cursor: pointer;
+    background: rgba(20,13,10,.42); color: var(--off); border: 1px solid rgba(227,180,140,.7); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+    font: 500 10px Montserrat, sans-serif; letter-spacing: .32em; text-transform: uppercase; opacity: 0; pointer-events: none; transition: opacity .35s; }
+  .iniciar svg { color: var(--caramelo); }
+  .iniciar.on { opacity: 1; pointer-events: auto; animation: respira 2.4s ease-in-out infinite; }
+  @keyframes respira { 50% { box-shadow: 0 0 0 6px rgba(205,147,101,.12), 0 0 30px rgba(205,147,101,.25); } }
+  .dica-olhar { position: fixed; left: 0; right: 0; top: 50%; text-align: center; pointer-events: none; opacity: 0; font: 500 10px Montserrat, sans-serif; letter-spacing: .32em; text-transform: uppercase; color: var(--bege); }
+  .dica-olhar .seta { font-size: 22px; color: var(--caramelo); margin: 0 18px; vertical-align: -3px; letter-spacing: 0; }
+  .hud { position: fixed; left: 0; right: 0; bottom: 22px; display: flex; align-items: flex-end; justify-content: space-between; padding: 0 28px; pointer-events: none; opacity: 0; z-index: 3; }
+  .hud .cont { display: flex; align-items: center; gap: 10px; font: 300 13px Montserrat, sans-serif; letter-spacing: .2em; color: var(--off); width: 120px; }
+  .hud .cont .fio { width: 26px; height: 1px; background: var(--caramelo); }
+  .hud .cont .total { color: var(--bege); }
+  .hud .progresso { width: 120px; height: 1px; background: rgba(250,246,243,.18); align-self: center; }
+  .hud .progresso i { display: block; height: 100%; background: var(--caramelo); transform-origin: left; transform: scaleX(0); }
+  .legenda-gal .cli { margin-top: 8px; font: 300 clamp(18px, 2.2vw, 28px)/1.2 Montserrat, sans-serif; letter-spacing: .12em; text-transform: uppercase; }
+  .legenda-gal .tipo { font-size: 10px; letter-spacing: .38em; text-transform: uppercase; color: var(--caramelo); }
+  .legenda-gal .toque { margin-top: 14px; font-size: 11px; letter-spacing: .12em; color: var(--bege); }
+  .rot-gal { position: fixed; top: 92px; left: 0; right: 0; text-align: center; pointer-events: none; opacity: 0; }
+  .caixa { position: fixed; inset: 0; z-index: 10; background: rgba(12,8,6,.92); display: none; align-items: center; justify-content: center; flex-direction: column; gap: 18px; }
+  .caixa.on { display: flex; }
+  .caixa video { height: min(82vh, 160vw); aspect-ratio: 9 / 16; border-radius: 14px; box-shadow: 0 0 0 1px rgba(205,147,101,.6), 0 30px 80px rgba(0,0,0,.6); background: #000; }
+  .caixa .tipo { font-size: 10px; letter-spacing: .38em; text-transform: uppercase; color: var(--caramelo); }
+  .caixa .cli { font: 300 20px Montserrat; letter-spacing: .12em; text-transform: uppercase; margin-top: -8px; }
+  .topo .direita { display: flex; align-items: center; gap: 26px; }
+  @media (max-width: 600px) {
+    .som-bt .rot { display: none; } .topo .direita { gap: 18px; } .topo { padding: 18px 20px; } .marca img { height: 52px; }
+    .dica-olhar .longo { display: none; } .dica-olhar .seta { margin: 0 12px; }
+  }
+  @media (min-width: 601px) { .dica-olhar .curto { display: none; } }
+  .som-bt { display: flex; align-items: center; gap: 10px; background: none; border: 0; color: var(--off); cursor: pointer; font: 500 11px Montserrat; letter-spacing: .3em; text-transform: uppercase; opacity: .8; }
+  .som-bt .ondas { display: flex; align-items: flex-end; gap: 2px; height: 12px; }
+  .som-bt .ondas i { width: 2px; height: 3px; background: var(--caramelo); border-radius: 1px; }
+  .som-bt[aria-pressed="true"] .ondas i { animation: onda 1.1s ease-in-out infinite; }
+  .som-bt[aria-pressed="true"] .ondas i:nth-child(2) { animation-delay: .18s; } .som-bt[aria-pressed="true"] .ondas i:nth-child(3) { animation-delay: .36s; }
+  @keyframes onda { 50% { height: 12px; } }
+  .caixa button { background: none; border: 0; color: var(--off); font: 500 11px Montserrat; letter-spacing: .38em; text-transform: uppercase; cursor: pointer; }
+  .encerra { position: fixed; inset: 0; background: radial-gradient(ellipse at 50% 45%, rgba(28,19,15,.82) 0%, rgba(18,12,9,.97) 70%); display: flex; align-items: center; justify-content: center; flex-direction: column; text-align: center; padding: 24px; opacity: 0; pointer-events: none; }
+  .encerra img { height: clamp(140px, 22vh, 220px); width: auto; filter: drop-shadow(0 0 40px rgba(205,147,101,.35)); }
+  .encerra .frase { margin-top: 36px; font-size: clamp(26px, 3.6vw, 54px); }
+  .encerra .zap { margin-top: 34px; display: inline-flex; align-items: center; gap: 12px; padding: 18px 30px; border-radius: 999px; background: var(--caramelo); color: #2B1A14;
+    font: 600 12px Montserrat; letter-spacing: .28em; text-transform: uppercase; text-decoration: none; box-shadow: 0 14px 40px rgba(205,147,101,.25); }
+  .encerra .rod { margin-top: 40px; font-size: 11px; letter-spacing: .3em; text-transform: uppercase; color: var(--bege); }
+  @media (min-width: 900px) {
+    .cena-txt { left: 7vw; right: auto; bottom: auto; top: 50%; transform: translateY(-50%); text-align: left; max-width: 46vw; padding: 0; }
+    .sobre { justify-content: flex-start; }
+    .apoio { margin-left: 0; }
+  }
+  /* entrada nova (16/12/2026): saindo da lente, um paredão de trabalhos; descendo, as portas pros corredores */
+  .mosaico { position: fixed; inset: 0; overflow: hidden; opacity: 0; pointer-events: none; background: #0b0806; }
+  .mosaico video, .mosaico img.capa { position: absolute; left: 50%; top: 50%; width: max(100vw, calc(100vh * 0.9375)); height: auto; /* o paredão inteiro cobre a tela (1440x1536) */
+    transform: translate(-50%, -50%); object-fit: cover; will-change: transform; }
+  .mosaico .veu { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 50%, rgba(18,12,9,.25) 0%, rgba(18,12,9,.85) 100%); }
+  .mosaico .escuro { position: absolute; inset: 0; background: rgba(14,9,7,.9); opacity: 0; }
+  .contagem { position: fixed; left: 0; right: 0; top: 50%; transform: translateY(-50%); text-align: center; padding: 0 24px; opacity: 0; pointer-events: none; }
+  .contagem .frase { font-size: clamp(34px, 6vw, 88px); }
+  .portas { position: fixed; inset: 88px 0 0 0; z-index: 4; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 8px 22px 28px;
+    opacity: 0; pointer-events: none; text-align: center; overflow-y: auto; }
+  .portas .frase { font-size: clamp(28px, 4.2vw, 60px); margin-bottom: 30px; }
+  .opcoes { display: grid; gap: 14px; width: min(940px, 100%); grid-template-columns: repeat(3, 1fr); }
+  .porta { display: flex; flex-direction: column; gap: 10px; text-align: left; padding: 22px 22px 24px; border-radius: 18px; cursor: pointer; text-decoration: none;
+    color: var(--off); background: rgba(28,19,15,.62); border: 1px solid rgba(227,180,140,.35); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+    font: inherit; transition: border-color .3s, background .3s, transform .3s; }
+  .porta:hover, .porta[aria-expanded="true"] { border-color: var(--caramelo); background: rgba(48,32,24,.72); transform: translateY(-2px); }
+  .porta .n { font-size: 10px; letter-spacing: .38em; color: var(--caramelo); }
+  .porta b { font-weight: 400; font-size: 17px; letter-spacing: .14em; text-transform: uppercase; }
+  .porta small { font-size: 13px; line-height: 1.6; color: var(--bege); }
+  .nichos { display: grid; gap: 10px; width: min(940px, 100%); grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); margin-top: 14px; }
+  .nichos[hidden] { display: none; }
+  .nichos a { padding: 16px 18px; border-radius: 14px; text-align: left; text-decoration: none; color: var(--off); background: rgba(20,13,10,.7);
+    border: 1px solid rgba(227,180,140,.25); transition: border-color .3s; }
+  .nichos a:hover { border-color: var(--caramelo); }
+  .nichos a b { display: block; font-weight: 500; font-size: 13px; letter-spacing: .16em; text-transform: uppercase; }
+  .nichos a span { display: block; margin-top: 6px; font-size: 12px; line-height: 1.5; color: var(--bege); }
+  .nichos a i { font-style: normal; font-size: 10px; letter-spacing: .3em; color: var(--caramelo); }
+  .direto { margin-top: 22px; color: var(--bege); font: 500 10px Montserrat; letter-spacing: .3em; text-transform: uppercase; text-decoration: none; border-bottom: 1px solid rgba(205,147,101,.5); padding-bottom: 4px; }
+  @media (max-width: 720px) { .opcoes { grid-template-columns: 1fr; } .porta { padding: 16px 18px 18px; } .portas { justify-content: flex-start; } }
+  @media (prefers-reduced-motion: reduce) { .grao { animation: none; } }
+</style>
+<script type="importmap">{ "imports": { "three": "./vendor/three.module.min.js" } }</script>
+<script src="./vendor/lenis.min.js"></script>
+</head>
+<body>
+<canvas id="cena"></canvas>
+<div class="mosaico" aria-hidden="true"><img class="capa" src="galeria/mosaico.jpg" alt=""><video muted loop playsinline preload="none" poster="galeria/mosaico.jpg"></video><div class="veu"></div><div class="escuro"></div></div>
+<div class="brilho"></div>
+<div class="vinheta"></div>
+<div class="grao"></div>
+<header class="topo"><a class="marca" href="#" aria-label="TK Filmes"><img src="logo.svg" alt="TK Filmes"></a><span class="direita"><button class="som-bt" type="button" aria-pressed="false"><span class="ondas"><i></i><i></i><i></i></span><span class="rot">ativar som</span></button><a class="ver" href="#portas">corredores</a></span></header>
+<button class="deslize" type="button" aria-label="Deslizar pra próxima cena"><span class="trilha"><span class="ponto"></span></span><span>Deslize</span></button>
+<nav class="regua" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></nav>
+
+<section class="cena-txt" data-de="0" data-ate="0.13">
+  <div class="sobre"><span>Portfólio</span><span class="fio"></span><span>2026</span></div>
+  <h1 class="frase"><span class="l">Vídeo, conteúdo</span><span class="l">e <span class="ouro">direção</span></span></h1>
+  <p class="apoio">Trabalhos da <b>TK Filmes</b> para marcas de União dos Palmares e região.</p>
+</section>
+<section class="cena-txt" data-de="0.34" data-ate="0.58">
+  <div class="sobre"><span>02</span><span class="fio"></span><span>Direção de câmera</span></div>
+  <h2 class="frase"><span class="l">O olhar</span><span class="l">é que <span class="ouro">muda.</span></span></h2>
+</section>
+<div class="legenda-gal" aria-live="polite"><div class="tipo"></div><div class="cli"></div></div>
+<div class="caixa" role="dialog" aria-label="Trabalho"><video playsinline controls controlslist="nodownload noplaybackrate" disablepictureinpicture></video><div class="tipo"></div><div class="cli"></div><button type="button">fechar</button></div>
+<button class="iniciar" type="button" aria-label="Iniciar o vídeo"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M7 4.5v15l12-7.5z" fill="currentColor"/></svg><span>toque pra iniciar</span></button>
+<div class="dica-olhar"><span class="seta">‹</span><span class="longo">arraste pros lados pra olhar as paredes</span><span class="curto">arraste pros lados</span><span class="seta">›</span></div>
+<div class="hud" aria-hidden="true">
+  <div class="cont"><span class="atual">01</span><span class="fio"></span><span class="total">00</span></div>
+  <svg class="bussola" viewBox="0 0 120 56" width="120" height="56"><path d="M12 46 A48 40 0 0 1 108 46" fill="none" stroke="rgba(250,246,243,.28)" stroke-width="1"/>
+    <line x1="60" y1="2" x2="60" y2="9" stroke="rgba(250,246,243,.45)" stroke-width="1"/><line x1="12" y1="46" x2="16" y2="42" stroke="rgba(250,246,243,.35)"/><line x1="108" y1="46" x2="104" y2="42" stroke="rgba(250,246,243,.35)"/>
+    <circle class="ponto" cx="60" cy="6" r="3.2" fill="#CD9365"/><text x="4" y="55" font-size="7" letter-spacing="1.6" fill="rgba(196,174,152,.9)">ESQ</text><text x="96" y="55" font-size="7" letter-spacing="1.6" fill="rgba(196,174,152,.9)">DIR</text></svg>
+  <div class="progresso"><i></i></div>
+</div>
+<section class="contagem"><div class="sobre"><span>Portfólio</span><span class="fio" style="width:48px"></span><span>2026</span></div>
+  <h2 class="frase"><span class="ouro"><i style="font-style:normal" class="qtd">Centenas</i></span><br>de entregas</h2>
+  <p class="apoio">Vídeos e artes feitos pra marcas de <b>União dos Palmares</b> e região.</p></section>
+<section class="portas" id="portas">
+  <div class="sobre"><span>Por onde começar</span></div>
+  <h2 class="frase">Escolha o seu <span class="ouro"><i style="font-style:normal">corredor</i></span></h2>
+  <div class="opcoes">
+    <a class="porta" href="corredor/?c=geral"><span class="n">01</span><b>Quero ver tudo</b><small>O melhor de cada nicho, vídeos e artes misturados.</small></a>
+    <button class="porta" type="button" aria-expanded="false" aria-controls="lista-nichos"><span class="n">02</span><b>Já sei meu nicho</b><small>Entre no corredor da sua área e veja só o que importa pra você.</small></button>
+    <a class="porta" href="corredor/?c=artes"><span class="n">03</span><b>Só as artes</b><small>Carrosséis, posts e capas feitos pra marca aparecer no feed.</small></a>
+  </div>
+  <div class="nichos" id="lista-nichos" hidden></div>
+  <a class="direto" href="https://wa.me/5582991202604?text=Oi%2C%20acabei%20de%20conhecer%20o%20seu%20trabalho%20e%20gostaria%20de%20montar%20um%20or%C3%A7amento%2C%20por%C3%A9m%20ainda%20n%C3%A3o%20tenho%20nicho%20segmentado." target="_blank" rel="noopener">prefiro conversar direto</a>
+</section>
+<section class="encerra" id="fim" hidden>
+  <img src="logo.svg" alt="TK Filmes">
+  <h2 class="frase">Estratégia antes<br>da <span class="ouro"><i style="font-style:normal">execução.</i></span></h2>
+  <a class="zap" href="https://wa.me/5582991202604?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20TK%20Filmes." target="_blank" rel="noopener">Conversar no WhatsApp</a>
+  <div class="rod">@tk.filmes · União dos Palmares, AL</div>
+</section>
+<div class="trilho"></div>
+
+<script type="module">
+import * as THREE from 'three';
+import { Som } from './som.js';
+const som = new Som();
+const somBt = document.querySelector('.som-bt');
+function ligarSom() { if (som.ligado) return; som.ligar(); somBt.setAttribute('aria-pressed', 'true'); somBt.querySelector('.rot').textContent = 'som'; }
+['pointerdown', 'keydown', 'touchstart'].forEach((ev) => addEventListener(ev, ligarSom, { once: true, passive: true }));
+somBt.addEventListener('click', (e) => { e.stopPropagation(); if (!som.ctx) { ligarSom(); return; } const on = somBt.getAttribute('aria-pressed') !== 'true'; som.silenciar(!on); somBt.setAttribute('aria-pressed', String(on)); if (on) som.clique(); });
+
+// ---------- títulos: quebra em palavras (cada uma sobe de dentro da própria máscara) ----------
+document.querySelectorAll('.cena-txt .frase .l').forEach((linha) => {
+  const partes = [];
+  linha.childNodes.forEach((n) => {
+    if (n.nodeType === 3) n.textContent.split(/(\s+)/).forEach((p) => partes.push(p.trim() ? { t: p } : { esp: p }));
+    else partes.push({ el: n });
+  });
+  linha.textContent = '';
+  partes.forEach((p) => {
+    if ('esp' in p) { if (p.esp) linha.append(' '); return; } // espaço (o split também devolve pedaços vazios)
+    const w = document.createElement('span'); w.className = 'w' + (p.el ? ' ouro' : '');
+    const i = document.createElement('i'); i.textContent = p.t ?? p.el.textContent; w.append(i); linha.append(w);
+  });
+});
+const blocos = [...document.querySelectorAll('.cena-txt')].map((el) => ({ el, de: +el.dataset.de, ate: +el.dataset.ate,
+  palavras: [...el.querySelectorAll('.w > i')], fio: el.querySelector('.fio'), sobre: el.querySelector('.sobre'), apoio: el.querySelector('.apoio') }));
+
+// ---------- cena ----------
+const NOITE = 0x1C130F, CARAMELO = 0xCD9365, CARAMELO_CLARO = 0xE3B48C;
+const canvas = document.getElementById('cena');
+const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, powerPreference: 'high-performance', logarithmicDepthBuffer: true }); // a câmera vai de 4,7 m a 1 mm do vidro: sem isso, camadas a 1 mm se confundem (listras)
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+renderer.toneMappingExposure = 1.05;
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(NOITE);
+scene.fog = new THREE.Fog(NOITE, 7, 16);
+const camera = new THREE.PerspectiveCamera(30, 1, 0.001, 60);
+
+// estúdio de produto: sala escura com softboxes longos (são eles que desenham as linhas de luz no metal)
+function estudio() {
+  const s = new THREE.Scene(); s.background = new THREE.Color(0x0b0806);
+  const caixa = (w, h, x, y, z, forca, cor) => {
+    const m = new THREE.Mesh(new THREE.PlaneGeometry(w, h), new THREE.MeshBasicMaterial({ color: new THREE.Color(cor).multiplyScalar(forca), side: THREE.DoubleSide }));
+    m.position.set(x, y, z); m.lookAt(0, 0, 0); s.add(m);
+  };
+  caixa(7, 1.1, 0, 5.5, -1.5, 7, 0xFFE4C8);   // teto, atrás: o contraluz
+  caixa(1.1, 7, -5, 0.5, 3, 7, 0xFFD6AE);    // faixa vertical à esquerda, puxada pra frente: é o brilho nas costas
+  caixa(0.5, 7, 5.5, 0.5, -0.5, 3.2, 0xFFCF9E); // faixa vertical à direita
+  caixa(4, 2.4, 1.5, 1.5, 6, 1.1, 0xFFF0E2);   // preenchimento frontal, fraco
+  caixa(10, 10, 0, -6, 0, 0.06, 0x3a2418);     // chão quente
+  const pm = new THREE.PMREMGenerator(renderer);
+  return pm.fromScene(s, 0.015).texture;
+}
+scene.environment = estudio();
+const luzBorda = new THREE.SpotLight(0xFFDDBB, 30, 0, Math.PI / 6, 0.8, 1.2); luzBorda.position.set(-1.6, 2.8, -2.8); scene.add(luzBorda);
+const ambar = new THREE.PointLight(0xFF9F4A, 0, 2.5, 1.4); scene.add(ambar);
+
+// texturas feitas aqui: acetinado (rugosidade com ruído fino), sombra de contato e brilho do fim do túnel
+function ruido(tam, min, max) {
+  const c = document.createElement('canvas'); c.width = c.height = tam; const g = c.getContext('2d'); const img = g.createImageData(tam, tam);
+  for (let i = 0; i < tam * tam; i++) { const v = (min + Math.random() * (max - min)) * 255; img.data.set([v, v, v, 255], i * 4); }
+  g.putImageData(img, 0, 0); const t = new THREE.CanvasTexture(c); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(2, 4); t.anisotropy = 8; return t;
+}
+function radial(tam, paradas) {
+  const c = document.createElement('canvas'); c.width = c.height = tam; const g = c.getContext('2d');
+  const gr = g.createRadialGradient(tam / 2, tam / 2, 0, tam / 2, tam / 2, tam / 2); paradas.forEach(([o, cor]) => gr.addColorStop(o, cor));
+  g.fillStyle = gr; g.fillRect(0, 0, tam, tam); const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; return t;
+}
+
+// ---------- o celular genérico (77 x 160 x 8 mm), sem logotipo ----------
+function retArred(w, h, r) {
+  const s = new THREE.Shape(), x = -w / 2, y = -h / 2;
+  s.moveTo(x + r, y); s.lineTo(x + w - r, y); s.quadraticCurveTo(x + w, y, x + w, y + r);
+  s.lineTo(x + w, y + h - r); s.quadraticCurveTo(x + w, y + h, x + w - r, y + h);
+  s.lineTo(x + r, y + h); s.quadraticCurveTo(x, y + h, x, y + h - r);
+  s.lineTo(x, y + r); s.quadraticCurveTo(x, y, x + r, y); return s;
+}
+const W = 0.77, H = 1.6, D = 0.075, BEV = 0.016;
+const acetinado = new THREE.MeshPhysicalMaterial({ color: CARAMELO, metalness: 1, roughness: 0.42, roughnessMap: ruido(256, 0.93, 1), clearcoat: 0.35, clearcoatRoughness: 0.32 });
+const escovado = new THREE.MeshPhysicalMaterial({ color: CARAMELO_CLARO, metalness: 1, roughness: 0.2 });
+const polido = new THREE.MeshPhysicalMaterial({ color: CARAMELO_CLARO, metalness: 1, roughness: 0.06 });
+const vidroTela = new THREE.MeshPhysicalMaterial({ color: 0x040303, roughness: 0.04, clearcoat: 1, clearcoatRoughness: 0.02 });
+const celular = new THREE.Group(); scene.add(celular);
+const corpoGeo = new THREE.ExtrudeGeometry(retArred(W, H, 0.115), { depth: D, bevelEnabled: true, bevelThickness: BEV, bevelSize: BEV, bevelSegments: 10, curveSegments: 32 });
+corpoGeo.translate(0, 0, -D / 2);
+celular.add(new THREE.Mesh(corpoGeo, escovado));
+const TAMPA = D / 2 + BEV + 0.0012; // acima da tampa do bisel: sem disputar o mesmo plano
+const costas = new THREE.Mesh(new THREE.ShapeGeometry(retArred(W - 0.012, H - 0.012, 0.11), 32), acetinado); costas.position.z = TAMPA; celular.add(costas);
+const tela = new THREE.Mesh(new THREE.ShapeGeometry(retArred(W - 0.012, H - 0.012, 0.11), 32), vidroTela); tela.position.z = -TAMPA; tela.rotation.y = Math.PI; celular.add(tela);
+
+const modulo = new THREE.Group(); modulo.position.set(-W / 2 + 0.235, H / 2 - 0.235, TAMPA); celular.add(modulo);
+modulo.add(new THREE.Mesh(new THREE.ExtrudeGeometry(retArred(0.37, 0.37, 0.09), { depth: 0.01, bevelEnabled: true, bevelThickness: 0.008, bevelSize: 0.008, bevelSegments: 8, curveSegments: 24 }),
+  new THREE.MeshPhysicalMaterial({ color: CARAMELO, metalness: 0.85, roughness: 0.22, clearcoat: 1, clearcoatRoughness: 0.08 })));
+const TOPO = 0.018;
+function lente(x, y, r) {
+  const g = new THREE.Group(); g.position.set(x, y, TOPO);
+  const perfil = [[0.78, 0], [1, 0], [1, 0.03], [0.96, 0.04], [0.82, 0.04], [0.8, 0.034]].map(([a, b]) => new THREE.Vector2(r * a, b));
+  const anel = new THREE.Mesh(new THREE.LatheGeometry(perfil, 96), polido); anel.rotation.x = Math.PI / 2; g.add(anel);
+  const fundo = new THREE.Mesh(new THREE.CircleGeometry(r * 0.8, 64), new THREE.MeshStandardMaterial({ color: 0x07080a, roughness: 0.5 })); fundo.position.z = 0.012; g.add(fundo);
+  for (let k = 0; k < 4; k++) { // elementos internos da lente, anéis escuros
+    const e = new THREE.Mesh(new THREE.RingGeometry(r * (0.62 - k * 0.12), r * (0.66 - k * 0.12), 64), new THREE.MeshStandardMaterial({ color: 0x1c2228, metalness: 0.6, roughness: 0.3 }));
+    e.position.z = 0.014 + k * 0.002; g.add(e);
+  }
+  const vidro = new THREE.Mesh(new THREE.CircleGeometry(r * 0.8, 64), new THREE.MeshPhysicalMaterial({ color: 0x000000, roughness: 0.02, clearcoat: 1, clearcoatRoughness: 0,
+    iridescence: 1, iridescenceIOR: 1.7, iridescenceThicknessRange: [260, 420], transparent: true, opacity: 0.92 }));
+  vidro.position.z = 0.032; g.add(vidro);
+  modulo.add(g); return { g, vidro };
+}
+const principal = lente(-0.083, 0.083, 0.08); lente(-0.083, -0.093, 0.08); lente(0.093, -0.005, 0.08);
+const flash = new THREE.Mesh(new THREE.CircleGeometry(0.028, 32), new THREE.MeshPhysicalMaterial({ color: 0xFFF2DC, roughness: 0.15, clearcoat: 1, emissive: 0x2a2015 }));
+flash.position.set(0.098, 0.118, TOPO + 0.002); modulo.add(flash);
+const sensor = new THREE.Mesh(new THREE.CircleGeometry(0.017, 32), new THREE.MeshStandardMaterial({ color: 0x08080a, roughness: 0.2 }));
+sensor.position.set(0.098, -0.118, TOPO + 0.002); modulo.add(sensor);
+
+// chão: reflexo esmaecido + sombra de contato
+const CHAO = -H / 2 - 0.3;
+const reflexo = celular.clone(true);
+reflexo.traverse((o) => { if (o.isMesh) { o.material = o.material.clone(); o.material.transparent = true; o.material.opacity = 0.32; } });
+scene.add(reflexo);
+const chao = new THREE.Mesh(new THREE.PlaneGeometry(40, 40), new THREE.MeshBasicMaterial({ color: NOITE, transparent: true, opacity: 0.78 }));
+chao.rotation.x = -Math.PI / 2; chao.position.y = CHAO; scene.add(chao);
+const sombra = new THREE.Mesh(new THREE.PlaneGeometry(1.6, 0.7), new THREE.MeshBasicMaterial({ map: radial(256, [[0, 'rgba(0,0,0,.75)'], [0.5, 'rgba(0,0,0,.3)'], [1, 'rgba(0,0,0,0)']]), transparent: true, depthWrite: false }));
+sombra.rotation.x = -Math.PI / 2; sombra.position.y = CHAO + 0.002; scene.add(sombra);
+
+// ---------- a travessia: dezenas de anéis finos, metal escuro e caramelo, acendendo em âmbar ----------
+const tunel = new THREE.Group(); scene.add(tunel);
+const aneis = [];
+for (let i = 0; i < 44; i++) {
+  const r = 0.062 - i * 0.00095, fino = i % 4 === 0;
+  const m = new THREE.Mesh(new THREE.TorusGeometry(r, fino ? 0.0026 : 0.0011, 10, 128),
+    new THREE.MeshStandardMaterial({ color: fino ? CARAMELO : 0x3b2a20, metalness: 0.9, roughness: fino ? 0.25 : 0.45, emissive: 0xC2661F, emissiveIntensity: 0 }));
+  m.position.z = -i * 0.011; tunel.add(m); aneis.push(m);
+}
+const luzFundo = new THREE.Mesh(new THREE.PlaneGeometry(0.2, 0.2), new THREE.MeshBasicMaterial({ map: radial(256, [[0, 'rgba(255,236,200,1)'], [0.25, 'rgba(255,170,90,.75)'], [1, 'rgba(255,140,60,0)']]), transparent: true, blending: THREE.AdditiveBlending, depthWrite: false }));
+luzFundo.position.z = -0.5; tunel.add(luzFundo);
+tunel.visible = false;
+
+
+// ---------- cena 05 · o corredor de trabalhos (fiel à referência: telas com LED atrás, LED no chão e no teto,
+//            chão de água refletindo e ondulando, teto de céu estrelado) ----------
+let TRABALHOS = [
+  { v: '01-tamara', cli: 'Tamara Chagas Advocacia', tipo: 'Decoração de Natal · vídeo oficial' },
+  { v: '02-ary', cli: 'Ary Magalhães', tipo: 'Produto · vídeo da recepção' },
+  { v: '03-eduarda', cli: 'Dra. Eduarda Pereira', tipo: 'Pilates · aulão na praia' },
+  { v: '04-galeguinho', cli: 'Passaporte do Galeguinho', tipo: 'Gastronomia · ASMR' },
+  { v: '05-anna', cli: 'Dra. Anna Líbya', tipo: 'Odontologia · consultório' },
+  { v: '06-danca', cli: 'Aula de dança', tipo: 'Academia · luz de neon' },
+  { v: '07-start', cli: 'Start Fitness', tipo: 'Academia · chamada da 2ª Corrida' },
+];
+const sala = new THREE.Scene();
+const FUNDO = 0x07050a;
+sala.background = new THREE.Color(FUNDO);
+sala.fog = new THREE.Fog(FUNDO, 6, 22);
+const camGal = new THREE.PerspectiveCamera(innerWidth / innerHeight < 0.9 ? 74 : 60, innerWidth / innerHeight, 0.05, 90);
+addEventListener('resize', () => { camGal.aspect = innerWidth / innerHeight; camGal.updateProjectionMatrix(); rtAgua.setSize(innerWidth * ESC_AGUA(), innerHeight * ESC_AGUA()); });
+const EM_PE = innerWidth / innerHeight < 0.9; // celular em pé: corredor mais estreito e olhar mais aberto
+const LARGURA = EM_PE ? 3.4 : 4.8, ESP = EM_PE ? 2.9 : 2.5, ALT = 2.4, LARG = ALT * 9 / 16, OLHO = 0.15, CHAO_G = -1.3; // corredor mais estreito: as telas ficam perto
+const LED = new THREE.Color(0xF0A257);                  // o laranja-caramelo dos LEDs da referência
+const ledMat = (f = 1.6) => new THREE.MeshBasicMaterial({ color: LED.clone().multiplyScalar(f), toneMapped: false });
+const corredor = new THREE.Group(); sala.add(corredor);
+let telas = [];
+const carregador = new THREE.TextureLoader();
+const vazamento = radial(256, [[0, 'rgba(240,162,87,.75)'], [0.35, 'rgba(240,162,87,.25)'], [1, 'rgba(240,162,87,0)']]);
+function telaArredondada(w, h, r) { return new THREE.ShapeGeometry(retArred(w, h, r), 24); }
+function uvsDoRetangulo(geo, w, h) { const p = geo.attributes.position, uv = geo.attributes.uv; for (let k = 0; k < p.count; k++) uv.setXY(k, p.getX(k) / w + 0.5, p.getY(k) / h + 0.5); uv.needsUpdate = true; return geo; }
+function moldura(w, h, r, e) { // contorno vazado (LED) com espessura e
+  const s = retArred(w + e * 2, h + e * 2, r + e); s.holes.push(retArred(w, h, r)); return new THREE.ShapeGeometry(s, 24);
+}
+
+// ---- água: reflexo planar de verdade (câmera espelhada renderizando numa textura) + ondulação no shader ----
+const ESC_AGUA = () => Math.min(devicePixelRatio, 2) * 0.6; // reflexo em ~60% da resolução real da tela (nítido no celular, leve no computador)
+const rtAgua = new THREE.WebGLRenderTarget(innerWidth * ESC_AGUA(), innerHeight * ESC_AGUA(), { type: THREE.HalfFloatType });
+const camEspelho = new THREE.PerspectiveCamera();
+const matTextura = new THREE.Matrix4();
+const aguaMat = new THREE.ShaderMaterial({
+  uniforms: { tRefl: { value: rtAgua.texture }, mTex: { value: matTextura }, tempo: { value: 0 }, centro: { value: new THREE.Vector2() }, rastro: { value: 0 },
+    cam: { value: new THREE.Vector3() }, fundo: { value: new THREE.Color(FUNDO) } },
+  vertexShader: `#include <common>
+    #include <logdepthbuf_pars_vertex>
+    uniform mat4 mTex; varying vec4 vProj; varying vec3 vMundo;
+    void main(){ vec4 w = modelMatrix * vec4(position,1.0); vMundo = w.xyz; vProj = mTex * w; gl_Position = projectionMatrix * viewMatrix * w;
+    #include <logdepthbuf_vertex>
+    }`,
+  fragmentShader: `#include <common>
+    #include <logdepthbuf_pars_fragment>
+    uniform sampler2D tRefl; uniform float tempo; uniform vec2 centro; uniform float rastro; uniform vec3 cam; uniform vec3 fundo;
+    varying vec4 vProj; varying vec3 vMundo;
+    void main(){
+      #include <logdepthbuf_fragment>
+      vec2 p = vMundo.xz;
+      // marulho: várias ondas finas cruzadas, devagar
+      vec2 d = vec2(0.0);
+      d += vec2(cos(p.x*1.7 + tempo*0.9), sin(p.y*2.1 - tempo*0.7)) * 0.006;
+      d += vec2(sin(p.y*3.9 + tempo*1.3), cos(p.x*3.3 + tempo*1.1)) * 0.0035;
+      d += vec2(cos((p.x+p.y)*7.0 - tempo*2.0), sin((p.x-p.y)*6.0 + tempo*1.7)) * 0.002;
+      // rastro de quem caminha: anéis saindo de onde a pessoa está
+      float r = distance(p, centro);
+      float anel = sin(r*11.0 - tempo*5.5) * exp(-r*0.55) * rastro;
+      d += normalize(p - centro + 1e-4) * anel * 0.03;
+      vec2 uv = vProj.xy / vProj.w + d;
+      vec3 refl = texture2D(tRefl, uv).rgb;
+      float dist = distance(vMundo, cam);
+      float fres = 0.55 + 0.4 * smoothstep(1.0, 9.0, dist);     // longe reflete mais (fresnel)
+      vec3 cor = mix(fundo * 0.6, refl, fres);
+      cor += vec3(0.95,0.62,0.34) * pow(max(0.0, anel), 3.0) * 0.08; // brilho nas cristas do rastro
+      cor = mix(cor, fundo, smoothstep(9.0, 22.0, dist));
+      gl_FragColor = vec4(cor, 1.0);
+      #include <tonemapping_fragment>
+      #include <colorspace_fragment>
+    }`,
+});
+let agua = null;
+function reflexoDaAgua() { // a câmera espelhada no plano da água (y = CHAO_G)
+  const espelha = (v) => { v.y = 2 * CHAO_G - v.y; return v; };
+  camEspelho.position.copy(camGal.position); espelha(camEspelho.position);
+  const alvoV = new THREE.Vector3(0, 0, -1).applyQuaternion(camGal.quaternion).add(camGal.position); espelha(alvoV);
+  const up = new THREE.Vector3(0, 1, 0).applyQuaternion(camGal.quaternion); up.y = -up.y;
+  camEspelho.up.copy(up); camEspelho.lookAt(alvoV);
+  camEspelho.projectionMatrix.copy(camGal.projectionMatrix); camEspelho.far = camGal.far;
+  camEspelho.updateMatrixWorld(); camEspelho.matrixWorldInverse.copy(camEspelho.matrixWorld).invert(); // sem isso o reflexo usa a posição do quadro anterior
+  matTextura.set(0.5, 0, 0, 0.5, 0, 0.5, 0, 0.5, 0, 0, 0.5, 0.5, 0, 0, 0, 1);
+  matTextura.multiply(camEspelho.projectionMatrix).multiply(camEspelho.matrixWorldInverse);
+  agua.visible = false; renderer.setRenderTarget(rtAgua); renderer.render(sala, camEspelho); renderer.setRenderTarget(null); agua.visible = true;
+}
+
+// ---- o caminho do corredor: uma curva contínua (como uma sala redonda), raio ajustado ao tamanho ----
+let RAIO = 30;
+const C = (s) => new THREE.Vector3(RAIO * (1 - Math.cos(s / RAIO)), 0, -RAIO * Math.sin(s / RAIO)); // centro do corredor no metro s
+const RUMO = (s) => s / RAIO;                                                                       // direção (ângulo) no metro s
+const LADO = (s) => new THREE.Vector3(Math.cos(s / RAIO), 0, Math.sin(s / RAIO));                  // vetor pra direita no metro s
+const PONTO = (s, u, y) => C(s).add(LADO(s).multiplyScalar(u)).setY(y);
+let S0 = 0, S1 = 10, SFIM = 14; // onde a caminhada começa, a última tela e a logo
+
+// ---- céu estrelado no teto, acompanhando a curva ----
+function ceu(sIni, sFim) {
+  const comp = sFim - sIni, N = Math.round(comp * 60), pos = new Float32Array(N * 3), fase = new Float32Array(N), tam = new Float32Array(N);
+  for (let k = 0; k < N; k++) {
+    const s = sIni + Math.random() * comp, a = (Math.random() - 0.5) * Math.PI * 0.8;
+    const p = PONTO(s, Math.sin(a) * (LARGURA / 2 - 0.3), CHAO_G + 3.2 + Math.cos(a) * 1.3);
+    pos.set([p.x, p.y, p.z], k * 3);
+    fase[k] = Math.random() * 6.28; tam[k] = Math.random() < 0.06 ? 1.8 : 0.45 + Math.random() * 0.6;
+  }
+  const geo = new THREE.BufferGeometry(); geo.setAttribute('position', new THREE.BufferAttribute(pos, 3)); geo.setAttribute('fase', new THREE.BufferAttribute(fase, 1)); geo.setAttribute('tam', new THREE.BufferAttribute(tam, 1));
+  const mat = new THREE.ShaderMaterial({ uniforms: { tempo: { value: 0 } }, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending,
+    vertexShader: `#include <common>
+      #include <logdepthbuf_pars_vertex>
+      attribute float fase; attribute float tam; uniform float tempo; varying float vBr;
+      void main(){ vec4 mv = modelViewMatrix * vec4(position,1.0); vBr = 0.45 + 0.55*sin(tempo*1.6 + fase)*sin(tempo*0.7 + fase*2.0);
+      gl_PointSize = max(1.0, tam * (34.0 / -mv.z)); gl_Position = projectionMatrix * mv;
+      #include <logdepthbuf_vertex>
+      }`,
+    fragmentShader: `#include <common>
+      #include <logdepthbuf_pars_fragment>
+      varying float vBr; void main(){
+      #include <logdepthbuf_fragment>
+      float d = length(gl_PointCoord - 0.5); float a = smoothstep(0.5, 0.0, d); gl_FragColor = vec4(vec3(1.0,0.9,0.78) * a * max(0.15, vBr), a); }` });
+  return new THREE.Points(geo, mat);
+}
+let estrelas = null, marcaFim = null, feixe = null;
+
+// faixa ao longo da curva (parede ou LED): lista de metros s, lado u0→u1 e altura y0→y1
+function faixaCurva(sIni, sFim, u0, y0, u1, y1, mat, passo = 0.6) {
+  const pts = [], idx = []; let n = 0;
+  for (let s = sIni; s <= sFim + 1e-6; s += passo) { const a = PONTO(s, u0, y0), b = PONTO(s, u1, y1); pts.push(a.x, a.y, a.z, b.x, b.y, b.z); n++; }
+  for (let k = 0; k < n - 1; k++) { const i = k * 2; idx.push(i, i + 1, i + 2, i + 1, i + 3, i + 2); }
+  const geo = new THREE.BufferGeometry(); geo.setAttribute('position', new THREE.Float32BufferAttribute(pts, 3)); geo.setIndex(idx); geo.computeVertexNormals();
+  return new THREE.Mesh(geo, mat);
+}
+function linhaLed(sIni, sFim, u, y, f = 1.6) {
+  const pts = []; for (let s = sIni; s <= sFim; s += 0.8) pts.push(PONTO(s, u, y));
+  return new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), Math.max(8, pts.length * 3), 0.014, 6, false), ledMat(f));
+}
+
+function montarCorredor() {
+  corredor.clear(); telas = [];
+  const n = TRABALHOS.length;
+  const comp = n * ESP + 12;
+  RAIO = Math.max(16, comp / 2.0);          // a curva dá a volta devagar: ~115° de ponta a ponta
+  S0 = 0; S1 = 3.5 + (n - 1) * ESP; SFIM = S1 + 7;
+  TRABALHOS.forEach((tr, i) => {
+    const lado = i % 2 === 0 ? -1 : 1;
+    const s = 3.5 + i * ESP;
+    const g = new THREE.Group();
+    const p = PONTO(s, lado * (LARGURA / 2 - 0.3), CHAO_G + 0.55 + ALT / 2); g.position.copy(p);
+    const alvo = PONTO(s - 2.2, 0, p.y); g.lookAt(alvo);   // virada pra quem chega pelo corredor
+    const vaz = new THREE.Mesh(new THREE.PlaneGeometry(LARG * 3.2, ALT * 2.0), new THREE.MeshBasicMaterial({ map: vazamento, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, opacity: 0.85 }));
+    vaz.position.set(0, 0, -0.2); g.add(vaz);
+    const led = new THREE.Mesh(moldura(LARG, ALT, 0.15, 0.035), ledMat(2.2)); led.position.z = -0.03; g.add(led);
+    const corpo = new THREE.Mesh(new THREE.ExtrudeGeometry(retArred(LARG + 0.02, ALT + 0.02, 0.16), { depth: 0.08, bevelEnabled: false, curveSegments: 16 }), new THREE.MeshStandardMaterial({ color: 0x0b0908, metalness: 0.7, roughness: 0.4 }));
+    corpo.position.z = -0.11; g.add(corpo);
+    const mat = new THREE.MeshBasicMaterial({ color: 0x888888, toneMapped: false });
+    carregador.load(`galeria/${tr.v}.jpg`, (t) => { t.colorSpace = THREE.SRGBColorSpace; mat.map = t; mat.needsUpdate = true; });
+    const tela = new THREE.Mesh(uvsDoRetangulo(telaArredondada(LARG, ALT, 0.13), LARG, ALT), mat); tela.userData.i = i; tela.position.z = 0.002; g.add(tela);
+    const ped = new THREE.Mesh(new THREE.CylinderGeometry(0.4, 0.42, 0.05, 48), new THREE.MeshStandardMaterial({ color: 0x0d0a09, metalness: 0.6, roughness: 0.35 }));
+    ped.position.set(0, -ALT / 2 - 0.52, 0.22); g.add(ped);
+    const aro = new THREE.Mesh(new THREE.TorusGeometry(0.42, 0.01, 6, 72), ledMat(2)); aro.rotation.x = Math.PI / 2; aro.position.set(0, -ALT / 2 - 0.495, 0.22); g.add(aro);
+    const arco = new THREE.Mesh(new THREE.TorusGeometry(1.25, 0.014, 6, 64, Math.PI * 0.6), ledMat(1.8)); // arco de LED no chão, na frente da tela
+    arco.rotation.x = -Math.PI / 2; arco.rotation.z = Math.PI * 0.2; arco.position.set(0, -ALT / 2 - 0.54, 0.1); g.add(arco);
+    corredor.add(g);
+    telas.push({ g, tela, mat, led, vaz, lado, tr, vid: null, tocando: false, s });
+  });
+  // paredes curvas, um pouco inclinadas pra dentro no alto (abóbada), e as linhas de LED acompanhando a curva
+  const parede = new THREE.MeshStandardMaterial({ color: 0x0c0907, metalness: 0.3, roughness: 0.85, side: THREE.DoubleSide });
+  [-1, 1].forEach((l) => {
+    corredor.add(faixaCurva(-4, SFIM + 1, l * LARGURA / 2, CHAO_G - 0.1, l * LARGURA / 2, CHAO_G + 2.6, parede));
+    corredor.add(faixaCurva(-4, SFIM + 1, l * LARGURA / 2, CHAO_G + 2.6, l * (LARGURA / 2 - 0.9), CHAO_G + 3.9, parede));
+    corredor.add(linhaLed(-4, SFIM, l * (LARGURA / 2 - 0.05), CHAO_G + 0.04, 1.8));
+    corredor.add(linhaLed(-4, SFIM, l * (LARGURA / 2 - 0.9), CHAO_G + 3.88, 1.6));
+  });
+  estrelas = ceu(-4, SFIM); corredor.add(estrelas);
+  const caixaChao = 2 * RAIO + 20;
+  agua = new THREE.Mesh(new THREE.PlaneGeometry(caixaChao, caixaChao), aguaMat); agua.rotation.x = -Math.PI / 2;
+  const meio = C((SFIM - 4) / 2); agua.position.set(meio.x, CHAO_G, meio.z); corredor.add(agua);
+  // a logo no fim, com um feixe de luz atrás: é o portal pro encerramento
+  const pf = PONTO(SFIM, 0, CHAO_G + 1.9), olhaPra = PONTO(SFIM - 3, 0, CHAO_G + 1.9);
+  feixe = new THREE.Mesh(new THREE.PlaneGeometry(6, 6), new THREE.MeshBasicMaterial({ map: radial(256, [[0, 'rgba(255,236,210,1)'], [0.18, 'rgba(240,162,87,.7)'], [1, 'rgba(240,162,87,0)']]), transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, opacity: 0.35, toneMapped: false }));
+  feixe.position.copy(PONTO(SFIM + 0.3, 0, CHAO_G + 1.9)); feixe.lookAt(olhaPra); corredor.add(feixe);
+  marcaFim = new THREE.Mesh(new THREE.PlaneGeometry(1.5, 2.45), new THREE.MeshBasicMaterial({ transparent: true, toneMapped: false }));
+  carregador.load('logo.svg', (t) => { t.colorSpace = THREE.SRGBColorSpace; marcaFim.material.map = t; marcaFim.material.needsUpdate = true; });
+  marcaFim.position.copy(pf); marcaFim.lookAt(olhaPra); corredor.add(marcaFim);
+  const fundo = faixaCurva(SFIM + 0.6, SFIM + 0.61, -LARGURA / 2, CHAO_G - 0.1, LARGURA / 2, CHAO_G + 3.9, parede); corredor.add(fundo);
+  contTotal.textContent = String(n).padStart(2, '0');
+  ajustarTrilho(n);
+}
+fetch('galeria/acervo.json').then((r) => r.json()).then((j) => {
+  document.querySelector('.contagem .qtd').textContent = `+ de ${Math.floor(j.total / 50) * 50}`;
+  const lista = document.getElementById('lista-nichos');
+  j.nichos.filter((n) => n.slug !== 'conteudo-tk').forEach((n) => {
+    const a = document.createElement('a'); a.href = `corredor/?c=${n.slug}`;
+    a.innerHTML = `<i>${n.n} trabalhos</i><b></b><span></span>`; a.querySelector('b').textContent = n.nome; a.querySelector('span').textContent = n.desc;
+    lista.append(a);
+  });
+}).catch(() => {});
+const VH_MOSAICO = 420;
+queueMicrotask(function trilhoDaEntrada() { const total = VH_ABERTURA + VH_MOSAICO; FA = VH_ABERTURA / total; FG = 1; document.querySelector('.trilho').style.height = total + 'vh'; lenis.resize(); }); // depois do resto do módulo (VH_ABERTURA e lenis vêm mais abaixo)
+const portaNichos = document.querySelector('.porta[aria-controls]');
+portaNichos.addEventListener('click', () => { som.clique(); const lista = document.getElementById('lista-nichos'); lista.hidden = !lista.hidden; portaNichos.setAttribute('aria-expanded', String(!lista.hidden)); portas.toggleAttribute('data-lenis-prevent', portas.scrollHeight > portas.clientHeight + 4); if (!lista.hidden) lista.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); });
+document.querySelectorAll('.portas a').forEach((a) => a.addEventListener('click', () => som.clique()));
+
+// ---- vídeos: os mais próximos tocam sozinhos o trecho escolhido, em loop e mudos ----
+function garantirVideo(x) {
+  if (x.vid) return;
+  x.vid = Object.assign(document.createElement('video'), { src: `galeria/${x.tr.v}.mp4`, muted: true, loop: true, playsInline: true, crossOrigin: 'anonymous', preload: 'auto' });
+  x.vid.setAttribute('playsinline', '');
+  const tex = new THREE.VideoTexture(x.vid); tex.colorSpace = THREE.SRGBColorSpace;
+  x.vid.addEventListener('playing', () => { x.mat.map = tex; x.mat.needsUpdate = true; }, { once: true });
+}
+
+// ---- olhar: arrastar pros lados (dedo ou mouse), trackpad na horizontal, setas ----
+let yaw = 0, yawAlvo = 0, yawAntes = 0, arrastando = null, jaVirou = false, zAntes = null;
+const YAW_MAX = 1.35;
+canvas.style.touchAction = 'pan-y';
+function virar(dx) { yawAlvo = Math.max(-YAW_MAX, Math.min(YAW_MAX, yawAlvo + dx)); if (Math.abs(dx) > 0.01) jaVirou = true; }
+canvas.addEventListener('pointerdown', (e) => { if (P > FA && P < FG) arrastando = { x: e.clientX, mov: 0 }; });
+addEventListener('pointermove', (e) => { if (!arrastando) return; const dx = e.clientX - arrastando.x; arrastando.mov += Math.abs(dx); arrastando.x = e.clientX; virar(dx * 0.0042); });
+addEventListener('pointerup', () => { setTimeout(() => { arrastando = null; }, 0); });
+addEventListener('wheel', (e) => { if (P > FA && P < FG && Math.abs(e.deltaX) > Math.abs(e.deltaY)) virar(-e.deltaX * 0.0022); }, { passive: true });
+addEventListener('keydown', (e) => { if (P > FA && P < FG) { if (e.key === 'ArrowLeft') virar(0.35); if (e.key === 'ArrowRight') virar(-0.35); } });
+
+// ---- indicadores, botão "toque pra iniciar" e a caixa do vídeo aberto ----
+const hud = document.querySelector('.hud'), ponto = hud.querySelector('.bussola .ponto'), contAtual = hud.querySelector('.cont .atual'), contTotal = hud.querySelector('.cont .total'), barra = hud.querySelector('.progresso i');
+const dica = document.querySelector('.dica-olhar'), botao = document.querySelector('.iniciar'), legenda = document.querySelector('.legenda-gal'), cliEl = legenda.querySelector('.cli'), tipoEl = legenda.querySelector('.tipo');
+const caixa = document.querySelector('.caixa'), caixaVid = caixa.querySelector('video'), caixaCli = caixa.querySelector('.cli'), caixaTipo = caixa.querySelector('.tipo');
+let emFoco = -1, mostrado = -1;
+const v = new THREE.Vector3(), frente = new THREE.Vector3(), normal = new THREE.Vector3();
+function abrir(i) {
+  const x = telas[i]; if (!x) return;
+  som.abrir();
+  // abre a versão COM SOM (galeria/com-som/); se faltar, cai no trecho mudo do corredor
+  caixaVid.onerror = () => { caixaVid.onerror = null; caixaVid.src = `galeria/${x.tr.v}.mp4`; caixaVid.play().catch(() => {}); };
+  caixaVid.src = `galeria/com-som/${x.tr.v}.mp4`; caixaVid.muted = false; caixaVid.volume = 1; caixaVid.currentTime = 0;
+  caixaCli.textContent = x.tr.cli; caixaTipo.textContent = x.tr.tipo;
+  caixa.classList.add('on'); caixaVid.play().catch(() => {}); lenis.stop(); som.abaixar(true); // o som do site cede pro som do vídeo
+}
+function fechar() { som.abaixar(false); som.sopro(0.5, 0.7, 700, 120); caixa.classList.remove('on'); caixaVid.pause(); caixaVid.removeAttribute('src'); caixaVid.load(); lenis.start(); }
+botao.addEventListener('click', (e) => { e.stopPropagation(); if (emFoco >= 0) abrir(emFoco); });
+caixa.querySelector('button').addEventListener('click', fechar);
+canvas.addEventListener('click', () => { if (P > FA && P < FG && emFoco >= 0 && (!arrastando || arrastando.mov < 6)) abrir(emFoco); });
+
+function galeria(g, fe, seg, dt) {
+  yaw += (yawAlvo - yaw) * (1 - Math.exp(-dt * 6));
+  som.giro((yaw - yawAntes) / Math.max(dt, 0.001) * 0.12); yawAntes = yaw;
+  const entra = suave(faixa(g, 0, 0.05));
+  const gz = g < 0.04 ? 0 : g > 0.96 ? 1 : (g - 0.04) / 0.92;
+  // portal: passada a última tela, a câmera corre até a logo e entra nela (feixe de luz), rápido
+  const portal = suave(faixa(fe, 0, 0.6));
+  const sCam = S0 + (S1 + 1.5 - S0) * gz + (SFIM - 0.15 - (S1 + 1.5)) * Math.pow(portal, 1.6);
+  const z = sCam;
+  const pc = C(sCam);
+  camGal.position.set(pc.x, OLHO + Math.sin(seg * 1.1) * 0.012 + (1 - entra) * 0.3 + portal * 1.75, pc.z);
+  camGal.rotation.set(0, -RUMO(sCam) + yaw * (1 - portal), Math.sin(seg * 0.4) * 0.003, 'YXZ');
+  if (portal > 0) yawAlvo *= 1 - portal * 0.2;
+  if (feixe) { feixe.material.opacity = 0.35 + portal * 2.5; feixe.scale.setScalar(1 + portal * 5); marcaFim.scale.setScalar(1 + portal * 0.6); }
+  brilho.style.background = 'radial-gradient(circle at 50% 50%, rgba(255,240,220,.95) 0%, rgba(240,162,87,.55) 35%, rgba(18,12,9,0) 75%)';
+  brilho.style.opacity = Math.max(brilho.style.opacity * 1 || 0, suave(faixa(fe, 0.35, 0.62)) * (1 - suave(faixa(fe, 0.62, 0.85))));
+  if (portal > 0.5 && !window.__portal) { window.__portal = true; som.portal(); } if (portal < 0.1) window.__portal = false;
+  camGal.updateMatrixWorld(); camGal.getWorldDirection(frente);
+  // água: andar = rastro na água + som de passos
+  const vel = zAntes === null ? 0 : Math.abs(z - zAntes) / Math.max(dt, 0.001); zAntes = z;
+  aguaMat.uniforms.tempo.value = seg; aguaMat.uniforms.cam.value.copy(camGal.position);
+  aguaMat.uniforms.centro.value.set(camGal.position.x, camGal.position.z);
+  aguaMat.uniforms.rastro.value += (Math.min(1, vel * 0.5) - aguaMat.uniforms.rastro.value) * (1 - Math.exp(-dt * 2));
+  som.agua(entra * (1 - fe), vel * 0.45);
+  if (estrelas) estrelas.material.uniforms.tempo.value = seg;
+  // a tela em foco e os vídeos que tocam sozinhos
+  let melhor = -1, melhorNota = 0;
+  const perto = [];
+  telas.forEach((x, i) => {
+    x.tela.getWorldPosition(v); const d = v.distanceTo(camGal.position);
+    v.sub(camGal.position).normalize();
+    const alinh = v.dot(frente);
+    normal.set(0, 0, 1).applyQuaternion(x.g.quaternion);
+    const deFrente = -normal.dot(frente);
+    const nota = alinh > 0.965 && deFrente > 0.5 && d < 6.6 ? alinh * deFrente / Math.max(1, d * 0.4) : 0;
+    if (nota > melhorNota) { melhorNota = nota; melhor = i; }
+    x.mat.color.setScalar((0.55 + 0.45 * Math.max(0, (alinh - 0.6) / 0.4)) * entra);
+    perto.push({ x, d });
+  });
+  perto.sort((a, b) => a.d - b.d);
+  perto.forEach(({ x }, k) => { // até 6 vídeos tocando ao mesmo tempo (os mais perto); o resto fica parado no pôster
+    if (k < 6 && entra > 0.1 && fe < 0.5) { garantirVideo(x); if (x.vid.paused) x.vid.play().catch(() => {}); }
+    else if (x.vid && !x.vid.paused) x.vid.pause();
+  });
+  emFoco = melhor;
+  if (emFoco >= 0 && !caixa.classList.contains('on')) {
+    const x = telas[emFoco]; x.tela.getWorldPosition(v); v.project(camGal);
+    botao.style.transform = `translate(-50%, -50%) translate(${(v.x * 0.5 + 0.5) * innerWidth}px, ${(-v.y * 0.5 + 0.5) * innerHeight}px)`;
+    botao.classList.add('on');
+    if (mostrado !== emFoco) { mostrado = emFoco; cliEl.textContent = x.tr.cli; tipoEl.textContent = x.tr.tipo; legenda.animate([{ opacity: 0, transform: 'translateY(8px)' }, { opacity: 1, transform: 'none' }], { duration: 450, easing: 'ease-out' }); som.sopro(0.45, 0.35, 500, 160); }
+    legenda.style.opacity = entra;
+  } else { botao.classList.remove('on'); legenda.style.opacity = 0; mostrado = -1; }
+  const alcance = Math.min(telas.length, Math.max(1, Math.floor((sCam - 3.5) / ESP) + 2));
+  contAtual.textContent = String(emFoco >= 0 ? emFoco + 1 : alcance).padStart(2, '0');
+  barra.style.transform = `scaleX(${gz})`;
+  const a = -yaw / YAW_MAX;
+  ponto.setAttribute('cx', 60 + Math.sin(a * 1.1) * 48); ponto.setAttribute('cy', 46 - Math.cos(a * 1.1) * 40);
+  hud.style.opacity = entra * (1 - suave(faixa(fe, 0, 0.4)));
+  dica.style.opacity = jaVirou ? 0 : entra * (0.55 + 0.45 * Math.sin(seg * 2.2)) * (1 - suave(faixa(g, 0.3, 0.45)));
+  if (agua) reflexoDaAgua();
+}
+
+// ---------- rolagem com inércia + tempo amortecido ----------
+const lenis = new window.Lenis({ lerp: 0.075, smoothWheel: true, wheelMultiplier: 0.8, touchMultiplier: 1.4 });
+// fim da abertura e fim do corredor, na rolagem total: recalculados pela quantidade de telas (ajustarTrilho)
+let FA = 0.32, FG = 0.93;
+const VH_ABERTURA = 380, VH_POR_TELA = 55, VH_FIM = 230; // abertura curta (pedido de 11/12): chega na câmera rápido
+function ajustarTrilho(n) {
+  const total = VH_ABERTURA + n * VH_POR_TELA + VH_FIM;
+  FA = VH_ABERTURA / total; FG = (VH_ABERTURA + n * VH_POR_TELA) / total;
+  document.querySelector('.trilho').style.height = total + 'vh'; lenis.resize();
+}
+let alvo = 0, P = 0, t = 0, arraste = 0, arrasteV = 0;
+lenis.on('scroll', ({ progress }) => { alvo = progress || 0; });
+window.lenis = lenis; // pros testes: lenis.scrollTo(y, { immediate: true })
+let toqueX = null;
+addEventListener('pointerdown', (e) => { toqueX = e.clientX; });
+addEventListener('pointermove', (e) => { if (toqueX !== null && t > 0.1 && t < 0.3 && P < FA) { arrasteV += (e.clientX - toqueX) * 0.004; toqueX = e.clientX; } });
+addEventListener('pointerup', () => { toqueX = null; });
+let mx = 0, my = 0, smx = 0, smy = 0;
+addEventListener('mousemove', (e) => { mx = e.clientX / innerWidth - 0.5; my = e.clientY / innerHeight - 0.5; });
+
+const ease = (x) => x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2;
+const suave = (x) => x * x * (3 - 2 * x);
+const faixa = (x, a, b) => Math.min(1, Math.max(0, (x - a) / (b - a)));
+const v3 = (x, y, z) => new THREE.Vector3(x, y, z);
+function resize() { renderer.setSize(innerWidth, innerHeight, false); camera.aspect = innerWidth / innerHeight; camera.updateProjectionMatrix(); }
+addEventListener('resize', resize); resize();
+
+const pos = new THREE.Vector3(), olhar = new THREE.Vector3(), alvoLente = new THREE.Vector3();
+const brilho = document.querySelector('.brilho'), encerra = document.querySelector('.encerra'), reguas = [...document.querySelectorAll('.regua span')];
+let antes = performance.now();
+function quadro(agora) {
+  lenis.raf(agora);
+  const dt = Math.min(0.05, (agora - antes) / 1000); antes = agora;
+  P += (alvo - P) * (1 - Math.exp(-dt * 5.5));      // amortecido pelo tempo, igual em qualquer tela
+  t = Math.min(1, P / FA);                            // cenas 01 a 04 ocupam o começo da rolagem
+  const g = faixa(P, FA, FG), fe = faixa(P, FG, 1); // corredor e encerramento
+  smx += (mx - smx) * (1 - Math.exp(-dt * 3)); smy += (my - smy) * (1 - Math.exp(-dt * 3));
+  arraste += arrasteV; arrasteV *= Math.exp(-dt * 4); // o giro do dedo tem inércia
+  const seg = agora / 1000;
+  const vertical = camera.aspect < 0.9;
+  const dist = vertical ? 6.4 : 4.7;
+  const deslocX = vertical ? 0 : 0.62;
+
+  // 01 (0–0.15): três quartos de costas, respirando · 02 (0.15–0.40): uma volta inteira até ficar de costas, de frente
+  const giro = ease(faixa(t, 0.12, 0.30));          // só o que falta pra ficar de costas, sem a volta inteira
+  const solto = 1 - faixa(t, 0.28, 0.34);
+  celular.rotation.y = 0.58 * (1 - giro) + (arraste + Math.sin(seg * 0.5) * 0.05) * solto;
+  if (P < FA) som.giro((celular.rotation.y - (window.__rotAntes ?? celular.rotation.y)) / Math.max(dt, 0.001)); window.__rotAntes = celular.rotation.y; // o giro faz som de metal deslizando
+  celular.rotation.x = (-smy * 0.12 + Math.sin(seg * 0.37) * 0.015) * solto;
+  celular.rotation.z = (smx * 0.05) * solto;
+  celular.position.set(deslocX * (1 - suave(faixa(t, 0.30, 0.46))), Math.sin(seg * 1.2) * 0.014 * solto, 0);
+  reflexo.position.set(celular.position.x, 2 * CHAO - celular.position.y, 0);
+  reflexo.rotation.set(-celular.rotation.x, celular.rotation.y, -celular.rotation.z); reflexo.scale.set(1, -1, 1);
+  sombra.position.x = celular.position.x; sombra.material.opacity = 1 - celular.position.y * 4;
+  celular.updateMatrixWorld(true); principal.g.getWorldPosition(alvoLente);
+
+  // câmera: plano médio → (03, 0.40–0.70) a lente inteira → (04, 0.70–0.97) através dos anéis
+  const ap = ease(faixa(t, 0.30, 0.66));
+  pos.lerpVectors(v3(smx * 0.15, 0.06 - smy * 0.08, dist), alvoLente.clone().add(v3(0, 0, 0.36)), ap);
+  olhar.lerpVectors(v3(0, 0, 0), alvoLente, ap);
+  camera.fov = 30 - 12 * ap;
+  const tr = suave(faixa(t, 0.66, 0.97));
+  som.travessia(P < FA + 0.02 ? faixa(t, 0.5, 0.97) : 0); // sobe com a aproximação e explode grave na saída da lente
+  som.ambiente(1);
+  if (P > FA && !window.__entrouSala) { window.__entrouSala = true; som.sopro(1.3, 1, 1100, 80); } if (P < FA - 0.02) window.__entrouSala = false;
+  tunel.visible = t > 0.60; tunel.position.copy(alvoLente).add(v3(0, 0, 0.016));
+  if (t > 0.66) {
+    pos.copy(alvoLente).add(v3(0, 0, 0.36 - tr * 0.82));
+    olhar.copy(alvoLente).add(v3(0, 0, -2));
+  }
+  principal.vidro.material.opacity = 0.92 * (1 - faixa(t, 0.64, 0.71)); principal.vidro.visible = principal.vidro.material.opacity > 0.01;
+  const acende = faixa(t, 0.64, 0.78) * (1 - faixa(t, 0.94, 1));
+  aneis.forEach((m, i) => { m.material.emissiveIntensity = acende * (0.45 + 1.15 * Math.pow(Math.sin(i * 0.32 - tr * 9) * 0.5 + 0.5, 4)); });
+  luzFundo.material.opacity = Math.min(1, acende * 1.4); luzFundo.scale.setScalar(1 + tr * 3);
+  ambar.position.copy(alvoLente).add(v3(0, 0, -0.25)); ambar.intensity = acende * 2.2;
+  brilho.style.opacity = faixa(t, 0.86, 0.95) * (1 - faixa(t, 0.96, 1)) * 0.9;
+  celular.visible = reflexo.visible = sombra.visible = t < 0.74;
+  camera.position.copy(pos); camera.lookAt(olhar);
+  if (t > 0.66) camera.rotateZ(tr * 0.5); // leve rolagem de câmera na travessia
+  camera.updateProjectionMatrix();
+
+  // títulos: palavras sobem da máscara, com o foco chegando; o fio cresce; saem subindo
+  blocos.forEach((b) => {
+    const dur = b.ate - b.de, local = (t - b.de) / dur;
+    const entra = b.de === 0 ? 1 : faixa(local, 0, 0.35), sai = faixa(local, 0.78, 1);
+    b.fio.style.width = (48 * suave(entra) * (1 - sai)) + 'px';
+    b.sobre.style.opacity = suave(entra) * (1 - sai);
+    if (b.apoio) { const ap2 = b.de === 0 ? suave(faixa(seg - 1.1, 0, 0.9)) : suave(entra); b.apoio.style.opacity = ap2 * (1 - sai); b.apoio.style.transform = `translateY(${(1 - ap2) * 12 - sai * 20}px)`; }
+    b.palavras.forEach((p, i) => {
+      const e = b.de === 0 ? suave(faixa(seg - 0.3 - i * 0.12, 0, 0.9)) : suave(faixa(local, i * 0.06, 0.3 + i * 0.06));
+      p.style.transform = `translateY(${(1 - e) * 105 - sai * 105}%)`;
+      p.style.filter = `blur(${(1 - e) * 8 + sai * 6}px)`;
+      p.style.opacity = e * (1 - sai);
+      if (p.parentElement.classList.contains('ouro')) p.style.backgroundPosition = `${100 - ((seg * 12) % 100)}% 0`;
+    });
+  });
+  const ativa = t < 0.12 ? 0 : t < 0.30 ? 1 : t < 0.66 ? 2 : P < FA ? 3 : P < FG ? 4 : 5;
+    deslize.style.opacity = P < FA ? 1 - faixa(t, 0.9, 0.96) : 1 - faixa(P, FA + (1 - FA) * 0.5, FA + (1 - FA) * 0.6); deslize.style.pointerEvents = deslize.style.opacity > 0.5 ? 'auto' : 'none'; // no corredor quem guia é o HUD
+  reguas.forEach((s, i) => s.classList.toggle('on', i === ativa));
+
+  if (P < FA) { brilho.style.background = ''; renderer.render(scene, camera); }
+  else brilho.style.opacity = (1 - faixa(P, FA, FA + 0.05)) * 0.9; // o clarão da saída da lente se desfaz no paredão
+  paredao(faixa(P, FA, 1), seg);
+  requestAnimationFrame(quadro);
+}
+// o paredão: aparece de dentro do clarão, se afasta (mostrando a quantidade) e escurece pras portas
+const mos = document.querySelector('.mosaico'), mosVid = mos.querySelector('video'), mosCapa = mos.querySelector('.capa'), mosEsc = mos.querySelector('.escuro');
+const contagem = document.querySelector('.contagem'), portas = document.querySelector('.portas');
+let mosCarregado = false;
+function paredao(u, seg) {
+  if (!mosCarregado && P > FA * 0.6) { mosCarregado = true; mosVid.src = 'galeria/mosaico.mp4'; mosVid.addEventListener('playing', () => { mosCapa.style.display = 'none'; }, { once: true }); }
+  const vis = faixa(P, FA - 0.01, FA + 0.004);
+  mos.style.opacity = vis;
+  if (vis > 0 && mosVid.paused && mosVid.src) mosVid.play().catch(() => {});
+  if (vis === 0 && !mosVid.paused) mosVid.pause();
+  const afasta = suave(faixa(u, 0, 0.5)), drift = Math.sin(seg * 0.07) * 1.5;
+  const esc = 2.3 - 1.25 * afasta, tf = `translate(-50%, -50%) translate(${drift}%, ${-drift * 0.6}%) scale(${esc})`;
+  mosVid.style.transform = tf; mosCapa.style.transform = tf;
+  const c = suave(faixa(u, 0.12, 0.3)) * (1 - suave(faixa(u, 0.48, 0.6)));
+  contagem.style.opacity = c; contagem.style.transform = `translateY(calc(-50% + ${(1 - c) * 14}px))`;
+  const pt = suave(faixa(u, 0.62, 0.86));
+  mosEsc.style.opacity = pt * 0.72;
+  portas.style.opacity = pt; portas.style.transform = `translateY(${(1 - pt) * 24}px)`; portas.style.pointerEvents = pt > 0.9 ? 'auto' : 'none';
+}
+const deslize = document.querySelector('.deslize');
+// paradas do botão (em P): cenas 02, 03, 04, cada tela da galeria e o encerramento
+const PARADAS = () => [FA * 0.22, FA * 0.48, FA * 0.82, FA + (1 - FA) * 0.3, 1]; // cenas 02–04, a entrada do corredor e o encerramento
+deslize.addEventListener('click', () => {
+  som.clique();
+  const L = document.documentElement.scrollHeight - innerHeight, prox = PARADAS().find((p) => p > P + 0.01) ?? 1;
+  lenis.scrollTo(prox * L, { duration: 2.2, easing: (x) => 1 - Math.pow(1 - x, 3) });
+});
+document.querySelector('.topo .ver').addEventListener('click', (e) => { e.preventDefault(); som.clique(); lenis.scrollTo(document.documentElement.scrollHeight - innerHeight, { duration: 3 }); });
+if (location.hash === '#portas') requestAnimationFrame(() => lenis.scrollTo(document.documentElement.scrollHeight, { immediate: true }));
+document.querySelector('.topo .marca').addEventListener('click', (e) => { e.preventDefault(); som.clique(); lenis.scrollTo(0, { duration: 2 }); });
+requestAnimationFrame(quadro);
+</script>
+</body>
+</html>

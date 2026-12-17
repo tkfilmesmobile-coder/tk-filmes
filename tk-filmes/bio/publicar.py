@@ -10,17 +10,13 @@ import zipfile
 
 BIO = pathlib.Path(__file__).resolve().parent
 TK = BIO.parent
-CALC, PORT = TK / "calculadora", TK / "site-prototipo-dez"
+CALC, PORT, MIDIA = TK / "calculadora", TK / "portfolio-site", TK / "portfolio-acervo/midia"
 SAIDA = BIO / "publicar"
 SITE, ZIP = SAIDA / "site", SAIDA / "site-tkfilme.zip"
 FFMPEG = pathlib.Path.home() / "AppData/Local/Programs/Edvid/ffmpeg.exe"
 
-# Vídeos do portfólio que podem ir ao ar. Só entra aqui o que não mostra ninguém reconhecível
-# ou o que a Talyta confirmou que tem autorização (conferido quadro a quadro em 2026-12-12).
-LIBERADOS = ["01-tamara", "02-ary", "04-galeguinho", "24-dimitri-cabides", "05-anna", "16-helena-corredor",
-             "32-tamara-noel", "18-helena-redario"]
-COM_SOM = ["24-dimitri-cabides"]   # a versão com som é outro corte: pode mostrar gente que o trecho mudo não mostra
-MOSTRAR_CLIENTE = False            # nome de cliente só com autorização (Brand Book)
+# O que vai ao ar no portfólio é decidido em tk-filmes/portfolio-acervo/revisao.json (contratos com cláusula de
+# imagem, decisão de 2026-12-16; paciente e criança fora). Legenda mostra nicho, estilo e assunto, nunca o cliente.
 
 
 def copiar(origem, destino, nomes):
@@ -58,35 +54,23 @@ copiar(BIO, SITE, ["index.html", "img", "fontes"])
 copiar(CALC, SITE / "calculadora", ["index.html", "calculo.js", "logo.svg", "precos.json", "orcamento"])
 trocar(SITE / "calculadora/index.html", [('<meta name="robots" content="noindex"><!-- protótipo: tirar quando for pro ar -->\n', "")])
 
-# 3. portfólio, só com o que está liberado
-copiar(PORT, SITE / "portfolio", ["index.html", "logo.svg", "som.js", "vendor"])
-trocar(SITE / "portfolio/index.html", [("<title>Site TK Filmes · protótipo</title>", "<title>Portfólio · TK Filmes</title>"),
-    ("RAIO = Math.max(16, comp / 2.0);", "RAIO = Math.max(50, comp / 2.0);"),  # com poucos vídeos, a curva fechada escondia a próxima tela
-    # celular: a faixa de rolagem (.trilho) fica por cima do canvas, então o dedo nunca chegava nele e o giro não funcionava
-    ("canvas.style.touchAction = 'pan-y';", "const trilhoEl = document.querySelector('.trilho'); trilhoEl.style.touchAction = 'pan-y';\n"
-     "const naCena = (e) => e.target === canvas || e.target === trilhoEl;"),
-    ("canvas.addEventListener('pointerdown', (e) => { if (P > FA && P < FG) arrastando",
-     "addEventListener('pointerdown', (e) => { if (naCena(e) && P > FA && P < FG) arrastando"),
-    ("addEventListener('pointerup', () => { setTimeout(() => { arrastando = null; }, 0); });",
-     "addEventListener('pointerup', () => { setTimeout(() => { arrastando = null; }, 0); });\n"
-     "addEventListener('pointercancel', () => { arrastando = null; });"),
-    ("canvas.addEventListener('click', () => { if (P > FA",
-     "addEventListener('click', (e) => { if (naCena(e) && P > FA")])
-clipes = {c["v"]: c for c in json.loads((PORT / "galeria/clipes.json").read_text(encoding="utf-8"))}
-lista = [{"v": v, "cli": clipes[v]["cli"] if MOSTRAR_CLIENTE else "", "tipo": clipes[v]["tipo"]} for v in LIBERADOS]
+# 3. portfólio: entrada (celular, lente, paredão e portas) + corredores, lendo o acervo revisado
+#    (tk-filmes/portfolio-acervo: catalogar.py lê o Drive, revisao.json decide, montar.py converte).
+#    Só vai pro ar o que está em algum corredor do acervo.json; paciente e criança já ficaram de fora na revisão.
+copiar(PORT, SITE / "portfolio", ["index.html", "logo.svg", "som.js", "vendor", "corredor"])
+acervo = json.loads((MIDIA / "acervo.json").read_text(encoding="utf-8"))
+usados = {i for ids in acervo["corredores"].values() for i in ids}
+assert usados == set(acervo["itens"]), "item no corredor sem ficha (ou ficha sem corredor)"
 galeria = SITE / "portfolio/galeria"
-for c in lista:
-    video(PORT / f"galeria/{c['v']}.mp4", galeria / f"{c['v']}.mp4")
-    shutil.copyfile(PORT / f"galeria/{c['v']}.jpg", galeria / f"{c['v']}.jpg")
-for v in COM_SOM:
-    video(PORT / f"galeria/com-som/{v}.mp4", galeria / f"com-som/{v}.mp4")
-(galeria / "clipes.json").write_text(json.dumps(lista, ensure_ascii=False), encoding="utf-8")
-# a lista de reserva dentro da página também só pode ter o que está liberado
-pagina = SITE / "portfolio/index.html"
-texto, n = re.subn(r"let TRABALHOS = \[.*?\n\];", lambda _: "let TRABALHOS = " + json.dumps(lista, ensure_ascii=False) + ";",
-                   pagina.read_text(encoding="utf-8"), flags=re.S)
-assert n == 1
-pagina.write_text(texto, encoding="utf-8", newline="\n")
+LIBERADOS_SLIDES = set()
+for i in sorted(usados):
+    if acervo["itens"][i]["t"] == "v":
+        copiar(MIDIA, galeria, [f"v/{i}.mp4", f"v/{i}.jpg", f"s/{i}.mp4"])
+    else:  # arte: a pequena (tela do corredor), a grande (abre no toque) e, se for carrossel, os outros slides
+        copiar(MIDIA, galeria, [f"a/{i}.jpg", f"a/{i}-t.jpg"] + [f"a/{k}.jpg" for k in acervo["itens"][i].get("sl", []) if k != i])
+        LIBERADOS_SLIDES.update(acervo["itens"][i].get("sl", []))
+copiar(MIDIA, galeria, ["mosaico.mp4", "mosaico.jpg", "acervo.json"])
+LIBERADOS = usados | LIBERADOS_SLIDES | {f"{i}-t" for i in usados}
 
 # 4. arquivos da hospedagem
 (SITE / "404.html").write_text('<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
@@ -100,18 +84,17 @@ pagina.write_text(texto, encoding="utf-8", newline="\n")
 # 5. conferência: nada interno pode ter entrado
 arquivos = sorted(p for p in SITE.rglob("*") if p.is_file())
 proibidos = [p for p in arquivos if p.suffix in {".py", ".md", ".mjs", ".cmd", ".env"} or "painel" in p.parts or "__pycache__" in p.parts
-             or (p.suffix == ".mp4" and p.stem not in LIBERADOS)]
+             or (p.suffix in {".mp4", ".jpg"} and "galeria" in p.parts and p.stem not in LIBERADOS | {"mosaico"})]
 assert not proibidos, proibidos
 for p in arquivos:
     if p.suffix in {".html", ".json", ".js"}:
         conteudo = p.read_text(encoding="utf-8")
         assert "Meu Drive" not in conteudo and "localhost" not in conteudo and "C:\\" not in conteudo, p
-assert len(arquivos) < 1000 and max(p.stat().st_size for p in arquivos) < 25 * 1024 * 1024  # limites da Cloudflare
+assert len(arquivos) < 20000 and max(p.stat().st_size for p in arquivos) < 25 * 1024 * 1024  # limites da Cloudflare (Workers, plano grátis)
 
 ZIP.unlink(missing_ok=True)
 with zipfile.ZipFile(ZIP, "w", zipfile.ZIP_DEFLATED) as z:
-    for p in arquivos:
-        z.write(p, p.relative_to(SITE).as_posix())
-print(f"{len(arquivos)} arquivos, zip de {ZIP.stat().st_size / 1e6:.1f} MB: {ZIP}")
-for p in arquivos:
-    print("  ", p.relative_to(SITE).as_posix())
+    for p in arquivos:  # vídeo e jpg já são comprimidos: guardar sem recomprimir é mais rápido
+        z.write(p, p.relative_to(SITE).as_posix(), zipfile.ZIP_STORED if p.suffix in {".mp4", ".jpg"} else zipfile.ZIP_DEFLATED)
+print(f"{len(arquivos)} arquivos, {sum(p.stat().st_size for p in arquivos) / 1e6:.0f} MB, zip: {ZIP}")
+print("corredores:", {k: len(v) for k, v in acervo["corredores"].items()})

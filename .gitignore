@@ -30,3 +30,14 @@ __pycache__/
 
 # Site montado pra enviar à Cloudflare: gerado por tk-filmes/bio/publicar.py
 tk-filmes/bio/publicar/
+
+# Quadros de revisão do acervo (imagem de cliente): ficam no PC
+tk-filmes/portfolio-acervo/folhas/
+tk-filmes/portfolio-acervo/clipes/
+tk-filmes/portfolio-acervo/midia/
+tk-filmes/portfolio-acervo/catalogo.json
+tk-filmes/portfolio-acervo/hdr.json
+tk-filmes/portfolio-acervo/revisar/
+tk-filmes/portfolio-acervo/pendentes.json
+tk-filmes/portfolio-acervo/aviso.json
+tk-filmes/portfolio-acervo/verificar.log
