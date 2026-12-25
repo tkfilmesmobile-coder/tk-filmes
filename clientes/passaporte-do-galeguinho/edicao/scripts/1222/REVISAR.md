@@ -12,6 +12,7 @@ Cortes e o que ficou de fora: `trechos.py`. Medição de cada ponto: `pontos.py`
 ## Leituras a confirmar no ouvido
 - `natal`: "um Natal **próximo**" (os dois modelos ouvem assim nas 4 vezes; pode ser "próspero" mal articulado);
   "você que nos **dará** a oportunidade" (o large sempre, o medium às vezes ouve "dá").
+- `ano-novo`: na segunda vez (39 s do vídeo), "um 2027 cheio de paz" sai embolado e o programa ouve "2007"; o "Feliz 2027" está claro.
 - `recesso`: os "né?" e "tá?" soltos entram na legenda.
 
 ## Datas do recesso (faladas em 22/12)
