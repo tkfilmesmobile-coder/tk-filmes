@@ -13,7 +13,7 @@ import sys
 AQUI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, AQUI)
 from trechos import VIDEOS  # noqa: E402
-BRUTOS = [os.path.join(AQUI, "bruto"), os.path.join(AQUI, "..", "1130", "bruto"), os.path.join(AQUI, "..", "1105", "bruto")]
+BRUTOS = [os.path.join(AQUI, "bruto"), os.path.join(AQUI, "bruto", "banco"), os.path.join(AQUI, "..", "1130", "bruto"), os.path.join(AQUI, "..", "1105", "bruto")]
 TMP = os.path.join(AQUI, "analise", "trechos")
 FF = os.path.join(os.environ["LOCALAPPDATA"], "CapCut", "Apps", "9.6.0.4097", "ffmpeg.exe")
 PUB = os.path.join(AQUI, "..", "..", "public")
@@ -27,10 +27,18 @@ def dur_de(t):
 
 def clipe(nome):
     for b in BRUTOS:
-        p = os.path.join(b, nome + ".MOV")
-        if os.path.exists(p):
-            return p
+        for ext in (".MOV", ".mp4"):
+            p = os.path.join(b, nome + ext)
+            if os.path.exists(p):
+                return p
     raise SystemExit(f"clipe não achado: {nome}")
+
+
+def cor(nome):
+    """Clipe HDR (HLG) do iPhone passa pela tabela hlg709.cube (hlg.py); o resto já é BT.709."""
+    if nome.startswith(("IMG_27", "IMG_28")):
+        return "scale=in_color_matrix=bt2020:in_range=tv,format=gbrp10le,lut3d=hlg709.cube,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,"
+    return ""
 
 
 def monta_trecho(t, saida):
@@ -43,7 +51,7 @@ def monta_trecho(t, saida):
         entradas += ["-ss", f"{p[2]:.3f}", "-t", f"{d + 0.3:.3f}", "-i", clipe(p[1])]
         volta = ",reverse" if p[0] == "r" else ""
         # o bruto já é vertical 9:16: só reduz, sem cortar nem reenquadrar
-        filtros.append(f"[{k}:v]trim=0:{d:.4f},setpts=PTS-STARTPTS{volta},fps={FPS},scale=1080:1920:flags=lanczos:out_range=tv,"
+        filtros.append(f"[{k}:v]trim=0:{d:.4f},setpts=PTS-STARTPTS{volta},fps={FPS},{cor(p[1])}scale=1080:1920:flags=lanczos:out_range=tv,"
                        f"setsar=1,format=yuv420p[p{k}]")
         rotulos.append(f"[p{k}]")
     nv = len(t["img"])
@@ -59,7 +67,7 @@ def monta_trecho(t, saida):
     subprocess.run([FF, "-v", "error", "-y", *entradas, "-filter_complex", ";".join(filtros), "-map", "[v]", "-map", "[a]",
                     "-c:v", "h264_nvenc", "-preset", "p7", "-rc", "vbr", "-cq", "16", "-b:v", "20M", "-r", str(FPS),
                     "-color_range", "tv", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709",
-                    "-c:a", "pcm_s16le", "-t", f"{D:.4f}", saida], check=True)
+                    "-c:a", "pcm_s16le", "-t", f"{D:.4f}", saida], check=True, cwd=AQUI)
 
 
 def whisper():

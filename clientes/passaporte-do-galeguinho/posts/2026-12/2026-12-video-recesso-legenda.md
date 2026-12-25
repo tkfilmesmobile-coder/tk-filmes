@@ -6,7 +6,7 @@ Essa é a programação do nosso final de ano:
 🌴 Recesso a partir de quarta, 30 de dezembro
 🔥 A gente volta entre 15 e 20 de janeiro
 
-A gente vai descansar, repor as energias e voltar com muito gás e com novidade.
+A gente vai descansar, repor as energias e voltar com muito gás.
 
 Manda esse vídeo pra quem vem de outra cidade 👇
 

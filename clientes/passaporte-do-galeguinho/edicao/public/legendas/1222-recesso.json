@@ -377,22 +377,22 @@
  {
   "text": " a",
   "startMs": 13240,
-  "endMs": 13400,
-  "timestampMs": 13320,
+  "endMs": 13480,
+  "timestampMs": 13360,
   "confidence": null
  },
  {
   "text": " gente",
-  "startMs": 13400,
-  "endMs": 13600,
-  "timestampMs": 13500,
+  "startMs": 13480,
+  "endMs": 13580,
+  "timestampMs": 13530,
   "confidence": null
  },
  {
   "text": " só",
-  "startMs": 13600,
+  "startMs": 13580,
   "endMs": 13700,
-  "timestampMs": 13650,
+  "timestampMs": 13640,
   "confidence": null
  },
  {
@@ -434,8 +434,8 @@
  {
   "text": " 29",
   "startMs": 14600,
-  "endMs": 14960,
-  "timestampMs": 14780,
+  "endMs": 15000,
+  "timestampMs": 14800,
   "confidence": null,
   "fimDeFrase": true,
   "pageBreakAfter": true
@@ -479,38 +479,38 @@
  {
   "text": " as",
   "startMs": 17320,
-  "endMs": 17440,
-  "timestampMs": 17380,
+  "endMs": 17420,
+  "timestampMs": 17370,
   "confidence": null
  },
  {
   "text": " atividades,",
-  "startMs": 17440,
+  "startMs": 17420,
   "endMs": 18000,
-  "timestampMs": 17720,
+  "timestampMs": 17710,
   "confidence": null
  },
  {
   "text": " né?",
-  "startMs": 18320,
-  "endMs": 18380,
-  "timestampMs": 18350,
+  "startMs": 18000,
+  "endMs": 18140,
+  "timestampMs": 18070,
   "confidence": null,
   "fimDeFrase": true,
   "pageBreakAfter": true
  },
  {
   "text": " já",
-  "startMs": 18460,
-  "endMs": 18560,
-  "timestampMs": 18510,
+  "startMs": 18280,
+  "endMs": 18520,
+  "timestampMs": 18400,
   "confidence": null
  },
  {
   "text": " vou",
-  "startMs": 18560,
+  "startMs": 18520,
   "endMs": 19320,
-  "timestampMs": 18940,
+  "timestampMs": 18920,
   "confidence": null
  },
  {
@@ -531,15 +531,15 @@
  {
   "text": " saudade",
   "startMs": 19860,
-  "endMs": 20320,
-  "timestampMs": 20090,
+  "endMs": 20340,
+  "timestampMs": 20100,
   "confidence": null
  },
  {
   "text": " de",
-  "startMs": 20320,
+  "startMs": 20340,
   "endMs": 20440,
-  "timestampMs": 20380,
+  "timestampMs": 20390,
   "confidence": null
  },
  {
@@ -551,9 +551,9 @@
  },
  {
   "text": " mas",
-  "startMs": 20900,
+  "startMs": 20920,
   "endMs": 21100,
-  "timestampMs": 21000,
+  "timestampMs": 21010,
   "confidence": null
  },
  {
@@ -566,9 +566,9 @@
  },
  {
   "text": " a",
-  "startMs": 21460,
+  "startMs": 21500,
   "endMs": 21540,
-  "timestampMs": 21500,
+  "timestampMs": 21520,
   "confidence": null
  },
  {
@@ -596,17 +596,17 @@
  {
   "text": " parar",
   "startMs": 21980,
-  "endMs": 22140,
-  "timestampMs": 22060,
+  "endMs": 22120,
+  "timestampMs": 22050,
   "confidence": null,
   "enfase": true,
   "apoio": true
  },
  {
   "text": " pra",
-  "startMs": 22140,
+  "startMs": 22120,
   "endMs": 22320,
-  "timestampMs": 22230,
+  "timestampMs": 22220,
   "confidence": null,
   "enfase": true,
   "apoio": true
@@ -623,31 +623,31 @@
  },
  {
   "text": " repor",
-  "startMs": 22960,
+  "startMs": 22980,
   "endMs": 23700,
-  "timestampMs": 23330,
+  "timestampMs": 23340,
   "confidence": null
  },
  {
   "text": " as",
   "startMs": 23700,
-  "endMs": 23760,
-  "timestampMs": 23730,
+  "endMs": 23780,
+  "timestampMs": 23740,
   "confidence": null
  },
  {
   "text": " energias",
-  "startMs": 23760,
-  "endMs": 24440,
-  "timestampMs": 24100,
+  "startMs": 23780,
+  "endMs": 24460,
+  "timestampMs": 24120,
   "confidence": null,
   "pageBreakAfter": true
  },
  {
   "text": " voltar",
-  "startMs": 24440,
+  "startMs": 24500,
   "endMs": 25060,
-  "timestampMs": 24750,
+  "timestampMs": 24780,
   "confidence": null,
   "enfase": true,
   "apoio": true
@@ -672,194 +672,163 @@
  {
   "text": " gás",
   "startMs": 25560,
-  "endMs": 25940,
-  "timestampMs": 25750,
+  "endMs": 25900,
+  "timestampMs": 25730,
   "confidence": null,
   "enfase": true,
-  "pageBreakAfter": true
- },
- {
-  "text": " com",
-  "startMs": 25940,
-  "endMs": 26100,
-  "timestampMs": 26020,
-  "confidence": null
- },
- {
-  "text": " novidade,",
-  "startMs": 26100,
-  "endMs": 26860,
-  "timestampMs": 26480,
-  "confidence": null
- },
- {
-  "text": " tá?",
-  "startMs": 26940,
-  "endMs": 27140,
-  "timestampMs": 27040,
-  "confidence": null,
-  "fimDeFrase": true,
-  "pageBreakAfter": true
- },
- {
-  "text": " aguarda",
-  "startMs": 27280,
-  "endMs": 28520,
-  "timestampMs": 27900,
-  "confidence": null,
   "fimDeFrase": true,
   "pageBreakAfter": true
  },
  {
   "text": " e",
-  "startMs": 28640,
-  "endMs": 29040,
-  "timestampMs": 28840,
+  "startMs": 26050,
+  "endMs": 26430,
+  "timestampMs": 26240,
   "confidence": null
  },
  {
   "text": " acho",
-  "startMs": 29040,
-  "endMs": 29580,
-  "timestampMs": 29310,
+  "startMs": 26430,
+  "endMs": 26950,
+  "timestampMs": 26690,
   "confidence": null
  },
  {
   "text": " que",
-  "startMs": 29580,
-  "endMs": 29720,
-  "timestampMs": 29650,
+  "startMs": 26950,
+  "endMs": 27050,
+  "timestampMs": 27000,
   "confidence": null,
   "pageBreakAfter": true
  },
  {
   "text": " a",
-  "startMs": 29720,
-  "endMs": 29780,
-  "timestampMs": 29750,
+  "startMs": 27050,
+  "endMs": 27090,
+  "timestampMs": 27070,
   "confidence": null
  },
  {
   "text": " gente",
-  "startMs": 29780,
-  "endMs": 29900,
-  "timestampMs": 29840,
+  "startMs": 27090,
+  "endMs": 27290,
+  "timestampMs": 27190,
   "confidence": null
  },
  {
   "text": " volta,",
-  "startMs": 29900,
-  "endMs": 30280,
-  "timestampMs": 30090,
+  "startMs": 27290,
+  "endMs": 27630,
+  "timestampMs": 27460,
   "confidence": null
  },
  {
   "text": " pessoal",
-  "startMs": 30280,
-  "endMs": 30640,
-  "timestampMs": 30460,
+  "startMs": 27650,
+  "endMs": 28030,
+  "timestampMs": 27840,
   "confidence": null,
   "pageBreakAfter": true
  },
  {
   "text": " lá",
-  "startMs": 30780,
-  "endMs": 30920,
-  "timestampMs": 30850,
+  "startMs": 28130,
+  "endMs": 28270,
+  "timestampMs": 28200,
   "confidence": null
  },
  {
   "text": " para",
-  "startMs": 30920,
-  "endMs": 31120,
-  "timestampMs": 31020,
+  "startMs": 28270,
+  "endMs": 28490,
+  "timestampMs": 28380,
   "confidence": null
  },
  {
   "text": " o",
-  "startMs": 31120,
-  "endMs": 31280,
-  "timestampMs": 31200,
+  "startMs": 28490,
+  "endMs": 28610,
+  "timestampMs": 28550,
   "confidence": null
  },
  {
   "text": " dia",
-  "startMs": 31280,
-  "endMs": 31560,
-  "timestampMs": 31420,
+  "startMs": 28610,
+  "endMs": 28930,
+  "timestampMs": 28770,
   "confidence": null,
   "pageBreakAfter": true
  },
  {
   "text": " 15,",
-  "startMs": 31560,
-  "endMs": 32920,
-  "timestampMs": 32240,
+  "startMs": 28930,
+  "endMs": 30290,
+  "timestampMs": 29610,
   "confidence": null
  },
  {
   "text": " entre",
-  "startMs": 33220,
-  "endMs": 33420,
-  "timestampMs": 33320,
+  "startMs": 30590,
+  "endMs": 30790,
+  "timestampMs": 30690,
   "confidence": null
  },
  {
   "text": " dia",
-  "startMs": 33420,
-  "endMs": 33700,
-  "timestampMs": 33560,
+  "startMs": 30790,
+  "endMs": 31070,
+  "timestampMs": 30930,
   "confidence": null,
   "pageBreakAfter": true
  },
  {
   "text": " 15",
-  "startMs": 33700,
-  "endMs": 34000,
-  "timestampMs": 33850,
+  "startMs": 31070,
+  "endMs": 31350,
+  "timestampMs": 31210,
   "confidence": null
  },
  {
   "text": " e",
-  "startMs": 34000,
-  "endMs": 34320,
-  "timestampMs": 34160,
+  "startMs": 31350,
+  "endMs": 31670,
+  "timestampMs": 31510,
   "confidence": null
  },
  {
   "text": " dia",
-  "startMs": 34320,
-  "endMs": 34520,
-  "timestampMs": 34420,
+  "startMs": 31670,
+  "endMs": 31870,
+  "timestampMs": 31770,
   "confidence": null,
   "pageBreakAfter": true
  },
  {
   "text": " 20",
-  "startMs": 34520,
-  "endMs": 34800,
-  "timestampMs": 34660,
+  "startMs": 31870,
+  "endMs": 32170,
+  "timestampMs": 32020,
   "confidence": null
  },
  {
   "text": " de",
-  "startMs": 34800,
-  "endMs": 34960,
-  "timestampMs": 34880,
+  "startMs": 32170,
+  "endMs": 32310,
+  "timestampMs": 32240,
   "confidence": null
  },
  {
   "text": " janeiro,",
-  "startMs": 34960,
-  "endMs": 35440,
-  "timestampMs": 35200,
+  "startMs": 32310,
+  "endMs": 32810,
+  "timestampMs": 32560,
   "confidence": null
  },
  {
   "text": " tá?",
-  "startMs": 35440,
-  "endMs": 35515,
-  "timestampMs": 35478,
+  "startMs": 32810,
+  "endMs": 32880,
+  "timestampMs": 32845,
   "confidence": null,
   "fimDeFrase": true,
   "pageBreakAfter": true

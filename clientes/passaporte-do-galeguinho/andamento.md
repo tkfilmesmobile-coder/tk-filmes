@@ -78,7 +78,8 @@
   Os 3 carrosséis que faltavam foram pra 15, 16 e 17/12, 9h; os vídeos de 14 e 15/12, 19h, ficaram nos dias combinados.
 **Natal, recesso e Ano Novo (gravados em 2026-12-22, editados em 2026-12-25)**
 - Natal (1 min 22 s) aprovado pela Talyta e publicado em 2026-12-25 às 11h31: https://www.instagram.com/reel/DhX_82du1Jy/ (+ 3 stories).
-- Recesso (41 s) e Ano Novo (56 s) editados, esperando aprovação e data. Finais em `edicao/out/2026-12-25-*-v1.mp4`,
+- Recesso (38 s) e Ano Novo (56 s) na **v2** (ajustes da Talyta em 2026-12-25: fora a fala das novidades, contagem dos dias de
+  recesso, imagens de outras gravações do Drive e trilha emocionante), esperando aprovação e data. `edicao/out/2026-12-25-*-v2.mp4`,
   legendas em `posts/2026-12/`, escolhas e dúvidas em `edicao/scripts/1222/REVISAR.md`.
 - Os 14 brutos chegaram na pasta `MERCADO` do Drive (outro cliente): mover pra `BRUTO` do Galeguinho com o ok dela.
 - Recesso da casa: aberto até 29/12/2026, fechado a partir de 30/12, volta entre 15 e 20/01/2027 (dia certo a confirmar).

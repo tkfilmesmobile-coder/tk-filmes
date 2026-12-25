@@ -21,7 +21,7 @@ const { fontFamily: montserrat } = loadMontserrat("normal", { weights: ["700"], 
 // Gravação de 2026-12-22 (Natal, recesso e Ano Novo). Cortes em scripts/1222/trechos.py.
 // Natal: mensagem de gratidão, então o som é outro: "Noite Feliz" em caixinha de música e nada de pancada nas headlines.
 export const FPS_1222 = 30;
-type Imagem = { de: number; ate: number; fonte: string };
+type Imagem = { de: number; ate: number; fonte: string; ini: number };
 type Trecho = { id: string; de: number; ate: number; som: unknown; imagens: Imagem[] };
 type Edl = { total: number; trechos: Trecho[] };
 export const EDLS_1222: Record<string, Edl> = { natal: edlNatal, recesso: edlRecesso, "ano-novo": edlAnoNovo };
@@ -31,7 +31,7 @@ const TRAVA = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 const SUAVE = Easing.bezier(0.16, 1, 0.3, 1);
 // A luz da noite já deixa a pele rosada: o grade da casa (saturate 1.16) avermelhava. Mesmo clima, menos cor.
 const GRADE = "contrast(1.08) saturate(1.02) brightness(1.03) sepia(0.05)";
-const CLOSES = ["IMG_2180", "IMG_2181", "IMG_1332"];
+const CLOSES = ["IMG_2180", "IMG_2181", "IMG_1332", "IMG_2790", "IMG_2791", "IMG_2799", "IMG_2800", "montagem-a", "cozinha-maos@22.5", "cozinha-maos@40"];
 const f = (s: number) => Math.round(s * FPS_1222);
 
 // Onde o texto fica em cada clipe: sempre abaixo do queixo (medido com grade em analise/folhas/zonas.jpg).
@@ -49,14 +49,34 @@ const ZONAS: Record<string, Omit<ZonaDeLegenda, "de" | "ate">> = {
   IMG_3482: { ...LADOS, centro: 1370, base: 1490 }, // equipe no balcão: o texto desce pro tampo escuro
   IMG_2180: { ...LADOS, centro: 330, base: 430 }, // lanche de perto: o texto sobe
   IMG_2181: { ...LADOS, centro: 330, base: 430 },
+  // imagens de outras gravações (Drive do cliente). "clipe@início" vale só pra aquele momento do clipe
+  IMG_2790: { ...LADOS, centro: 330, base: 450 },
+  IMG_2791: { ...LADOS, centro: 330, base: 450 },
+  IMG_2793: { ...LADOS, centro: 1420, base: 1500 },
+  IMG_2794: { ...LADOS, centro: 1420, base: 1500 },
+  IMG_2795: { ...LADOS, centro: 1420, base: 1500 },
+  IMG_2796: { ...LADOS, centro: 1420, base: 1500 },
+  IMG_2799: { ...LADOS, centro: 380, base: 500 },
+  IMG_2800: { ...LADOS, centro: 330, base: 430 },
+  "comer-marketing": { ...LADOS, centro: 1080, base: 1200 },
+  "corre-comer": { ...LADOS, centro: 960, base: 1110 },
+  defendendo: { ...LADOS, centro: 1420, base: 1560 },
+  favorito: { ...LADOS, centro: 1420, base: 1500 },
+  "montagem-a": { ...LADOS, centro: 330, base: 470 },
+  "cozinha-maos": { ...LADOS, centro: 330, base: 430 },
+  "cozinha-maos@1.15": { ...LADOS, centro: 1420, base: 1500 }, // ele pondo a máscara: o texto fica longe do rosto
 };
 
-// recesso e Ano Novo: trilha de batida forte da casa, nas doses da diária de 24/11
+// recesso: trilha de batida forte da casa, nas doses da diária de 24/11
 const TRILHA: Record<string, { cheia: string; voz: string; alto: number; baixo: number }> = {
   natal: { cheia: "trilha-natal", voz: "trilha-natal-voz", alto: 0.5, baixo: 0.13 },
+  // Talyta, 2026-12-25: "uma música mais emocionante". Piano e cordas que crescem no "Feliz 2027" (scripts/gerar-trilha-emocao.py)
+  "ano-novo": { cheia: "trilha-emocao", voz: "trilha-emocao-voz", alto: 0.55, baixo: 0.25 },
 };
 const DA_CASA = { cheia: "trilha-impacto", voz: "trilha-impacto-voz", alto: 0.36, baixo: 0.055 };
 const RAMPA = 0.4;
+const doClipe = (im: Imagem) => [`${im.fonte}@${im.ini}`, im.fonte];
+const zonaDe = (im: Imagem) => ZONAS[doClipe(im).find((c) => ZONAS[c])!];
 
 // Luzinhas douradas fora de foco, só nas bordas (nunca no miolo, onde fica o rosto).
 const Luzes: React.FC<{ duracao: number; forca: number }> = ({ duracao, forca }) => {
@@ -162,6 +182,68 @@ const Folha: React.FC<{ topo: string; dia: string; pe: string; em: number; durac
   );
 };
 
+// Contagem do recesso (pedido da Talyta, 2026-12-25): a folhinha vira do dia 29 ao dia 15 enquanto a trilha de dias embaixo vai
+// acendendo, e termina com 15 a 20 de janeiro em dourado, que é quando a casa volta.
+const DIAS = [29, 30, 31, ...Array.from({ length: 15 }, (_, i) => i + 1)];
+const TRILHO = [30, 31, ...Array.from({ length: 20 }, (_, i) => i + 1)]; // 30/12 a 20/01
+const VIRA_30 = f(0.9);
+const VIRADA = 6; // quadros de cada virada
+// começa devagar, acelera no meio e pousa devagar no 15
+const VIRADAS = DIAS.slice(1).map((_, i) => (i === 0 ? VIRA_30 : VIRA_30 + f(1.35) + Math.round(interpolate((i - 1) / 15, [0, 0.2, 0.8, 1], [0, 24, 80, 108]))));
+const POUSO = VIRADAS[VIRADAS.length - 1];
+
+const Pagina: React.FC<{ i: number }> = ({ i }) => (
+  <div style={{ position: "absolute", inset: 0, borderRadius: 34, overflow: "hidden", textAlign: "center", backgroundColor: "#1B130A", border: "2px solid rgba(255,176,31,0.55)" }}>
+    <div style={{ backgroundColor: MARCA.laranja, color: MARCA.creme, fontFamily: montserrat, fontWeight: 700, fontSize: 34, padding: "7px 0" }}>
+      {i < 3 ? "dezembro" : "janeiro"}
+    </div>
+    <div style={{ fontFamily: anton, fontSize: 168, lineHeight: 1.05, color: MARCA.dourado }}>{DIAS[i]}</div>
+  </div>
+);
+
+const Contagem: React.FC<{ duracao: number }> = ({ duracao }) => {
+  const frame = useCurrentFrame();
+  const atual = VIRADAS.filter((v) => frame >= v).length;
+  const q = atual > 0 ? (frame - VIRADAS[atual - 1]) / VIRADA : 1;
+  const pousou = interpolate(frame, [POUSO + 4, POUSO + 16], [0, 1], TRAVA);
+  const pe = atual === 0 ? "aberto até" : frame < POUSO + 4 ? "recesso" : "a gente volta entre 15 e 20 de janeiro";
+  return (
+    <div
+      style={{
+        position: "absolute",
+        left: 0,
+        right: 0,
+        top: 1080,
+        height: 420,
+        opacity: interpolate(frame, [0, 5, duracao - 8, duracao], [0, 1, 1, 0], TRAVA),
+        translate: interpolate(frame, [0, 14], ["0px 50px", "0px 0px"], { ...TRAVA, easing: SUAVE }),
+      }}
+    >
+      <div style={{ position: "absolute", left: 390, top: 0, width: 300, height: 246, perspective: 900, filter: "drop-shadow(0 14px 26px rgba(0,0,0,0.55))", scale: 1 + 0.06 * interpolate(frame, [POUSO, POUSO + 5, POUSO + 16], [0, 1, 0], TRAVA) }}>
+        <Pagina i={atual} />
+        {q < 1 && atual > 0 && (
+          <div style={{ position: "absolute", inset: 0, transformOrigin: "50% 0%", transform: `rotateX(${interpolate(q, [0, 1], [0, 100])}deg)`, opacity: interpolate(q, [0.6, 1], [1, 0], TRAVA) }}>
+            <Pagina i={atual - 1} />
+          </div>
+        )}
+      </div>
+      <div style={{ position: "absolute", left: 90, right: 90, top: 254, textAlign: "center", fontFamily: montserrat, fontWeight: 700, fontSize: 40, color: MARCA.creme, textShadow: "0 3px 14px rgba(14,10,5,0.95), 0 0 30px rgba(14,10,5,0.8)" }}>{pe}</div>
+      <div style={{ ...VIDRO, position: "absolute", left: 120, top: 312, width: 840, height: 122, borderRadius: 26, display: "flex", flexWrap: "wrap", alignContent: "center", justifyContent: "center", gap: 8, opacity: interpolate(frame, [VIRA_30, VIRA_30 + 8], [0, 1], TRAVA) }}>
+        {TRILHO.map((d, i) => {
+          const volta = i >= 16; // 15 a 20 de janeiro
+          const aceso = volta ? interpolate(frame, [POUSO + (i - 16) * 3, POUSO + 5 + (i - 16) * 3], [0, 1], TRAVA) : interpolate(frame, [VIRADAS[i], VIRADAS[i] + 4], [0, 1], TRAVA);
+          return (
+            <div key={i} style={{ position: "relative", width: 66, height: 48, borderRadius: 12, backgroundColor: "rgba(255,246,233,0.16)", overflow: "hidden" }}>
+              <div style={{ position: "absolute", inset: 0, opacity: aceso, backgroundColor: volta ? MARCA.dourado : MARCA.laranja }} />
+              <div style={{ position: "absolute", inset: 0, textAlign: "center", lineHeight: "48px", fontFamily: anton, fontSize: 32, color: volta && aceso > 0.5 ? MARCA.escuro : MARCA.creme, opacity: 0.55 + 0.45 * Math.max(aceso, volta ? pousou : 0) }}>{d}</div>
+            </div>
+          );
+        })}
+      </div>
+    </div>
+  );
+};
+
 const LINHAS = [
   { rotulo: "aberto até", valor: "29 de dezembro" },
   { rotulo: "recesso a partir de", valor: "30 de dezembro" },
@@ -215,15 +297,16 @@ export const Edicao1222: React.FC<{ vid: string }> = ({ vid }) => {
   const total = durationInFrames / fps;
   const bordas = (t: number) => interpolate(t, [0, 0.3], [0, 1], TRAVA) * interpolate(t, [total - 0.5, total], [1, 0], TRAVA);
   const zonas: ZonaDeLegenda[] = edl.trechos.flatMap((t) =>
-    t.imagens.map((im) => ({ de: f(im.de) - 1, ate: f(im.ate) - 1, ...ZONAS[im.fonte] })),
+    t.imagens.map((im) => ({ de: f(im.de) - 1, ate: f(im.ate) - 1, ...zonaDe(im) })),
   );
   const fecho = trecho("fecho");
   const durFecho = durationInFrames - f(fecho.de);
   const trilha = TRILHA[vid] ?? DA_CASA;
   // "Passaporte Galeguinho" na fala: entra o selo da casa
-  const selo = vid === "natal" ? f(trecho("gratidao").de + 9.3) : vid === "ano-novo" ? f(9.2) : null;
+  const selo = vid === "natal" ? f(trecho("gratidao").de + 9.3) : vid === "ano-novo" ? f(8.15) : null;
   const luzesEm = vid === "natal" ? f(trecho("feliz").de + 10.4) : vid === "ano-novo" ? f(trecho("feliz").de) : null;
   const datas = vid === "recesso" ? trecho("datas").de : 0;
+  const volta = vid === "recesso" ? f(trecho("volta").de + 2.25) : 0; // "lá para o dia 15"
 
   return (
     <AbsoluteFill style={{ backgroundColor: MARCA.escuro }}>
@@ -235,8 +318,8 @@ export const Edicao1222: React.FC<{ vid: string }> = ({ vid }) => {
       />
       <Acabamento />
       {/* sombra no alto dos closes de lanche: a legenda fica em cima dos rótulos claros */}
-      {edl.trechos.flatMap((t) => t.imagens).filter((im) => CLOSES.includes(im.fonte)).map((im) => (
-        <Sequence key={im.de} name="Sombra da legenda" from={f(im.de)} durationInFrames={f(im.ate) - f(im.de)}>
+      {edl.trechos.flatMap((t) => t.imagens).filter((im) => doClipe(im).some((c) => CLOSES.includes(c))).map((im) => (
+        <Sequence key={im.de} name="Sombra da legenda" from={Math.ceil(im.de * FPS_1222)} durationInFrames={Math.ceil(im.ate * FPS_1222) - Math.ceil(im.de * FPS_1222)}>
           <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(14,10,5,0.86) 0%, rgba(14,10,5,0.7) 22%, rgba(14,10,5,0) 42%)" }} />
         </Sequence>
       ))}
@@ -262,21 +345,22 @@ export const Edicao1222: React.FC<{ vid: string }> = ({ vid }) => {
       {/* recesso: a data aparece quando ele fala */}
       {vid === "recesso" && (
         <>
-          <Sequence name="Datas 29 e 30" from={f(datas + 1.15)} durationInFrames={f(4.6)}>
-            <div style={{ position: "absolute", left: 0, right: 0, top: 1100, display: "flex", justifyContent: "center", gap: 28 }}>
-              <Folha topo="terça" dia="29" pe="aberto até" em={0} duracao={f(4.6)} />
-              <Folha topo="quarta" dia="30" pe="recesso" em={f(1.35)} duracao={f(4.6)} />
-            </div>
+          <Sequence name="Contagem do recesso" from={f(datas + 1.15)} durationInFrames={f(7.25)}>
+            <Contagem duracao={f(7.25)} />
           </Sequence>
           <SomDaCasa nome="dia 29" em={f(datas + 1.15)} som="estouro" volume={0.3} />
-          <SomDaCasa nome="dia 30" em={f(datas + 2.5)} som="estouro" volume={0.3} />
-          <Sequence name="Volta" from={f(datas + 17.7)} durationInFrames={f(trecho("datas").ate) - f(datas + 17.7)}>
+          <SomDaCasa nome="dia 30" em={f(datas + 1.15) + VIRA_30} som="estouro" volume={0.3} />
+          {VIRADAS.slice(1, -1).map((v) => (
+            <SomDaCasa key={v} nome="vira a folha" em={f(datas + 1.15) + v} som="toque" volume={0.13} />
+          ))}
+          <SomDaCasa nome="pousa no 15" em={f(datas + 1.15) + POUSO} som="brilho" volume={0.16} />
+          <Sequence name="Volta" from={volta} durationInFrames={f(trecho("volta").ate) - volta}>
             <div style={{ position: "absolute", left: 0, right: 0, top: 1100, display: "flex", justifyContent: "center", gap: 28 }}>
               <Folha topo="janeiro" dia="15" pe="a gente volta" em={0} duracao={f(4.66)} />
               <Folha topo="janeiro" dia="20" pe="até" em={f(3.2)} duracao={f(4.66)} />
             </div>
           </Sequence>
-          <SomDaCasa nome="dia 15" em={f(datas + 17.7)} som="estouro" volume={0.3} />
+          <SomDaCasa nome="dia 15" em={volta} som="estouro" volume={0.3} />
         </>
       )}
 
@@ -302,7 +386,7 @@ export const Edicao1222: React.FC<{ vid: string }> = ({ vid }) => {
       </Sequence>
       <SomDaCasa nome="Feliz Natal brilha" em={f(fecho.de) + 10} som="brilho" volume={0.22} />
 
-      <Legendas arquivo={`legendas/1222-${vid}.json`} zonas={zonas} som={vid === "natal" ? "suave" : "casa"} />
+      <Legendas arquivo={`legendas/1222-${vid}.json`} zonas={zonas} som={vid === "recesso" ? "casa" : "suave"} />
     </AbsoluteFill>
   );
 };

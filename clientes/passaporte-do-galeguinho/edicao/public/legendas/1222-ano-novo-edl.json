@@ -10,21 +10,45 @@
    "imagens": [
     {
      "de": 0.0,
-     "ate": 10.7,
+     "ate": 2.3,
      "fonte": "IMG_3495",
      "ini": 0.36
     },
     {
-     "de": 10.7,
-     "ate": 12.3,
-     "fonte": "IMG_1332",
-     "ini": 28.2
+     "de": 2.3,
+     "ate": 3.3,
+     "fonte": "IMG_2793",
+     "ini": 1.6
     },
     {
-     "de": 12.3,
+     "de": 3.3,
+     "ate": 4.18,
+     "fonte": "cozinha-maos",
+     "ini": 40.0
+    },
+    {
+     "de": 4.18,
+     "ate": 5.8,
+     "fonte": "favorito",
+     "ini": 18.7
+    },
+    {
+     "de": 5.8,
+     "ate": 10.0,
+     "fonte": "IMG_3495",
+     "ini": 6.16
+    },
+    {
+     "de": 10.0,
+     "ate": 12.38,
+     "fonte": "montagem-a",
+     "ini": 19.0
+    },
+    {
+     "de": 12.38,
      "ate": 14.5,
-     "fonte": "IMG_2201",
-     "ini": 7.5
+     "fonte": "corre-comer",
+     "ini": 104.4
     }
    ],
    "som": [
@@ -60,21 +84,27 @@
    "imagens": [
     {
      "de": 20.42,
-     "ate": 22.62,
-     "fonte": "IMG_3482",
-     "ini": 2.8
+     "ate": 22.72,
+     "fonte": "cozinha-maos",
+     "ini": 1.15
     },
     {
-     "de": 22.62,
-     "ate": 26.32,
+     "de": 22.72,
+     "ate": 24.62,
      "fonte": "IMG_3495",
-     "ini": 115.36
+     "ini": 115.46
     },
     {
-     "de": 26.32,
+     "de": 24.62,
+     "ate": 26.82,
+     "fonte": "defendendo",
+     "ini": 5.4
+    },
+    {
+     "de": 26.82,
      "ate": 28.56,
-     "fonte": "IMG_3482",
-     "ini": 12.2
+     "fonte": "IMG_2796",
+     "ini": 2.0
     }
    ],
    "som": [
@@ -91,9 +121,21 @@
    "imagens": [
     {
      "de": 28.56,
-     "ate": 33.4,
+     "ate": 29.46,
      "fonte": "IMG_3495",
      "ini": 70.68
+    },
+    {
+     "de": 29.46,
+     "ate": 31.66,
+     "fonte": "IMG_2795",
+     "ini": 3.4
+    },
+    {
+     "de": 31.66,
+     "ate": 33.4,
+     "fonte": "IMG_3495",
+     "ini": 73.78
     }
    ],
    "som": [
@@ -110,9 +152,33 @@
    "imagens": [
     {
      "de": 33.4,
-     "ate": 52.5,
+     "ate": 36.4,
      "fonte": "IMG_3495",
      "ini": 130.24
+    },
+    {
+     "de": 36.4,
+     "ate": 39.76,
+     "fonte": "IMG_2790",
+     "ini": 5.5
+    },
+    {
+     "de": 39.76,
+     "ate": 47.16,
+     "fonte": "IMG_3495",
+     "ini": 136.6
+    },
+    {
+     "de": 47.16,
+     "ate": 48.92,
+     "fonte": "IMG_2799",
+     "ini": 15.6
+    },
+    {
+     "de": 48.92,
+     "ate": 52.5,
+     "fonte": "IMG_3495",
+     "ini": 145.76
     }
    ],
    "som": [

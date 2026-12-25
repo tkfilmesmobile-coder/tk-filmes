@@ -6,8 +6,18 @@ Cortes e o que ficou de fora: `trechos.py`. Medição de cada ponto: `pontos.py`
 ## Vídeos (composição `Fim2026-<vid>`, `src/Edicao1222.tsx`)
 1. `natal` · 1 min 22 s · gratidão ao cliente e à equipe, "Feliz Natal". Trilha própria: "Noite Feliz" (domínio público) em
    caixinha de música (`scripts/gerar-trilha-natal.py`), sem pancada nas headlines (`som="suave"` em `Legendas.tsx`).
-2. `recesso` · 41 s · calendário na tela quando ele diz a data e quadro final com as três datas.
+2. `recesso` · 38 s (v2) · calendário na tela quando ele diz a data e quadro final com as três datas.
 3. `ano-novo` · 56 s · tirado de 2 min 30 s de fala.
+
+## v2 (pedido da Talyta, 2026-12-25)
+- `recesso`: saiu "com novidade, tá? Aguarda."; no "dia 30" entra a contagem (folhinha vira de 29/12 a 15/01, trilha de dias até 20/01).
+- Imagens de apoio de todo o Drive do cliente, não só da última gravação. Levantamento: `banco.py` (folha de quadros) e `janela.py`
+  (trecho de perto). Cópias em `bruto/banco/`: IMG_2790 a 2800 ("Pasta sem nome", em HDR, convertidos por `hlg.py`) e vídeos prontos de
+  maio a setembro, só nos trechos sem texto gravado por cima.
+- `ano-novo`: trilha própria de piano e cordas (`scripts/gerar-trilha-emocao.py`), que cresce no "Feliz 2027"; headlines sem pancada.
+
+- Antes de entregar, rodar `trocas.py <vid> <mp4> <saida.jpg>`: mostra 3 quadros antes e depois de cada troca de imagem. Pegou legenda
+  sobrando na testa (39 s) e um quadro de outra cena piscando (20 s).
 
 ## Leituras a confirmar no ouvido
 - `natal`: "um Natal **próximo**" (os dois modelos ouvem assim nas 4 vezes; pode ser "próspero" mal articulado);
