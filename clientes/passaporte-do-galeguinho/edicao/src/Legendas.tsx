@@ -178,7 +178,7 @@ const Headline: React.FC<{
         // fazia "parceria" virar "bateria" na retranscrição (regra 16: nada de efeito no fim da frase).
         null
       ) : som === "suave" ? (
-        <SomDaCasa nome="headline brilha" em={bate} som="brilho" volume={0.1} />
+        <SomDaCasa nome="headline brilha" em={bate} som="brilho" volume={0.055} />
       ) : (
         <>
           <SomDaCasa nome="headline sobe" em={bate - 9} som="subida" volume={0.34} />

@@ -19,6 +19,10 @@ Cortes e o que ficou de fora: `trechos.py`. Medição de cada ponto: `pontos.py`
 - Antes de entregar, rodar `trocas.py <vid> <mp4> <saida.jpg>`: mostra 3 quadros antes e depois de cada troca de imagem. Pegou legenda
   sobrando na testa (39 s) e um quadro de outra cena piscando (20 s).
 
+- v3 do `ano-novo`: trilha mais baixa sob a fala (a Talyta achou que atrapalhava a voz). Medida que passou: voz cerca de 15 dB acima da
+  trilha em todos os trechos. Só o som mudou: renderizar com `--codec=wav` e juntar com a imagem já pronta leva cerca de 2 min.
+- O alerta da curadoria em "momento" (13,7 s) é o limitador segurando a voz, não efeito sonoro.
+
 ## Leituras a confirmar no ouvido
 - `natal`: "um Natal **próximo**" (os dois modelos ouvem assim nas 4 vezes; pode ser "próspero" mal articulado);
   "você que nos **dará** a oportunidade" (o large sempre, o medium às vezes ouve "dá").

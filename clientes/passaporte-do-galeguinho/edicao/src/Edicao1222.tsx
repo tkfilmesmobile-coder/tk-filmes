@@ -68,10 +68,10 @@ const ZONAS: Record<string, Omit<ZonaDeLegenda, "de" | "ate">> = {
 };
 
 // recesso: trilha de batida forte da casa, nas doses da diária de 24/11
-const TRILHA: Record<string, { cheia: string; voz: string; alto: number; baixo: number }> = {
+const TRILHA: Record<string, { cheia: string; voz: string; alto: number; baixo: number; votos?: number }> = {
   natal: { cheia: "trilha-natal", voz: "trilha-natal-voz", alto: 0.5, baixo: 0.13 },
   // Talyta, 2026-12-25: "uma música mais emocionante". Piano e cordas que crescem no "Feliz 2027" (scripts/gerar-trilha-emocao.py)
-  "ano-novo": { cheia: "trilha-emocao", voz: "trilha-emocao-voz", alto: 0.55, baixo: 0.25 },
+  "ano-novo": { cheia: "trilha-emocao", voz: "trilha-emocao-voz", alto: 0.35, baixo: 0.15, votos: 0.095 }, // v3: "abaixe um pouco mais"; nos votos a trilha cresce sozinha, então desce mais
 };
 const DA_CASA = { cheia: "trilha-impacto", voz: "trilha-impacto-voz", alto: 0.36, baixo: 0.055 };
 const RAMPA = 0.4;
@@ -302,6 +302,8 @@ export const Edicao1222: React.FC<{ vid: string }> = ({ vid }) => {
   const fecho = trecho("fecho");
   const durFecho = durationInFrames - f(fecho.de);
   const trilha = TRILHA[vid] ?? DA_CASA;
+  const sobAFala = (t: number) =>
+    trilha.votos ? interpolate(t, [trecho("feliz").de - 0.3, trecho("feliz").de + 0.5], [trilha.baixo, trilha.votos], TRAVA) : trilha.baixo;
   // "Passaporte Galeguinho" na fala: entra o selo da casa
   const selo = vid === "natal" ? f(trecho("gratidao").de + 9.3) : vid === "ano-novo" ? f(8.15) : null;
   const luzesEm = vid === "natal" ? f(trecho("feliz").de + 10.4) : vid === "ano-novo" ? f(trecho("feliz").de) : null;
@@ -324,7 +326,7 @@ export const Edicao1222: React.FC<{ vid: string }> = ({ vid }) => {
         </Sequence>
       ))}
       <Audio name="Trilha (respiros)" src={staticFile(`audio/${trilha.cheia}.wav`)} volume={(fr) => trilha.alto * (1 - pesoDaFala(fr / fps)) * bordas(fr / fps)} />
-      <Audio name="Trilha (sob a fala)" src={staticFile(`audio/${trilha.voz}.wav`)} volume={(fr) => trilha.baixo * pesoDaFala(fr / fps) * bordas(fr / fps)} />
+      <Audio name="Trilha (sob a fala)" src={staticFile(`audio/${trilha.voz}.wav`)} volume={(fr) => sobAFala(fr / fps) * pesoDaFala(fr / fps) * bordas(fr / fps)} />
 
       {vid === "natal" && (
         <Sequence name="Luzes da abertura" durationInFrames={f(trecho("abre").ate)}>
