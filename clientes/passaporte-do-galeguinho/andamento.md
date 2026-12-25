@@ -80,7 +80,7 @@
 - Natal (1 min 22 s) aprovado pela Talyta e publicado em 2026-12-25 às 11h31: https://www.instagram.com/reel/DhX_82du1Jy/ (+ 3 stories).
 - Aprovados pela Talyta em 2026-12-25: recesso agendado pra 26/12 às 18h (`sp_6ZBFWX9LuL8ftdHnQzRi`) e Ano Novo pra 31/12 às 18h (`sp_oFJu0hzI5AnWNENR0qH3`).
   Finais: recesso `edicao/out/2026-12-25-recesso-galeguinho-v2.mp4`, Ano Novo `...-ano-novo-galeguinho-v3.mp4` (música mais baixa).
-  Seis stories prontos em `posts/2026-12/` (3 de cada), esperando o ok dela pra agendar.
+  Seis stories prontos em `posts/2026-12/` (3 de cada), aprovados e agendados: recesso em 26/12 e Ano Novo em 31/12, sempre 18h10, 18h12 e 18h14 (ids nos logs de publicação da pasta).
 - Os 14 brutos chegaram na pasta `MERCADO` do Drive (outro cliente): mover pra `BRUTO` do Galeguinho com o ok dela.
 - Recesso da casa: aberto até 29/12/2026, fechado a partir de 30/12, volta entre 15 e 20/01/2027 (dia certo a confirmar).
 
