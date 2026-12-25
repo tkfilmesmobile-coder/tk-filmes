@@ -1,0 +1,140 @@
+{
+ "total": 56.3,
+ "fps": 30,
+ "trechos": [
+  {
+   "id": "abre",
+   "de": 0.0,
+   "ate": 14.5,
+   "txt": "E aí, galera, e mais um ano se passou, né? Passou, acho que tão rápido que não deu nem tempo da gente perceber os detalhes direito, mas aqui no Passaporte Galeguinho a gente curtiu cada detalhe, a gente viveu cada momento.",
+   "imagens": [
+    {
+     "de": 0.0,
+     "ate": 10.7,
+     "fonte": "IMG_3495",
+     "ini": 0.36
+    },
+    {
+     "de": 10.7,
+     "ate": 12.3,
+     "fonte": "IMG_1332",
+     "ini": 28.2
+    },
+    {
+     "de": 12.3,
+     "ate": 14.5,
+     "fonte": "IMG_2201",
+     "ini": 7.5
+    }
+   ],
+   "som": [
+    "IMG_3495",
+    0.36,
+    14.86
+   ]
+  },
+  {
+   "id": "desafio",
+   "de": 14.5,
+   "ate": 20.42,
+   "txt": "Então foi um ano de bastante desafio. Pra mim, graças a Deus, venci os desafios.",
+   "imagens": [
+    {
+     "de": 14.5,
+     "ate": 20.42,
+     "fonte": "IMG_3495",
+     "ini": 51.68
+    }
+   ],
+   "som": [
+    "IMG_3495",
+    51.68,
+    57.6
+   ]
+  },
+  {
+   "id": "forca",
+   "de": 20.42,
+   "ate": 28.56,
+   "txt": "As dificuldades, elas vêm não para nos prejudicar, mas sim para nos fortalecer, nos deixar mais experientes.",
+   "imagens": [
+    {
+     "de": 20.42,
+     "ate": 22.62,
+     "fonte": "IMG_3482",
+     "ini": 2.8
+    },
+    {
+     "de": 22.62,
+     "ate": 26.32,
+     "fonte": "IMG_3495",
+     "ini": 115.36
+    },
+    {
+     "de": 26.32,
+     "ate": 28.56,
+     "fonte": "IMG_3482",
+     "ini": 12.2
+    }
+   ],
+   "som": [
+    "IMG_3495",
+    113.16,
+    121.3
+   ]
+  },
+  {
+   "id": "cidade",
+   "de": 28.56,
+   "ate": 33.4,
+   "txt": "Eu sou natural São José da Laje, então eu sempre vou torcer pelo melhor da minha cidade.",
+   "imagens": [
+    {
+     "de": 28.56,
+     "ate": 33.4,
+     "fonte": "IMG_3495",
+     "ini": 70.68
+    }
+   ],
+   "som": [
+    "IMG_3495",
+    70.68,
+    75.52
+   ]
+  },
+  {
+   "id": "feliz",
+   "de": 33.4,
+   "ate": 52.5,
+   "txt": "Feliz 2027, um 2027 cheio de paz, cheio de alegria, cheio de realizações e muita saúde pra você, que o Papai do Céu abençoe cada família, que ele entre no seu lar, que ele cuide da sua casa, cuide da sua empresa. Enfim, cara, que Deus abençoe cada um de vocês.",
+   "imagens": [
+    {
+     "de": 33.4,
+     "ate": 52.5,
+     "fonte": "IMG_3495",
+     "ini": 130.24
+    }
+   ],
+   "som": [
+    "IMG_3495",
+    130.24,
+    149.34
+   ]
+  },
+  {
+   "id": "fecho",
+   "de": 52.5,
+   "ate": 56.3,
+   "txt": "",
+   "imagens": [
+    {
+     "de": 52.5,
+     "ate": 56.3,
+     "fonte": "IMG_3482",
+     "ini": 14.2
+    }
+   ],
+   "som": null
+  }
+ ]
+}

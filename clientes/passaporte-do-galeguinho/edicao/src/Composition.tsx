@@ -19,6 +19,7 @@ import { DURACAO_6498, Edicao6498, FPS_6498 } from "./Edicao6498";
 import { DURACAO_1105, Edicao1105, FPS_1105 } from "./Edicao1105";
 import { DURACAO_OUTDOOR, FPS_OUTDOOR, Outdoor } from "./Outdoor";
 import { DURACAO_MINUTO, OutdoorMinuto } from "./OutdoorMinuto";
+import { EDLS_1222, Edicao1222, FPS_1222, duracao1222 } from "./Edicao1222";
 import { EDLS_1130, Edicao1130, FPS_1130, duracao1130 } from "./Edicao1130";
 
 const FPS = 30;
@@ -196,6 +197,19 @@ export const MyComposition = () => {
         height={1920}
         defaultProps={{ video: "midia/1105.mp4", legendas: "legendas/1105.json" }}
       />
+      {/* Gravação de 2026-12-22: Natal, recesso e Ano Novo (scripts/1222/trechos.py) */}
+      {Object.keys(EDLS_1222).map((vid) => (
+        <Composition
+          key={vid}
+          id={`Fim2026-${vid}`}
+          component={Edicao1222}
+          durationInFrames={duracao1222(vid)}
+          fps={FPS_1222}
+          width={1080}
+          height={1920}
+          defaultProps={{ vid }}
+        />
+      ))}
       {/* Diária de 2026-11-24 (6 vídeos do mesmo material, scripts/1130/trechos.py) */}
       {Object.keys(EDLS_1130).map((vid) => (
         <Composition

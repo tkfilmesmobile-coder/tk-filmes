@@ -135,13 +135,17 @@ const linhasDoTitulo = (palavras: string[], maxPorLinha: number) => {
   return linhas;
 };
 
+// "casa": subida, impacto e brilho. "suave" (mensagem de Natal, 2026-12-25): só um brilho baixinho.
+export type SomDaHeadline = "casa" | "suave";
+
 // Headline: o par dos posts (manuscrito + Anton dourado). O apoio entra primeiro, em manuscrito;
 // o título bate quando a palavra é dita, com subida de ar, impacto grave e um fio dourado embaixo.
 const Headline: React.FC<{
   bloco: Bloco;
   duracao: number;
   zona: Omit<ZonaDeLegenda, "de" | "ate">;
-}> = ({ bloco, duracao, zona }) => {
+  som: SomDaHeadline;
+}> = ({ bloco, duracao, zona, som }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
 
@@ -173,6 +177,8 @@ const Headline: React.FC<{
         // 2026-11-06: headline que fecha frase entra em silêncio. Até um ar baixinho na pausa antes da palavra
         // fazia "parceria" virar "bateria" na retranscrição (regra 16: nada de efeito no fim da frase).
         null
+      ) : som === "suave" ? (
+        <SomDaCasa nome="headline brilha" em={bate} som="brilho" volume={0.1} />
       ) : (
         <>
           <SomDaCasa nome="headline sobe" em={bate - 9} som="subida" volume={0.34} />
@@ -265,7 +271,8 @@ const Headline: React.FC<{
 export const Legendas: React.FC<{
   arquivo: string;
   zonas?: ZonaDeLegenda[];
-}> = ({ arquivo, zonas = [] }) => {
+  som?: SomDaHeadline;
+}> = ({ arquivo, zonas = [], som = "casa" }) => {
   const { fps, durationInFrames } = useVideoConfig();
   const [legendas, setLegendas] = useState<Legenda[] | null>(null);
   const { delayRender, continueRender, cancelRender } = useDelayRender();
@@ -340,7 +347,7 @@ export const Legendas: React.FC<{
             durationInFrames={fim - inicio}
           >
             {bloco.enfase ? (
-              <Headline bloco={bloco} duracao={fim - inicio} zona={zona} />
+              <Headline bloco={bloco} duracao={fim - inicio} zona={zona} som={som} />
             ) : (
               <BlocoDeLegenda bloco={bloco} duracao={fim - inicio} zona={zona} />
             )}

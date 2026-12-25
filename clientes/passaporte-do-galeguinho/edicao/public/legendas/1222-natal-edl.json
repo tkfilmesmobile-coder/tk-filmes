@@ -1,0 +1,145 @@
+{
+ "total": 81.78,
+ "fps": 30,
+ "trechos": [
+  {
+   "id": "abre",
+   "de": 0.0,
+   "ate": 3.66,
+   "txt": "Mais um Natal chegou, mais um ano está sendo finalizado.",
+   "imagens": [
+    {
+     "de": 0.0,
+     "ate": 3.66,
+     "fonte": "IMG_3486",
+     "ini": 2.52
+    }
+   ],
+   "som": [
+    "IMG_3486",
+    2.52,
+    6.18
+   ]
+  },
+  {
+   "id": "gratidao",
+   "de": 3.66,
+   "ate": 33.1,
+   "txt": "É uma data de muito significado e dentro deles existe um, que é a gratidão. E eu, como proprietário do Passaporte Galeguinho, dentro de mim existe muita gratidão a você, você que confia no nosso trabalho, você que nos dará a oportunidade de entregar cada produto, de a gente poder trabalhar em cima de cada produto e levar para a sua casa, de poder receber vocês aqui.",
+   "imagens": [
+    {
+     "de": 3.66,
+     "ate": 23.5,
+     "fonte": "IMG_3489",
+     "ini": 1.66
+    },
+    {
+     "de": 23.5,
+     "ate": 26.4,
+     "fonte": "IMG_2181",
+     "ini": 10.0
+    },
+    {
+     "de": 26.4,
+     "ate": 29.8,
+     "fonte": "IMG_2180",
+     "ini": 4.6
+    },
+    {
+     "de": 29.8,
+     "ate": 33.1,
+     "fonte": "IMG_3489",
+     "ini": 27.8
+    }
+   ],
+   "som": [
+    "IMG_3489",
+    1.66,
+    31.1
+   ]
+  },
+  {
+   "id": "equipe",
+   "de": 33.1,
+   "ate": 57.48,
+   "txt": "Mas para o nosso produto chegar até a sua casa, primeiro passa por cada colaborador aqui. Cada colaborador deixa a sua família em casa para vir aqui prestar um ótimo serviço, para levar um bom produto até a sua família também. Então, jamais eu poderia deixar de ser grato por cada pessoa que forma a nossa equipe para levar o melhor para vocês.",
+   "imagens": [
+    {
+     "de": 33.1,
+     "ate": 36.8,
+     "fonte": "IMG_3490",
+     "ini": 8.46
+    },
+    {
+     "de": 36.8,
+     "ate": 40.4,
+     "fonte": "IMG_3482",
+     "ini": 8.2
+    },
+    {
+     "de": 40.4,
+     "ate": 44.3,
+     "fonte": "IMG_3490",
+     "ini": 15.76
+    },
+    {
+     "de": 44.3,
+     "ate": 48.2,
+     "fonte": "IMG_3482",
+     "ini": 19.6
+    },
+    {
+     "de": 48.2,
+     "ate": 53.0,
+     "fonte": "IMG_3490",
+     "ini": 23.56
+    },
+    {
+     "de": 53.0,
+     "ate": 57.48,
+     "fonte": "IMG_3482",
+     "ini": 27.0
+    }
+   ],
+   "som": [
+    "IMG_3490",
+    8.46,
+    32.84
+   ]
+  },
+  {
+   "id": "feliz",
+   "de": 57.48,
+   "ate": 78.28,
+   "txt": "E da família do Passaporte do Galeguinho, para a sua família, o nosso muito obrigado por você ter confiado todo esse ano nos nossos trabalhos. Então, um Feliz Natal para você, seja um Natal abençoado, um Natal próximo, um Natal com muita saúde, para que você possa estar bem com a sua família.",
+   "imagens": [
+    {
+     "de": 57.48,
+     "ate": 78.28,
+     "fonte": "IMG_3492",
+     "ini": 0.4
+    }
+   ],
+   "som": [
+    "IMG_3492",
+    0.4,
+    21.2
+   ]
+  },
+  {
+   "id": "fecho",
+   "de": 78.28,
+   "ate": 81.78,
+   "txt": "",
+   "imagens": [
+    {
+     "de": 78.28,
+     "ate": 81.78,
+     "fonte": "IMG_3482",
+     "ini": 23.5
+    }
+   ],
+   "som": null
+  }
+ ]
+}

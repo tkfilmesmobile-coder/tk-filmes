@@ -1,0 +1,71 @@
+{
+ "total": 40.59,
+ "fps": 30,
+ "trechos": [
+  {
+   "id": "abre",
+   "de": 0.0,
+   "ate": 13.24,
+   "txt": "Fala galera, beleza? Tudo bem com vocês? Olha, eu tô passando aqui pra deixar a programação agora do nosso final de ano, tá? Como que vai ser, pra você não vir aqui pra nossa lanchonete, principalmente você que é de outras cidades, pra não vir dar viagem perdida.",
+   "imagens": [
+    {
+     "de": 0.0,
+     "ate": 11.34,
+     "fonte": "IMG_3481",
+     "ini": 0.5
+    },
+    {
+     "de": 11.34,
+     "ate": 13.24,
+     "fonte": "IMG_2186",
+     "ini": 0.0
+    }
+   ],
+   "som": [
+    "IMG_3481",
+    0.5,
+    13.74
+   ]
+  },
+  {
+   "id": "datas",
+   "de": 13.24,
+   "ate": 35.59,
+   "txt": "A gente só vai trabalhar até o dia 29. Dia 30 a gente encerra as atividades, né? Já vou ficar com saudade de vocês, mas enfim, a gente tem que parar pra descansar. Repor as energias, voltar com muito gás, com novidade, tá? Aguarda. E acho que a gente volta, pessoal, lá para o dia 15, entre dia 15 e dia 20 de janeiro, tá?",
+   "imagens": [
+    {
+     "de": 13.24,
+     "ate": 14.19,
+     "fonte": "IMG_2186",
+     "ini": 1.9
+    },
+    {
+     "de": 14.19,
+     "ate": 35.59,
+     "fonte": "IMG_3481",
+     "ini": 41.2
+    }
+   ],
+   "som": [
+    "IMG_3481",
+    40.25,
+    62.6
+   ]
+  },
+  {
+   "id": "fecho",
+   "de": 35.59,
+   "ate": 40.59,
+   "txt": "",
+   "imagens": [
+    {
+     "de": 35.59,
+     "ate": 40.59,
+     "fonte": "IMG_2180",
+     "ini": 8.0
+    }
+   ],
+   "som": null
+  }
+ ]
+}

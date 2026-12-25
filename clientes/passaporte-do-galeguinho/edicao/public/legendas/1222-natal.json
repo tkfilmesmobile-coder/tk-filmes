@@ -1,0 +1,1488 @@
+[
+ {
+  "text": " mais",
+  "startMs": 0,
+  "endMs": 220,
+  "timestampMs": 110,
+  "confidence": null,
+  "enfase": true,
+  "apoio": true
+ },
+ {
+  "text": " um",
+  "startMs": 220,
+  "endMs": 420,
+  "timestampMs": 320,
+  "confidence": null,
+  "enfase": true,
+  "apoio": true
+ },
+ {
+  "text": " natal",
+  "startMs": 420,
+  "endMs": 840,
+  "timestampMs": 630,
+  "confidence": null,
+  "enfase": true
+ },
+ {
+  "text": " chegou",
+  "startMs": 840,
+  "endMs": 1060,
+  "timestampMs": 950,
+  "confidence": null,
+  "enfase": true,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " mais",
+  "startMs": 1240,
+  "endMs": 1480,
+  "timestampMs": 1360,
+  "confidence": null
+ },
+ {
+  "text": " um",
+  "startMs": 1480,
+  "endMs": 1820,
+  "timestampMs": 1650,
+  "confidence": null
+ },
+ {
+  "text": " ano",
+  "startMs": 1820,
+  "endMs": 2020,
+  "timestampMs": 1920,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " está",
+  "startMs": 2020,
+  "endMs": 2220,
+  "timestampMs": 2120,
+  "confidence": null
+ },
+ {
+  "text": " sendo",
+  "startMs": 2220,
+  "endMs": 2520,
+  "timestampMs": 2370,
+  "confidence": null
+ },
+ {
+  "text": " finalizado",
+  "startMs": 2520,
+  "endMs": 3140,
+  "timestampMs": 2830,
+  "confidence": null,
+  "fimDeFrase": true,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " é",
+  "startMs": 3660,
+  "endMs": 3780,
+  "timestampMs": 3720,
+  "confidence": null
+ },
+ {
+  "text": " uma",
+  "startMs": 3780,
+  "endMs": 4060,
+  "timestampMs": 3920,
+  "confidence": null
+ },
+ {
+  "text": " data",
+  "startMs": 4060,
+  "endMs": 4380,
+  "timestampMs": 4220,
+  "confidence": null
+ },
+ {
+  "text": " de",
+  "startMs": 4380,
+  "endMs": 4680,
+  "timestampMs": 4530,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " muito",
+  "startMs": 4680,
+  "endMs": 5020,
+  "timestampMs": 4850,
+  "confidence": null
+ },
+ {
+  "text": " significado",
+  "startMs": 5020,
+  "endMs": 6120,
+  "timestampMs": 5570,
+  "confidence": null
+ },
+ {
+  "text": " e",
+  "startMs": 6120,
+  "endMs": 6680,
+  "timestampMs": 6400,
+  "confidence": null
+ },
+ {
+  "text": " dentro",
+  "startMs": 6680,
+  "endMs": 6980,
+  "timestampMs": 6830,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " deles",
+  "startMs": 6980,
+  "endMs": 7420,
+  "timestampMs": 7200,
+  "confidence": null
+ },
+ {
+  "text": " existe",
+  "startMs": 7420,
+  "endMs": 8300,
+  "timestampMs": 7860,
+  "confidence": null
+ },
+ {
+  "text": " um",
+  "startMs": 8300,
+  "endMs": 8680,
+  "timestampMs": 8490,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " que",
+  "startMs": 8760,
+  "endMs": 9200,
+  "timestampMs": 8980,
+  "confidence": null,
+  "enfase": true,
+  "apoio": true
+ },
+ {
+  "text": " é",
+  "startMs": 9200,
+  "endMs": 9440,
+  "timestampMs": 9320,
+  "confidence": null,
+  "enfase": true,
+  "apoio": true
+ },
+ {
+  "text": " a",
+  "startMs": 9440,
+  "endMs": 10000,
+  "timestampMs": 9720,
+  "confidence": null,
+  "enfase": true,
+  "apoio": true
+ },
+ {
+  "text": " gratidão",
+  "startMs": 10000,
+  "endMs": 10720,
+  "timestampMs": 10360,
+  "confidence": null,
+  "enfase": true,
+  "fimDeFrase": true,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " e",
+  "startMs": 10780,
+  "endMs": 11300,
+  "timestampMs": 11040,
+  "confidence": null
+ },
+ {
+  "text": " eu",
+  "startMs": 11300,
+  "endMs": 11680,
+  "timestampMs": 11490,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " como",
+  "startMs": 11700,
+  "endMs": 12020,
+  "timestampMs": 11860,
+  "confidence": null
+ },
+ {
+  "text": " proprietário",
+  "startMs": 12020,
+  "endMs": 12720,
+  "timestampMs": 12370,
+  "confidence": null
+ },
+ {
+  "text": " do",
+  "startMs": 12720,
+  "endMs": 12860,
+  "timestampMs": 12790,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " passaporte",
+  "startMs": 12860,
+  "endMs": 13840,
+  "timestampMs": 13350,
+  "confidence": null
+ },
+ {
+  "text": " galeguinho",
+  "startMs": 13840,
+  "endMs": 14280,
+  "timestampMs": 14060,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " dentro",
+  "startMs": 14500,
+  "endMs": 15620,
+  "timestampMs": 15060,
+  "confidence": null
+ },
+ {
+  "text": " de",
+  "startMs": 15620,
+  "endMs": 15920,
+  "timestampMs": 15770,
+  "confidence": null
+ },
+ {
+  "text": " mim",
+  "startMs": 15920,
+  "endMs": 16120,
+  "timestampMs": 16020,
+  "confidence": null
+ },
+ {
+  "text": " existe",
+  "startMs": 16120,
+  "endMs": 16500,
+  "timestampMs": 16310,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " muita",
+  "startMs": 16500,
+  "endMs": 17040,
+  "timestampMs": 16770,
+  "confidence": null,
+  "enfase": true,
+  "apoio": true
+ },
+ {
+  "text": " gratidão",
+  "startMs": 17040,
+  "endMs": 17740,
+  "timestampMs": 17390,
+  "confidence": null,
+  "enfase": true,
+  "apoio": true
+ },
+ {
+  "text": " a",
+  "startMs": 17740,
+  "endMs": 17820,
+  "timestampMs": 17780,
+  "confidence": null,
+  "enfase": true,
+  "apoio": true
+ },
+ {
+  "text": " você",
+  "startMs": 17820,
+  "endMs": 18140,
+  "timestampMs": 17980,
+  "confidence": null,
+  "enfase": true,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " você",
+  "startMs": 18300,
+  "endMs": 18680,
+  "timestampMs": 18490,
+  "confidence": null
+ },
+ {
+  "text": " que",
+  "startMs": 18680,
+  "endMs": 18900,
+  "timestampMs": 18790,
+  "confidence": null
+ },
+ {
+  "text": " confia",
+  "startMs": 18900,
+  "endMs": 19360,
+  "timestampMs": 19130,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " no",
+  "startMs": 19360,
+  "endMs": 19440,
+  "timestampMs": 19400,
+  "confidence": null
+ },
+ {
+  "text": " nosso",
+  "startMs": 19440,
+  "endMs": 19640,
+  "timestampMs": 19540,
+  "confidence": null
+ },
+ {
+  "text": " trabalho",
+  "startMs": 19640,
+  "endMs": 20120,
+  "timestampMs": 19880,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " você",
+  "startMs": 20320,
+  "endMs": 20920,
+  "timestampMs": 20620,
+  "confidence": null
+ },
+ {
+  "text": " que",
+  "startMs": 20920,
+  "endMs": 21200,
+  "timestampMs": 21060,
+  "confidence": null
+ },
+ {
+  "text": " nos",
+  "startMs": 21200,
+  "endMs": 21920,
+  "timestampMs": 21560,
+  "confidence": null
+ },
+ {
+  "text": " dará",
+  "startMs": 21920,
+  "endMs": 22340,
+  "timestampMs": 22130,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " a",
+  "startMs": 22340,
+  "endMs": 22400,
+  "timestampMs": 22370,
+  "confidence": null
+ },
+ {
+  "text": " oportunidade",
+  "startMs": 22400,
+  "endMs": 23280,
+  "timestampMs": 22840,
+  "confidence": null
+ },
+ {
+  "text": " de",
+  "startMs": 23280,
+  "endMs": 23580,
+  "timestampMs": 23430,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " entregar",
+  "startMs": 23580,
+  "endMs": 24160,
+  "timestampMs": 23870,
+  "confidence": null
+ },
+ {
+  "text": " cada",
+  "startMs": 24160,
+  "endMs": 25300,
+  "timestampMs": 24730,
+  "confidence": null
+ },
+ {
+  "text": " produto",
+  "startMs": 25300,
+  "endMs": 25880,
+  "timestampMs": 25590,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " de",
+  "startMs": 26220,
+  "endMs": 26580,
+  "timestampMs": 26400,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 26580,
+  "endMs": 26740,
+  "timestampMs": 26660,
+  "confidence": null
+ },
+ {
+  "text": " gente",
+  "startMs": 26740,
+  "endMs": 27000,
+  "timestampMs": 26870,
+  "confidence": null
+ },
+ {
+  "text": " poder",
+  "startMs": 27000,
+  "endMs": 27200,
+  "timestampMs": 27100,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " trabalhar",
+  "startMs": 27200,
+  "endMs": 27700,
+  "timestampMs": 27450,
+  "confidence": null
+ },
+ {
+  "text": " em",
+  "startMs": 27700,
+  "endMs": 28000,
+  "timestampMs": 27850,
+  "confidence": null
+ },
+ {
+  "text": " cima",
+  "startMs": 28000,
+  "endMs": 28200,
+  "timestampMs": 28100,
+  "confidence": null
+ },
+ {
+  "text": " de",
+  "startMs": 28200,
+  "endMs": 28360,
+  "timestampMs": 28280,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " cada",
+  "startMs": 28360,
+  "endMs": 28540,
+  "timestampMs": 28450,
+  "confidence": null
+ },
+ {
+  "text": " produto",
+  "startMs": 28540,
+  "endMs": 29040,
+  "timestampMs": 28790,
+  "confidence": null
+ },
+ {
+  "text": " e",
+  "startMs": 29040,
+  "endMs": 29500,
+  "timestampMs": 29270,
+  "confidence": null
+ },
+ {
+  "text": " levar",
+  "startMs": 29500,
+  "endMs": 29900,
+  "timestampMs": 29700,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " para",
+  "startMs": 29900,
+  "endMs": 30180,
+  "timestampMs": 30040,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 30180,
+  "endMs": 30260,
+  "timestampMs": 30220,
+  "confidence": null
+ },
+ {
+  "text": " sua",
+  "startMs": 30260,
+  "endMs": 30420,
+  "timestampMs": 30340,
+  "confidence": null
+ },
+ {
+  "text": " casa",
+  "startMs": 30420,
+  "endMs": 30800,
+  "timestampMs": 30610,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " de",
+  "startMs": 30860,
+  "endMs": 30960,
+  "timestampMs": 30910,
+  "confidence": null,
+  "enfase": true,
+  "apoio": true
+ },
+ {
+  "text": " poder",
+  "startMs": 30960,
+  "endMs": 31240,
+  "timestampMs": 31100,
+  "confidence": null,
+  "enfase": true,
+  "apoio": true
+ },
+ {
+  "text": " receber",
+  "startMs": 31240,
+  "endMs": 31800,
+  "timestampMs": 31520,
+  "confidence": null,
+  "enfase": true,
+  "apoio": true
+ },
+ {
+  "text": " vocês",
+  "startMs": 31800,
+  "endMs": 32220,
+  "timestampMs": 32010,
+  "confidence": null,
+  "enfase": true
+ },
+ {
+  "text": " aqui",
+  "startMs": 32220,
+  "endMs": 32640,
+  "timestampMs": 32430,
+  "confidence": null,
+  "enfase": true,
+  "fimDeFrase": true,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " mas",
+  "startMs": 33100,
+  "endMs": 33360,
+  "timestampMs": 33230,
+  "confidence": null
+ },
+ {
+  "text": " para",
+  "startMs": 33360,
+  "endMs": 33520,
+  "timestampMs": 33440,
+  "confidence": null
+ },
+ {
+  "text": " o",
+  "startMs": 33520,
+  "endMs": 33660,
+  "timestampMs": 33590,
+  "confidence": null
+ },
+ {
+  "text": " nosso",
+  "startMs": 33660,
+  "endMs": 33940,
+  "timestampMs": 33800,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " produto",
+  "startMs": 33940,
+  "endMs": 34580,
+  "timestampMs": 34260,
+  "confidence": null
+ },
+ {
+  "text": " chegar",
+  "startMs": 34580,
+  "endMs": 35060,
+  "timestampMs": 34820,
+  "confidence": null
+ },
+ {
+  "text": " até",
+  "startMs": 35060,
+  "endMs": 35500,
+  "timestampMs": 35280,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " a",
+  "startMs": 35500,
+  "endMs": 35660,
+  "timestampMs": 35580,
+  "confidence": null
+ },
+ {
+  "text": " sua",
+  "startMs": 35660,
+  "endMs": 35880,
+  "timestampMs": 35770,
+  "confidence": null
+ },
+ {
+  "text": " casa",
+  "startMs": 35880,
+  "endMs": 36320,
+  "timestampMs": 36100,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " primeiro",
+  "startMs": 36540,
+  "endMs": 37240,
+  "timestampMs": 36890,
+  "confidence": null,
+  "enfase": true,
+  "apoio": true
+ },
+ {
+  "text": " passa",
+  "startMs": 37240,
+  "endMs": 37640,
+  "timestampMs": 37440,
+  "confidence": null,
+  "enfase": true,
+  "apoio": true
+ },
+ {
+  "text": " por",
+  "startMs": 37640,
+  "endMs": 37960,
+  "timestampMs": 37800,
+  "confidence": null,
+  "enfase": true,
+  "apoio": true
+ },
+ {
+  "text": " cada",
+  "startMs": 37960,
+  "endMs": 38540,
+  "timestampMs": 38250,
+  "confidence": null,
+  "enfase": true,
+  "apoio": true
+ },
+ {
+  "text": " colaborador",
+  "startMs": 38540,
+  "endMs": 39440,
+  "timestampMs": 38990,
+  "confidence": null,
+  "enfase": true
+ },
+ {
+  "text": " aqui",
+  "startMs": 39440,
+  "endMs": 39700,
+  "timestampMs": 39570,
+  "confidence": null,
+  "enfase": true,
+  "fimDeFrase": true,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " cada",
+  "startMs": 40680,
+  "endMs": 41240,
+  "timestampMs": 40960,
+  "confidence": null
+ },
+ {
+  "text": " colaborador",
+  "startMs": 41240,
+  "endMs": 41800,
+  "timestampMs": 41520,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " deixa",
+  "startMs": 41800,
+  "endMs": 42140,
+  "timestampMs": 41970,
+  "confidence": null,
+  "enfase": true,
+  "apoio": true
+ },
+ {
+  "text": " a",
+  "startMs": 42140,
+  "endMs": 42300,
+  "timestampMs": 42220,
+  "confidence": null,
+  "enfase": true,
+  "apoio": true
+ },
+ {
+  "text": " sua",
+  "startMs": 42300,
+  "endMs": 42460,
+  "timestampMs": 42380,
+  "confidence": null,
+  "enfase": true,
+  "apoio": true
+ },
+ {
+  "text": " família",
+  "startMs": 42460,
+  "endMs": 42780,
+  "timestampMs": 42620,
+  "confidence": null,
+  "enfase": true,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " em",
+  "startMs": 42780,
+  "endMs": 42920,
+  "timestampMs": 42850,
+  "confidence": null
+ },
+ {
+  "text": " casa",
+  "startMs": 42920,
+  "endMs": 43120,
+  "timestampMs": 43020,
+  "confidence": null
+ },
+ {
+  "text": " para",
+  "startMs": 43120,
+  "endMs": 43400,
+  "timestampMs": 43260,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " vir",
+  "startMs": 43400,
+  "endMs": 43660,
+  "timestampMs": 43530,
+  "confidence": null
+ },
+ {
+  "text": " aqui",
+  "startMs": 43660,
+  "endMs": 43860,
+  "timestampMs": 43760,
+  "confidence": null
+ },
+ {
+  "text": " prestar",
+  "startMs": 43860,
+  "endMs": 44320,
+  "timestampMs": 44090,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " um",
+  "startMs": 44320,
+  "endMs": 44480,
+  "timestampMs": 44400,
+  "confidence": null
+ },
+ {
+  "text": " ótimo",
+  "startMs": 44480,
+  "endMs": 45100,
+  "timestampMs": 44790,
+  "confidence": null
+ },
+ {
+  "text": " serviço",
+  "startMs": 45100,
+  "endMs": 45560,
+  "timestampMs": 45330,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " para",
+  "startMs": 45560,
+  "endMs": 45680,
+  "timestampMs": 45620,
+  "confidence": null
+ },
+ {
+  "text": " levar",
+  "startMs": 45680,
+  "endMs": 45920,
+  "timestampMs": 45800,
+  "confidence": null
+ },
+ {
+  "text": " um",
+  "startMs": 45920,
+  "endMs": 46140,
+  "timestampMs": 46030,
+  "confidence": null
+ },
+ {
+  "text": " bom",
+  "startMs": 46140,
+  "endMs": 46420,
+  "timestampMs": 46280,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " produto",
+  "startMs": 46420,
+  "endMs": 46800,
+  "timestampMs": 46610,
+  "confidence": null
+ },
+ {
+  "text": " até",
+  "startMs": 46800,
+  "endMs": 47080,
+  "timestampMs": 46940,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 47080,
+  "endMs": 47300,
+  "timestampMs": 47190,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " sua",
+  "startMs": 47300,
+  "endMs": 47540,
+  "timestampMs": 47420,
+  "confidence": null
+ },
+ {
+  "text": " família",
+  "startMs": 47540,
+  "endMs": 48020,
+  "timestampMs": 47780,
+  "confidence": null
+ },
+ {
+  "text": " também",
+  "startMs": 48020,
+  "endMs": 48320,
+  "timestampMs": 48170,
+  "confidence": null,
+  "fimDeFrase": true,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " então,",
+  "startMs": 48580,
+  "endMs": 49100,
+  "timestampMs": 48840,
+  "confidence": null
+ },
+ {
+  "text": " jamais",
+  "startMs": 49140,
+  "endMs": 49880,
+  "timestampMs": 49510,
+  "confidence": null
+ },
+ {
+  "text": " eu",
+  "startMs": 49880,
+  "endMs": 50440,
+  "timestampMs": 50160,
+  "confidence": null
+ },
+ {
+  "text": " poderia",
+  "startMs": 50440,
+  "endMs": 50800,
+  "timestampMs": 50620,
+  "confidence": null
+ },
+ {
+  "text": " deixar",
+  "startMs": 50800,
+  "endMs": 51680,
+  "timestampMs": 51240,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " de",
+  "startMs": 51680,
+  "endMs": 51960,
+  "timestampMs": 51820,
+  "confidence": null
+ },
+ {
+  "text": " ser",
+  "startMs": 51960,
+  "endMs": 52180,
+  "timestampMs": 52070,
+  "confidence": null
+ },
+ {
+  "text": " grato",
+  "startMs": 52180,
+  "endMs": 52680,
+  "timestampMs": 52430,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " por",
+  "startMs": 52680,
+  "endMs": 53100,
+  "timestampMs": 52890,
+  "confidence": null
+ },
+ {
+  "text": " cada",
+  "startMs": 53100,
+  "endMs": 53360,
+  "timestampMs": 53230,
+  "confidence": null
+ },
+ {
+  "text": " pessoa",
+  "startMs": 53360,
+  "endMs": 53840,
+  "timestampMs": 53600,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " que",
+  "startMs": 53840,
+  "endMs": 54120,
+  "timestampMs": 53980,
+  "confidence": null,
+  "enfase": true,
+  "apoio": true
+ },
+ {
+  "text": " forma",
+  "startMs": 54120,
+  "endMs": 54500,
+  "timestampMs": 54310,
+  "confidence": null,
+  "enfase": true,
+  "apoio": true
+ },
+ {
+  "text": " a",
+  "startMs": 54500,
+  "endMs": 54660,
+  "timestampMs": 54580,
+  "confidence": null,
+  "enfase": true,
+  "apoio": true
+ },
+ {
+  "text": " nossa",
+  "startMs": 54660,
+  "endMs": 54880,
+  "timestampMs": 54770,
+  "confidence": null,
+  "enfase": true,
+  "apoio": true
+ },
+ {
+  "text": " equipe",
+  "startMs": 54880,
+  "endMs": 55440,
+  "timestampMs": 55160,
+  "confidence": null,
+  "enfase": true,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " para",
+  "startMs": 55440,
+  "endMs": 55920,
+  "timestampMs": 55680,
+  "confidence": null
+ },
+ {
+  "text": " levar",
+  "startMs": 55920,
+  "endMs": 56260,
+  "timestampMs": 56090,
+  "confidence": null
+ },
+ {
+  "text": " o",
+  "startMs": 56260,
+  "endMs": 56420,
+  "timestampMs": 56340,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " melhor",
+  "startMs": 56420,
+  "endMs": 56700,
+  "timestampMs": 56560,
+  "confidence": null
+ },
+ {
+  "text": " para",
+  "startMs": 56700,
+  "endMs": 56900,
+  "timestampMs": 56800,
+  "confidence": null
+ },
+ {
+  "text": " vocês",
+  "startMs": 56900,
+  "endMs": 57260,
+  "timestampMs": 57080,
+  "confidence": null,
+  "fimDeFrase": true,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " e",
+  "startMs": 57480,
+  "endMs": 57620,
+  "timestampMs": 57550,
+  "confidence": null
+ },
+ {
+  "text": " da",
+  "startMs": 57620,
+  "endMs": 57780,
+  "timestampMs": 57700,
+  "confidence": null
+ },
+ {
+  "text": " família",
+  "startMs": 57780,
+  "endMs": 58240,
+  "timestampMs": 58010,
+  "confidence": null
+ },
+ {
+  "text": " do",
+  "startMs": 58240,
+  "endMs": 58560,
+  "timestampMs": 58400,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " passaporte",
+  "startMs": 58560,
+  "endMs": 59180,
+  "timestampMs": 58870,
+  "confidence": null
+ },
+ {
+  "text": " do",
+  "startMs": 59180,
+  "endMs": 59300,
+  "timestampMs": 59240,
+  "confidence": null
+ },
+ {
+  "text": " galeguinho",
+  "startMs": 59300,
+  "endMs": 59660,
+  "timestampMs": 59480,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " para",
+  "startMs": 59720,
+  "endMs": 59860,
+  "timestampMs": 59790,
+  "confidence": null
+ },
+ {
+  "text": " a",
+  "startMs": 59860,
+  "endMs": 59940,
+  "timestampMs": 59900,
+  "confidence": null
+ },
+ {
+  "text": " sua",
+  "startMs": 59940,
+  "endMs": 60280,
+  "timestampMs": 60110,
+  "confidence": null
+ },
+ {
+  "text": " família",
+  "startMs": 60280,
+  "endMs": 60900,
+  "timestampMs": 60590,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " o",
+  "startMs": 61080,
+  "endMs": 61460,
+  "timestampMs": 61270,
+  "confidence": null,
+  "enfase": true,
+  "apoio": true
+ },
+ {
+  "text": " nosso",
+  "startMs": 61460,
+  "endMs": 61720,
+  "timestampMs": 61590,
+  "confidence": null,
+  "enfase": true,
+  "apoio": true
+ },
+ {
+  "text": " muito",
+  "startMs": 61720,
+  "endMs": 62280,
+  "timestampMs": 62000,
+  "confidence": null,
+  "enfase": true,
+  "apoio": true
+ },
+ {
+  "text": " obrigado",
+  "startMs": 62280,
+  "endMs": 62900,
+  "timestampMs": 62590,
+  "confidence": null,
+  "enfase": true,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " por",
+  "startMs": 62900,
+  "endMs": 63660,
+  "timestampMs": 63280,
+  "confidence": null
+ },
+ {
+  "text": " você",
+  "startMs": 63660,
+  "endMs": 64040,
+  "timestampMs": 63850,
+  "confidence": null
+ },
+ {
+  "text": " ter",
+  "startMs": 64040,
+  "endMs": 64260,
+  "timestampMs": 64150,
+  "confidence": null
+ },
+ {
+  "text": " confiado",
+  "startMs": 64260,
+  "endMs": 65200,
+  "timestampMs": 64730,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " todo",
+  "startMs": 65200,
+  "endMs": 65600,
+  "timestampMs": 65400,
+  "confidence": null
+ },
+ {
+  "text": " esse",
+  "startMs": 65600,
+  "endMs": 66020,
+  "timestampMs": 65810,
+  "confidence": null
+ },
+ {
+  "text": " ano",
+  "startMs": 66020,
+  "endMs": 66420,
+  "timestampMs": 66220,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " nos",
+  "startMs": 66420,
+  "endMs": 67040,
+  "timestampMs": 66730,
+  "confidence": null
+ },
+ {
+  "text": " nossos",
+  "startMs": 67040,
+  "endMs": 67400,
+  "timestampMs": 67220,
+  "confidence": null
+ },
+ {
+  "text": " trabalhos",
+  "startMs": 67400,
+  "endMs": 68080,
+  "timestampMs": 67740,
+  "confidence": null,
+  "fimDeFrase": true,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " então",
+  "startMs": 68120,
+  "endMs": 68440,
+  "timestampMs": 68280,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " um",
+  "startMs": 68520,
+  "endMs": 68660,
+  "timestampMs": 68590,
+  "confidence": null,
+  "enfase": true,
+  "apoio": true
+ },
+ {
+  "text": " feliz",
+  "startMs": 68660,
+  "endMs": 69080,
+  "timestampMs": 68870,
+  "confidence": null,
+  "enfase": true,
+  "apoio": true
+ },
+ {
+  "text": " natal",
+  "startMs": 69080,
+  "endMs": 69480,
+  "timestampMs": 69280,
+  "confidence": null,
+  "enfase": true,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " para",
+  "startMs": 69480,
+  "endMs": 69560,
+  "timestampMs": 69520,
+  "confidence": null
+ },
+ {
+  "text": " você,",
+  "startMs": 69560,
+  "endMs": 69900,
+  "timestampMs": 69730,
+  "confidence": null
+ },
+ {
+  "text": " seja",
+  "startMs": 70060,
+  "endMs": 70500,
+  "timestampMs": 70280,
+  "confidence": null
+ },
+ {
+  "text": " um",
+  "startMs": 70500,
+  "endMs": 70660,
+  "timestampMs": 70580,
+  "confidence": null
+ },
+ {
+  "text": " natal",
+  "startMs": 70660,
+  "endMs": 71020,
+  "timestampMs": 70840,
+  "confidence": null
+ },
+ {
+  "text": " abençoado",
+  "startMs": 71020,
+  "endMs": 71800,
+  "timestampMs": 71410,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " um",
+  "startMs": 71860,
+  "endMs": 71920,
+  "timestampMs": 71890,
+  "confidence": null
+ },
+ {
+  "text": " natal",
+  "startMs": 71920,
+  "endMs": 72660,
+  "timestampMs": 72290,
+  "confidence": null
+ },
+ {
+  "text": " próximo",
+  "startMs": 72660,
+  "endMs": 72960,
+  "timestampMs": 72810,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " um",
+  "startMs": 73300,
+  "endMs": 73640,
+  "timestampMs": 73470,
+  "confidence": null
+ },
+ {
+  "text": " natal",
+  "startMs": 73640,
+  "endMs": 74100,
+  "timestampMs": 73870,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " com",
+  "startMs": 74100,
+  "endMs": 74220,
+  "timestampMs": 74160,
+  "confidence": null,
+  "enfase": true,
+  "apoio": true
+ },
+ {
+  "text": " muita",
+  "startMs": 74220,
+  "endMs": 74560,
+  "timestampMs": 74390,
+  "confidence": null,
+  "enfase": true,
+  "apoio": true
+ },
+ {
+  "text": " saúde",
+  "startMs": 74560,
+  "endMs": 74960,
+  "timestampMs": 74760,
+  "confidence": null,
+  "enfase": true,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " para",
+  "startMs": 75020,
+  "endMs": 75140,
+  "timestampMs": 75080,
+  "confidence": null
+ },
+ {
+  "text": " que",
+  "startMs": 75140,
+  "endMs": 75260,
+  "timestampMs": 75200,
+  "confidence": null
+ },
+ {
+  "text": " você",
+  "startMs": 75260,
+  "endMs": 75440,
+  "timestampMs": 75350,
+  "confidence": null
+ },
+ {
+  "text": " possa",
+  "startMs": 75440,
+  "endMs": 75700,
+  "timestampMs": 75570,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " estar",
+  "startMs": 75700,
+  "endMs": 76180,
+  "timestampMs": 75940,
+  "confidence": null
+ },
+ {
+  "text": " bem",
+  "startMs": 76180,
+  "endMs": 76540,
+  "timestampMs": 76360,
+  "confidence": null
+ },
+ {
+  "text": " com",
+  "startMs": 76540,
+  "endMs": 77120,
+  "timestampMs": 76830,
+  "confidence": null,
+  "pageBreakAfter": true
+ },
+ {
+  "text": " a",
+  "startMs": 77120,
+  "endMs": 77220,
+  "timestampMs": 77170,
+  "confidence": null
+ },
+ {
+  "text": " sua",
+  "startMs": 77220,
+  "endMs": 77460,
+  "timestampMs": 77340,
+  "confidence": null
+ },
+ {
+  "text": " família",
+  "startMs": 77460,
+  "endMs": 77840,
+  "timestampMs": 77650,
+  "confidence": null,
+  "fimDeFrase": true,
+  "pageBreakAfter": true
+ }
+]

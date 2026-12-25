@@ -76,6 +76,13 @@
 **Agenda de dezembro, retomada (2026-12-14)**
 - A 1ª execução do agendamento parou em 13/12 (a sessão fechou): o carrossel do lanche simples, de 14/12 às 9h, não saiu.
   Os 3 carrosséis que faltavam foram pra 15, 16 e 17/12, 9h; os vídeos de 14 e 15/12, 19h, ficaram nos dias combinados.
+**Natal, recesso e Ano Novo (gravados em 2026-12-22, editados em 2026-12-25)**
+- Natal (1 min 22 s) aprovado pela Talyta e publicado em 2026-12-25 às 11h31: https://www.instagram.com/reel/DhX_82du1Jy/ (+ 3 stories).
+- Recesso (41 s) e Ano Novo (56 s) editados, esperando aprovação e data. Finais em `edicao/out/2026-12-25-*-v1.mp4`,
+  legendas em `posts/2026-12/`, escolhas e dúvidas em `edicao/scripts/1222/REVISAR.md`.
+- Os 14 brutos chegaram na pasta `MERCADO` do Drive (outro cliente): mover pra `BRUTO` do Galeguinho com o ok dela.
+- Recesso da casa: aberto até 29/12/2026, fechado a partir de 30/12, volta entre 15 e 20/01/2027 (dia certo a confirmar).
+
 **Capas de destaque (2026-09-30)**
 - 7 capas novas (Clientes, Carnaval2026, Melhores do Ano, Em Ação, Carnalaje, Molhos, Equipe), lettering
   manuscrito + Anton dourado com aro fino, em `IDENTIDADE VISUAL/PERFIL/CAPAS DE DESTAQUE` no Drive do cliente.
