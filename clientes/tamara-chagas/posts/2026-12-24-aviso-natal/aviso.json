@@ -1,0 +1,21 @@
+{
+ "layout": "calendario",
+ "mes": "DEZEMBRO",
+ "kicker": "AVISO DE FUNCIONAMENTO",
+ "titulo": "Nesta sexta, <b>não abriremos.</b>",
+ "recado": "No <b style=\"font-weight:600\">Natal</b>, celebramos o nascimento de Jesus.<br>O escritório de Maceió segue em recesso.",
+ "dias": [
+  [
+   "25",
+   "SEX",
+   "Natal: fechado"
+  ],
+  [
+   "28",
+   "SEG",
+   "Aberto até as 14h"
+  ]
+ ],
+ "retorno": "Voltamos na <b>segunda, 28/12</b>, das <b>8h às 14h</b>.",
+ "rodape": "FERIADO NACIONAL"
+}

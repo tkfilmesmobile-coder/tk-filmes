@@ -1,0 +1,97 @@
+{
+ "arquivo": "IMG_2757",
+ "duracao": 7.08,
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 5.8,
+   "texto": "Agradeço a todos os amigos, familiares e pacientes um feliz feriado e um abençoado.",
+   "palavras": [
+    {
+     "p": "Agradeço",
+     "ini": 0.0,
+     "fim": 0.1,
+     "conf": 0.56
+    },
+    {
+     "p": "a",
+     "ini": 0.1,
+     "fim": 0.2,
+     "conf": 0.93
+    },
+    {
+     "p": "todos",
+     "ini": 0.2,
+     "fim": 0.42,
+     "conf": 0.99
+    },
+    {
+     "p": "os",
+     "ini": 0.42,
+     "fim": 0.64,
+     "conf": 0.93
+    },
+    {
+     "p": "amigos,",
+     "ini": 0.64,
+     "fim": 1.08,
+     "conf": 0.99
+    },
+    {
+     "p": "familiares",
+     "ini": 1.28,
+     "fim": 1.9,
+     "conf": 0.99
+    },
+    {
+     "p": "e",
+     "ini": 1.9,
+     "fim": 1.98,
+     "conf": 0.94
+    },
+    {
+     "p": "pacientes",
+     "ini": 1.98,
+     "fim": 2.66,
+     "conf": 1.0
+    },
+    {
+     "p": "um",
+     "ini": 2.66,
+     "fim": 3.26,
+     "conf": 0.59
+    },
+    {
+     "p": "feliz",
+     "ini": 3.26,
+     "fim": 3.72,
+     "conf": 0.87
+    },
+    {
+     "p": "feriado",
+     "ini": 3.72,
+     "fim": 4.32,
+     "conf": 0.76
+    },
+    {
+     "p": "e",
+     "ini": 4.32,
+     "fim": 4.76,
+     "conf": 0.9
+    },
+    {
+     "p": "um",
+     "ini": 4.76,
+     "fim": 4.86,
+     "conf": 0.97
+    },
+    {
+     "p": "abençoado.",
+     "ini": 4.86,
+     "fim": 5.8,
+     "conf": 1.0
+    }
+   ]
+  }
+ ]
+}

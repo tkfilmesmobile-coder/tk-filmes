@@ -1,0 +1,8 @@
+[
+ {"id": "00a-abertura", "foto": "b-roll/equipe-03-dupla.jpg", "kicker": "DIRECT", "pos": "baixo", "posicao": "50% 40%",
+  "texto": "Durante a semana, recebemos muitas <b>dúvidas</b> no direct."},
+ {"id": "00b-abertura", "foto": "b-roll/equipe-02-maos.jpg", "kicker": "DIRECT", "pos": "baixo", "posicao": "40% 50%",
+  "texto": "E separamos o dia de hoje para <b>responder</b> algumas delas."},
+ {"id": "00c-abertura", "foto": "b-roll/estrutura-01-vaso.jpg", "kicker": "ACOMPANHE", "pos": "meio", "posicao": "50% 50%",
+  "texto": "Talvez a sua dúvida esteja <b>nos próximos stories.</b>"}
+]

@@ -1,0 +1,48 @@
+{
+  "premissa": "Estimativa de planejamento por faixa, não cotação. Horas incluem análise, implementação e teste por história; revisar após protótipo e equipe.",
+  "gates": {
+    "G0": [
+      76,
+      138
+    ],
+    "G1": [
+      370,
+      664
+    ],
+    "G2": [
+      364,
+      688
+    ],
+    "G3": [
+      312,
+      596
+    ],
+    "G4": [
+      60,
+      120
+    ],
+    "G5": [
+      232,
+      472
+    ]
+  },
+  "taxa_hora_exemplo_BR": [
+    80,
+    120,
+    160
+  ],
+  "infra_exemplo_mensal": {
+    "aplicacao_banco": 100,
+    "storage_transferencia": 60,
+    "observabilidade_backup": 40,
+    "mensagens": 40,
+    "reserva": 60
+  },
+  "custos_excluidos": [
+    "domínio",
+    "mídia bruta pesada",
+    "conectores externos e IA",
+    "tributos e manutenção contratada",
+    "migração excepcional"
+  ]
+}

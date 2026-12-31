@@ -1,0 +1,86 @@
+{
+ "arquivo": "IMG_2720",
+ "duracao": 4.44,
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 2.6,
+   "texto": "Chegou Natal e todas as suas comidinhas.",
+   "palavras": [
+    {
+     "p": "Chegou",
+     "ini": 0.0,
+     "fim": 0.44,
+     "conf": 0.81
+    },
+    {
+     "p": "Natal",
+     "ini": 0.44,
+     "fim": 0.9,
+     "conf": 0.77
+    },
+    {
+     "p": "e",
+     "ini": 0.9,
+     "fim": 1.28,
+     "conf": 0.53
+    },
+    {
+     "p": "todas",
+     "ini": 1.28,
+     "fim": 1.66,
+     "conf": 0.99
+    },
+    {
+     "p": "as",
+     "ini": 1.66,
+     "fim": 1.9,
+     "conf": 0.99
+    },
+    {
+     "p": "suas",
+     "ini": 1.9,
+     "fim": 2.08,
+     "conf": 0.98
+    },
+    {
+     "p": "comidinhas.",
+     "ini": 2.08,
+     "fim": 2.6,
+     "conf": 0.92
+    }
+   ]
+  },
+  {
+   "ini": 2.82,
+   "fim": 4.2,
+   "texto": "E junto com ele.",
+   "palavras": [
+    {
+     "p": "E",
+     "ini": 2.82,
+     "fim": 3.38,
+     "conf": 0.88
+    },
+    {
+     "p": "junto",
+     "ini": 3.38,
+     "fim": 3.74,
+     "conf": 0.98
+    },
+    {
+     "p": "com",
+     "ini": 3.74,
+     "fim": 3.98,
+     "conf": 0.98
+    },
+    {
+     "p": "ele.",
+     "ini": 3.98,
+     "fim": 4.2,
+     "conf": 0.92
+    }
+   ]
+  }
+ ]
+}

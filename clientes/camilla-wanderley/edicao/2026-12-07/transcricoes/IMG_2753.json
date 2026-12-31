@@ -1,0 +1,153 @@
+{
+ "arquivo": "IMG_2753",
+ "duracao": 7.38,
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 2.62,
+   "texto": "Priorize mais, não deixe a sua saúde bucal para depois.",
+   "palavras": [
+    {
+     "p": "Priorize",
+     "ini": 0.0,
+     "fim": 0.42,
+     "conf": 0.58
+    },
+    {
+     "p": "mais,",
+     "ini": 0.42,
+     "fim": 0.72,
+     "conf": 1.0
+    },
+    {
+     "p": "não",
+     "ini": 0.82,
+     "fim": 0.94,
+     "conf": 0.99
+    },
+    {
+     "p": "deixe",
+     "ini": 0.94,
+     "fim": 1.2,
+     "conf": 0.99
+    },
+    {
+     "p": "a",
+     "ini": 1.2,
+     "fim": 1.24,
+     "conf": 0.98
+    },
+    {
+     "p": "sua",
+     "ini": 1.24,
+     "fim": 1.4,
+     "conf": 1.0
+    },
+    {
+     "p": "saúde",
+     "ini": 1.4,
+     "fim": 1.76,
+     "conf": 1.0
+    },
+    {
+     "p": "bucal",
+     "ini": 1.76,
+     "fim": 2.1,
+     "conf": 0.84
+    },
+    {
+     "p": "para",
+     "ini": 2.1,
+     "fim": 2.24,
+     "conf": 0.78
+    },
+    {
+     "p": "depois.",
+     "ini": 2.24,
+     "fim": 2.62,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 2.94,
+   "fim": 6.04,
+   "texto": "A minha agenda estará aberta a partir do dia 14...",
+   "palavras": [
+    {
+     "p": "A",
+     "ini": 2.94,
+     "fim": 3.12,
+     "conf": 0.99
+    },
+    {
+     "p": "minha",
+     "ini": 3.12,
+     "fim": 3.28,
+     "conf": 1.0
+    },
+    {
+     "p": "agenda",
+     "ini": 3.28,
+     "fim": 3.56,
+     "conf": 1.0
+    },
+    {
+     "p": "estará",
+     "ini": 3.56,
+     "fim": 3.98,
+     "conf": 1.0
+    },
+    {
+     "p": "aberta",
+     "ini": 3.98,
+     "fim": 4.32,
+     "conf": 1.0
+    },
+    {
+     "p": "a",
+     "ini": 4.32,
+     "fim": 4.48,
+     "conf": 1.0
+    },
+    {
+     "p": "partir",
+     "ini": 4.48,
+     "fim": 4.68,
+     "conf": 1.0
+    },
+    {
+     "p": "do",
+     "ini": 4.68,
+     "fim": 4.84,
+     "conf": 1.0
+    },
+    {
+     "p": "dia",
+     "ini": 4.84,
+     "fim": 5.0,
+     "conf": 1.0
+    },
+    {
+     "p": "14...",
+     "ini": 5.0,
+     "fim": 6.04,
+     "conf": 0.84
+    }
+   ]
+  },
+  {
+   "ini": 6.04,
+   "fim": 6.74,
+   "texto": "Eita!",
+   "palavras": [
+    {
+     "p": "Eita!",
+     "ini": 6.04,
+     "fim": 6.74,
+     "conf": 0.98
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,139 @@
+{
+ "arquivo": "IMG_2731",
+ "duracao": 6.61,
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 6.16,
+   "texto": "Após a ceia, não esqueça da sua higiene bucal, não deixe o cansaço vencer essa parte tão importante da sua rotina.",
+   "palavras": [
+    {
+     "p": "Após",
+     "ini": 0.0,
+     "fim": 0.28,
+     "conf": 0.92
+    },
+    {
+     "p": "a",
+     "ini": 0.28,
+     "fim": 0.42,
+     "conf": 1.0
+    },
+    {
+     "p": "ceia,",
+     "ini": 0.42,
+     "fim": 0.82,
+     "conf": 1.0
+    },
+    {
+     "p": "não",
+     "ini": 1.18,
+     "fim": 1.3,
+     "conf": 1.0
+    },
+    {
+     "p": "esqueça",
+     "ini": 1.3,
+     "fim": 1.68,
+     "conf": 0.99
+    },
+    {
+     "p": "da",
+     "ini": 1.68,
+     "fim": 1.8,
+     "conf": 0.85
+    },
+    {
+     "p": "sua",
+     "ini": 1.8,
+     "fim": 1.98,
+     "conf": 1.0
+    },
+    {
+     "p": "higiene",
+     "ini": 1.98,
+     "fim": 2.26,
+     "conf": 1.0
+    },
+    {
+     "p": "bucal,",
+     "ini": 2.26,
+     "fim": 2.66,
+     "conf": 1.0
+    },
+    {
+     "p": "não",
+     "ini": 2.78,
+     "fim": 2.86,
+     "conf": 0.99
+    },
+    {
+     "p": "deixe",
+     "ini": 2.86,
+     "fim": 3.16,
+     "conf": 0.98
+    },
+    {
+     "p": "o",
+     "ini": 3.16,
+     "fim": 3.24,
+     "conf": 0.89
+    },
+    {
+     "p": "cansaço",
+     "ini": 3.24,
+     "fim": 3.74,
+     "conf": 1.0
+    },
+    {
+     "p": "vencer",
+     "ini": 3.74,
+     "fim": 4.2,
+     "conf": 0.99
+    },
+    {
+     "p": "essa",
+     "ini": 4.2,
+     "fim": 4.34,
+     "conf": 0.98
+    },
+    {
+     "p": "parte",
+     "ini": 4.34,
+     "fim": 4.62,
+     "conf": 1.0
+    },
+    {
+     "p": "tão",
+     "ini": 4.62,
+     "fim": 4.8,
+     "conf": 0.99
+    },
+    {
+     "p": "importante",
+     "ini": 4.8,
+     "fim": 5.34,
+     "conf": 1.0
+    },
+    {
+     "p": "da",
+     "ini": 5.34,
+     "fim": 5.52,
+     "conf": 1.0
+    },
+    {
+     "p": "sua",
+     "ini": 5.52,
+     "fim": 5.68,
+     "conf": 1.0
+    },
+    {
+     "p": "rotina.",
+     "ini": 5.68,
+     "fim": 6.16,
+     "conf": 1.0
+    }
+   ]
+  }
+ ]
+}

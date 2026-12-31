@@ -1,0 +1,70 @@
+"""Aviso do feriado de seg 30/11/2026 (Dia Estadual do Evangélico, feriado estadual em Alagoas). Pedido da Talyta (27/11):
+falar do objetivo do feriado (não da equipe) e estética mais elegante. Fontes: Lei nº 12.328/2010 (institui o Dia Nacional do
+Evangélico, 30 de novembro); feriado estadual em Alagoas conferido no Decreto nº 47/2025 de Campo Alegre/AL (feriados de 2026,
+item "30 de novembro, Dia Estadual do Evangélico (feriado estadual)"). Estética da 2ª versão (27/11): a do post de Dia das Crianças (off-white, desenho em linha, Inter fina e forte). Gera post.jpg (1080x1350) e story.jpg (1080x1920)."""
+import pathlib
+from playwright.sync_api import sync_playwright
+from PIL import Image
+
+AQUI = pathlib.Path(__file__).parent
+MARCA = (AQUI.parent.parent / "marca").as_uri()
+FONTES = '<link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;600;700&family=Libre+Baskerville:ital,wght@0,400;1,400&display=swap" rel="stylesheet">'
+
+
+RAIOS = "".join(f'<line x1="{540+150*__import__("math").cos(a)}" y1="{430+150*__import__("math").sin(a)}" x2="{540+(300 if i%2 else 380)*__import__("math").cos(a)}" y2="{430+(300 if i%2 else 380)*__import__("math").sin(a)}" stroke="{"#8C7B6B" if i%2 else "#C9B79F"}" stroke-width="3" stroke-dasharray="{"2 12" if i%2 else "0"}"/>'
+                for i, a in enumerate([__import__("math").radians(d) for d in range(-160, -15, 16)]))
+SVG = f"""<svg viewBox="0 0 1080 760" width="1080" height="760" style="position:absolute;left:0;top:0">
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+ {RAIOS}
+ <!-- capa -->
+ <path d="M540 468 C 470 430, 360 425, 270 452 L270 690 C 360 663, 470 668, 540 708 C 610 668, 720 663, 810 690 L810 452 C 720 425, 610 430, 540 468 Z" fill="#141414" stroke="#141414" stroke-width="4" transform="translate(0,16)"/>
+ <!-- páginas -->
+ <path d="M540 460 C 470 420, 365 415, 282 440 L282 676 C 365 652, 470 657, 540 696 Z" fill="#FFFFFF" stroke="#141414" stroke-width="4"/>
+ <path d="M540 460 C 610 420, 715 415, 798 440 L798 676 C 715 652, 610 657, 540 696 Z" fill="#E6D3B8" stroke="#141414" stroke-width="4"/>
+ <path d="M540 460 L540 696" stroke="#141414" stroke-width="3"/>
+ <path d="M320 492 C 380 476, 450 478, 505 500 M320 532 C 380 516, 450 518, 505 540 M320 572 C 380 556, 450 558, 505 580 M320 612 C 380 596, 450 598, 505 620" stroke="#8C7B6B" stroke-width="3"/>
+ <path d="M575 500 C 630 478, 700 476, 760 492 M575 540 C 630 518, 700 516, 760 532 M575 580 C 630 558, 700 556, 760 572" stroke="#8C7B6B" stroke-width="3"/>
+ <!-- marcador -->
+ <path d="M650 460 L650 560 L670 540 L690 560 L690 452" fill="#8C7B6B" stroke="#141414" stroke-width="3"/>
+ <!-- estrelas e pontos -->
+ <path d="M190 160 l9 23 l25 2 l-19 16 l7 24 l-22 -13 l-22 13 l7 -24 l-19 -16 l25 -2 Z" fill="#E6D3B8" stroke="#141414" stroke-width="3"/>
+ <path d="M880 120 l6 15 l16 1 l-12 10 l4 15 l-14 -8 l-14 8 l4 -15 l-12 -10 l16 -1 Z" fill="#141414" stroke="none"/>
+ <circle cx="930" cy="400" r="9" fill="#E6D3B8" stroke="none"/><circle cx="150" cy="420" r="8" fill="#8C7B6B" stroke="none"/><circle cx="700" cy="70" r="7" fill="#8C7B6B" stroke="none"/>
+</g></svg>"""
+
+
+def html(story):
+    H = 1920 if story else 1350
+    top, art, txt, rb = (230, 330, 1020, 250) if story else (64, 40, 650, 56)
+    return f"""<!doctype html><html><head><meta charset="utf-8">{FONTES}<style>
+*{{margin:0;padding:0;box-sizing:border-box}}
+body{{width:1080px;height:{H}px;overflow:hidden;font-family:Inter,sans-serif;background:#ECEBE9;color:#141414;position:relative}}
+.fil{{position:absolute;left:72px;right:72px;height:1px;background:rgba(20,20,20,.2)}}
+.k{{font-size:22px;letter-spacing:.32em;font-weight:700;color:#8C7B6B}}
+h1{{font-size:{112 if story else 104}px;line-height:.96;letter-spacing:-.055em;font-weight:200}}h1 b{{font-weight:900}}
+.t{{font-size:{31 if story else 29}px;line-height:1.5;font-weight:300;color:#333;max-width:900px}}.t b{{font-weight:700;color:#141414}}
+.av{{display:flex;align-items:center;gap:20px;background:#141414;color:#fff;border-radius:20px;padding:24px 30px;font-size:{29 if story else 27}px;font-weight:300}}
+.av .ic{{color:#E6D3B8;font-size:34px;font-weight:200}}.av b{{font-weight:700}}.av em{{font-style:normal;color:#E6D3B8;font-weight:700}}
+.rod{{position:absolute;left:72px;right:72px;bottom:{rb}px;display:flex;justify-content:space-between;font-size:18px;letter-spacing:.24em;font-weight:600;color:#8C7B6B}}
+</style></head><body>
+<img src="{MARCA}/logo-escuro-recortado.png" style="position:absolute;left:72px;top:{top}px;width:116px;z-index:2">
+<div style="position:absolute;left:{40 if story else 70}px;top:{art}px;transform:scale({.95 if story else .82});transform-origin:top left;width:1080px;height:760px">{SVG}</div>
+<div style="position:absolute;left:72px;right:72px;top:{txt}px"><div class="k">30 DE NOVEMBRO</div>
+<h1 style="margin-top:18px">Dia do <b>Evangélico.</b></h1>
+<p class="t" style="margin-top:26px">Instituída pela <b>Lei nº 12.328/2010</b>, a data celebra a <b>fé</b> e a presença da comunidade evangélica no Brasil. Em Alagoas, é <b>feriado estadual</b>.</p>
+<div class="av" style="margin-top:{40 if story else 32}px"><span class="ic">→</span><span>Segunda, <b>não abriremos</b>. Voltamos na <em>terça, 01/12</em>, às <em>8h</em>.</span></div></div>
+<div class="fil" style="bottom:{rb + 40}px"></div><div class="rod"><span>FERIADO ESTADUAL · ALAGOAS</span><span>UNIÃO DOS PALMARES · AL</span></div>
+</body></html>"""
+
+
+with sync_playwright() as p:
+    b = p.chromium.launch()
+    for nome, story in (("post", False), ("story", True)):
+        pg = b.new_page(viewport={"width": 1080, "height": 1920 if story else 1350})
+        f = AQUI / f"{nome}.html"
+        f.write_text(html(story), encoding="utf-8")
+        pg.goto(f.as_uri()); pg.wait_for_load_state("networkidle"); pg.evaluate("document.fonts.ready"); pg.wait_for_timeout(400)
+        pg.screenshot(path=str(AQUI / f"{nome}.png"))
+        Image.open(AQUI / f"{nome}.png").convert("RGB").save(AQUI / f"{nome}.jpg", quality=95)
+    b.close()
+print("ok")

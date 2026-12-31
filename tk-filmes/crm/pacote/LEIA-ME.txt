@@ -1,0 +1,21 @@
+TK FILMES MOBILE | KIT TÉCNICO V4.1 - 31/12/2026
+Base: Especificação Técnica V2 (55 páginas) e Especificação Executiva V3 (88 páginas).
+Este pacote é candidato a refinamento G0, não aplicação em produção.
+
+00_Protótipo_TK_Filmes.html: abrir localmente em navegador. Dados fictícios em memória; reiniciar demo apaga alterações. Etapas simplificadas para demonstrar ações; não contém ACL real, login, upload ou API. 
+01_schema.sql: PostgreSQL 13+ candidato (gen_random_uuid nativo); executar somente em banco de homologação vazio. 89 tabelas, duas views e triggers de imutabilidade. Não rodado no PostgreSQL; não há RLS, constraints de todas as regras cruzadas, nem comandos transacionais completos. Revisar migrations, intervalos temporais, modalidade, precisão, origem, acesso, snapshots, recurso tipado, cobrança e locks antes de produção.
+02_openapi.yaml: OpenAPI 3.1 candidato; 79 operações com entradas mínimas, papéis candidatos e erros. GETs ainda precisam de schemas específicos por recurso, webhooks por provedor, payloads condicionais e respostas de portal por papel; não há servidor. 
+03_permissoes.csv: matriz por rota; grants por marca, recurso, ação, estado e campo precisam ser implementados e testados.
+04_backlog.csv: 38 histórias com critérios de aceite, dependências e intervalos de esforço ilustrativos.
+05_plano_testes.csv: 45 cenários de homologação. Todos marcados NÃO EXECUTADO no sistema.
+06_estimativas.json: hipóteses de esforço e custos, não orçamento de fornecedor.
+07_politicas_aprovadas.csv: 17 decisões aprovadas em 31/12/2026; regras da V4.1.
+11_politicas_configuracao_V4_1.json: defaults aprovados, calendário intencionalmente nulo até cadastro e condições por contrato. Não é configuração aplicada no backend.
+08_verificacao.txt: registro do que foi verificado e limitações.
+
+A especificação de referência continua sendo a V3, pp. 56–88, e seu núcleo funcional; V4.1 prevalece sobre V4/V3/V2 em conflitos de políticas. As 17 decisões estão aprovadas, não implantadas. Este kit adiciona material técnico inicial; conflitos exigem registro de mudança, não suposição. Não usar dados reais na demonstração. Não prometer autorização de integração nem cálculo contábil/fiscal com esta base.
+
+09_teste_prototipo.js: teste de lógica reproduzível com Node.js (DOM simulado).
+10_DER_nucleo.mmd: diagrama Mermaid de relacionamentos centrais, não todas as tabelas.
+
+12_testes_complementares_politicas.csv: 12 cenários adicionais de aceite para as decisões V4.1, NÃO EXECUTADOS.

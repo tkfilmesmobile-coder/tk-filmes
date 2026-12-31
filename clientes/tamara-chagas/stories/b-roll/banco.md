@@ -44,7 +44,7 @@ O 0678 também tem horário (0–6,7 s) e online/WhatsApp (15,96–25,1 s), mas 
 | estrutura-03-teclado | 06 (0665) · **tela de conversa ao fundo: não usar** (10/11) | 22/10, 27/10 |
 | equipe-01-mesas | 06 | 21/10 (telas ao fundo: cuidado) |
 | equipe-02-maos | 06 | 21/10, 23/10 |
-| equipe-03-dupla | 06 (0662) | 22/10, 27/10, 10/11 |
+| equipe-03-dupla | 06 (0662) · **não usar mais: excluída a pedido da Talyta (28/12)** | 22/10, 27/10, 10/11 |
 | equipe-04-dupla-papeis-a (IMG_0495) | 06, 27/10 | não |
 | equipe-05-dupla-papeis-b (IMG_0497) | 06, 27/10 | 28/10 |
 | equipe-06-recepcao-rapaz-a (IMG_0498) | 06, 27/10 | 30/10 |

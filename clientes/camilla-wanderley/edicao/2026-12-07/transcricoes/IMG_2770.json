@@ -1,0 +1,85 @@
+{
+ "arquivo": "IMG_2770",
+ "duracao": 3.41,
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 3.24,
+   "texto": "E agora chegou a hora de iniciar o ano da melhor forma.",
+   "palavras": [
+    {
+     "p": "E",
+     "ini": 0.0,
+     "fim": 0.14,
+     "conf": 0.92
+    },
+    {
+     "p": "agora",
+     "ini": 0.14,
+     "fim": 0.38,
+     "conf": 1.0
+    },
+    {
+     "p": "chegou",
+     "ini": 0.38,
+     "fim": 0.7,
+     "conf": 0.99
+    },
+    {
+     "p": "a",
+     "ini": 0.7,
+     "fim": 0.94,
+     "conf": 1.0
+    },
+    {
+     "p": "hora",
+     "ini": 0.94,
+     "fim": 1.28,
+     "conf": 1.0
+    },
+    {
+     "p": "de",
+     "ini": 1.28,
+     "fim": 1.6,
+     "conf": 0.99
+    },
+    {
+     "p": "iniciar",
+     "ini": 1.6,
+     "fim": 2.02,
+     "conf": 1.0
+    },
+    {
+     "p": "o",
+     "ini": 2.02,
+     "fim": 2.12,
+     "conf": 1.0
+    },
+    {
+     "p": "ano",
+     "ini": 2.12,
+     "fim": 2.34,
+     "conf": 1.0
+    },
+    {
+     "p": "da",
+     "ini": 2.34,
+     "fim": 2.5,
+     "conf": 1.0
+    },
+    {
+     "p": "melhor",
+     "ini": 2.5,
+     "fim": 2.82,
+     "conf": 1.0
+    },
+    {
+     "p": "forma.",
+     "ini": 2.82,
+     "fim": 3.24,
+     "conf": 1.0
+    }
+   ]
+  }
+ ]
+}

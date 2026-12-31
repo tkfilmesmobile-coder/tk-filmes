@@ -1,0 +1,139 @@
+{
+ "arquivo": "IMG_2755",
+ "duracao": 6.48,
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 6.16,
+   "texto": "Hoje é dia 8 de dezembro. Celebramos o dia da Nossa Senhora da Conceição, uma data muito importante para muitos fiéis.",
+   "palavras": [
+    {
+     "p": "Hoje",
+     "ini": 0.0,
+     "fim": 0.12,
+     "conf": 0.89
+    },
+    {
+     "p": "é",
+     "ini": 0.12,
+     "fim": 0.2,
+     "conf": 0.99
+    },
+    {
+     "p": "dia",
+     "ini": 0.2,
+     "fim": 0.3,
+     "conf": 1.0
+    },
+    {
+     "p": "8",
+     "ini": 0.3,
+     "fim": 0.68,
+     "conf": 0.96
+    },
+    {
+     "p": "de",
+     "ini": 0.68,
+     "fim": 0.84,
+     "conf": 1.0
+    },
+    {
+     "p": "dezembro.",
+     "ini": 0.84,
+     "fim": 1.44,
+     "conf": 0.99
+    },
+    {
+     "p": "Celebramos",
+     "ini": 1.74,
+     "fim": 2.14,
+     "conf": 0.98
+    },
+    {
+     "p": "o",
+     "ini": 2.14,
+     "fim": 2.26,
+     "conf": 0.77
+    },
+    {
+     "p": "dia",
+     "ini": 2.26,
+     "fim": 2.3,
+     "conf": 0.86
+    },
+    {
+     "p": "da",
+     "ini": 2.3,
+     "fim": 2.5,
+     "conf": 0.99
+    },
+    {
+     "p": "Nossa",
+     "ini": 2.5,
+     "fim": 2.72,
+     "conf": 0.99
+    },
+    {
+     "p": "Senhora",
+     "ini": 2.72,
+     "fim": 3.06,
+     "conf": 1.0
+    },
+    {
+     "p": "da",
+     "ini": 3.06,
+     "fim": 3.18,
+     "conf": 1.0
+    },
+    {
+     "p": "Conceição,",
+     "ini": 3.18,
+     "fim": 3.72,
+     "conf": 1.0
+    },
+    {
+     "p": "uma",
+     "ini": 3.9,
+     "fim": 4.06,
+     "conf": 1.0
+    },
+    {
+     "p": "data",
+     "ini": 4.06,
+     "fim": 4.26,
+     "conf": 1.0
+    },
+    {
+     "p": "muito",
+     "ini": 4.26,
+     "fim": 4.74,
+     "conf": 1.0
+    },
+    {
+     "p": "importante",
+     "ini": 4.74,
+     "fim": 5.28,
+     "conf": 1.0
+    },
+    {
+     "p": "para",
+     "ini": 5.28,
+     "fim": 5.5,
+     "conf": 0.96
+    },
+    {
+     "p": "muitos",
+     "ini": 5.5,
+     "fim": 5.76,
+     "conf": 1.0
+    },
+    {
+     "p": "fiéis.",
+     "ini": 5.76,
+     "fim": 6.16,
+     "conf": 0.72
+    }
+   ]
+  }
+ ]
+}

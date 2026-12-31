@@ -1,0 +1,61 @@
+{
+ "arquivo": "IMG_2779",
+ "duracao": 2.3,
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 1.94,
+   "texto": "Espero que a sua consulta já esteja agendada.",
+   "palavras": [
+    {
+     "p": "Espero",
+     "ini": 0.0,
+     "fim": 0.16,
+     "conf": 0.95
+    },
+    {
+     "p": "que",
+     "ini": 0.16,
+     "fim": 0.24,
+     "conf": 1.0
+    },
+    {
+     "p": "a",
+     "ini": 0.24,
+     "fim": 0.36,
+     "conf": 0.33
+    },
+    {
+     "p": "sua",
+     "ini": 0.36,
+     "fim": 0.44,
+     "conf": 0.99
+    },
+    {
+     "p": "consulta",
+     "ini": 0.44,
+     "fim": 1.06,
+     "conf": 1.0
+    },
+    {
+     "p": "já",
+     "ini": 1.06,
+     "fim": 1.18,
+     "conf": 0.98
+    },
+    {
+     "p": "esteja",
+     "ini": 1.18,
+     "fim": 1.46,
+     "conf": 1.0
+    },
+    {
+     "p": "agendada.",
+     "ini": 1.46,
+     "fim": 1.94,
+     "conf": 0.99
+    }
+   ]
+  }
+ ]
+}

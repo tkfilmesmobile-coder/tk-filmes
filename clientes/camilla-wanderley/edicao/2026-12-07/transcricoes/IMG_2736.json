@@ -1,0 +1,103 @@
+{
+ "arquivo": "IMG_2736",
+ "duracao": 6.27,
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 5.72,
+   "texto": "Cada sorriso, cada tratamento, cada consulta fizeram parte da minha encaminhada nesse ano de 2026.",
+   "palavras": [
+    {
+     "p": "Cada",
+     "ini": 0.0,
+     "fim": 0.14,
+     "conf": 0.65
+    },
+    {
+     "p": "sorriso,",
+     "ini": 0.14,
+     "fim": 0.8,
+     "conf": 0.99
+    },
+    {
+     "p": "cada",
+     "ini": 0.86,
+     "fim": 1.0,
+     "conf": 1.0
+    },
+    {
+     "p": "tratamento,",
+     "ini": 1.0,
+     "fim": 1.68,
+     "conf": 1.0
+    },
+    {
+     "p": "cada",
+     "ini": 1.82,
+     "fim": 1.98,
+     "conf": 1.0
+    },
+    {
+     "p": "consulta",
+     "ini": 1.98,
+     "fim": 2.62,
+     "conf": 1.0
+    },
+    {
+     "p": "fizeram",
+     "ini": 2.62,
+     "fim": 3.04,
+     "conf": 0.89
+    },
+    {
+     "p": "parte",
+     "ini": 3.04,
+     "fim": 3.28,
+     "conf": 1.0
+    },
+    {
+     "p": "da",
+     "ini": 3.28,
+     "fim": 3.42,
+     "conf": 1.0
+    },
+    {
+     "p": "minha",
+     "ini": 3.42,
+     "fim": 3.56,
+     "conf": 1.0
+    },
+    {
+     "p": "encaminhada",
+     "ini": 3.56,
+     "fim": 4.24,
+     "conf": 0.96
+    },
+    {
+     "p": "nesse",
+     "ini": 4.24,
+     "fim": 4.66,
+     "conf": 0.82
+    },
+    {
+     "p": "ano",
+     "ini": 4.66,
+     "fim": 4.84,
+     "conf": 1.0
+    },
+    {
+     "p": "de",
+     "ini": 4.84,
+     "fim": 4.98,
+     "conf": 0.99
+    },
+    {
+     "p": "2026.",
+     "ini": 4.98,
+     "fim": 5.72,
+     "conf": 0.93
+    }
+   ]
+  }
+ ]
+}

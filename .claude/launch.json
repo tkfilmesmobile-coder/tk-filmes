@@ -4,8 +4,56 @@
     {
       "name": "remotion-studio",
       "runtimeExecutable": "npm",
-      "runtimeArgs": ["--prefix", "projetos/curso-mestres-ai/remotion", "run", "dev", "--", "--no-open", "--port", "3000"],
+      "runtimeArgs": [
+        "--prefix",
+        "projetos/curso-mestres-ai/remotion",
+        "run",
+        "dev",
+        "--",
+        "--no-open",
+        "--port",
+        "3000"
+      ],
       "port": 3000
+    },
+    {
+      "name": "convite-kumy-brandao",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "5520",
+        "--directory",
+        "clientes/kumy-brandao/convite"
+      ],
+      "port": 5520
+    },
+    {
+      "name": "site-v2-prototipo",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "5530",
+        "--directory",
+        "tk-filmes/site-v2/prototipo"
+      ],
+      "port": 5530
+    },
+    {
+      "name": "crm-tk",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "--prefix",
+        "tk-filmes/crm/app",
+        "run",
+        "dev",
+        "--",
+        "--port",
+        "5540",
+        "--strictPort"
+      ],
+      "port": 5540
     }
   ]
 }

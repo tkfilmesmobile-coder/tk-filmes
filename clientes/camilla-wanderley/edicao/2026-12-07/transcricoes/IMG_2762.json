@@ -1,0 +1,79 @@
+{
+ "arquivo": "IMG_2762",
+ "duracao": 4.18,
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 3.52,
+   "texto": "Então o consumo de açúcar nessa época aumenta muito a comida.",
+   "palavras": [
+    {
+     "p": "Então",
+     "ini": 0.0,
+     "fim": 0.04,
+     "conf": 0.06
+    },
+    {
+     "p": "o",
+     "ini": 0.04,
+     "fim": 0.14,
+     "conf": 0.76
+    },
+    {
+     "p": "consumo",
+     "ini": 0.14,
+     "fim": 0.48,
+     "conf": 1.0
+    },
+    {
+     "p": "de",
+     "ini": 0.48,
+     "fim": 0.64,
+     "conf": 1.0
+    },
+    {
+     "p": "açúcar",
+     "ini": 0.64,
+     "fim": 0.98,
+     "conf": 1.0
+    },
+    {
+     "p": "nessa",
+     "ini": 0.98,
+     "fim": 1.24,
+     "conf": 0.92
+    },
+    {
+     "p": "época",
+     "ini": 1.24,
+     "fim": 1.5,
+     "conf": 1.0
+    },
+    {
+     "p": "aumenta",
+     "ini": 1.5,
+     "fim": 2.04,
+     "conf": 0.99
+    },
+    {
+     "p": "muito",
+     "ini": 2.04,
+     "fim": 2.46,
+     "conf": 1.0
+    },
+    {
+     "p": "a",
+     "ini": 2.46,
+     "fim": 3.08,
+     "conf": 0.43
+    },
+    {
+     "p": "comida.",
+     "ini": 3.08,
+     "fim": 3.52,
+     "conf": 0.26
+    }
+   ]
+  }
+ ]
+}

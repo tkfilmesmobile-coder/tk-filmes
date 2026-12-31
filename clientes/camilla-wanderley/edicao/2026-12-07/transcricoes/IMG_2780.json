@@ -1,0 +1,145 @@
+{
+ "arquivo": "IMG_2780",
+ "duracao": 5.61,
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 4.92,
+   "texto": "Espero que a sua consulta já esteja agendada. Se não estiver, é só falar com a gente que a gente marca direito.",
+   "palavras": [
+    {
+     "p": "Espero",
+     "ini": 0.0,
+     "fim": 0.04,
+     "conf": 0.47
+    },
+    {
+     "p": "que",
+     "ini": 0.04,
+     "fim": 0.12,
+     "conf": 1.0
+    },
+    {
+     "p": "a",
+     "ini": 0.12,
+     "fim": 0.22,
+     "conf": 0.97
+    },
+    {
+     "p": "sua",
+     "ini": 0.22,
+     "fim": 0.34,
+     "conf": 1.0
+    },
+    {
+     "p": "consulta",
+     "ini": 0.34,
+     "fim": 0.86,
+     "conf": 1.0
+    },
+    {
+     "p": "já",
+     "ini": 0.86,
+     "fim": 0.96,
+     "conf": 0.97
+    },
+    {
+     "p": "esteja",
+     "ini": 0.96,
+     "fim": 1.32,
+     "conf": 1.0
+    },
+    {
+     "p": "agendada.",
+     "ini": 1.32,
+     "fim": 1.86,
+     "conf": 1.0
+    },
+    {
+     "p": "Se",
+     "ini": 1.98,
+     "fim": 2.12,
+     "conf": 0.99
+    },
+    {
+     "p": "não",
+     "ini": 2.12,
+     "fim": 2.28,
+     "conf": 1.0
+    },
+    {
+     "p": "estiver,",
+     "ini": 2.28,
+     "fim": 2.7,
+     "conf": 0.99
+    },
+    {
+     "p": "é",
+     "ini": 3.02,
+     "fim": 3.08,
+     "conf": 0.99
+    },
+    {
+     "p": "só",
+     "ini": 3.08,
+     "fim": 3.18,
+     "conf": 1.0
+    },
+    {
+     "p": "falar",
+     "ini": 3.18,
+     "fim": 3.44,
+     "conf": 1.0
+    },
+    {
+     "p": "com",
+     "ini": 3.44,
+     "fim": 3.6,
+     "conf": 1.0
+    },
+    {
+     "p": "a",
+     "ini": 3.6,
+     "fim": 3.74,
+     "conf": 0.99
+    },
+    {
+     "p": "gente",
+     "ini": 3.74,
+     "fim": 3.96,
+     "conf": 1.0
+    },
+    {
+     "p": "que",
+     "ini": 3.96,
+     "fim": 4.16,
+     "conf": 0.71
+    },
+    {
+     "p": "a",
+     "ini": 4.16,
+     "fim": 4.24,
+     "conf": 0.98
+    },
+    {
+     "p": "gente",
+     "ini": 4.24,
+     "fim": 4.38,
+     "conf": 1.0
+    },
+    {
+     "p": "marca",
+     "ini": 4.38,
+     "fim": 4.68,
+     "conf": 1.0
+    },
+    {
+     "p": "direito.",
+     "ini": 4.68,
+     "fim": 4.92,
+     "conf": 0.69
+    }
+   ]
+  }
+ ]
+}

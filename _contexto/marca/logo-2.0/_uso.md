@@ -14,6 +14,7 @@ Fontes de origem: Instrument Serif (horizontal) e Montserrat Light (vertical). C
 | `icone-k-fundo-creme.svg` / `-512.png` | ícone do site no celular, avatar |
 | `icone-k-fundo-marrom.svg` / `-512.png` | avatar em fundo escuro |
 | `favicon-16.svg` | aba do navegador (sem o fio, em marrom, pra ficar legível em 16 px) |
+| `tkfilmes-vertical-fundo-branco.png` / `tkfilmes-horizontal-fundo-branco.png` | fundo branco sólido, pra enviar por WhatsApp ou onde o transparente fica preto |
 
 Regras: não distorcer, não trocar as cores do K, deixar respiro em volta igual à largura do K, não aplicar sobre foto que atrapalhe a leitura. A vertical não vai em tamanho pequeno (abaixo de 120 px de altura o "TK / FILMES" fica ilegível): nesses casos, horizontal.
 Folha de conferência: `_conferencia.png`. A logo antiga (`../logo.svg`) fica guardada como histórico.

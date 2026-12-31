@@ -1,0 +1,49 @@
+{
+ "arquivo": "IMG_2722",
+ "duracao": 2.47,
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 1.64,
+   "texto": "Enquanto você aproveita a sua ceia.",
+   "palavras": [
+    {
+     "p": "Enquanto",
+     "ini": 0.0,
+     "fim": 0.3,
+     "conf": 0.95
+    },
+    {
+     "p": "você",
+     "ini": 0.3,
+     "fim": 0.54,
+     "conf": 1.0
+    },
+    {
+     "p": "aproveita",
+     "ini": 0.54,
+     "fim": 1.02,
+     "conf": 1.0
+    },
+    {
+     "p": "a",
+     "ini": 1.02,
+     "fim": 1.14,
+     "conf": 0.7
+    },
+    {
+     "p": "sua",
+     "ini": 1.14,
+     "fim": 1.24,
+     "conf": 1.0
+    },
+    {
+     "p": "ceia.",
+     "ini": 1.24,
+     "fim": 1.64,
+     "conf": 0.84
+    }
+   ]
+  }
+ ]
+}

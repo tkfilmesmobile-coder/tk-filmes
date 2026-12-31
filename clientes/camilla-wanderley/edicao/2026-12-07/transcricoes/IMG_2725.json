@@ -1,0 +1,115 @@
+{
+ "arquivo": "IMG_2725",
+ "duracao": 8.04,
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 6.06,
+   "texto": "Na hora de comer alimentos mais duros, principalmente aquela castanha, cuidado para não morder com força excessiva.",
+   "palavras": [
+    {
+     "p": "Na",
+     "ini": 0.0,
+     "fim": 0.0,
+     "conf": 0.06
+    },
+    {
+     "p": "hora",
+     "ini": 0.0,
+     "fim": 0.06,
+     "conf": 1.0
+    },
+    {
+     "p": "de",
+     "ini": 0.06,
+     "fim": 0.16,
+     "conf": 0.98
+    },
+    {
+     "p": "comer",
+     "ini": 0.16,
+     "fim": 0.38,
+     "conf": 0.99
+    },
+    {
+     "p": "alimentos",
+     "ini": 0.38,
+     "fim": 0.8,
+     "conf": 0.94
+    },
+    {
+     "p": "mais",
+     "ini": 0.8,
+     "fim": 1.08,
+     "conf": 0.98
+    },
+    {
+     "p": "duros,",
+     "ini": 1.08,
+     "fim": 1.44,
+     "conf": 1.0
+    },
+    {
+     "p": "principalmente",
+     "ini": 1.52,
+     "fim": 1.9,
+     "conf": 0.99
+    },
+    {
+     "p": "aquela",
+     "ini": 1.9,
+     "fim": 2.24,
+     "conf": 0.93
+    },
+    {
+     "p": "castanha,",
+     "ini": 2.24,
+     "fim": 2.94,
+     "conf": 0.99
+    },
+    {
+     "p": "cuidado",
+     "ini": 3.1,
+     "fim": 3.7,
+     "conf": 0.98
+    },
+    {
+     "p": "para",
+     "ini": 3.7,
+     "fim": 4.28,
+     "conf": 0.64
+    },
+    {
+     "p": "não",
+     "ini": 4.28,
+     "fim": 4.44,
+     "conf": 1.0
+    },
+    {
+     "p": "morder",
+     "ini": 4.44,
+     "fim": 4.68,
+     "conf": 0.98
+    },
+    {
+     "p": "com",
+     "ini": 4.68,
+     "fim": 4.88,
+     "conf": 0.99
+    },
+    {
+     "p": "força",
+     "ini": 4.88,
+     "fim": 5.3,
+     "conf": 1.0
+    },
+    {
+     "p": "excessiva.",
+     "ini": 5.3,
+     "fim": 6.06,
+     "conf": 1.0
+    }
+   ]
+  }
+ ]
+}

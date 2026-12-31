@@ -1,0 +1,127 @@
+{
+ "arquivo": "IMG_2758",
+ "duracao": 7.1,
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 6.76,
+   "texto": "Desejo a todos os amigos, pacientes e familiares um abençoado, fareado e feliz dia de Nossa Senhora da Conceição.",
+   "palavras": [
+    {
+     "p": "Desejo",
+     "ini": 0.0,
+     "fim": 0.58,
+     "conf": 0.98
+    },
+    {
+     "p": "a",
+     "ini": 0.58,
+     "fim": 0.72,
+     "conf": 1.0
+    },
+    {
+     "p": "todos",
+     "ini": 0.72,
+     "fim": 0.98,
+     "conf": 1.0
+    },
+    {
+     "p": "os",
+     "ini": 0.98,
+     "fim": 1.18,
+     "conf": 1.0
+    },
+    {
+     "p": "amigos,",
+     "ini": 1.18,
+     "fim": 1.48,
+     "conf": 1.0
+    },
+    {
+     "p": "pacientes",
+     "ini": 1.66,
+     "fim": 2.2,
+     "conf": 1.0
+    },
+    {
+     "p": "e",
+     "ini": 2.2,
+     "fim": 2.36,
+     "conf": 1.0
+    },
+    {
+     "p": "familiares",
+     "ini": 2.36,
+     "fim": 3.12,
+     "conf": 1.0
+    },
+    {
+     "p": "um",
+     "ini": 3.12,
+     "fim": 3.32,
+     "conf": 0.98
+    },
+    {
+     "p": "abençoado,",
+     "ini": 3.32,
+     "fim": 4.14,
+     "conf": 1.0
+    },
+    {
+     "p": "fareado",
+     "ini": 4.24,
+     "fim": 4.76,
+     "conf": 0.72
+    },
+    {
+     "p": "e",
+     "ini": 4.76,
+     "fim": 5.02,
+     "conf": 0.9
+    },
+    {
+     "p": "feliz",
+     "ini": 5.02,
+     "fim": 5.32,
+     "conf": 0.9
+    },
+    {
+     "p": "dia",
+     "ini": 5.32,
+     "fim": 5.46,
+     "conf": 0.96
+    },
+    {
+     "p": "de",
+     "ini": 5.46,
+     "fim": 5.6,
+     "conf": 0.99
+    },
+    {
+     "p": "Nossa",
+     "ini": 5.6,
+     "fim": 5.74,
+     "conf": 0.99
+    },
+    {
+     "p": "Senhora",
+     "ini": 5.74,
+     "fim": 6.1,
+     "conf": 1.0
+    },
+    {
+     "p": "da",
+     "ini": 6.1,
+     "fim": 6.22,
+     "conf": 1.0
+    },
+    {
+     "p": "Conceição.",
+     "ini": 6.22,
+     "fim": 6.76,
+     "conf": 1.0
+    }
+   ]
+  }
+ ]
+}

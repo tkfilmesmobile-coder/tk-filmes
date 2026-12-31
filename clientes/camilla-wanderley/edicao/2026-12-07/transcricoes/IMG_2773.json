@@ -1,0 +1,97 @@
+{
+ "arquivo": "IMG_2773",
+ "duracao": 4.67,
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 4.06,
+   "texto": "E agora chegou a hora de iniciar o ano da melhor forma, aqui comigo.",
+   "palavras": [
+    {
+     "p": "E",
+     "ini": 0.0,
+     "fim": 0.06,
+     "conf": 0.95
+    },
+    {
+     "p": "agora",
+     "ini": 0.06,
+     "fim": 0.24,
+     "conf": 1.0
+    },
+    {
+     "p": "chegou",
+     "ini": 0.24,
+     "fim": 0.58,
+     "conf": 0.99
+    },
+    {
+     "p": "a",
+     "ini": 0.58,
+     "fim": 0.88,
+     "conf": 1.0
+    },
+    {
+     "p": "hora",
+     "ini": 0.88,
+     "fim": 1.28,
+     "conf": 1.0
+    },
+    {
+     "p": "de",
+     "ini": 1.28,
+     "fim": 1.74,
+     "conf": 0.99
+    },
+    {
+     "p": "iniciar",
+     "ini": 1.74,
+     "fim": 2.16,
+     "conf": 1.0
+    },
+    {
+     "p": "o",
+     "ini": 2.16,
+     "fim": 2.26,
+     "conf": 1.0
+    },
+    {
+     "p": "ano",
+     "ini": 2.26,
+     "fim": 2.42,
+     "conf": 0.98
+    },
+    {
+     "p": "da",
+     "ini": 2.42,
+     "fim": 2.56,
+     "conf": 1.0
+    },
+    {
+     "p": "melhor",
+     "ini": 2.56,
+     "fim": 2.84,
+     "conf": 1.0
+    },
+    {
+     "p": "forma,",
+     "ini": 2.84,
+     "fim": 3.3,
+     "conf": 1.0
+    },
+    {
+     "p": "aqui",
+     "ini": 3.48,
+     "fim": 3.78,
+     "conf": 1.0
+    },
+    {
+     "p": "comigo.",
+     "ini": 3.78,
+     "fim": 4.06,
+     "conf": 1.0
+    }
+   ]
+  }
+ ]
+}

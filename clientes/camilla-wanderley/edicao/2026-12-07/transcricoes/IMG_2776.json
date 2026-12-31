@@ -1,0 +1,121 @@
+{
+ "arquivo": "IMG_2776",
+ "duracao": 5.82,
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 5.56,
+   "texto": "Depois da primeira consulta, se tiver tudo certinho, as nossas consultas só acontecem de seis em seis meses.",
+   "palavras": [
+    {
+     "p": "Depois",
+     "ini": 0.0,
+     "fim": 0.3,
+     "conf": 0.89
+    },
+    {
+     "p": "da",
+     "ini": 0.3,
+     "fim": 0.42,
+     "conf": 1.0
+    },
+    {
+     "p": "primeira",
+     "ini": 0.42,
+     "fim": 0.7,
+     "conf": 1.0
+    },
+    {
+     "p": "consulta,",
+     "ini": 0.7,
+     "fim": 1.38,
+     "conf": 1.0
+    },
+    {
+     "p": "se",
+     "ini": 1.44,
+     "fim": 1.54,
+     "conf": 1.0
+    },
+    {
+     "p": "tiver",
+     "ini": 1.54,
+     "fim": 1.76,
+     "conf": 0.83
+    },
+    {
+     "p": "tudo",
+     "ini": 1.76,
+     "fim": 2.04,
+     "conf": 1.0
+    },
+    {
+     "p": "certinho,",
+     "ini": 2.04,
+     "fim": 2.58,
+     "conf": 1.0
+    },
+    {
+     "p": "as",
+     "ini": 2.76,
+     "fim": 2.92,
+     "conf": 1.0
+    },
+    {
+     "p": "nossas",
+     "ini": 2.92,
+     "fim": 3.14,
+     "conf": 1.0
+    },
+    {
+     "p": "consultas",
+     "ini": 3.14,
+     "fim": 3.74,
+     "conf": 1.0
+    },
+    {
+     "p": "só",
+     "ini": 3.74,
+     "fim": 4.04,
+     "conf": 0.7
+    },
+    {
+     "p": "acontecem",
+     "ini": 4.04,
+     "fim": 4.6,
+     "conf": 1.0
+    },
+    {
+     "p": "de",
+     "ini": 4.6,
+     "fim": 4.7,
+     "conf": 1.0
+    },
+    {
+     "p": "seis",
+     "ini": 4.7,
+     "fim": 4.92,
+     "conf": 0.79
+    },
+    {
+     "p": "em",
+     "ini": 4.92,
+     "fim": 5.04,
+     "conf": 1.0
+    },
+    {
+     "p": "seis",
+     "ini": 5.04,
+     "fim": 5.24,
+     "conf": 1.0
+    },
+    {
+     "p": "meses.",
+     "ini": 5.24,
+     "fim": 5.56,
+     "conf": 1.0
+    }
+   ]
+  }
+ ]
+}

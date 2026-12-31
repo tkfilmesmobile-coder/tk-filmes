@@ -1,0 +1,37 @@
+{
+ "arquivo": "IMG_2772",
+ "duracao": 1.83,
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 1.62,
+   "texto": "E agora chegou. Fui!",
+   "palavras": [
+    {
+     "p": "E",
+     "ini": 0.0,
+     "fim": 0.08,
+     "conf": 0.92
+    },
+    {
+     "p": "agora",
+     "ini": 0.08,
+     "fim": 0.3,
+     "conf": 1.0
+    },
+    {
+     "p": "chegou.",
+     "ini": 0.3,
+     "fim": 0.76,
+     "conf": 0.99
+    },
+    {
+     "p": "Fui!",
+     "ini": 1.12,
+     "fim": 1.62,
+     "conf": 0.77
+    }
+   ]
+  }
+ ]
+}

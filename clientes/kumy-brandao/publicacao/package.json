@@ -1,0 +1,1 @@
+{"name":"convite-kumy-brandao-publicacao","private":true,"scripts":{"dev":"wrangler dev","enviar":"wrangler deploy"},"devDependencies":{"wrangler":"^4.173.1"}}

@@ -1,0 +1,145 @@
+{
+ "arquivo": "IMG_2737",
+ "duracao": 6.1,
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 5.74,
+   "texto": "Que o Natal de você seja repleto de muito amor, de muita paz, de muitos sorrisos ao lado de quem você ama.",
+   "palavras": [
+    {
+     "p": "Que",
+     "ini": 0.0,
+     "fim": 0.0,
+     "conf": 0.39
+    },
+    {
+     "p": "o",
+     "ini": 0.0,
+     "fim": 0.18,
+     "conf": 1.0
+    },
+    {
+     "p": "Natal",
+     "ini": 0.18,
+     "fim": 0.38,
+     "conf": 0.91
+    },
+    {
+     "p": "de",
+     "ini": 0.38,
+     "fim": 0.52,
+     "conf": 0.99
+    },
+    {
+     "p": "você",
+     "ini": 0.52,
+     "fim": 0.8,
+     "conf": 0.67
+    },
+    {
+     "p": "seja",
+     "ini": 0.8,
+     "fim": 1.12,
+     "conf": 0.98
+    },
+    {
+     "p": "repleto",
+     "ini": 1.12,
+     "fim": 1.58,
+     "conf": 1.0
+    },
+    {
+     "p": "de",
+     "ini": 1.58,
+     "fim": 1.74,
+     "conf": 0.99
+    },
+    {
+     "p": "muito",
+     "ini": 1.74,
+     "fim": 1.94,
+     "conf": 0.99
+    },
+    {
+     "p": "amor,",
+     "ini": 1.94,
+     "fim": 2.28,
+     "conf": 1.0
+    },
+    {
+     "p": "de",
+     "ini": 2.5,
+     "fim": 2.54,
+     "conf": 0.96
+    },
+    {
+     "p": "muita",
+     "ini": 2.54,
+     "fim": 2.76,
+     "conf": 0.99
+    },
+    {
+     "p": "paz,",
+     "ini": 2.76,
+     "fim": 3.14,
+     "conf": 0.99
+    },
+    {
+     "p": "de",
+     "ini": 3.22,
+     "fim": 3.28,
+     "conf": 0.99
+    },
+    {
+     "p": "muitos",
+     "ini": 3.28,
+     "fim": 3.48,
+     "conf": 0.96
+    },
+    {
+     "p": "sorrisos",
+     "ini": 3.48,
+     "fim": 4.2,
+     "conf": 1.0
+    },
+    {
+     "p": "ao",
+     "ini": 4.2,
+     "fim": 4.62,
+     "conf": 0.9
+    },
+    {
+     "p": "lado",
+     "ini": 4.62,
+     "fim": 4.8,
+     "conf": 1.0
+    },
+    {
+     "p": "de",
+     "ini": 4.8,
+     "fim": 4.96,
+     "conf": 1.0
+    },
+    {
+     "p": "quem",
+     "ini": 4.96,
+     "fim": 5.12,
+     "conf": 1.0
+    },
+    {
+     "p": "você",
+     "ini": 5.12,
+     "fim": 5.42,
+     "conf": 1.0
+    },
+    {
+     "p": "ama.",
+     "ini": 5.42,
+     "fim": 5.74,
+     "conf": 1.0
+    }
+   ]
+  }
+ ]
+}

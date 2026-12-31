@@ -1,0 +1,206 @@
+{
+ "arquivo": "IMG_2728",
+ "duracao": 11.07,
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 5.84,
+   "texto": "Na hora de comer alimentos mais duros, tipo uma castanha, não morde com força excessiva.",
+   "palavras": [
+    {
+     "p": "Na",
+     "ini": 0.0,
+     "fim": 0.0,
+     "conf": 0.39
+    },
+    {
+     "p": "hora",
+     "ini": 0.0,
+     "fim": 0.12,
+     "conf": 1.0
+    },
+    {
+     "p": "de",
+     "ini": 0.12,
+     "fim": 0.24,
+     "conf": 0.99
+    },
+    {
+     "p": "comer",
+     "ini": 0.24,
+     "fim": 0.48,
+     "conf": 0.98
+    },
+    {
+     "p": "alimentos",
+     "ini": 0.48,
+     "fim": 0.94,
+     "conf": 0.96
+    },
+    {
+     "p": "mais",
+     "ini": 0.94,
+     "fim": 1.24,
+     "conf": 0.99
+    },
+    {
+     "p": "duros,",
+     "ini": 1.24,
+     "fim": 1.84,
+     "conf": 1.0
+    },
+    {
+     "p": "tipo",
+     "ini": 2.32,
+     "fim": 2.9,
+     "conf": 0.95
+    },
+    {
+     "p": "uma",
+     "ini": 2.9,
+     "fim": 3.06,
+     "conf": 0.93
+    },
+    {
+     "p": "castanha,",
+     "ini": 3.06,
+     "fim": 3.72,
+     "conf": 0.99
+    },
+    {
+     "p": "não",
+     "ini": 4.22,
+     "fim": 4.32,
+     "conf": 0.99
+    },
+    {
+     "p": "morde",
+     "ini": 4.32,
+     "fim": 4.62,
+     "conf": 0.99
+    },
+    {
+     "p": "com",
+     "ini": 4.62,
+     "fim": 4.82,
+     "conf": 0.99
+    },
+    {
+     "p": "força",
+     "ini": 4.82,
+     "fim": 5.1,
+     "conf": 1.0
+    },
+    {
+     "p": "excessiva.",
+     "ini": 5.1,
+     "fim": 5.84,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 6.14,
+   "fim": 10.6,
+   "texto": "Principalmente você que tem aquele dente um pouco mais fragilizado ou com algum tipo de restauração.",
+   "palavras": [
+    {
+     "p": "Principalmente",
+     "ini": 6.14,
+     "fim": 6.62,
+     "conf": 0.99
+    },
+    {
+     "p": "você",
+     "ini": 6.62,
+     "fim": 6.94,
+     "conf": 0.98
+    },
+    {
+     "p": "que",
+     "ini": 6.94,
+     "fim": 7.14,
+     "conf": 0.63
+    },
+    {
+     "p": "tem",
+     "ini": 7.14,
+     "fim": 7.34,
+     "conf": 0.97
+    },
+    {
+     "p": "aquele",
+     "ini": 7.34,
+     "fim": 7.62,
+     "conf": 0.95
+    },
+    {
+     "p": "dente",
+     "ini": 7.62,
+     "fim": 7.86,
+     "conf": 0.99
+    },
+    {
+     "p": "um",
+     "ini": 7.86,
+     "fim": 8.04,
+     "conf": 0.84
+    },
+    {
+     "p": "pouco",
+     "ini": 8.04,
+     "fim": 8.18,
+     "conf": 1.0
+    },
+    {
+     "p": "mais",
+     "ini": 8.18,
+     "fim": 8.36,
+     "conf": 1.0
+    },
+    {
+     "p": "fragilizado",
+     "ini": 8.36,
+     "fim": 9.12,
+     "conf": 1.0
+    },
+    {
+     "p": "ou",
+     "ini": 9.12,
+     "fim": 9.28,
+     "conf": 0.83
+    },
+    {
+     "p": "com",
+     "ini": 9.28,
+     "fim": 9.36,
+     "conf": 0.97
+    },
+    {
+     "p": "algum",
+     "ini": 9.36,
+     "fim": 9.58,
+     "conf": 0.99
+    },
+    {
+     "p": "tipo",
+     "ini": 9.58,
+     "fim": 9.78,
+     "conf": 1.0
+    },
+    {
+     "p": "de",
+     "ini": 9.78,
+     "fim": 9.92,
+     "conf": 1.0
+    },
+    {
+     "p": "restauração.",
+     "ini": 9.92,
+     "fim": 10.6,
+     "conf": 1.0
+    }
+   ]
+  }
+ ]
+}

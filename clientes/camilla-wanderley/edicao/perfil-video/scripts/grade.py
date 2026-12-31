@@ -275,8 +275,11 @@ def cmd_clipe(k, entrada, saida, de=0.0, ate=None):
         mix = (lut_a[i] * (1 - m) + lut_b[i] * m).astype(np.uint8)
         wr.write(esculpe(mix, mascara_luz(h, w, faces)))
     wr.release(); cap.release()
-    subprocess.run([FF, "-v", "error", "-y", "-i", tmp, "-c:v", "h264_nvenc", "-preset", "p5", "-cq", "18", "-b:v", "0",
-                    "-pix_fmt", "yuv420p", "-movflags", "+faststart", saida], check=True)  # sem som: a voz vem do voz.wav
+    # sem som: a voz vem do voz.wav. Placa NVIDIA (PC principal); sem ela (PC do escritório), no processador.
+    fim = ["-pix_fmt", "yuv420p", "-movflags", "+faststart", saida]
+    r = subprocess.run([FF, "-v", "error", "-y", "-i", tmp, "-c:v", "h264_nvenc", "-preset", "p5", "-cq", "18", "-b:v", "0"] + fim)
+    if r.returncode != 0:
+        subprocess.run([FF, "-v", "error", "-y", "-i", tmp, "-c:v", "libx264", "-preset", "fast", "-crf", "16"] + fim, check=True)
     os.remove(tmp)
 
 

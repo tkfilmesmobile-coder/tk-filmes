@@ -1,0 +1,55 @@
+{
+ "arquivo": "IMG_2774",
+ "duracao": 2.75,
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 1.52,
+   "texto": "E a sua primeira consulta do ano.",
+   "palavras": [
+    {
+     "p": "E",
+     "ini": 0.0,
+     "fim": 0.08,
+     "conf": 0.77
+    },
+    {
+     "p": "a",
+     "ini": 0.08,
+     "fim": 0.2,
+     "conf": 0.91
+    },
+    {
+     "p": "sua",
+     "ini": 0.2,
+     "fim": 0.32,
+     "conf": 1.0
+    },
+    {
+     "p": "primeira",
+     "ini": 0.32,
+     "fim": 0.64,
+     "conf": 1.0
+    },
+    {
+     "p": "consulta",
+     "ini": 0.64,
+     "fim": 1.18,
+     "conf": 1.0
+    },
+    {
+     "p": "do",
+     "ini": 1.18,
+     "fim": 1.26,
+     "conf": 1.0
+    },
+    {
+     "p": "ano.",
+     "ini": 1.26,
+     "fim": 1.52,
+     "conf": 1.0
+    }
+   ]
+  }
+ ]
+}

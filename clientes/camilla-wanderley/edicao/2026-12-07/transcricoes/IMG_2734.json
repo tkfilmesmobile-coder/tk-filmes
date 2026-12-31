@@ -1,0 +1,133 @@
+{
+ "arquivo": "IMG_2734",
+ "duracao": 6.04,
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 5.56,
+   "texto": "Hoje é um dia muito especial, dia de celebrar o amor, a esperança, a união, com todos que você ama.",
+   "palavras": [
+    {
+     "p": "Hoje",
+     "ini": 0.0,
+     "fim": 0.1,
+     "conf": 0.7
+    },
+    {
+     "p": "é",
+     "ini": 0.1,
+     "fim": 0.16,
+     "conf": 0.99
+    },
+    {
+     "p": "um",
+     "ini": 0.16,
+     "fim": 0.26,
+     "conf": 0.97
+    },
+    {
+     "p": "dia",
+     "ini": 0.26,
+     "fim": 0.34,
+     "conf": 1.0
+    },
+    {
+     "p": "muito",
+     "ini": 0.34,
+     "fim": 0.64,
+     "conf": 0.99
+    },
+    {
+     "p": "especial,",
+     "ini": 0.64,
+     "fim": 1.14,
+     "conf": 1.0
+    },
+    {
+     "p": "dia",
+     "ini": 1.38,
+     "fim": 1.48,
+     "conf": 0.75
+    },
+    {
+     "p": "de",
+     "ini": 1.48,
+     "fim": 1.58,
+     "conf": 0.99
+    },
+    {
+     "p": "celebrar",
+     "ini": 1.58,
+     "fim": 2.02,
+     "conf": 1.0
+    },
+    {
+     "p": "o",
+     "ini": 2.02,
+     "fim": 2.1,
+     "conf": 0.98
+    },
+    {
+     "p": "amor,",
+     "ini": 2.1,
+     "fim": 2.44,
+     "conf": 0.99
+    },
+    {
+     "p": "a",
+     "ini": 2.56,
+     "fim": 2.66,
+     "conf": 0.99
+    },
+    {
+     "p": "esperança,",
+     "ini": 2.66,
+     "fim": 3.38,
+     "conf": 1.0
+    },
+    {
+     "p": "a",
+     "ini": 3.56,
+     "fim": 3.56,
+     "conf": 1.0
+    },
+    {
+     "p": "união,",
+     "ini": 3.56,
+     "fim": 3.98,
+     "conf": 1.0
+    },
+    {
+     "p": "com",
+     "ini": 4.4,
+     "fim": 4.56,
+     "conf": 0.99
+    },
+    {
+     "p": "todos",
+     "ini": 4.56,
+     "fim": 4.78,
+     "conf": 0.99
+    },
+    {
+     "p": "que",
+     "ini": 4.78,
+     "fim": 4.94,
+     "conf": 0.92
+    },
+    {
+     "p": "você",
+     "ini": 4.94,
+     "fim": 5.24,
+     "conf": 1.0
+    },
+    {
+     "p": "ama.",
+     "ini": 5.24,
+     "fim": 5.56,
+     "conf": 1.0
+    }
+   ]
+  }
+ ]
+}

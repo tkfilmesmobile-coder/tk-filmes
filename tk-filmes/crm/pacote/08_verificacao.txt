@@ -1,0 +1,10 @@
+PASS - Node --check: sintaxe do JS do protótipo.
+PASS - lógica em DOM simulado: duplicidade e criação de lead, pedido de ajuste, nova versão sem herdar aceite, aprovação, entrega unitária, cancelamento/reembolso repetido e replay.
+PASS - YAML parse, IDs de operação únicos, campos required presentes, regras e papéis candidatos.
+PASS - verificação estática de nomes de tabelas referenciadas e unicidade de nomes; não valida execução SQL.
+PASS - consistência de colunas dos CSVs.
+BLOCKED - execução Chromium: executável do browser indisponível no ambiente; responsividade e E2E visual precisam ser verificadas em navegador real.
+NOT RUN - execução de migration e testes PostgreSQL, OpenAPI validator completo, autorização/locks/integrações, carga, segurança, restore, homologação real.
+Os testes T01–T45 permanecem NÃO EXECUTADO no sistema de produção/homologação. Nenhum resultado simulado certifica backend.
+
+V4.1: 17 políticas aprovadas registradas; nenhuma alteração executada em banco/backend. Testes POL01–POL12 não executados no sistema.

@@ -1,0 +1,121 @@
+{
+ "arquivo": "IMG_2746",
+ "duracao": 5.55,
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 5.12,
+   "texto": "Mas existe uma meta que todo mundo quer se colocar na sua lista, cuidar da sua saúde bucal.",
+   "palavras": [
+    {
+     "p": "Mas",
+     "ini": 0.0,
+     "fim": 0.12,
+     "conf": 0.72
+    },
+    {
+     "p": "existe",
+     "ini": 0.12,
+     "fim": 0.48,
+     "conf": 0.98
+    },
+    {
+     "p": "uma",
+     "ini": 0.48,
+     "fim": 0.72,
+     "conf": 0.99
+    },
+    {
+     "p": "meta",
+     "ini": 0.72,
+     "fim": 1.12,
+     "conf": 1.0
+    },
+    {
+     "p": "que",
+     "ini": 1.12,
+     "fim": 1.68,
+     "conf": 0.86
+    },
+    {
+     "p": "todo",
+     "ini": 1.68,
+     "fim": 1.86,
+     "conf": 1.0
+    },
+    {
+     "p": "mundo",
+     "ini": 1.86,
+     "fim": 2.06,
+     "conf": 1.0
+    },
+    {
+     "p": "quer",
+     "ini": 2.06,
+     "fim": 2.24,
+     "conf": 1.0
+    },
+    {
+     "p": "se",
+     "ini": 2.24,
+     "fim": 2.4,
+     "conf": 0.99
+    },
+    {
+     "p": "colocar",
+     "ini": 2.4,
+     "fim": 2.78,
+     "conf": 1.0
+    },
+    {
+     "p": "na",
+     "ini": 2.78,
+     "fim": 2.98,
+     "conf": 1.0
+    },
+    {
+     "p": "sua",
+     "ini": 2.98,
+     "fim": 3.16,
+     "conf": 1.0
+    },
+    {
+     "p": "lista,",
+     "ini": 3.16,
+     "fim": 3.54,
+     "conf": 1.0
+    },
+    {
+     "p": "cuidar",
+     "ini": 3.76,
+     "fim": 4.1,
+     "conf": 0.99
+    },
+    {
+     "p": "da",
+     "ini": 4.1,
+     "fim": 4.18,
+     "conf": 1.0
+    },
+    {
+     "p": "sua",
+     "ini": 4.18,
+     "fim": 4.4,
+     "conf": 1.0
+    },
+    {
+     "p": "saúde",
+     "ini": 4.4,
+     "fim": 4.74,
+     "conf": 1.0
+    },
+    {
+     "p": "bucal.",
+     "ini": 4.74,
+     "fim": 5.12,
+     "conf": 1.0
+    }
+   ]
+  }
+ ]
+}

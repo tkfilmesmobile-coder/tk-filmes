@@ -1,0 +1,91 @@
+{
+ "arquivo": "IMG_2760",
+ "duracao": 4.07,
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 3.8,
+   "texto": "Você não precisa deixar de comer seus doces favoritos para proteger seus dentes.",
+   "palavras": [
+    {
+     "p": "Você",
+     "ini": 0.0,
+     "fim": 0.24,
+     "conf": 0.57
+    },
+    {
+     "p": "não",
+     "ini": 0.24,
+     "fim": 0.42,
+     "conf": 1.0
+    },
+    {
+     "p": "precisa",
+     "ini": 0.42,
+     "fim": 0.84,
+     "conf": 1.0
+    },
+    {
+     "p": "deixar",
+     "ini": 0.84,
+     "fim": 1.18,
+     "conf": 0.99
+    },
+    {
+     "p": "de",
+     "ini": 1.18,
+     "fim": 1.32,
+     "conf": 1.0
+    },
+    {
+     "p": "comer",
+     "ini": 1.32,
+     "fim": 1.56,
+     "conf": 1.0
+    },
+    {
+     "p": "seus",
+     "ini": 1.56,
+     "fim": 1.72,
+     "conf": 0.98
+    },
+    {
+     "p": "doces",
+     "ini": 1.72,
+     "fim": 2.02,
+     "conf": 0.96
+    },
+    {
+     "p": "favoritos",
+     "ini": 2.02,
+     "fim": 2.56,
+     "conf": 1.0
+    },
+    {
+     "p": "para",
+     "ini": 2.56,
+     "fim": 2.7,
+     "conf": 0.66
+    },
+    {
+     "p": "proteger",
+     "ini": 2.7,
+     "fim": 3.1,
+     "conf": 1.0
+    },
+    {
+     "p": "seus",
+     "ini": 3.1,
+     "fim": 3.32,
+     "conf": 0.39
+    },
+    {
+     "p": "dentes.",
+     "ini": 3.32,
+     "fim": 3.8,
+     "conf": 0.99
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,206 @@
+{
+ "arquivo": "IMG_2732",
+ "duracao": 8.34,
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 4.6,
+   "texto": "Aproveite muito a sua noite, aproveite muito a sua ceia, só não deixe os cuidados com o seu sorriso de lado.",
+   "palavras": [
+    {
+     "p": "Aproveite",
+     "ini": 0.0,
+     "fim": 0.24,
+     "conf": 0.98
+    },
+    {
+     "p": "muito",
+     "ini": 0.24,
+     "fim": 0.5,
+     "conf": 0.99
+    },
+    {
+     "p": "a",
+     "ini": 0.5,
+     "fim": 0.62,
+     "conf": 0.99
+    },
+    {
+     "p": "sua",
+     "ini": 0.62,
+     "fim": 0.74,
+     "conf": 1.0
+    },
+    {
+     "p": "noite,",
+     "ini": 0.74,
+     "fim": 1.14,
+     "conf": 1.0
+    },
+    {
+     "p": "aproveite",
+     "ini": 1.32,
+     "fim": 1.68,
+     "conf": 1.0
+    },
+    {
+     "p": "muito",
+     "ini": 1.68,
+     "fim": 1.94,
+     "conf": 0.99
+    },
+    {
+     "p": "a",
+     "ini": 1.94,
+     "fim": 2.08,
+     "conf": 0.98
+    },
+    {
+     "p": "sua",
+     "ini": 2.08,
+     "fim": 2.2,
+     "conf": 1.0
+    },
+    {
+     "p": "ceia,",
+     "ini": 2.2,
+     "fim": 2.54,
+     "conf": 0.99
+    },
+    {
+     "p": "só",
+     "ini": 2.6,
+     "fim": 2.7,
+     "conf": 0.99
+    },
+    {
+     "p": "não",
+     "ini": 2.7,
+     "fim": 2.82,
+     "conf": 1.0
+    },
+    {
+     "p": "deixe",
+     "ini": 2.82,
+     "fim": 3.06,
+     "conf": 0.99
+    },
+    {
+     "p": "os",
+     "ini": 3.06,
+     "fim": 3.14,
+     "conf": 0.99
+    },
+    {
+     "p": "cuidados",
+     "ini": 3.14,
+     "fim": 3.48,
+     "conf": 1.0
+    },
+    {
+     "p": "com",
+     "ini": 3.48,
+     "fim": 3.64,
+     "conf": 1.0
+    },
+    {
+     "p": "o",
+     "ini": 3.64,
+     "fim": 3.76,
+     "conf": 0.65
+    },
+    {
+     "p": "seu",
+     "ini": 3.76,
+     "fim": 3.84,
+     "conf": 1.0
+    },
+    {
+     "p": "sorriso",
+     "ini": 3.84,
+     "fim": 4.26,
+     "conf": 1.0
+    },
+    {
+     "p": "de",
+     "ini": 4.26,
+     "fim": 4.34,
+     "conf": 1.0
+    },
+    {
+     "p": "lado.",
+     "ini": 4.34,
+     "fim": 4.6,
+     "conf": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 5.04,
+   "fim": 7.74,
+   "texto": "Celebre muito com a sua família e um Feliz Natal!",
+   "palavras": [
+    {
+     "p": "Celebre",
+     "ini": 5.04,
+     "fim": 5.34,
+     "conf": 0.99
+    },
+    {
+     "p": "muito",
+     "ini": 5.34,
+     "fim": 5.66,
+     "conf": 1.0
+    },
+    {
+     "p": "com",
+     "ini": 5.66,
+     "fim": 5.82,
+     "conf": 1.0
+    },
+    {
+     "p": "a",
+     "ini": 5.82,
+     "fim": 5.92,
+     "conf": 1.0
+    },
+    {
+     "p": "sua",
+     "ini": 5.92,
+     "fim": 6.06,
+     "conf": 1.0
+    },
+    {
+     "p": "família",
+     "ini": 6.06,
+     "fim": 6.58,
+     "conf": 1.0
+    },
+    {
+     "p": "e",
+     "ini": 6.58,
+     "fim": 6.88,
+     "conf": 0.7
+    },
+    {
+     "p": "um",
+     "ini": 6.88,
+     "fim": 7.0,
+     "conf": 0.99
+    },
+    {
+     "p": "Feliz",
+     "ini": 7.0,
+     "fim": 7.32,
+     "conf": 0.78
+    },
+    {
+     "p": "Natal!",
+     "ini": 7.32,
+     "fim": 7.74,
+     "conf": 1.0
+    }
+   ]
+  }
+ ]
+}

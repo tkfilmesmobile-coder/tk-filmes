@@ -1,0 +1,48 @@
+/* TK Filmes · Design System
+   Paleta: documentação V4.1 refinada pela marca (creme, marrom, caramelo) e pelas referências:
+   fundo quente e claro, superfícies de vidro brancas, um único tom escuro (espresso) para contraste,
+   caramelo só em detalhe. Sem amarelos. Tipografia sem serifa, números leves (peso 300). */
+:root {
+  /* cor */
+  --bg: #F5F0EB;
+  --bg-deep: #EDE5DD;
+  --surface: #FFFFFF;
+  --glass: rgba(255, 255, 255, .72);
+  --glass-strong: rgba(255, 255, 255, .86);
+  --ink: #2E2420;           /* texto principal */
+  --ink-2: #74675F;         /* texto secundário */
+  --ink-3: #A3958B;         /* apoio, legendas */
+  --line: #E8DFD6;
+  --line-soft: #F0E9E2;
+  --espresso: #3B2A23;      /* tom escuro de contraste: botão primário, item ativo */
+  --brown: #8D6545;         /* acento principal (marrom da marca) */
+  --taupe: #A08471;
+  --caramel: #CD9365;       /* detalhe, ponto ativo, progresso */
+  --caramel-soft: #F4E6DA;
+  --sand: #F3ECE5;
+  --success: #3F6B52;
+  --success-soft: #E6EFE8;
+  --danger: #A23630;
+  --danger-soft: #F7E7E4;
+  --info: #5B6B7A;
+  --info-soft: #E9EDF1;
+
+  /* tipografia */
+  --font: "Montserrat", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --fs-xs: 11px; --fs-sm: 12.5px; --fs-md: 14px; --fs-lg: 16px; --fs-xl: 20px; --fs-2xl: 26px; --fs-3xl: 34px; --fs-num: 38px;
+
+  /* espaço (4 · 8 · 12 · 16 · 24 · 32) */
+  --s1: 4px; --s2: 8px; --s3: 12px; --s4: 16px; --s5: 24px; --s6: 32px;
+
+  /* forma */
+  --r-sm: 10px; --r-md: 14px; --r-lg: 20px; --r-xl: 26px; --r-pill: 999px;
+  --shadow-1: 0 1px 2px rgba(59, 42, 35, .04), 0 8px 28px -18px rgba(59, 42, 35, .22);
+  --shadow-2: 0 2px 6px rgba(59, 42, 35, .05), 0 24px 60px -28px rgba(59, 42, 35, .35);
+  --blur: saturate(160%) blur(18px);
+
+  /* movimento */
+  --ease: cubic-bezier(.2, .7, .2, 1);
+  --t-fast: .16s; --t-med: .28s;
+
+  --sidebar: 248px; --sidebar-mini: 76px;
+}

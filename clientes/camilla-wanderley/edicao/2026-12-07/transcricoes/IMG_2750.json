@@ -1,0 +1,127 @@
+{
+ "arquivo": "IMG_2750",
+ "duracao": 5.5,
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 5.06,
+   "texto": "Às vezes a gente passa anos ignorando a consulta com o dentista e quando vê, não é tarde demais.",
+   "palavras": [
+    {
+     "p": "Às",
+     "ini": 0.0,
+     "fim": 0.52,
+     "conf": 0.83
+    },
+    {
+     "p": "vezes",
+     "ini": 0.52,
+     "fim": 0.64,
+     "conf": 1.0
+    },
+    {
+     "p": "a",
+     "ini": 0.64,
+     "fim": 0.78,
+     "conf": 0.9
+    },
+    {
+     "p": "gente",
+     "ini": 0.78,
+     "fim": 0.88,
+     "conf": 1.0
+    },
+    {
+     "p": "passa",
+     "ini": 0.88,
+     "fim": 1.2,
+     "conf": 1.0
+    },
+    {
+     "p": "anos",
+     "ini": 1.2,
+     "fim": 1.58,
+     "conf": 1.0
+    },
+    {
+     "p": "ignorando",
+     "ini": 1.58,
+     "fim": 2.14,
+     "conf": 0.99
+    },
+    {
+     "p": "a",
+     "ini": 2.14,
+     "fim": 2.24,
+     "conf": 1.0
+    },
+    {
+     "p": "consulta",
+     "ini": 2.24,
+     "fim": 2.64,
+     "conf": 1.0
+    },
+    {
+     "p": "com",
+     "ini": 2.64,
+     "fim": 2.8,
+     "conf": 1.0
+    },
+    {
+     "p": "o",
+     "ini": 2.8,
+     "fim": 2.82,
+     "conf": 0.94
+    },
+    {
+     "p": "dentista",
+     "ini": 2.82,
+     "fim": 3.32,
+     "conf": 1.0
+    },
+    {
+     "p": "e",
+     "ini": 3.32,
+     "fim": 3.42,
+     "conf": 0.4
+    },
+    {
+     "p": "quando",
+     "ini": 3.42,
+     "fim": 3.68,
+     "conf": 0.99
+    },
+    {
+     "p": "vê,",
+     "ini": 3.68,
+     "fim": 3.98,
+     "conf": 0.96
+    },
+    {
+     "p": "não",
+     "ini": 4.22,
+     "fim": 4.42,
+     "conf": 0.87
+    },
+    {
+     "p": "é",
+     "ini": 4.42,
+     "fim": 4.5,
+     "conf": 1.0
+    },
+    {
+     "p": "tarde",
+     "ini": 4.5,
+     "fim": 4.74,
+     "conf": 1.0
+    },
+    {
+     "p": "demais.",
+     "ini": 4.74,
+     "fim": 5.06,
+     "conf": 1.0
+    }
+   ]
+  }
+ ]
+}

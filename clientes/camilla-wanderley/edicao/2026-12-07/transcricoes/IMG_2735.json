@@ -1,0 +1,127 @@
+{
+ "arquivo": "IMG_2735",
+ "duracao": 5.33,
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 4.96,
+   "texto": "Eu quero aproveitar essa data para agradecer a todos os pacientes que estiveram comigo esse ano aqui na clínica.",
+   "palavras": [
+    {
+     "p": "Eu",
+     "ini": 0.0,
+     "fim": 0.08,
+     "conf": 0.29
+    },
+    {
+     "p": "quero",
+     "ini": 0.08,
+     "fim": 0.2,
+     "conf": 1.0
+    },
+    {
+     "p": "aproveitar",
+     "ini": 0.2,
+     "fim": 0.62,
+     "conf": 1.0
+    },
+    {
+     "p": "essa",
+     "ini": 0.62,
+     "fim": 0.82,
+     "conf": 0.99
+    },
+    {
+     "p": "data",
+     "ini": 0.82,
+     "fim": 1.14,
+     "conf": 0.99
+    },
+    {
+     "p": "para",
+     "ini": 1.14,
+     "fim": 1.36,
+     "conf": 0.59
+    },
+    {
+     "p": "agradecer",
+     "ini": 1.36,
+     "fim": 1.88,
+     "conf": 1.0
+    },
+    {
+     "p": "a",
+     "ini": 1.88,
+     "fim": 2.08,
+     "conf": 0.98
+    },
+    {
+     "p": "todos",
+     "ini": 2.08,
+     "fim": 2.32,
+     "conf": 1.0
+    },
+    {
+     "p": "os",
+     "ini": 2.32,
+     "fim": 2.5,
+     "conf": 0.99
+    },
+    {
+     "p": "pacientes",
+     "ini": 2.5,
+     "fim": 2.84,
+     "conf": 1.0
+    },
+    {
+     "p": "que",
+     "ini": 2.84,
+     "fim": 2.96,
+     "conf": 1.0
+    },
+    {
+     "p": "estiveram",
+     "ini": 2.96,
+     "fim": 3.36,
+     "conf": 0.97
+    },
+    {
+     "p": "comigo",
+     "ini": 3.36,
+     "fim": 3.6,
+     "conf": 1.0
+    },
+    {
+     "p": "esse",
+     "ini": 3.6,
+     "fim": 3.92,
+     "conf": 0.87
+    },
+    {
+     "p": "ano",
+     "ini": 3.92,
+     "fim": 4.16,
+     "conf": 1.0
+    },
+    {
+     "p": "aqui",
+     "ini": 4.16,
+     "fim": 4.34,
+     "conf": 0.92
+    },
+    {
+     "p": "na",
+     "ini": 4.34,
+     "fim": 4.46,
+     "conf": 0.99
+    },
+    {
+     "p": "clínica.",
+     "ini": 4.46,
+     "fim": 4.96,
+     "conf": 0.96
+    }
+   ]
+  }
+ ]
+}

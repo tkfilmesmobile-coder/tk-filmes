@@ -1,0 +1,115 @@
+{
+ "arquivo": "IMG_2748",
+ "duracao": 5.08,
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 4.72,
+   "texto": "Estou falando dos seus dentes, da sua gengiva. Não espera ter uma dor para procurar um dentista.",
+   "palavras": [
+    {
+     "p": "Estou",
+     "ini": 0.0,
+     "fim": 0.12,
+     "conf": 0.82
+    },
+    {
+     "p": "falando",
+     "ini": 0.12,
+     "fim": 0.42,
+     "conf": 1.0
+    },
+    {
+     "p": "dos",
+     "ini": 0.42,
+     "fim": 0.64,
+     "conf": 0.98
+    },
+    {
+     "p": "seus",
+     "ini": 0.64,
+     "fim": 0.82,
+     "conf": 0.99
+    },
+    {
+     "p": "dentes,",
+     "ini": 0.82,
+     "fim": 1.34,
+     "conf": 1.0
+    },
+    {
+     "p": "da",
+     "ini": 1.44,
+     "fim": 1.52,
+     "conf": 0.92
+    },
+    {
+     "p": "sua",
+     "ini": 1.52,
+     "fim": 1.68,
+     "conf": 1.0
+    },
+    {
+     "p": "gengiva.",
+     "ini": 1.68,
+     "fim": 2.32,
+     "conf": 0.99
+    },
+    {
+     "p": "Não",
+     "ini": 2.56,
+     "fim": 2.7,
+     "conf": 1.0
+    },
+    {
+     "p": "espera",
+     "ini": 2.7,
+     "fim": 3.04,
+     "conf": 0.82
+    },
+    {
+     "p": "ter",
+     "ini": 3.04,
+     "fim": 3.24,
+     "conf": 0.99
+    },
+    {
+     "p": "uma",
+     "ini": 3.24,
+     "fim": 3.38,
+     "conf": 0.99
+    },
+    {
+     "p": "dor",
+     "ini": 3.38,
+     "fim": 3.58,
+     "conf": 1.0
+    },
+    {
+     "p": "para",
+     "ini": 3.58,
+     "fim": 3.7,
+     "conf": 0.71
+    },
+    {
+     "p": "procurar",
+     "ini": 3.7,
+     "fim": 4.08,
+     "conf": 0.99
+    },
+    {
+     "p": "um",
+     "ini": 4.08,
+     "fim": 4.22,
+     "conf": 0.99
+    },
+    {
+     "p": "dentista.",
+     "ini": 4.22,
+     "fim": 4.72,
+     "conf": 1.0
+    }
+   ]
+  }
+ ]
+}

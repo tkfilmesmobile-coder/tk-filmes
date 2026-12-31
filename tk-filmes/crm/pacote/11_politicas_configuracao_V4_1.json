@@ -1,0 +1,155 @@
+{
+  "version": "4.1",
+  "decision_status": "APPROVED",
+  "approved_on": "2026-12-31",
+  "production_activation": false,
+  "policies": [
+    {
+      "id": "D01",
+      "name": "Catálogo e preço",
+      "owner": "Direção",
+      "rule": "Serviços, pacotes, quantidades e preços configuráveis pela administração. Vídeos e artes por unidade; gestão por período/obrigação; site por marcos.",
+      "guard": "Não enviar proposta sem versão e preço definidos."
+    },
+    {
+      "id": "D02",
+      "name": "Revisões",
+      "owner": "Direção + produção",
+      "rule": "Padrão de 2 rodadas de alterações por material, configurável no contrato. Correção de erro da equipe não consome rodada; novo escopo requer análise/proposta.",
+      "guard": "Sem cobrar ou consumir rodada sem classificação do pedido."
+    },
+    {
+      "id": "D03",
+      "name": "Descontos",
+      "owner": "Direção",
+      "rule": "Somente a administração autoriza descontos. Comercial pode solicitar, mas não conceder; registrar autorização.",
+      "guard": "Bloquear concessão por outro perfil ou sem autorização."
+    },
+    {
+      "id": "D04",
+      "name": "Ciclo e sobra",
+      "owner": "Direção",
+      "rule": "Condição de serviços não utilizados individualmente definida em cada contrato. Expiração, transferência ou outro tratamento expresso, sem regra global presumida.",
+      "guard": "Se contrato omisso, encaminhar à administração; preservar saldo."
+    },
+    {
+      "id": "D05",
+      "name": "Excedentes e cortesias",
+      "owner": "Direção",
+      "rule": "Bloquear saldo negativo. Extra pago somente após aprovação; cortesia autorizada, separada e sem consumir saldo contratado.",
+      "guard": "Não registrar excedente automático nem cobrar por inferência."
+    },
+    {
+      "id": "D06",
+      "name": "Primeira resposta",
+      "owner": "Atendimento",
+      "rule": "30 minutos úteis internos para primeira resposta humana. Horário comercial, intervalos, fuso e feriados personalizados pela administração. Mensagem automática não conta.",
+      "guard": "Sem calendário configurado, sinalizar SLA indisponível e encaminhar à administração."
+    },
+    {
+      "id": "D07",
+      "name": "Distribuição",
+      "owner": "Atendimento",
+      "rule": "Distribuição automática entre responsáveis elegíveis e disponíveis, com atribuição/revezamento manual autorizado e registro do responsável. Fila quando ninguém disponível.",
+      "guard": "Não perder lead; manter fila e permitir atribuição manual."
+    },
+    {
+      "id": "D08",
+      "name": "Aprovações",
+      "owner": "Direção + produção",
+      "rule": "Prazo padrão de 2 dias úteis para aprovação pelo cliente. Versão exata e destinatário autorizado; silêncio não aprova.",
+      "guard": "Ao vencer, alertar e manter pendente; nunca gerar aceite automático."
+    },
+    {
+      "id": "D09",
+      "name": "Inadimplência",
+      "owner": "Direção + financeiro",
+      "rule": "Alertas internos após vencimento e análise administrativa. Suspensão condicionada às regras do contrato e autorização da administração.",
+      "guard": "Não cancelar, suspender ou bloquear acesso automaticamente."
+    },
+    {
+      "id": "D10",
+      "name": "Cancelamento e reembolso",
+      "owner": "Direção + financeiro",
+      "rule": "Análise individual e checklist de saldo, obrigações, valores, materiais e acesso. Reembolso somente autorizado e conciliado.",
+      "guard": "Bloquear reembolso automático; preservar histórico financeiro."
+    },
+    {
+      "id": "D11",
+      "name": "Renovação",
+      "owner": "Direção",
+      "rule": "Renovação automática quando expressamente contratada e elegível. Alertas 15/7/3 dias antes; sem cláusula expressa, exigir confirmação.",
+      "guard": "Bloquear automação se cláusula ausente, cancelamento ou conflito; não presumir cobrança."
+    },
+    {
+      "id": "D12",
+      "name": "Pagamento e rateio",
+      "owner": "Financeiro",
+      "rule": "Confirmação manual de pagamentos no MVP; comprovante não quita. Pagador conforme contrato; custos diretos, horas reais, rateio versionado e rentabilidade.",
+      "guard": "Não baixar título sem conferência; margem parcial se custo indisponível."
+    },
+    {
+      "id": "D13",
+      "name": "Arquivos e privacidade",
+      "owner": "Direção + técnica",
+      "rule": "Armazenamento privado, permissões individuais e links controlados. Retenção, descarte e autorizações ficam sujeitos à validação especializada.",
+      "guard": "Não executar descarte irreversível ou acesso não autorizado."
+    },
+    {
+      "id": "D14",
+      "name": "Ativos digitais",
+      "owner": "Direção + produção",
+      "rule": "Controlar titularidade, domínio, hospedagem, suporte, vencimentos, evidência de entrega e revogação de acesso.",
+      "guard": "Não contratar, transferir ou renovar ativos sem autorização ou condição expressa."
+    },
+    {
+      "id": "D15",
+      "name": "Acesso e recuperação",
+      "owner": "Direção + técnica",
+      "rule": "MFA para administradores, permissões por função e marca, e backups. Metas técnicas candidatas RPO 24 h/RTO 8 h, a validar.",
+      "guard": "Bloquear produção até testar isolamento, restauração e recuperação."
+    },
+    {
+      "id": "D16",
+      "name": "Infra, IA e integrações",
+      "owner": "Direção + técnica",
+      "rule": "Implementação gradual. Operação principal independente de serviços externos, com fallback manual; medir uso e custos antes de habilitar conectores e IA.",
+      "guard": "Não condicionar operação básica a API externa nem ativar IA sem validação."
+    },
+    {
+      "id": "D17",
+      "name": "Escopo do MVP",
+      "owner": "Direção",
+      "rule": "Construção por fases, preservando funcionalidades. G0–G4 antes dos recursos avançados; site pode entrar antes quando fluxo contratado exigir.",
+      "guard": "Não prometer data ou fase antes de validar capacidade e orçamento."
+    }
+  ],
+  "defaults": {
+    "revision_rounds_per_material": 2,
+    "revision_rounds_contract_configurable": true,
+    "internal_defect_consumes_revision": false,
+    "discount_approver_roles": [
+      "AUT"
+    ],
+    "unused_service_policy": "PER_CONTRACT",
+    "unspecified_balance_disposition": "HOLD_FOR_ADMIN",
+    "lead_first_human_response_business_minutes": 30,
+    "lead_auto_reply_counts": false,
+    "business_calendar": null,
+    "business_calendar_configured_by": "AUT",
+    "lead_assignment": "AUTOMATIC_ELIGIBLE_WITH_MANUAL_OVERRIDE",
+    "client_approval_business_days": 2,
+    "silence_is_approval": false,
+    "late_payment_action": "INTERNAL_ALERT_ADMIN_REVIEW",
+    "refund_automatic": false,
+    "renewal_automatic_if_express_contract_clause_and_eligible": true,
+    "renewal_reminder_days": [
+      15,
+      7,
+      3
+    ],
+    "payment_confirmation_mvp": "MANUAL",
+    "admin_mfa": true,
+    "external_dependencies_required_for_core": false
+  }
+}

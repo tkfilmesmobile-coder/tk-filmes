@@ -1,0 +1,188 @@
+{
+ "arquivo": "IMG_2754",
+ "duracao": 8.62,
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 3.16,
+   "texto": "Se priorize mais e não deixe a sua saúde local para depois.",
+   "palavras": [
+    {
+     "p": "Se",
+     "ini": 0.0,
+     "fim": 0.32,
+     "conf": 0.62
+    },
+    {
+     "p": "priorize",
+     "ini": 0.32,
+     "fim": 0.86,
+     "conf": 0.87
+    },
+    {
+     "p": "mais",
+     "ini": 0.86,
+     "fim": 1.2,
+     "conf": 0.98
+    },
+    {
+     "p": "e",
+     "ini": 1.2,
+     "fim": 1.36,
+     "conf": 0.95
+    },
+    {
+     "p": "não",
+     "ini": 1.36,
+     "fim": 1.46,
+     "conf": 1.0
+    },
+    {
+     "p": "deixe",
+     "ini": 1.46,
+     "fim": 1.72,
+     "conf": 0.99
+    },
+    {
+     "p": "a",
+     "ini": 1.72,
+     "fim": 1.76,
+     "conf": 0.74
+    },
+    {
+     "p": "sua",
+     "ini": 1.76,
+     "fim": 1.9,
+     "conf": 0.99
+    },
+    {
+     "p": "saúde",
+     "ini": 1.9,
+     "fim": 2.22,
+     "conf": 1.0
+    },
+    {
+     "p": "local",
+     "ini": 2.22,
+     "fim": 2.52,
+     "conf": 0.21
+    },
+    {
+     "p": "para",
+     "ini": 2.52,
+     "fim": 2.8,
+     "conf": 0.95
+    },
+    {
+     "p": "depois.",
+     "ini": 2.8,
+     "fim": 3.16,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 3.54,
+   "fim": 8.02,
+   "texto": "Estarei de volta no dia 14 de janeiro, atendendo aqui na Clínica de União dos Palmares.",
+   "palavras": [
+    {
+     "p": "Estarei",
+     "ini": 3.54,
+     "fim": 4.0,
+     "conf": 1.0
+    },
+    {
+     "p": "de",
+     "ini": 4.0,
+     "fim": 4.08,
+     "conf": 1.0
+    },
+    {
+     "p": "volta",
+     "ini": 4.08,
+     "fim": 4.42,
+     "conf": 1.0
+    },
+    {
+     "p": "no",
+     "ini": 4.42,
+     "fim": 4.6,
+     "conf": 0.99
+    },
+    {
+     "p": "dia",
+     "ini": 4.6,
+     "fim": 4.72,
+     "conf": 1.0
+    },
+    {
+     "p": "14",
+     "ini": 4.72,
+     "fim": 5.22,
+     "conf": 1.0
+    },
+    {
+     "p": "de",
+     "ini": 5.22,
+     "fim": 5.4,
+     "conf": 1.0
+    },
+    {
+     "p": "janeiro,",
+     "ini": 5.4,
+     "fim": 5.84,
+     "conf": 1.0
+    },
+    {
+     "p": "atendendo",
+     "ini": 5.9,
+     "fim": 6.28,
+     "conf": 1.0
+    },
+    {
+     "p": "aqui",
+     "ini": 6.28,
+     "fim": 6.54,
+     "conf": 1.0
+    },
+    {
+     "p": "na",
+     "ini": 6.54,
+     "fim": 6.7,
+     "conf": 0.92
+    },
+    {
+     "p": "Clínica",
+     "ini": 6.7,
+     "fim": 7.06,
+     "conf": 0.92
+    },
+    {
+     "p": "de",
+     "ini": 7.06,
+     "fim": 7.18,
+     "conf": 0.99
+    },
+    {
+     "p": "União",
+     "ini": 7.18,
+     "fim": 7.44,
+     "conf": 0.98
+    },
+    {
+     "p": "dos",
+     "ini": 7.44,
+     "fim": 7.56,
+     "conf": 0.99
+    },
+    {
+     "p": "Palmares.",
+     "ini": 7.56,
+     "fim": 8.02,
+     "conf": 0.96
+    }
+   ]
+  }
+ ]
+}

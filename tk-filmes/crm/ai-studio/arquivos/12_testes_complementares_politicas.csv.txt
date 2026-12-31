@@ -1,0 +1,13 @@
+﻿id;politica;cenario;criterio;status
+POL01;D02;Produzir duas revisões, corrigir erro interno e pedir terceira alteração;"2 rodadas consumidas; erro interno não consome; terceira passa por análise conforme contrato.";NÃO EXECUTADO
+POL02;D03;"Comercial tenta conceder desconto; admin autoriza";"Bloqueio sem autorização; aprovação administrativa registrada.";NÃO EXECUTADO
+POL03;D04;Fechar dois contratos com regras de sobra distintas e um omisso;"Aplicar regra individual; preservar saldo e revisar contrato omisso.";NÃO EXECUTADO
+POL04;D05;"Excedente negado; cortesia aprovada";"Extra exige aceite; cortesia não altera saldo contratado.";NÃO EXECUTADO
+POL05;D06;"Calendário com intervalo; lead chega 5 min antes; bot responde";"Contar 5+25 min úteis, auto-resposta não encerra o SLA; sem calendário, indisponível.";NÃO EXECUTADO
+POL06;D07;"Lead novo; responsáveis elegíveis indisponíveis; atribuição manual";"Distribuição automática quando possível; fila segura e atribuição manual auditável.";NÃO EXECUTADO
+POL07;D08;Aprovação pendente após dois dias úteis;"Notificação/alerta; versão permanece pendente, sem aceite implícito.";NÃO EXECUTADO
+POL08;D09 D10;"Recebível vencido; tentar suspensão e reembolso sem autorização";Alerta e análise, nenhuma suspensão/reembolso automático.;NÃO EXECUTADO
+POL09;D11;"Contrato com renovação expressa elegível; duplicar job; testar omisso/cancelado";"Só uma renovação automática elegível; omisso pede confirmação, cancelado bloqueia.";NÃO EXECUTADO
+POL10;D12;Enviar comprovante e confirmar pagamento como financeiro;"Comprovante não quita; conferência manual autorizada muda estado do recebível.";NÃO EXECUTADO
+POL11;D13 D15;"Acesso de outra marca e tentativa de excluir sem autorização; restaurar backup";"Negar acesso e descarte indevido; recuperar dentro das metas validadas.";NÃO EXECUTADO
+POL12;D01 D14 D16 D17;"Configurar catálogo; simular provedor externo indisponível e renovação de domínio";"Operação básica disponível; preço por versão; ativos somente com autorização; expansão por fases.";NÃO EXECUTADO

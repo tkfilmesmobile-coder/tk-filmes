@@ -1,0 +1,91 @@
+{
+ "arquivo": "IMG_2749",
+ "duracao": 5.74,
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 5.48,
+   "texto": "Às vezes a gente passa anos ignorando a consulta com o dentista, esqueci.",
+   "palavras": [
+    {
+     "p": "Às",
+     "ini": 0.0,
+     "fim": 0.08,
+     "conf": 0.63
+    },
+    {
+     "p": "vezes",
+     "ini": 0.08,
+     "fim": 0.2,
+     "conf": 1.0
+    },
+    {
+     "p": "a",
+     "ini": 0.2,
+     "fim": 0.32,
+     "conf": 0.81
+    },
+    {
+     "p": "gente",
+     "ini": 0.32,
+     "fim": 0.46,
+     "conf": 1.0
+    },
+    {
+     "p": "passa",
+     "ini": 0.46,
+     "fim": 0.84,
+     "conf": 0.99
+    },
+    {
+     "p": "anos",
+     "ini": 0.84,
+     "fim": 1.28,
+     "conf": 0.98
+    },
+    {
+     "p": "ignorando",
+     "ini": 1.28,
+     "fim": 2.08,
+     "conf": 1.0
+    },
+    {
+     "p": "a",
+     "ini": 2.08,
+     "fim": 2.34,
+     "conf": 0.98
+    },
+    {
+     "p": "consulta",
+     "ini": 2.34,
+     "fim": 2.82,
+     "conf": 1.0
+    },
+    {
+     "p": "com",
+     "ini": 2.82,
+     "fim": 2.98,
+     "conf": 0.99
+    },
+    {
+     "p": "o",
+     "ini": 2.98,
+     "fim": 3.06,
+     "conf": 0.77
+    },
+    {
+     "p": "dentista,",
+     "ini": 3.06,
+     "fim": 3.64,
+     "conf": 0.99
+    },
+    {
+     "p": "esqueci.",
+     "ini": 4.92,
+     "fim": 5.48,
+     "conf": 0.91
+    }
+   ]
+  }
+ ]
+}

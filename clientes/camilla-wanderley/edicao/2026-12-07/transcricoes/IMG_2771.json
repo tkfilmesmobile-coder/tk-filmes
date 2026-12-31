@@ -1,0 +1,43 @@
+{
+ "arquivo": "IMG_2771",
+ "duracao": 2.0,
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 1.76,
+   "texto": "E agora chegou, não é?",
+   "palavras": [
+    {
+     "p": "E",
+     "ini": 0.0,
+     "fim": 0.22,
+     "conf": 0.9
+    },
+    {
+     "p": "agora",
+     "ini": 0.22,
+     "fim": 0.5,
+     "conf": 1.0
+    },
+    {
+     "p": "chegou,",
+     "ini": 0.5,
+     "fim": 1.0,
+     "conf": 0.97
+    },
+    {
+     "p": "não",
+     "ini": 1.58,
+     "fim": 1.72,
+     "conf": 0.35
+    },
+    {
+     "p": "é?",
+     "ini": 1.72,
+     "fim": 1.76,
+     "conf": 1.0
+    }
+   ]
+  }
+ ]
+}

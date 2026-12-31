@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="fechado">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Talyta &amp; Fernanda · Convite</title>
+<meta name="claude:search" content="Convite digital animado: abre com uma animação do casal entregando o convite (toque pula), depois um envelope perolado de abertura central, amarrado com fita de cetim champanhe. Ao toque o laço se desfaz, as abas se afastam e o cartão vira a folha do convite, em papel marfim com aquarelas de oliveira e flores brancas; as informações surgem conforme a rolagem e terminam em botões de WhatsApp, localização e lista de presentes. Lembra um convite de casamento impresso, em papelaria fina.">
+<meta name="description" content="Chá de Casa Nova da Família Kumy Brandão.">
+<meta name="theme-color" content="#d9d4cd">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preload" href="video/introducao-inicio.webp" as="image">
+<link rel="preload" href="video/abertura-inicio.webp" as="image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="Chá de Casa Nova · Talyta & Fernanda">
+<meta property="og:description" content="Você recebeu um convite para o nosso Chá de Casa Nova. Toque no laço para abrir.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Allura&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Lora:ital,wght@0,400;0,500;1,400&family=Pinyon+Script&display=swap">
+<link rel="stylesheet" href="css/base.css?v=13">
+<link rel="stylesheet" href="css/convite.css?v=14">
+</head>
+<body>
+<!--
+  CAMADAS (de trás pra frente). Cada uma é independente:
+  1. fundo ........ cinza-quente do estúdio do vídeo, fixo, nunca se move
+  2. folha ........ papel + ornamentos (aquarelas, fita, moldura) + conteúdo
+  3. envelope ..... o vídeo do envelope com laço (video/abertura.mp4), só na abertura
+  4. controles .... toque para abrir, pular, pontos de navegação, dica de rolagem
+  Só a camada de conteúdo muda com a rolagem; papel, ornamentos e moldura ficam parados.
+-->
+<div id="camada-fundo" aria-hidden="true"></div>
+
+<article id="folha" class="folha" aria-label="Convite de Talyta e Fernanda" tabindex="-1">
+  <div id="camada-papel" class="papel" aria-hidden="true"></div>
+  <div id="camada-ornamentos" aria-hidden="true">
+    <div class="moldura"></div>
+    <img class="orn orn-sup-esq" src="img/canto-a.webp" alt="" decoding="async">
+    <img class="orn orn-sup-dir" src="img/raminho.webp" alt="" decoding="async">
+    <img class="orn orn-inf-dir" src="img/canto-b.webp" alt="" decoding="async">
+    <img class="orn orn-papel" src="img/canto-papel.webp" alt="" decoding="async">
+  </div>
+  <div id="camada-conteudo"></div>
+</article>
+
+<div id="camada-envelope" aria-hidden="true"></div>
+
+<div id="camada-controles">
+  <button id="abrir" class="abrir" type="button" aria-label="Desfazer o laço e abrir o convite">
+    <span class="dica">toque no laço para abrir</span>
+  </button>
+  <button id="pular" class="pular" type="button">pular animação</button>
+  <nav class="pontos" aria-label="Partes do convite"></nav>
+  <div class="deslize" aria-hidden="true"><span>deslize</span><i></i></div>
+</div>
+
+<div id="trilho" aria-hidden="true"></div>
+<div class="sonda" aria-hidden="true"></div>
+
+<noscript>
+  <style>.fechado,.fechado body{overflow:auto}#camada-envelope,#camada-controles{display:none}</style>
+  <p class="sem-js">Para ver o convite, ative o JavaScript do navegador.</p>
+</noscript>
+
+<script src="js/config.js?v=17" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js" defer></script>
+<script src="js/ornamentos.js?v=3" defer></script>
+<script src="js/abertura.js?v=18" defer></script>
+<script src="js/cenas.js?v=14" defer></script>
+<script src="js/som.js?v=15" defer></script>
+<script src="js/confirmar.js?v=14" defer></script>
+<script src="js/main.js?v=12" defer></script>
+</body>
+</html>

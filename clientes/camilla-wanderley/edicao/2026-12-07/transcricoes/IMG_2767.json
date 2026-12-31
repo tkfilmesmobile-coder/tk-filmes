@@ -1,0 +1,109 @@
+{
+ "arquivo": "IMG_2767",
+ "duracao": 5.31,
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 4.58,
+   "texto": "Natal já passou, final do ano já passou, as culminanças já passaram. Espero que vocês tenham...",
+   "palavras": [
+    {
+     "p": "Natal",
+     "ini": 0.0,
+     "fim": 0.4,
+     "conf": 0.96
+    },
+    {
+     "p": "já",
+     "ini": 0.4,
+     "fim": 0.5,
+     "conf": 0.99
+    },
+    {
+     "p": "passou,",
+     "ini": 0.5,
+     "fim": 0.96,
+     "conf": 1.0
+    },
+    {
+     "p": "final",
+     "ini": 1.26,
+     "fim": 1.46,
+     "conf": 0.86
+    },
+    {
+     "p": "do",
+     "ini": 1.46,
+     "fim": 1.6,
+     "conf": 0.98
+    },
+    {
+     "p": "ano",
+     "ini": 1.6,
+     "fim": 1.72,
+     "conf": 1.0
+    },
+    {
+     "p": "já",
+     "ini": 1.72,
+     "fim": 1.84,
+     "conf": 1.0
+    },
+    {
+     "p": "passou,",
+     "ini": 1.84,
+     "fim": 2.2,
+     "conf": 1.0
+    },
+    {
+     "p": "as",
+     "ini": 2.34,
+     "fim": 2.4,
+     "conf": 0.99
+    },
+    {
+     "p": "culminanças",
+     "ini": 2.4,
+     "fim": 2.78,
+     "conf": 0.73
+    },
+    {
+     "p": "já",
+     "ini": 2.78,
+     "fim": 2.9,
+     "conf": 1.0
+    },
+    {
+     "p": "passaram.",
+     "ini": 2.9,
+     "fim": 3.44,
+     "conf": 1.0
+    },
+    {
+     "p": "Espero",
+     "ini": 3.6,
+     "fim": 3.82,
+     "conf": 0.99
+    },
+    {
+     "p": "que",
+     "ini": 3.82,
+     "fim": 3.94,
+     "conf": 1.0
+    },
+    {
+     "p": "vocês",
+     "ini": 3.94,
+     "fim": 4.12,
+     "conf": 0.99
+    },
+    {
+     "p": "tenham...",
+     "ini": 4.12,
+     "fim": 4.58,
+     "conf": 0.9
+    }
+   ]
+  }
+ ]
+}

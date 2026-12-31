@@ -1,0 +1,115 @@
+{
+ "arquivo": "IMG_2756",
+ "duracao": 7.81,
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 7.44,
+   "texto": "Nossa Senhora da Conceição, ilumine nossas famílias, nos abençoe e nos conseta muita saúde, fé e sabedoria.",
+   "palavras": [
+    {
+     "p": "Nossa",
+     "ini": 0.0,
+     "fim": 0.28,
+     "conf": 0.67
+    },
+    {
+     "p": "Senhora",
+     "ini": 0.28,
+     "fim": 0.66,
+     "conf": 0.99
+    },
+    {
+     "p": "da",
+     "ini": 0.66,
+     "fim": 0.8,
+     "conf": 1.0
+    },
+    {
+     "p": "Conceição,",
+     "ini": 0.8,
+     "fim": 1.42,
+     "conf": 0.99
+    },
+    {
+     "p": "ilumine",
+     "ini": 1.48,
+     "fim": 1.96,
+     "conf": 1.0
+    },
+    {
+     "p": "nossas",
+     "ini": 1.96,
+     "fim": 2.2,
+     "conf": 0.99
+    },
+    {
+     "p": "famílias,",
+     "ini": 2.2,
+     "fim": 2.86,
+     "conf": 1.0
+    },
+    {
+     "p": "nos",
+     "ini": 2.86,
+     "fim": 3.04,
+     "conf": 1.0
+    },
+    {
+     "p": "abençoe",
+     "ini": 3.04,
+     "fim": 3.76,
+     "conf": 1.0
+    },
+    {
+     "p": "e",
+     "ini": 3.76,
+     "fim": 4.3,
+     "conf": 0.97
+    },
+    {
+     "p": "nos",
+     "ini": 4.3,
+     "fim": 4.44,
+     "conf": 1.0
+    },
+    {
+     "p": "conseta",
+     "ini": 4.44,
+     "fim": 4.84,
+     "conf": 0.55
+    },
+    {
+     "p": "muita",
+     "ini": 4.84,
+     "fim": 5.1,
+     "conf": 1.0
+    },
+    {
+     "p": "saúde,",
+     "ini": 5.1,
+     "fim": 5.72,
+     "conf": 1.0
+    },
+    {
+     "p": "fé",
+     "ini": 6.24,
+     "fim": 6.5,
+     "conf": 1.0
+    },
+    {
+     "p": "e",
+     "ini": 6.5,
+     "fim": 6.86,
+     "conf": 1.0
+    },
+    {
+     "p": "sabedoria.",
+     "ini": 6.86,
+     "fim": 7.44,
+     "conf": 1.0
+    }
+   ]
+  }
+ ]
+}

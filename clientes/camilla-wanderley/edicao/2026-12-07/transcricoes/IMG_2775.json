@@ -1,0 +1,115 @@
+{
+ "arquivo": "IMG_2775",
+ "duracao": 4.07,
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 3.64,
+   "texto": "E eu quero lhe fazer uma pergunta. A sua primeira consulta do ano, ela já está marcada?",
+   "palavras": [
+    {
+     "p": "E",
+     "ini": 0.0,
+     "fim": 0.06,
+     "conf": 0.87
+    },
+    {
+     "p": "eu",
+     "ini": 0.06,
+     "fim": 0.14,
+     "conf": 1.0
+    },
+    {
+     "p": "quero",
+     "ini": 0.14,
+     "fim": 0.3,
+     "conf": 1.0
+    },
+    {
+     "p": "lhe",
+     "ini": 0.3,
+     "fim": 0.5,
+     "conf": 0.99
+    },
+    {
+     "p": "fazer",
+     "ini": 0.5,
+     "fim": 0.66,
+     "conf": 1.0
+    },
+    {
+     "p": "uma",
+     "ini": 0.66,
+     "fim": 0.84,
+     "conf": 1.0
+    },
+    {
+     "p": "pergunta.",
+     "ini": 0.84,
+     "fim": 1.28,
+     "conf": 1.0
+    },
+    {
+     "p": "A",
+     "ini": 1.4,
+     "fim": 1.52,
+     "conf": 1.0
+    },
+    {
+     "p": "sua",
+     "ini": 1.52,
+     "fim": 1.64,
+     "conf": 1.0
+    },
+    {
+     "p": "primeira",
+     "ini": 1.64,
+     "fim": 1.96,
+     "conf": 1.0
+    },
+    {
+     "p": "consulta",
+     "ini": 1.96,
+     "fim": 2.46,
+     "conf": 1.0
+    },
+    {
+     "p": "do",
+     "ini": 2.46,
+     "fim": 2.56,
+     "conf": 1.0
+    },
+    {
+     "p": "ano,",
+     "ini": 2.56,
+     "fim": 2.76,
+     "conf": 1.0
+    },
+    {
+     "p": "ela",
+     "ini": 2.78,
+     "fim": 2.92,
+     "conf": 1.0
+    },
+    {
+     "p": "já",
+     "ini": 2.92,
+     "fim": 3.04,
+     "conf": 1.0
+    },
+    {
+     "p": "está",
+     "ini": 3.04,
+     "fim": 3.18,
+     "conf": 0.87
+    },
+    {
+     "p": "marcada?",
+     "ini": 3.18,
+     "fim": 3.64,
+     "conf": 1.0
+    }
+   ]
+  }
+ ]
+}

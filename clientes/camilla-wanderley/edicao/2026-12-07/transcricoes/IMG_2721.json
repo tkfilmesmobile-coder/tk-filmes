@@ -1,0 +1,91 @@
+{
+ "arquivo": "IMG_2721",
+ "duracao": 5.37,
+ "segmentos": [
+  {
+   "ini": 0.59,
+   "fim": 4.77,
+   "texto": "Chegou Natal e junto com ele todas as comidas gostosas na sua mesa.",
+   "palavras": [
+    {
+     "p": "Chegou",
+     "ini": 0.59,
+     "fim": 1.21,
+     "conf": 0.97
+    },
+    {
+     "p": "Natal",
+     "ini": 1.21,
+     "fim": 1.71,
+     "conf": 0.88
+    },
+    {
+     "p": "e",
+     "ini": 1.71,
+     "fim": 1.83,
+     "conf": 0.97
+    },
+    {
+     "p": "junto",
+     "ini": 1.83,
+     "fim": 2.07,
+     "conf": 0.97
+    },
+    {
+     "p": "com",
+     "ini": 2.07,
+     "fim": 2.25,
+     "conf": 1.0
+    },
+    {
+     "p": "ele",
+     "ini": 2.25,
+     "fim": 2.45,
+     "conf": 0.98
+    },
+    {
+     "p": "todas",
+     "ini": 2.45,
+     "fim": 2.77,
+     "conf": 0.77
+    },
+    {
+     "p": "as",
+     "ini": 2.77,
+     "fim": 3.03,
+     "conf": 1.0
+    },
+    {
+     "p": "comidas",
+     "ini": 3.03,
+     "fim": 3.39,
+     "conf": 1.0
+    },
+    {
+     "p": "gostosas",
+     "ini": 3.39,
+     "fim": 4.01,
+     "conf": 1.0
+    },
+    {
+     "p": "na",
+     "ini": 4.01,
+     "fim": 4.17,
+     "conf": 1.0
+    },
+    {
+     "p": "sua",
+     "ini": 4.17,
+     "fim": 4.43,
+     "conf": 1.0
+    },
+    {
+     "p": "mesa.",
+     "ini": 4.43,
+     "fim": 4.77,
+     "conf": 1.0
+    }
+   ]
+  }
+ ]
+}

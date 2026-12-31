@@ -1,0 +1,68 @@
+{
+ "arquivo": "IMG_2727",
+ "duracao": 2.47,
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 2.12,
+   "texto": "Na hora de comer, alimento mais do...",
+   "palavras": [
+    {
+     "p": "Na",
+     "ini": 0.0,
+     "fim": 0.28,
+     "conf": 0.67
+    },
+    {
+     "p": "hora",
+     "ini": 0.28,
+     "fim": 0.42,
+     "conf": 1.0
+    },
+    {
+     "p": "de",
+     "ini": 0.42,
+     "fim": 0.56,
+     "conf": 0.99
+    },
+    {
+     "p": "comer,",
+     "ini": 0.56,
+     "fim": 0.76,
+     "conf": 0.99
+    },
+    {
+     "p": "alimento",
+     "ini": 0.9,
+     "fim": 1.14,
+     "conf": 0.87
+    },
+    {
+     "p": "mais",
+     "ini": 1.14,
+     "fim": 1.42,
+     "conf": 0.99
+    },
+    {
+     "p": "do...",
+     "ini": 1.42,
+     "fim": 2.12,
+     "conf": 0.62
+    }
+   ]
+  },
+  {
+   "ini": 2.12,
+   "fim": 2.32,
+   "texto": "Ah!",
+   "palavras": [
+    {
+     "p": "Ah!",
+     "ini": 2.12,
+     "fim": 2.32,
+     "conf": 0.76
+    }
+   ]
+  }
+ ]
+}

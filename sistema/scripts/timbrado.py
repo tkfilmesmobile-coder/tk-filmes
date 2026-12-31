@@ -28,6 +28,9 @@ def main():
             p = out.new_page(width=base[0].rect.width, height=base[0].rect.height)
             p.show_pdf_page(p.rect, base, 0)
             p.show_pdf_page(p.rect, c, i)
+            for l in c[i].get_links():  # os links do documento se perdem na sobreposição: recoloca
+                if l.get("uri"):
+                    p.insert_link({"kind": fitz.LINK_URI, "from": l["from"], "uri": l["uri"]})
         out.save(saida)
         n = len(c)
         for d in (base, c, out):

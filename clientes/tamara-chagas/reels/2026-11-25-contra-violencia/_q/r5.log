@@ -1,0 +1,6 @@
+[31mError: FFmpeg quit with code 3221225794  The FFmpeg output was [39m
+[31m    at ChildProcess.<anonymous> (C:\Users\tamar\TK FILMES\projetos\curso-mestres-ai\aula-6\node_modules\@remotion\renderer\dist\stitch-frames-to-video.js:309:24)[39m
+[31m    at Object.onceWrapper (node:events:631:26)[39m
+[31m    at ChildProcess.emit (node:events:509:28)[39m
+[31m    at maybeClose (node:internal/child_process:1124:16)[39m
+[31m    at ChildProcess._handle.onexit (node:internal/child_process:306:5)[39m

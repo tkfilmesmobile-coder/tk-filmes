@@ -1,0 +1,115 @@
+{
+ "arquivo": "IMG_2738",
+ "duracao": 4.78,
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 4.4,
+   "texto": "Desejo a você e a sua família que nunca falte motivos para sorrir e um Feliz Natal.",
+   "palavras": [
+    {
+     "p": "Desejo",
+     "ini": 0.0,
+     "fim": 0.22,
+     "conf": 0.96
+    },
+    {
+     "p": "a",
+     "ini": 0.22,
+     "fim": 0.32,
+     "conf": 1.0
+    },
+    {
+     "p": "você",
+     "ini": 0.32,
+     "fim": 0.56,
+     "conf": 1.0
+    },
+    {
+     "p": "e",
+     "ini": 0.56,
+     "fim": 0.68,
+     "conf": 1.0
+    },
+    {
+     "p": "a",
+     "ini": 0.68,
+     "fim": 0.78,
+     "conf": 0.87
+    },
+    {
+     "p": "sua",
+     "ini": 0.78,
+     "fim": 0.92,
+     "conf": 1.0
+    },
+    {
+     "p": "família",
+     "ini": 0.92,
+     "fim": 1.36,
+     "conf": 1.0
+    },
+    {
+     "p": "que",
+     "ini": 1.36,
+     "fim": 1.54,
+     "conf": 0.99
+    },
+    {
+     "p": "nunca",
+     "ini": 1.54,
+     "fim": 1.78,
+     "conf": 1.0
+    },
+    {
+     "p": "falte",
+     "ini": 1.78,
+     "fim": 2.18,
+     "conf": 0.86
+    },
+    {
+     "p": "motivos",
+     "ini": 2.18,
+     "fim": 2.66,
+     "conf": 0.99
+    },
+    {
+     "p": "para",
+     "ini": 2.66,
+     "fim": 2.8,
+     "conf": 0.93
+    },
+    {
+     "p": "sorrir",
+     "ini": 2.8,
+     "fim": 3.24,
+     "conf": 1.0
+    },
+    {
+     "p": "e",
+     "ini": 3.24,
+     "fim": 3.46,
+     "conf": 0.69
+    },
+    {
+     "p": "um",
+     "ini": 3.46,
+     "fim": 3.6,
+     "conf": 0.98
+    },
+    {
+     "p": "Feliz",
+     "ini": 3.6,
+     "fim": 3.94,
+     "conf": 0.79
+    },
+    {
+     "p": "Natal.",
+     "ini": 3.94,
+     "fim": 4.4,
+     "conf": 1.0
+    }
+   ]
+  }
+ ]
+}

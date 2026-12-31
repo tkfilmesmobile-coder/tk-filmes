@@ -1,0 +1,163 @@
+{
+ "arquivo": "IMG_2763",
+ "duracao": 6.85,
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 6.24,
+   "texto": "Como o consumo de açúcar nessa época aumenta muito, o cuidado com a escovação deve ser redobrado, para que o cárie não venha se instalar.",
+   "palavras": [
+    {
+     "p": "Como",
+     "ini": 0.0,
+     "fim": 0.02,
+     "conf": 0.24
+    },
+    {
+     "p": "o",
+     "ini": 0.02,
+     "fim": 0.28,
+     "conf": 0.94
+    },
+    {
+     "p": "consumo",
+     "ini": 0.28,
+     "fim": 0.44,
+     "conf": 0.99
+    },
+    {
+     "p": "de",
+     "ini": 0.44,
+     "fim": 0.58,
+     "conf": 0.98
+    },
+    {
+     "p": "açúcar",
+     "ini": 0.58,
+     "fim": 0.92,
+     "conf": 1.0
+    },
+    {
+     "p": "nessa",
+     "ini": 0.92,
+     "fim": 1.14,
+     "conf": 0.87
+    },
+    {
+     "p": "época",
+     "ini": 1.14,
+     "fim": 1.46,
+     "conf": 1.0
+    },
+    {
+     "p": "aumenta",
+     "ini": 1.46,
+     "fim": 1.94,
+     "conf": 0.99
+    },
+    {
+     "p": "muito,",
+     "ini": 1.94,
+     "fim": 2.2,
+     "conf": 0.98
+    },
+    {
+     "p": "o",
+     "ini": 2.44,
+     "fim": 2.46,
+     "conf": 0.95
+    },
+    {
+     "p": "cuidado",
+     "ini": 2.46,
+     "fim": 2.82,
+     "conf": 1.0
+    },
+    {
+     "p": "com",
+     "ini": 2.82,
+     "fim": 3.0,
+     "conf": 0.97
+    },
+    {
+     "p": "a",
+     "ini": 3.0,
+     "fim": 3.08,
+     "conf": 0.94
+    },
+    {
+     "p": "escovação",
+     "ini": 3.08,
+     "fim": 3.54,
+     "conf": 0.99
+    },
+    {
+     "p": "deve",
+     "ini": 3.54,
+     "fim": 3.72,
+     "conf": 0.98
+    },
+    {
+     "p": "ser",
+     "ini": 3.72,
+     "fim": 3.88,
+     "conf": 0.99
+    },
+    {
+     "p": "redobrado,",
+     "ini": 3.88,
+     "fim": 4.48,
+     "conf": 0.96
+    },
+    {
+     "p": "para",
+     "ini": 4.54,
+     "fim": 4.68,
+     "conf": 0.8
+    },
+    {
+     "p": "que",
+     "ini": 4.68,
+     "fim": 4.82,
+     "conf": 0.99
+    },
+    {
+     "p": "o",
+     "ini": 4.82,
+     "fim": 4.92,
+     "conf": 0.7
+    },
+    {
+     "p": "cárie",
+     "ini": 4.92,
+     "fim": 5.3,
+     "conf": 0.49
+    },
+    {
+     "p": "não",
+     "ini": 5.3,
+     "fim": 5.42,
+     "conf": 0.99
+    },
+    {
+     "p": "venha",
+     "ini": 5.42,
+     "fim": 5.72,
+     "conf": 0.99
+    },
+    {
+     "p": "se",
+     "ini": 5.72,
+     "fim": 5.82,
+     "conf": 0.79
+    },
+    {
+     "p": "instalar.",
+     "ini": 5.82,
+     "fim": 6.24,
+     "conf": 1.0
+    }
+   ]
+  }
+ ]
+}

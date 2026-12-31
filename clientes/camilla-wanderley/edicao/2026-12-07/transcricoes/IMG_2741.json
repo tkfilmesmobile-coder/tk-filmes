@@ -1,0 +1,85 @@
+{
+ "arquivo": "IMG_2741",
+ "duracao": 4.22,
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 3.82,
+   "texto": "Esse ano novo não faltam motivos para sorrir e que podem... não.",
+   "palavras": [
+    {
+     "p": "Esse",
+     "ini": 0.0,
+     "fim": 0.16,
+     "conf": 0.12
+    },
+    {
+     "p": "ano",
+     "ini": 0.16,
+     "fim": 0.32,
+     "conf": 0.97
+    },
+    {
+     "p": "novo",
+     "ini": 0.32,
+     "fim": 0.74,
+     "conf": 0.99
+    },
+    {
+     "p": "não",
+     "ini": 0.74,
+     "fim": 0.94,
+     "conf": 0.82
+    },
+    {
+     "p": "faltam",
+     "ini": 0.94,
+     "fim": 1.34,
+     "conf": 0.68
+    },
+    {
+     "p": "motivos",
+     "ini": 1.34,
+     "fim": 1.78,
+     "conf": 1.0
+    },
+    {
+     "p": "para",
+     "ini": 1.78,
+     "fim": 1.92,
+     "conf": 0.84
+    },
+    {
+     "p": "sorrir",
+     "ini": 1.92,
+     "fim": 2.44,
+     "conf": 1.0
+    },
+    {
+     "p": "e",
+     "ini": 2.44,
+     "fim": 3.02,
+     "conf": 0.61
+    },
+    {
+     "p": "que",
+     "ini": 3.02,
+     "fim": 3.16,
+     "conf": 0.99
+    },
+    {
+     "p": "podem...",
+     "ini": 3.16,
+     "fim": 3.74,
+     "conf": 0.82
+    },
+    {
+     "p": "não.",
+     "ini": 3.74,
+     "fim": 3.82,
+     "conf": 0.44
+    }
+   ]
+  }
+ ]
+}

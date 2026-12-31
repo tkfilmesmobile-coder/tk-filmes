@@ -1,0 +1,55 @@
+{
+ "arquivo": "IMG_2729",
+ "duracao": 3.35,
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 2.24,
+   "texto": "Após a ceia, sempre lembre da higiene.",
+   "palavras": [
+    {
+     "p": "Após",
+     "ini": 0.0,
+     "fim": 0.36,
+     "conf": 0.94
+    },
+    {
+     "p": "a",
+     "ini": 0.36,
+     "fim": 0.5,
+     "conf": 1.0
+    },
+    {
+     "p": "ceia,",
+     "ini": 0.5,
+     "fim": 0.92,
+     "conf": 1.0
+    },
+    {
+     "p": "sempre",
+     "ini": 1.08,
+     "fim": 1.38,
+     "conf": 1.0
+    },
+    {
+     "p": "lembre",
+     "ini": 1.38,
+     "fim": 1.7,
+     "conf": 1.0
+    },
+    {
+     "p": "da",
+     "ini": 1.7,
+     "fim": 1.88,
+     "conf": 0.99
+    },
+    {
+     "p": "higiene.",
+     "ini": 1.88,
+     "fim": 2.24,
+     "conf": 0.94
+    }
+   ]
+  }
+ ]
+}

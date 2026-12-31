@@ -1,0 +1,55 @@
+{
+ "arquivo": "IMG_2751",
+ "duracao": 3.05,
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 2.5,
+   "texto": "E que tal fazer diferente em 2027?",
+   "palavras": [
+    {
+     "p": "E",
+     "ini": 0.0,
+     "fim": 0.08,
+     "conf": 0.39
+    },
+    {
+     "p": "que",
+     "ini": 0.08,
+     "fim": 0.2,
+     "conf": 0.99
+    },
+    {
+     "p": "tal",
+     "ini": 0.2,
+     "fim": 0.4,
+     "conf": 1.0
+    },
+    {
+     "p": "fazer",
+     "ini": 0.4,
+     "fim": 0.92,
+     "conf": 1.0
+    },
+    {
+     "p": "diferente",
+     "ini": 0.92,
+     "fim": 1.5,
+     "conf": 0.98
+    },
+    {
+     "p": "em",
+     "ini": 1.5,
+     "fim": 1.76,
+     "conf": 1.0
+    },
+    {
+     "p": "2027?",
+     "ini": 1.76,
+     "fim": 2.5,
+     "conf": 0.98
+    }
+   ]
+  }
+ ]
+}

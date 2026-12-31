@@ -1,0 +1,39 @@
+﻿id;gate;epico;prioridade;ator;historia;dependencia;criterio_de_aceite;regras;testes;horas_min_hipotese;horas_max_hipotese;estado;politicas_v4_1
+US-01;G0;EP00;P0;Direção + produto;Configurar políticas aprovadas e catálogo real;Nenhuma;"17 políticas aprovadas na V4.1; cadastrar preços/serviços e condições; manter bloqueio seguro sem configuração.";RN45 RN65;T15 T36 T43;16;30;A REFINAR;D01–D17
+US-02;G0;EP00;P0;UX;Validar protótipo e design system;EP00;"US com 3 pessoas reais; fluxos e erros observados; decisão documentada";RN02 RN18 RN35;T27;24;44;A REFINAR;
+US-03;G0;EP00;P0;Tech lead;Consolidar DDL, API, transações e ameaça;EP00;Migrations em PostgreSQL, OpenAPI validado, ACL/ameaças e rollback testados;RN37 RN45 RN65;T17 T25 T30;36;64;A REFINAR;
+US-04;G1;EP01;P0;Admin;Identidade, convites e autenticação;G0;MFA admin, convite expira, sessão revogada, membership ativo;RN37 RN60;T17 T25 T31;40;72;A REFINAR;D15
+US-05;G1;EP01;P0;Admin;Papéis e isolamento por marca;Identidade;Negar ID de outra marca e campos privados em todas as consultas;RN35 RN37 RN63;T17 T18 T40;40;72;A REFINAR;D15
+US-06;G1;EP02;P0;Comercial;Cadastro, identidade e dedup;EP01;Candidato por telefone/email, merge autorizado preserva alias;RN01 RN46 RN47;T01 T32;30;52;A REFINAR;
+US-07;G1;EP02;P0;Comercial;Ingestão e fila de leads;Cadastro;"ID externo único; duplicata retorna mesmo resultado; fila para ambiguidade ID externo único; duplicata retorna mesmo lead; distribuição automática elegível com opção manual auditada e fila.";RN46;T01 T19 T35;28;52;A REFINAR;D06 D07
+US-08;G1;EP02;P0;Comercial;Kanban, episódios e perdas;Cadastro;Transição com campos, histórico, episódio, reason obrigatório em perda;RN02–08;T03;36;60;A REFINAR;
+US-09;G1;EP02;P0;Comercial;Proposta versionada e aceite;Kanban EP03;"Enviar valida itens e valores; aceite exato; v1 não reeditável Enviar valida itens, preços e aceite exato; descontos somente AUT; versão anterior não reeditável.";RN04 RN06 RN48;T02;40;72;A REFINAR;D03
+US-10;G1;EP02;P0;Comercial;Conversão atômica;Proposta;"Uma conversão/aceite/finalidade; contrato rascunho sem cobrança indevida";RN06;T02;24;44;A REFINAR;
+US-11;G1;EP03;P0;Admin;Catálogo modalidades e pacotes;EP01;"Pacote expande itens; publicar versão não muda contrato ativo";RN44 RN45 RN48 RN65;T04 T15 T36;44;80;A REFINAR;D01 D03
+US-12;G1;EP03;P0;Admin;Fluxo configurável e guardas;Catálogo;"Grafo alcançável, sem estado órfão, campos tipados; migração explícita";RN15 RN16 RN45 RN65;T15 T43;44;80;A REFINAR;
+US-13;G1;EP04;P0;Admin;Contratos, partes e linhagem;EP02 EP03;"Ativar só com aceite/política; pagador autorizado; item estável";RN09 RN49 RN56;T04 T05 T32;44;80;A REFINAR;D04 D10 D11 D12 D14
+US-14;G2;EP04;P0;Admin;Ciclos, recorrência e projetos;Contratos;"Instância por modalidade e chave estável; sem ciclo fictício Instâncias distintas por modalidade; sobra definida por contrato, sem expirar/transferir se omisso.";RN13 RN14;T04 T10;44;80;A REFINAR;D04 D05
+US-15;G2;EP04;P0;Admin;Aditivo, suspensão e renovação;Contratos Ciclos;"Impacto aprovado; renovação automática apenas com cláusula expressa elegível e chave única; sem cláusula, confirmar; cancelamento/conflito bloqueia.";RN10 RN11 RN12 RN49 RN55;T05 T11 T13 T34 T44;44;88;A REFINAR;D09 D10 D11
+US-16;G2;EP05;P0;Produção;OS e estados do fluxo;EP03 EP04;"Transições apenas permitidas e evidência; cache não vence guarda";RN15 RN16;T04 T14;36;64;A REFINAR;
+US-17;G2;EP05;P0;Produção;Artefato, versão e aprovação;OS Arquivos;"v2 invalida v1 pendente, resposta antiga 409, quórum correto 2 rodadas por material por padrão configurável; correção interna não consome; aprovação em 2 dias úteis, silêncio não aceita.";RN17–19 RN52;T07 T33;44;80;A REFINAR;D02 D08
+US-18;G2;EP06;P0;Produção;Ledger e entrega elegível;Ciclos Aprovação;Saldo calculado e lock, cortesia fora, replay único e sem negativo;RN20 RN22;T06 T09;44;88;A REFINAR;D05
+US-19;G2;EP06;P0;Produção;Reversão, fechamento e transferência;Ledger;Par de movimentos, reversão limitada e snapshot imutável;RN23 RN25 RN26 RN50;T11 T44;36;72;A REFINAR;D04 D05
+US-20;G2;EP06;P0;Produção;Publicação digital manual;Artefato;Perfil e prova, peça e publicação distintos, não duplicar consumo;RN24 RN51;T08;20;36;A REFINAR;
+US-21;G2;EP07;P0;Atendimento;Tarefas, dependências e agenda;EP01 EP04;"DAG sem ciclos; remarcação justificada; tarefa não entrega";RN27 RN54;T14 T29 T31;36;64;A REFINAR;
+US-22;G2;EP07;P0;Atendimento;SLA e calendário útil;Tarefas;"30 minutos úteis para primeira resposta humana; calendário e feriados configurados pela administração; sem calendário, SLA indisponível; relógios separados, pausa autorizada e versão congelada.";RN53;T29 T38;32;64;A REFINAR;D06 D07 D08
+US-23;G2;EP07;P0;Atendimento;Solicitações e classificação;EP07;Protocolo, privado/público, extra vira análise, reabertura rastreável;RN28 RN52;T14 T33;28;52;A REFINAR;D02 D05
+US-24;G3;EP08;P0;Cliente;Portal e aprovação por versão;EP01 EP05;"Portal só próprio/livre; aprovação exata, sem custo ou nota privada";RN35–37 RN63;T16 T17 T40;44;80;A REFINAR;D08 D13
+US-25;G3;EP08;P0;Admin;Liberação, comunicados e avisos;Portal;Prévia mesma ACL, destinatário ativo, revogação e leitura por versão;RN35–38 RN63;T16 T19 T40;32;60;A REFINAR;D08 D09 D13
+US-26;G3;EP09;P0;Financeiro;Contas a receber e comprovante;Contratos;"Agenda de parcelas única; comprovante pendente não quita";RN29 RN30;T12;32;60;A REFINAR;D12
+US-27;G3;EP09;P0;Financeiro;Alocação e confirmação;Recebível;Parcial e vencido, pagador correto, lock e caixa separado Confirmação manual de pagamento no MVP conforme D12.;RN31 RN32 RN56;T12 T32;40;76;A REFINAR;D12
+US-28;G3;EP09;P0;Financeiro;Estorno e reembolso;Alocação;"Limitar por original, sem dupla saída/reversão e reconciliar caixa Reembolso só por análise e autorização administrativa; não automático.";RN33 RN34 RN57;T12 T37;40;80;A REFINAR;D10 D12
+US-29;G3;EP10;P0;Engenharia;Storage privado e download;EP01;Checksum, MIME, retry de upload, autorização e link curto;RN35 RN41 RN63;T17 T24 T40;40;72;A REFINAR;D13 D15
+US-30;G3;EP10;P0;Engenharia;Outbox, idempotência e retry;EP01;"Commit evento+estado; efeito único; fila, ordenação e replay";RN38 RN61;T19 T35 T42;44;88;A REFINAR;D16
+US-31;G3;EP10;P0;Engenharia;Auditoria, backup, monitoramento;EP01;Correlation ID, restore medido, alertas e rollback;RN37 RN41;T25 T26 T30;40;80;A REFINAR;D15 D16
+US-32;G4;EP00;P0;QA + direção;Migração, testes reais e piloto;G3;"5 casos reais, totais reconciliados, críticos passam; feedback registrado";RN01–65;T01–45;60;120;A REFINAR;D17
+US-33;G5;EP11;P1;Gestão;Métricas comerciais e operação;G4;Coorte reproduzível, nulo não zero, drill-down;RN39 RN62;T21 T41;40;72;A REFINAR;
+US-34;G5;EP11;P1;Financeiro;Custos, tempo e rentabilidade;G4;Rateio soma <= fonte, custo parcial e margem reproduzível;RN64;T45;40;80;A REFINAR;D12
+US-35;G5;EP11;P1;Estratégia;Planejamento, reuniões e biblioteca;G4;"Decisão gera tarefa única; conteúdo revisado e acesso autorizado";RN43;T17 T21;36;64;A REFINAR;
+US-36;G5;EP13;P1;Produção;Site, ativos digitais e handover;G4;"Deploy distinto de aceite; titularidade e checklist registrado";RN58 RN59;T39;40;76;A REFINAR;D14
+US-37;G5;EP12;P2;Engenharia;Integrações externas autorizadas;G4;Webhooks assinados, scopes, limites, retry, fallback manual;RN42;T20 T35;40;100;A REFINAR;D16
+US-38;G5;EP12;P2;Gestão;IA supervisionada e orçamento;G4;Sem ação crítica, ACL, fontes e limite de custo;RN40;T22;36;80;A REFINAR;D16

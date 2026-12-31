@@ -1,0 +1,146 @@
+{
+ "arquivo": "IMG_2730",
+ "duracao": 8.17,
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 2.66,
+   "texto": "Após a ceia, sempre lembre da sua higiene bucal.",
+   "palavras": [
+    {
+     "p": "Após",
+     "ini": 0.0,
+     "fim": 0.4,
+     "conf": 0.94
+    },
+    {
+     "p": "a",
+     "ini": 0.4,
+     "fim": 0.5,
+     "conf": 0.99
+    },
+    {
+     "p": "ceia,",
+     "ini": 0.5,
+     "fim": 0.82,
+     "conf": 1.0
+    },
+    {
+     "p": "sempre",
+     "ini": 0.98,
+     "fim": 1.1,
+     "conf": 1.0
+    },
+    {
+     "p": "lembre",
+     "ini": 1.1,
+     "fim": 1.42,
+     "conf": 1.0
+    },
+    {
+     "p": "da",
+     "ini": 1.42,
+     "fim": 1.58,
+     "conf": 0.99
+    },
+    {
+     "p": "sua",
+     "ini": 1.58,
+     "fim": 1.78,
+     "conf": 1.0
+    },
+    {
+     "p": "higiene",
+     "ini": 1.78,
+     "fim": 2.18,
+     "conf": 1.0
+    },
+    {
+     "p": "bucal.",
+     "ini": 2.18,
+     "fim": 2.66,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 2.86,
+   "fim": 7.68,
+   "texto": "Não deixe o cansaço vencer essa parte tão importante do seu dia.",
+   "palavras": [
+    {
+     "p": "Não",
+     "ini": 2.86,
+     "fim": 3.36,
+     "conf": 1.0
+    },
+    {
+     "p": "deixe",
+     "ini": 3.36,
+     "fim": 3.62,
+     "conf": 0.98
+    },
+    {
+     "p": "o",
+     "ini": 3.62,
+     "fim": 3.66,
+     "conf": 1.0
+    },
+    {
+     "p": "cansaço",
+     "ini": 3.66,
+     "fim": 4.38,
+     "conf": 1.0
+    },
+    {
+     "p": "vencer",
+     "ini": 4.38,
+     "fim": 5.02,
+     "conf": 1.0
+    },
+    {
+     "p": "essa",
+     "ini": 5.02,
+     "fim": 5.18,
+     "conf": 0.99
+    },
+    {
+     "p": "parte",
+     "ini": 5.18,
+     "fim": 5.52,
+     "conf": 1.0
+    },
+    {
+     "p": "tão",
+     "ini": 5.52,
+     "fim": 5.74,
+     "conf": 1.0
+    },
+    {
+     "p": "importante",
+     "ini": 5.74,
+     "fim": 6.5,
+     "conf": 1.0
+    },
+    {
+     "p": "do",
+     "ini": 6.5,
+     "fim": 7.14,
+     "conf": 1.0
+    },
+    {
+     "p": "seu",
+     "ini": 7.14,
+     "fim": 7.4,
+     "conf": 1.0
+    },
+    {
+     "p": "dia.",
+     "ini": 7.4,
+     "fim": 7.68,
+     "conf": 1.0
+    }
+   ]
+  }
+ ]
+}

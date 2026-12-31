@@ -1,0 +1,1620 @@
+[
+ [
+  {
+   "y": 133.162109375,
+   "tipo": "kicker",
+   "html": "<strong>TK FILMES MOBILE / ENGENHARIA DE PRODUTO</strong>",
+   "linhas": [
+    "TK FILMES MOBILE / ENGENHARIA DE PRODUTO"
+   ]
+  },
+  {
+   "y": 161.08984375,
+   "tipo": "h1",
+   "html": "CRM",
+   "linhas": [
+    "CRM"
+   ]
+  },
+  {
+   "y": 209.08984375,
+   "tipo": "h1",
+   "html": "Kit técnico",
+   "linhas": [
+    "Kit técnico"
+   ]
+  },
+  {
+   "y": 257.08984375,
+   "tipo": "h1",
+   "html": "de desenvolvimento",
+   "linhas": [
+    "de desenvolvimento"
+   ]
+  },
+  {
+   "y": 315.40234375,
+   "tipo": "p",
+   "html": "Políticas empresariais aprovadas + artefatos candidatos de implementação.",
+   "linhas": [
+    "Políticas empresariais aprovadas + artefatos candidatos de implementação."
+   ]
+  },
+  {
+   "y": 357.9999694824219,
+   "tipo": "tabela",
+   "head": [
+    "BASE DE DADOS",
+    "CONTRATO DE API",
+    "PLANO DE DESENVOLVIMENTO"
+   ],
+   "rows": [
+    [
+     "89 tabelas candidatas",
+     "79 operações candidatas",
+     "38 histórias de backlog"
+    ],
+    [
+     "45 testes + 12 complementares",
+     "17 políticas aprovadas",
+     "Protótipo navegável local"
+    ]
+   ],
+   "larg": [
+    0,
+    167,
+    335,
+    503
+   ]
+  },
+  {
+   "y": 470.0,
+   "tipo": "quadro",
+   "html": "<strong>Versão 4.1 • 31 de dezembro de 2026</strong> Base de trabalho para desenvolvimento com as 17 políticas aprovadas nesta conversa. Não se trata de software implantado, homologação ou orçamento fechado."
+  },
+  {
+   "y": 540.0419921875,
+   "tipo": "nota",
+   "html": "Referência normativa: V3 executiva (88 páginas) e núcleo V2 (55 páginas).",
+   "linhas": [
+    "Referência normativa: V3 executiva (88 páginas) e núcleo V2 (55 páginas)."
+   ]
+  }
+ ],
+ [
+  {
+   "y": 63.162109375,
+   "tipo": "kicker",
+   "html": "<strong>01 / CONTROLE DE ESCOPO</strong>",
+   "linhas": [
+    "01 / CONTROLE DE ESCOPO"
+   ]
+  },
+  {
+   "y": 86.765625,
+   "tipo": "h1",
+   "html": "O que esta entrega resolve",
+   "linhas": [
+    "O que esta entrega resolve"
+   ]
+  },
+  {
+   "y": 124.40234375,
+   "tipo": "p",
+   "html": "A V4.1 consolida as 17 políticas aprovadas e substitui as propostas da V4.0 em caso de divergência. Preserva os demais requisitos e artefatos candidatos.",
+   "linhas": [
+    "A V4.1 consolida as 17 políticas aprovadas e substitui as propostas da V4.0 em caso de",
+    "divergência. Preserva os demais requisitos e artefatos candidatos."
+   ]
+  },
+  {
+   "y": 159.99996948242188,
+   "tipo": "tabela",
+   "head": [
+    "Pendência da auditoria",
+    "Entrega no kit",
+    "Situação"
+   ],
+   "rows": [
+    [
+     "DER físico",
+     "01_schema.sql: DDL inicial, FKs compostas, índices, views, ledger imutável",
+     "Candidato; PostgreSQL não executado"
+    ],
+    [
+     "API",
+     "02_openapi.yaml: 79 operações com inputs e erros",
+     "Candidato; outputs de leitura e validação completa pendentes"
+    ],
+    [
+     "Permissões",
+     "03_permissoes.csv: matriz por rota",
+     "Candidata; ACL real e campos precisam ser implementados"
+    ],
+    [
+     "Design e UX",
+     "Protótipo HTML + especificações p. 9",
+     "Demonstrativo; revisão de usabilidade pendente"
+    ],
+    [
+     "Backlog",
+     "04_backlog.csv: 38 histórias com regras, testes e faixas",
+     "Preparado para refinamento"
+    ],
+    [
+     "Homologação",
+     "05_plano_testes.csv: 45 casos + 12 complementares (arquivo 12)",
+     "Não executados no sistema"
+    ],
+    [
+     "Estimativas",
+     "06_estimativas.json: faixas e premissas",
+     "Estimativa, não proposta comercial"
+    ],
+    [
+     "Políticas",
+     "07_politicas_aprovadas.csv + configuração JSON 11",
+     "17 de 17 aprovadas"
+    ]
+   ],
+   "larg": [
+    0,
+    120,
+    352,
+    503
+   ]
+  },
+  {
+   "y": 525.123046875,
+   "tipo": "h2",
+   "html": "<strong>Leitura e uso</strong>",
+   "linhas": [
+    "Leitura e uso"
+   ]
+  },
+  {
+   "y": 547.40234375,
+   "tipo": "p",
+   "html": "Abrir o HTML localmente para simular o fluxo; revisar o PDF com a direção; importar os CSVs na ferramenta de gestão; encaminhar SQL e YAML ao desenvolvedor para revisão G0. O ZIP contém os arquivos de trabalho, o registro de verificações e o JSON com as configurações aprovadas (calendário ainda a cadastrar).",
+   "linhas": [
+    "Abrir o HTML localmente para simular o fluxo; revisar o PDF com a direção; importar os CSVs na",
+    "ferramenta de gestão; encaminhar SQL e YAML ao desenvolvedor para revisão G0. O ZIP contém",
+    "os arquivos de trabalho, o registro de verificações e o JSON com as configurações aprovadas",
+    "(calendário ainda a cadastrar)."
+   ]
+  },
+  {
+   "y": 613.0,
+   "tipo": "quadro",
+   "html": "<strong>Regra de governança:</strong> as 17 decisões estão aprovadas para a especificação V4.1. A vigência operacional depende de configuração, implementação e homologação. O sistema não deve inventar preços, autorizações ou efeitos financeiros."
+  }
+ ],
+ [
+  {
+   "y": 63.162109375,
+   "tipo": "kicker",
+   "html": "<strong>02 / ENGENHARIA</strong>",
+   "linhas": [
+    "02 / ENGENHARIA"
+   ]
+  },
+  {
+   "y": 86.765625,
+   "tipo": "h1",
+   "html": "Modelo de dados físico",
+   "linhas": [
+    "Modelo de dados físico"
+   ]
+  },
+  {
+   "y": 124.40234375,
+   "tipo": "p",
+   "html": "Modelo relacional candidato em PostgreSQL, com isolamento organizacional e por marca. UUIDs internos não substituem autorização.",
+   "linhas": [
+    "Modelo relacional candidato em PostgreSQL, com isolamento organizacional e por marca. UUIDs",
+    "internos não substituem autorização."
+   ]
+  },
+  {
+   "y": 159.99996948242188,
+   "tipo": "tabela",
+   "head": [
+    "Domínio",
+    "Tabelas-chave / desenho"
+   ],
+   "rows": [
+    [
+     "Identidade",
+     "organization, app_user, membership, company, contact, identifiers, merge, brand, brand_access"
+    ],
+    [
+     "Comercial",
+     "opportunity + episode + stage_history; lead_ingestion e touchpoint; proposta, versão, itens, aceite e conversion"
+    ],
+    [
+     "Contratação",
+     "contract + versão + party; lineage estável + item_version; cycle, recurring_period, obligation, project, milestone"
+    ],
+    [
+     "Produção",
+     "work_order com destino XOR; artefato versionado; approval, recipient, response; delivery e consumption"
+    ],
+    [
+     "Financeiro",
+     "receivable, adjustment, payment, cash_event, allocation, reversal; views de saldo"
+    ],
+    [
+     "Gestão e plataforma",
+     "task, SLA, agenda, arquivos, portal, relatórios, ativos digitais, estratégia, eventos e auditoria"
+    ]
+   ],
+   "larg": [
+    0,
+    112,
+    503
+   ]
+  },
+  {
+   "y": 425.1230163574219,
+   "tipo": "h2",
+   "html": "<strong>Cardinalidades e integridade</strong>",
+   "linhas": [
+    "Cardinalidades e integridade"
+   ]
+  },
+  {
+   "y": 447.4023132324219,
+   "tipo": "p",
+   "html": "Contato N:M marcas por vínculo; oportunidade 1:N propostas; proposta 1:N versões; aceite 1:1 na versão; conversão única por aceite/finalidade. Contrato 1:N linhagens permanentes, cada uma com versões; a execução aponta para a linhagem e a versão de escopo. Unidade, recorrência e projeto têm medições distintas.",
+   "linhas": [
+    "Contato N:M marcas por vínculo; oportunidade 1:N propostas; proposta 1:N versões; aceite 1:1 na",
+    "versão; conversão única por aceite/finalidade. Contrato 1:N linhagens permanentes, cada uma",
+    "com versões; a execução aponta para a linhagem e a versão de escopo. Unidade, recorrência e",
+    "projeto têm medições distintas."
+   ]
+  },
+  {
+   "y": 515.40234375,
+   "tipo": "p",
+   "html": "As tabelas filhas pós-venda possuem PK composta (org_id, brand_id, id), e as FKs repetem o escopo do pai. Dados pré-venda pertencem à organização e podem ter marca ainda indefinida. Não há delete em cascata do histórico.",
+   "linhas": [
+    "As tabelas filhas pós-venda possuem PK composta (org_id, brand_id, id), e as FKs repetem o",
+    "escopo do pai. Dados pré-venda pertencem à organização e podem ter marca ainda indefinida.",
+    "Não há delete em cascata do histórico."
+   ]
+  },
+  {
+   "y": 572.123046875,
+   "tipo": "h2",
+   "html": "<strong>Ainda necessário antes de executar em produção</strong>",
+   "linhas": [
+    "Ainda necessário antes de executar em produção"
+   ]
+  },
+  {
+   "y": 594.40234375,
+   "tipo": "p",
+   "html": "Revisar todo o DDL em PostgreSQL real: datas sem sobreposição, precisão de unidade, integridade de modalidade, unificação de snapshots, identificadores de pagador e recursos tipados, cobrança por agenda, reversões, índices de fila, roles e RLS. Gerar migrations incrementais e rollback/restore. A base não contém todas as constraints semânticas nem é um ORM ou backend.",
+   "linhas": [
+    "Revisar todo o DDL em PostgreSQL real: datas sem sobreposição, precisão de unidade,",
+    "integridade de modalidade, unificação de snapshots, identificadores de pagador e recursos",
+    "tipados, cobrança por agenda, reversões, índices de fila, roles e RLS. Gerar migrations",
+    "incrementais e rollback/restore. A base não contém todas as constraints semânticas nem é um",
+    "ORM ou backend."
+   ]
+  }
+ ],
+ [
+  {
+   "y": 63.162109375,
+   "tipo": "kicker",
+   "html": "<strong>03 / INTEGRIDADE</strong>",
+   "linhas": [
+    "03 / INTEGRIDADE"
+   ]
+  },
+  {
+   "y": 86.765625,
+   "tipo": "h1",
+   "html": "Transações e concorrência",
+   "linhas": [
+    "Transações e concorrência"
+   ]
+  },
+  {
+   "y": 124.40234375,
+   "tipo": "p",
+   "html": "Os comandos críticos devem preservar a consistência mesmo sob duplo clique, jobs repetidos ou concorrência entre usuários.",
+   "linhas": [
+    "Os comandos críticos devem preservar a consistência mesmo sob duplo clique, jobs repetidos ou",
+    "concorrência entre usuários."
+   ]
+  },
+  {
+   "y": 159.99996948242188,
+   "tipo": "tabela",
+   "head": [
+    "Comando",
+    "Sequência obrigatória e resultado"
+   ],
+   "rows": [
+    [
+     "Converter venda",
+     "Autorizar, travar aceite/oportunidade, verificar versão e hash; criar conversão + contrato rascunho + onboarding uma vez; evento/outbox no commit."
+    ],
+    [
+     "Ativar contrato",
+     "Validar evidência, escopo e políticas; inserir instâncias por modalidade e parcelas elegíveis com chave única; não liberar todo portal."
+    ],
+    [
+     "Confirmar entrega",
+     "Travar ciclo e ordem; verificar aprovação atual, evidência e saldo; inserir entrega + movimento + evento/outbox em uma transação."
+    ],
+    [
+     "Transferir saldo",
+     "Travar os ciclos em ordem determinística; checar linhagem/unidade/saldo; registrar par de movimentos com origem única; reconciliar."
+    ],
+    [
+     "Alocar pagamento",
+     "Travar pagamento e recebível em ordem estável; validar pagador, disponível e aberto; inserir alocação única; recalcular por projeção."
+    ],
+    [
+     "Reembolsar",
+     "Travar pagamento e alocações; verificar limite líquido, saída real, ajuste da obrigação separado; registrar reversão + cash_event com mesma correlação."
+    ],
+    [
+     "Reabrir / revogar",
+     "Criar episódio ou versão; nunca reescrever história. Revogar sessão/grants, cancelar jobs não autorizados; novas consultas negadas."
+    ]
+   ],
+   "larg": [
+    0,
+    115,
+    503
+   ]
+  },
+  {
+   "y": 475.1230163574219,
+   "tipo": "h2",
+   "html": "<strong>Contrato de idempotência</strong>",
+   "linhas": [
+    "Contrato de idempotência"
+   ]
+  },
+  {
+   "y": 497.40234375,
+   "tipo": "p",
+   "html": "Chave por organização + comando + identificador. Armazenar hash canônico do corpo e referência do resultado. Repetição com mesmo hash devolve o mesmo resultado; hash diferente retorna 409. Em operação crítica, efeito e outbox são gravados juntos. Não usar o worker para repetir movimento já lançado.",
+   "linhas": [
+    "Chave por organização + comando + identificador. Armazenar hash canônico do corpo e",
+    "referência do resultado. Repetição com mesmo hash devolve o mesmo resultado; hash diferente",
+    "retorna 409. Em operação crítica, efeito e outbox são gravados juntos. Não usar o worker para",
+    "repetir movimento já lançado."
+   ]
+  },
+  {
+   "y": 563.0,
+   "tipo": "quadro",
+   "html": "Teste obrigatório: duas transações tentam consumir a última unidade; somente uma pode ser confirmada. A demonstração HTML não simula concorrência nem substitui este teste."
+  }
+ ],
+ [
+  {
+   "y": 63.162109375,
+   "tipo": "kicker",
+   "html": "<strong>04 / API E SEGURANÇA</strong>",
+   "linhas": [
+    "04 / API E SEGURANÇA"
+   ]
+  },
+  {
+   "y": 86.765625,
+   "tipo": "h1",
+   "html": "Contrato de interface e autorização",
+   "linhas": [
+    "Contrato de interface e autorização"
+   ]
+  },
+  {
+   "y": 124.40234375,
+   "tipo": "p",
+   "html": "API REST em /api/v1; OpenAPI candidata em YAML, com IDs de operação, comandos tipados, chave idempotente e regras vinculadas à V3.",
+   "linhas": [
+    "API REST em /api/v1; OpenAPI candidata em YAML, com IDs de operação, comandos tipados,",
+    "chave idempotente e regras vinculadas à V3."
+   ]
+  },
+  {
+   "y": 159.99996948242188,
+   "tipo": "tabela",
+   "head": [
+    "Operação",
+    "Autoridade / validação"
+   ],
+   "rows": [
+    [
+     "POST /opportunities/{id}/transition",
+     "COM/AUT; versão, próxima etapa, campos condicionais, 409 conflito."
+    ],
+    [
+     "POST /proposals/{id}/accept",
+     "COM/AUT; versão, evidência, marca, finalidade NEW/AMEND."
+    ],
+    [
+     "POST /work-orders/{id}/transition",
+     "PRO/AUT; template, passo, campos e motivo autorizado."
+    ],
+    [
+     "POST /approvals/{id}/respond",
+     "CR/CC destinatário; versão, decisão, comentário se ajuste."
+    ],
+    [
+     "POST /deliveries",
+     "PRO autorizado; vínculo, evidência, classe, saldo e aprovação."
+    ],
+    [
+     "POST /allocations e /refunds",
+     "FIN/AUT autorizado; pagador, valor, evidência, original e limites."
+    ],
+    [
+     "POST /releases",
+     "Delegação explícita; versão, destinatários, validade, prévia."
+    ],
+    [
+     "GET /files/{id}/access-url",
+     "ACL por recurso/versão, link curto e log; revogação revalidada."
+    ]
+   ],
+   "larg": [
+    0,
+    220,
+    503
+   ]
+  },
+  {
+   "y": 453.1230163574219,
+   "tipo": "h2",
+   "html": "<strong>Matriz de acesso</strong>",
+   "linhas": [
+    "Matriz de acesso"
+   ]
+  },
+  {
+   "y": 475.40234375,
+   "tipo": "p",
+   "html": "AUT administra apenas a organização autorizada. COM trata comercial; PRO executa tarefas e serviços atribuídos; ATE atende; EST estratégia/relatórios; FIN confirma e concilia dinheiro; CR/CCsó o que foi liberado para a própria marca. Papéis são candidatos, não concessões automáticas.",
+   "linhas": [
+    "AUT administra apenas a organização autorizada. COM trata comercial; PRO executa tarefas e",
+    "serviços atribuídos; ATE atende; EST estratégia/relatórios; FIN confirma e concilia dinheiro; CR/CC",
+    "só o que foi liberado para a própria marca. Papéis são candidatos, não concessões automáticas."
+   ]
+  },
+  {
+   "y": 528.40234375,
+   "tipo": "p",
+   "html": "Obrigatório em qualquer rota, busca, download, exportação e job: sessão válida + membership ativo + marca + ação + estado + versão liberada + allowlist de campos. Cliente não recebe custo interno, nota privada, dados de outras marcas, chaves ou logs. Retornos 403/404 devem evitar enumeração; 422 guarda, 409 conflito, 429 limite, 503 indisponibilidade.",
+   "linhas": [
+    "Obrigatório em qualquer rota, busca, download, exportação e job: sessão válida + membership",
+    "ativo + marca + ação + estado + versão liberada + allowlist de campos. Cliente não recebe",
+    "custo interno, nota privada, dados de outras marcas, chaves ou logs. Retornos 403/404 devem",
+    "evitar enumeração; 422 guarda, 409 conflito, 429 limite, 503 indisponibilidade."
+   ]
+  },
+  {
+   "y": 594.0,
+   "tipo": "quadro",
+   "html": "A API candidata ainda requer schemas específicos de resposta por recurso, condições JSON Schema, webhooks por provedor e validação com ferramenta OpenAPI. A matriz CSV não implementa segurança por si só."
+  }
+ ],
+ [
+  {
+   "y": 63.162109375,
+   "tipo": "kicker",
+   "html": "<strong>05 / AUTOMAÇÃO</strong>",
+   "linhas": [
+    "05 / AUTOMAÇÃO"
+   ]
+  },
+  {
+   "y": 86.765625,
+   "tipo": "h1",
+   "html": "Eventos, SLA e filas",
+   "linhas": [
+    "Eventos, SLA e filas"
+   ]
+  },
+  {
+   "y": 124.40234375,
+   "tipo": "p",
+   "html": "A arquitetura de automação segue a V3, mantendo processamento assíncrono separado das transações de negócio.",
+   "linhas": [
+    "A arquitetura de automação segue a V3, mantendo processamento assíncrono separado das",
+    "transações de negócio."
+   ]
+  },
+  {
+   "y": 159.99996948242188,
+   "tipo": "tabela",
+   "head": [
+    "Gatilho",
+    "Ação proposta",
+    "Proteção"
+   ],
+   "rows": [
+    [
+     "lead.received",
+     "Deduplicar; distribuir automaticamente; tarefa de primeira resposta em 30 min úteis",
+     "Fila e atribuição manual se necessário"
+    ],
+    [
+     "opportunity.won",
+     "Conferir conversão e onboarding existentes",
+     "Não criar contrato duas vezes"
+    ],
+    [
+     "approval.changes_requested",
+     "Criar tarefa de revisão única",
+     "Versão e destinatário atuais"
+    ],
+    [
+     "delivery.confirmed",
+     "Atualizar projeções e avisar se liberado",
+     "Nunca repetir ledger"
+    ],
+    [
+     "receivable.due",
+     "Alerta interno e análise administrativa se saldo &gt;0",
+     "Não suspender automaticamente"
+    ],
+    [
+     "contract.renewal_due",
+     "Avisos 15/7/3 dias e renovar se cláusula expressa elegível",
+     "Sem cláusula: confirmação; chave única"
+    ],
+    [
+     "access.revoked",
+     "Invalidar acesso e reatribuir pendências",
+     "Revalidar worker/download"
+    ],
+    [
+     "integration.failed",
+     "Retry limitado, fallback manual e fila",
+     "Resultado externo incerto: conciliar antes de repetir"
+    ]
+   ],
+   "larg": [
+    0,
+    133,
+    333,
+    503
+   ]
+  },
+  {
+   "y": 501.123046875,
+   "tipo": "h2",
+   "html": "<strong>Sequência e recuperação</strong>",
+   "linhas": [
+    "Sequência e recuperação"
+   ]
+  },
+  {
+   "y": 523.40234375,
+   "tipo": "p",
+   "html": "Evento com ID, tipo/schema_version, org/marca, agregado/versão, ator, data UTC, correlation_id, causation_id e payload mínimo. Outbox após commit; consumidor com effect_key por evento/regra/ação/alvo/janela. Eventos fora de ordem devem verificar versão atual e aguardar/ignorar conforme a natureza. Retry exponencial com jitter; limite candidato de 5 tentativas. Fila de falhas e replay controlado com prévia.",
+   "linhas": [
+    "Evento com ID, tipo/schema_version, org/marca, agregado/versão, ator, data UTC, correlation_id,",
+    "causation_id e payload mínimo. Outbox após commit; consumidor com effect_key por",
+    "evento/regra/ação/alvo/janela. Eventos fora de ordem devem verificar versão atual e",
+    "aguardar/ignorar conforme a natureza. Retry exponencial com jitter; limite candidato de 5",
+    "tentativas. Fila de falhas e replay controlado com prévia."
+   ]
+  },
+  {
+   "y": 610.123046875,
+   "tipo": "h2",
+   "html": "<strong>SLA aprovado: 30 minutos úteis</strong>",
+   "linhas": [
+    "SLA aprovado: 30 minutos úteis"
+   ]
+  },
+  {
+   "y": 632.40234375,
+   "tipo": "p",
+   "html": "O calendário comercial é personalizado pela administração, incluindo intervalos, fuso e feriados. A meta interna para primeiro contato humano é 30 minutos úteis; fora do horário, contar a partir da próxima janela. Exemplo meramente ilustrativo: se o intervalo fosse 12h–13h, lead às 11h55 venceria às 13h25 (5 + 25 minutos). Sem calendário, sinalizar indisponibilidade do SLA, não inventar horário. Primeira resposta e resolução são relógios distintos; registrar pausas, histórico e escalonamento.",
+   "linhas": [
+    "O calendário comercial é personalizado pela administração, incluindo intervalos, fuso e feriados.",
+    "A meta interna para primeiro contato humano é 30 minutos úteis; fora do horário, contar a partir",
+    "da próxima janela. Exemplo meramente ilustrativo: se o intervalo fosse 12h–13h, lead às 11h55",
+    "venceria às 13h25 (5 + 25 minutos). Sem calendário, sinalizar indisponibilidade do SLA, não",
+    "inventar horário. Primeira resposta e resolução são relógios distintos; registrar pausas, histórico e",
+    "escalonamento."
+   ]
+  }
+ ],
+ [
+  {
+   "y": 63.162109375,
+   "tipo": "kicker",
+   "html": "<strong>06 / POLÍTICAS</strong>",
+   "linhas": [
+    "06 / POLÍTICAS"
+   ]
+  },
+  {
+   "y": 86.765625,
+   "tipo": "h1",
+   "html": "Políticas aprovadas - parte I",
+   "linhas": [
+    "Políticas aprovadas - parte I"
+   ]
+  },
+  {
+   "y": 124.40234375,
+   "tipo": "p",
+   "html": "17 de 17 decisões aprovadas na conversa em 31/12/2026. Regras da especificação V4.1; implantação depende dos portões técnicos e das configurações contratuais aplicáveis.",
+   "linhas": [
+    "17 de 17 decisões aprovadas na conversa em 31/12/2026. Regras da especificação V4.1;",
+    "implantação depende dos portões técnicos e das configurações contratuais aplicáveis."
+   ]
+  },
+  {
+   "y": 160.0,
+   "tipo": "tabela",
+   "head": [
+    "ID / decisão",
+    "Regra aprovada",
+    "Guarda de segurança"
+   ],
+   "rows": [
+    [
+     "D01 · Catálogo e preço",
+     "Serviços, pacotes, quantidades e preços configuráveis pela administração. Vídeos e artes por unidade; gestão por período/obrigação; site por marcos.",
+     "Não enviar proposta sem versão e preço definidos."
+    ],
+    [
+     "D02 · Revisões",
+     "Padrão de 2 rodadas de alterações por material, configurável no contrato. Correção de erro da equipe não consome rodada; novo escopo requer análise/proposta.",
+     "Sem cobrar ou consumir rodada sem classificação do pedido."
+    ],
+    [
+     "D03 · Descontos",
+     "Somente a administração autoriza descontos. Comercial pode solicitar, mas não conceder; registrar autorização.",
+     "Bloquear concessão por outro perfil ou sem autorização."
+    ],
+    [
+     "D04 · Ciclo e sobra",
+     "Condição de serviços não utilizados individualmente definida em cada contrato. Expiração, transferência ou outro tratamento expresso, sem regra global presumida.",
+     "Se contrato omisso, encaminhar à administração; preservar saldo."
+    ],
+    [
+     "D05 · Excedentes e cortesias",
+     "Bloquear saldo negativo. Extra pago somente após aprovação; cortesia autorizada, separada e sem consumir saldo contratado.",
+     "Não registrar excedente automático nem cobrar por inferência."
+    ],
+    [
+     "D06 · Primeira resposta",
+     "30 minutos úteis internos para primeira resposta humana. Horário comercial, intervalos, fuso e feriados personalizados pela administração. Mensagem automática não conta.",
+     "Sem calendário configurado, sinalizar SLA indisponível e encaminhar à administração."
+    ],
+    [
+     "D07 · Distribuição",
+     "Distribuição automática entre responsáveis elegíveis e disponíveis, com atribuição/revezamento manual autorizado e registro do responsável. Fila quando ninguém disponível.",
+     "Não perder lead; manter fila e permitir atribuição manual."
+    ],
+    [
+     "D08 · Aprovações",
+     "Prazo padrão de 2 dias úteis para aprovação pelo cliente. Versão exata e destinatário autorizado; silêncio não aprova.",
+     "Ao vencer, alertar e manter pendente; nunca gerar aceite automático."
+    ]
+   ],
+   "larg": [
+    0,
+    108,
+    351,
+    503
+   ]
+  },
+  {
+   "y": 657.0419921875,
+   "tipo": "nota",
+   "html": "Responsáveis: direção (D01–D05), atendimento (D06–D07), direção e produção (D08). O CSV registra decisão final, evidência e vigência da especificação.",
+   "linhas": [
+    "Responsáveis: direção (D01–D05), atendimento (D06–D07), direção e produção (D08). O CSV registra decisão final,",
+    "evidência e vigência da especificação."
+   ]
+  }
+ ],
+ [
+  {
+   "y": 63.162109375,
+   "tipo": "kicker",
+   "html": "<strong>07 / POLÍTICAS</strong>",
+   "linhas": [
+    "07 / POLÍTICAS"
+   ]
+  },
+  {
+   "y": 86.765625,
+   "tipo": "h1",
+   "html": "Políticas aprovadas - parte II",
+   "linhas": [
+    "Políticas aprovadas - parte II"
+   ]
+  },
+  {
+   "y": 122.0,
+   "tipo": "tabela",
+   "head": [
+    "ID / decisão",
+    "Regra aprovada",
+    "Guarda de segurança"
+   ],
+   "rows": [
+    [
+     "D09 · Inadimplência",
+     "Alertas internos após vencimento e análise administrativa. Suspensão condicionada às regras do contrato e autorização da administração.",
+     "Não cancelar, suspender ou bloquear acesso automaticamente."
+    ],
+    [
+     "D10 · Cancelamento e reembolso",
+     "Análise individual e checklist de saldo, obrigações, valores, materiais e acesso. Reembolso somente autorizado e conciliado.",
+     "Bloquear reembolso automático; preservar histórico financeiro."
+    ],
+    [
+     "D11 · Renovação",
+     "Renovação automática quando expressamente contratada e elegível. Alertas 15/7/3 dias antes; sem cláusula expressa, exigir confirmação.",
+     "Bloquear automação se cláusula ausente, cancelamento ou conflito; não presumir cobrança."
+    ],
+    [
+     "D12 · Pagamento e rateio",
+     "Confirmação manual de pagamentos no MVP; comprovante não quita. Pagador conforme contrato; custos diretos, horas reais, rateio versionado e rentabilidade.",
+     "Não baixar título sem conferência; margem parcial se custo indisponível."
+    ],
+    [
+     "D13 · Arquivos e privacidade",
+     "Armazenamento privado, permissões individuais e links controlados. Retenção, descarte e autorizações ficam sujeitos à validação especializada.",
+     "Não executar descarte irreversível ou acesso não autorizado."
+    ],
+    [
+     "D14 · Ativos digitais",
+     "Controlar titularidade, domínio, hospedagem, suporte, vencimentos, evidência de entrega e revogação de acesso.",
+     "Não contratar, transferir ou renovar ativos sem autorização ou condição expressa."
+    ],
+    [
+     "D15 · Acesso e recuperação",
+     "MFA para administradores, permissões por função e marca, e backups. Metas técnicas candidatas RPO 24 h/RTO 8 h, a validar.",
+     "Bloquear produção até testar isolamento, restauração e recuperação."
+    ],
+    [
+     "D16 · Infra, IA e integrações",
+     "Implementação gradual. Operação principal independente de serviços externos, com fallback manual; medir uso e custos antes de habilitar conectores e IA.",
+     "Não condicionar operação básica a API externa nem ativar IA sem validação."
+    ],
+    [
+     "D17 · Escopo do MVP",
+     "Construção por fases, preservando funcionalidades. G0–G4 antes dos recursos avançados; site pode entrar antes quando fluxo contratado exigir.",
+     "Não prometer data ou fase antes de validar capacidade e orçamento."
+    ]
+   ],
+   "larg": [
+    0,
+    108,
+    351,
+    503
+   ]
+  },
+  {
+   "y": 645.0419921875,
+   "tipo": "nota",
+   "html": "Responsáveis detalhados no registro 07. Questões jurídicas, retenção, cancelamento, direitos sobre mídias e tratamento de dados devem ser validados com assessoria competente.",
+   "linhas": [
+    "Responsáveis detalhados no registro 07. Questões jurídicas, retenção, cancelamento, direitos sobre mídias e",
+    "tratamento de dados devem ser validados com assessoria competente."
+   ]
+  }
+ ],
+ [
+  {
+   "y": 63.162109375,
+   "tipo": "kicker",
+   "html": "<strong>08 / DESIGN SYSTEM</strong>",
+   "linhas": [
+    "08 / DESIGN SYSTEM"
+   ]
+  },
+  {
+   "y": 86.765625,
+   "tipo": "h1",
+   "html": "Identidade e interface",
+   "linhas": [
+    "Identidade e interface"
+   ]
+  },
+  {
+   "y": 124.40234375,
+   "tipo": "p",
+   "html": "Com base na identidade cromática da V3, a proposta mantém estética clara e editorial, sem adicionar decoração que atrapalhe a operação.",
+   "linhas": [
+    "Com base na identidade cromática da V3, a proposta mantém estética clara e editorial, sem",
+    "adicionar decoração que atrapalhe a operação."
+   ]
+  },
+  {
+   "y": 159.99996948242188,
+   "tipo": "tabela",
+   "head": [
+    "Token",
+    "Valor proposto / utilização"
+   ],
+   "rows": [
+    [
+     "Plano de fundo",
+     "#F7F5F1 — área principal"
+    ],
+    [
+     "Superfície",
+     "#FFFFFF — cards, tabelas, formulários"
+    ],
+    [
+     "Texto primário",
+     "#24221E — alta legibilidade"
+    ],
+    [
+     "Texto secundário",
+     "#6E6961 — metadados e apoio"
+    ],
+    [
+     "Acento",
+     "#806542 — ações primárias e seleção"
+    ],
+    [
+     "Borda",
+     "#E3DED5 — divisórias e contornos"
+    ],
+    [
+     "Tipografia",
+     "Inter 14–16 px; Georgia/serif no protótipo, títulos editoriais. V3 sugere Playfair."
+    ],
+    [
+     "Espaçamento",
+     "Escala 4/8/12/16/24/32; cards 16–20 px; radius 8–12 px."
+    ],
+    [
+     "Estados",
+     "Sucesso #35614B; erro #A23630; texto e estado explícitos, nunca cor isolada."
+    ]
+   ],
+   "larg": [
+    0,
+    135,
+    503
+   ]
+  },
+  {
+   "y": 443.1230163574219,
+   "tipo": "h2",
+   "html": "<strong>Padrões de interação</strong>",
+   "linhas": [
+    "Padrões de interação"
+   ]
+  },
+  {
+   "y": 465.40234375,
+   "tipo": "p",
+   "html": "Sidebar em desktop; navegação compacta no mobile. Dashboard abre registro de origem; kanban utiliza a mesma guarda do backend; diálogo de confirmação para ações irreversíveis, erro inline associado ao campo e formulário preservado em conflito. Estados mínimos: loading, vazio, falha, indisponível, sem acesso, dado antigo, salvo e pendente.",
+   "linhas": [
+    "Sidebar em desktop; navegação compacta no mobile. Dashboard abre registro de origem;",
+    "kanban utiliza a mesma guarda do backend; diálogo de confirmação para ações irreversíveis, erro",
+    "inline associado ao campo e formulário preservado em conflito. Estados mínimos: loading, vazio,",
+    "falha, indisponível, sem acesso, dado antigo, salvo e pendente."
+   ]
+  },
+  {
+   "y": 537.123046875,
+   "tipo": "h2",
+   "html": "<strong>Critérios de usabilidade</strong>",
+   "linhas": [
+    "Critérios de usabilidade"
+   ]
+  },
+  {
+   "y": 559.40234375,
+   "tipo": "p",
+   "html": "Testar 360/390 px, tablet e desktop, zoom 200%, teclado, foco visível, contraste e labels. Usuário cliente deve localizar aprovação, saldo e compromisso em até duas áreas. Não validar um fluxo apenas olhando wireframes; observar tarefas com pessoas reais.",
+   "linhas": [
+    "Testar 360/390 px, tablet e desktop, zoom 200%, teclado, foco visível, contraste e labels. Usuário",
+    "cliente deve localizar aprovação, saldo e compromisso em até duas áreas. Não validar um fluxo",
+    "apenas olhando wireframes; observar tarefas com pessoas reais."
+   ]
+  },
+  {
+   "y": 610.0,
+   "tipo": "quadro",
+   "html": "O HTML incluído navega entre 8 módulos administrativos e portal, com dados simulados. Não há login real, API ou persistência: a troca de perfis é apenas recurso de demonstração."
+  }
+ ],
+ [
+  {
+   "y": 63.162109375,
+   "tipo": "kicker",
+   "html": "<strong>09 / PROTÓTIPO</strong>",
+   "linhas": [
+    "09 / PROTÓTIPO"
+   ]
+  },
+  {
+   "y": 86.765625,
+   "tipo": "h1",
+   "html": "Roteiro de avaliação navegável",
+   "linhas": [
+    "Roteiro de avaliação navegável"
+   ]
+  },
+  {
+   "y": 124.40234375,
+   "tipo": "p",
+   "html": "Abrir o HTML no navegador do computador. Nenhuma ação afeta sistemas reais; alterações são mantidas somente enquanto a página estiver aberta.",
+   "linhas": [
+    "Abrir o HTML no navegador do computador. Nenhuma ação afeta sistemas reais; alterações são",
+    "mantidas somente enquanto a página estiver aberta."
+   ]
+  },
+  {
+   "y": 159.99996948242188,
+   "tipo": "tabela",
+   "head": [
+    "Teste demonstrativo",
+    "Passos",
+    "Aceitação"
+   ],
+   "rows": [
+    [
+     "P01 Lead",
+     "Comercial &gt; Novo lead &gt; repetir nome da amostra",
+     "Sinaliza possível duplicidade"
+    ],
+    [
+     "P02 Perda",
+     "Comercial &gt; Alterar etapa &gt; Perdido sem motivo",
+     "Exige motivo; não perde o card"
+    ],
+    [
+     "P03 Proposta",
+     "Alterar etapa a proposta; preencher valor e validade",
+     "Campos obrigatórios antes da mudança"
+    ],
+    [
+     "P04 Aprovação",
+     "Ver portal &gt; Solicitar ajuste &gt; Administração &gt; Produção &gt; Nova versão",
+     "Nova versão não herda aceite"
+    ],
+    [
+     "P05 Entrega",
+     "Aprovar versão pelo portal, retornar e registrar entrega com evidência",
+     "Incrementa unidade; bloqueia sem aceite ou saldo"
+    ],
+    [
+     "P06 Financeiro",
+     "Financeiro &gt; Simular cancelamento e reembolso",
+     "Obrigação líquida e caixa recalculados; replay bloqueado"
+    ],
+    [
+     "P07 Atendimento",
+     "Portal &gt; Nova solicitação",
+     "Protocolo no histórico e no atendimento"
+    ],
+    [
+     "P08 Falha",
+     "Configurações &gt; Simular reprocessamento duas vezes",
+     "Efeito demonstrativo único; sem nova execução"
+    ]
+   ],
+   "larg": [
+    0,
+    98,
+    337,
+    503
+   ]
+  },
+  {
+   "y": 501.123046875,
+   "tipo": "h2",
+   "html": "<strong>O que o protótipo não comprova</strong>",
+   "linhas": [
+    "O que o protótipo não comprova"
+   ]
+  },
+  {
+   "y": 523.40234375,
+   "tipo": "p",
+   "html": "A simulação simplifica pipeline, aprovação, saldo e caixa. Não implementa transações reais, autorização, versão de dados concorrente, armazenamento, integração, regras de todos os serviços ou workflows configuráveis. Aprová-la valida apenas fluxo e compreensão, não o software.",
+   "linhas": [
+    "A simulação simplifica pipeline, aprovação, saldo e caixa. Não implementa transações reais,",
+    "autorização, versão de dados concorrente, armazenamento, integração, regras de todos os",
+    "serviços ou workflows configuráveis. Aprová-la valida apenas fluxo e compreensão, não o",
+    "software."
+   ]
+  },
+  {
+   "y": 591.0419921875,
+   "tipo": "nota",
+   "html": "Verificado: sintaxe JavaScript e lógica de ações em DOM simulado. O Chromium do ambiente não abriu; o teste visual desktop/mobile e E2E em navegador continuam pendentes.",
+   "linhas": [
+    "Verificado: sintaxe JavaScript e lógica de ações em DOM simulado. O Chromium do ambiente não abriu; o teste",
+    "visual desktop/mobile e E2E em navegador continuam pendentes."
+   ]
+  }
+ ],
+ [
+  {
+   "y": 63.162109375,
+   "tipo": "kicker",
+   "html": "<strong>10 / INTELIGÊNCIA</strong>",
+   "linhas": [
+    "10 / INTELIGÊNCIA"
+   ]
+  },
+  {
+   "y": 86.765625,
+   "tipo": "h1",
+   "html": "Indicadores e critérios de cálculo",
+   "linhas": [
+    "Indicadores e critérios de cálculo"
+   ]
+  },
+  {
+   "y": 124.40234375,
+   "tipo": "p",
+   "html": "Os 34 indicadores M01–M34 da V3 permanecem como referência. O refinamento deve garantir coorte, base, granularidade, fonte e qualidade.",
+   "linhas": [
+    "Os 34 indicadores M01–M34 da V3 permanecem como referência. O refinamento deve garantir",
+    "coorte, base, granularidade, fonte e qualidade."
+   ]
+  },
+  {
+   "y": 160.0,
+   "tipo": "tabela",
+   "head": [
+    "Indicador",
+    "Definição implementável / teste"
+   ],
+   "rows": [
+    [
+     "Conversão encerrada",
+     "Ganhos / (ganhos + perdas) em episódios encerrados no período; pausas separadas."
+    ],
+    [
+     "Conversão A→B",
+     "Coorte de oportunidades com visita a A; numerador é subconjunto que atingiu B após A até corte; saltos reportados separadamente."
+    ],
+    [
+     "Tempo até fechamento",
+     "Mostrar desde criação e, separadamente, desde episódio de reabertura. Mediana + média; abertos não entram."
+    ],
+    [
+     "Ticket e origem",
+     "Total líquido das versões aceitas / negócios ganhos, segmentar recorrente versus avulso; origem inicial e touchpoints distintos."
+    ],
+    [
+     "CAC / LTV",
+     "CAC: custo de aquisição atribuído / novas marcas ganhas; LTV realizado: receita líquida acumulada por marca. Identificar faltas."
+    ],
+    [
+     "Churn / expansão",
+     "Base ativa inicial; perda de marcas e MRR; expansão da mesma base separada de nova aquisição."
+    ],
+    [
+     "Retrabalho / custo",
+     "Horas e custo reais de correções internas, revisões e extra separados; estimativa não é real."
+    ],
+    [
+     "Pontualidade / SLA",
+     "Comparar prazo original e vigente autorizado; relógio útil versão congelada; abertos vencidos separados."
+    ],
+    [
+     "Margem / caixa",
+     "Receita gerencial reconhecida menos custos; caixa por eventos líquidos; sem somar alocações como recebimentos."
+    ]
+   ],
+   "larg": [
+    0,
+    119,
+    503
+   ]
+  },
+  {
+   "y": 539.123046875,
+   "tipo": "h2",
+   "html": "<strong>Qualidade e drill-down</strong>",
+   "linhas": [
+    "Qualidade e drill-down"
+   ]
+  },
+  {
+   "y": 561.40234375,
+   "tipo": "p",
+   "html": "Cada valor leva code/version, janela, timezone, granularidade, critérios, base/denominador, fonte, computed_at e qualidade. Nulo, zero e dado parcial são estados distintos. Cada dashboard abre lista de registros de origem conforme ACL. Mudanças de fórmula geram nova versão.",
+   "linhas": [
+    "Cada valor leva code/version, janela, timezone, granularidade, critérios, base/denominador,",
+    "fonte, computed_at e qualidade. Nulo, zero e dado parcial são estados distintos. Cada dashboard",
+    "abre lista de registros de origem conforme ACL. Mudanças de fórmula geram nova versão."
+   ]
+  }
+ ],
+ [
+  {
+   "y": 63.162109375,
+   "tipo": "kicker",
+   "html": "<strong>11 / BACKLOG</strong>",
+   "linhas": [
+    "11 / BACKLOG"
+   ]
+  },
+  {
+   "y": 86.765625,
+   "tipo": "h1",
+   "html": "Roadmap, dependências e esforço",
+   "linhas": [
+    "Roadmap, dependências e esforço"
+   ]
+  },
+  {
+   "y": 124.40234375,
+   "tipo": "p",
+   "html": "38 histórias detalhadas estão em 04_backlog.csv, vinculadas a regras e testes. As estimativas abaixo são hipóteses técnicas por história, não valores de mercado.",
+   "linhas": [
+    "38 histórias detalhadas estão em 04_backlog.csv, vinculadas a regras e testes. As estimativas",
+    "abaixo são hipóteses técnicas por história, não valores de mercado."
+   ]
+  },
+  {
+   "y": 159.99996948242188,
+   "tipo": "tabela",
+   "head": [
+    "Gate",
+    "Escopo",
+    "Faixa de horas"
+   ],
+   "rows": [
+    [
+     "G0",
+     "Configuração das políticas aprovadas, UX, DDL e API",
+     "76–138 h"
+    ],
+    [
+     "G1",
+     "Identidade, catálogo e comercial",
+     "370–664 h"
+    ],
+    [
+     "G2",
+     "Contratos, operação, saldo, SLA",
+     "364–688 h"
+    ],
+    [
+     "G3",
+     "Portal, financeiro, infraestrutura",
+     "312–596 h"
+    ],
+    [
+     "G4",
+     "QA, migração e piloto",
+     "60–120 h"
+    ],
+    [
+     "G5",
+     "Gestão, ativos, integrações e IA",
+     "232–472 h"
+    ]
+   ],
+   "larg": [
+    0,
+    60,
+    361,
+    503
+   ]
+  },
+  {
+   "y": 350.9999694824219,
+   "tipo": "tabela",
+   "head": [
+    "Consolidação",
+    "Mínimo",
+    "Máximo"
+   ],
+   "rows": [
+    [
+     "G0–G4: núcleo / piloto",
+     "1182 h",
+     "2206 h"
+    ],
+    [
+     "G5: expansão",
+     "232 h",
+     "472 h"
+    ],
+    [
+     "Total do planejamento",
+     "1414 h",
+     "2678 h"
+    ]
+   ],
+   "larg": [
+    0,
+    253,
+    378,
+    503
+   ]
+  },
+  {
+   "y": 478.1230163574219,
+   "tipo": "h2",
+   "html": "<strong>Definição de pronto por história</strong>",
+   "linhas": [
+    "Definição de pronto por história"
+   ]
+  },
+  {
+   "y": 500.40234375,
+   "tipo": "p",
+   "html": "Critério Dado/Quando/Então, código revisado, testes positivos e negativos, cenário concorrente quando necessário, migrations/rollback, ACL, logs, acessibilidade, erros legíveis, documentação e evidência de aceite. Histórias dependentes não iniciam antes das fundações necessárias.",
+   "linhas": [
+    "Critério Dado/Quando/Então, código revisado, testes positivos e negativos, cenário concorrente",
+    "quando necessário, migrations/rollback, ACL, logs, acessibilidade, erros legíveis, documentação e",
+    "evidência de aceite. Histórias dependentes não iniciam antes das fundações necessárias."
+   ]
+  },
+  {
+   "y": 551.0,
+   "tipo": "quadro",
+   "html": "Não usar horas como cronograma contratado. Converter em semanas apenas depois de definir capacidade efetiva, pessoas, paralelismo, dependências, revisões e suporte. Técnica e direção devem reestimar após G0."
+  }
+ ],
+ [
+  {
+   "y": 63.162109375,
+   "tipo": "kicker",
+   "html": "<strong>12 / ORÇAMENTO</strong>",
+   "linhas": [
+    "12 / ORÇAMENTO"
+   ]
+  },
+  {
+   "y": 86.765625,
+   "tipo": "h1",
+   "html": "Modelo de custo para contratação",
+   "linhas": [
+    "Modelo de custo para contratação"
+   ]
+  },
+  {
+   "y": 124.40234375,
+   "tipo": "p",
+   "html": "As faixas de desenvolvimento são estimativas ilustrativas derivadas do backlog. Taxas-hora abaixo são parâmetros de simulação, não pesquisa de preço ou oferta de fornecedor.",
+   "linhas": [
+    "As faixas de desenvolvimento são estimativas ilustrativas derivadas do backlog. Taxas-hora",
+    "abaixo são parâmetros de simulação, não pesquisa de preço ou oferta de fornecedor."
+   ]
+  },
+  {
+   "y": 160.0,
+   "tipo": "tabela",
+   "head": [
+    "Taxa ilustrativa",
+    "G0–G4 (núcleo / piloto)",
+    "G0–G5 (todos os módulos)"
+   ],
+   "rows": [
+    [
+     "R$ 80/h",
+     "R$ 94.560 a R$ 176.480",
+     "R$ 113.120 a R$ 214.240"
+    ],
+    [
+     "R$ 120/h",
+     "R$ 141.840 a R$ 264.720",
+     "R$ 169.680 a R$ 321.360"
+    ],
+    [
+     "R$ 160/h",
+     "R$ 189.120 a R$ 352.960",
+     "R$ 226.240 a R$ 428.480"
+    ]
+   ],
+   "larg": [
+    0,
+    126,
+    314,
+    503
+   ]
+  },
+  {
+   "y": 275.40234375,
+   "tipo": "p",
+   "html": "Custo estimado = horas × valor/h contratado. Não inclui tributos, suporte contínuo, hospedagem, excepcionalidades de migração, licenças, domínio ou mídia pesada. Reserve contingência explicitamente após avaliação de risco, sem duplicá-la nas estimativas de cada história.",
+   "linhas": [
+    "Custo estimado = horas × valor/h contratado. Não inclui tributos, suporte contínuo, hospedagem,",
+    "excepcionalidades de migração, licenças, domínio ou mídia pesada. Reserve contingência",
+    "explicitamente após avaliação de risco, sem duplicá-la nas estimativas de cada história."
+   ]
+  },
+  {
+   "y": 332.1230163574219,
+   "tipo": "h2",
+   "html": "<strong>Custo recorrente - cenário de partida não cotado</strong>",
+   "linhas": [
+    "Custo recorrente - cenário de partida não cotado"
+   ]
+  },
+  {
+   "y": 352.0,
+   "tipo": "tabela",
+   "head": [
+    "Componente",
+    "Hipótese mensal"
+   ],
+   "rows": [
+    [
+     "Aplicação + banco",
+     "R$ 100"
+    ],
+    [
+     "Storage e transferência leve",
+     "R$ 60"
+    ],
+    [
+     "Backup e observabilidade",
+     "R$ 40"
+    ],
+    [
+     "Mensagens / avisos",
+     "R$ 40"
+    ],
+    [
+     "Reserva",
+     "R$ 60"
+    ],
+    [
+     "Subtotal ilustrativo",
+     "R$ 300"
+    ]
+   ],
+   "larg": [
+    0,
+    330,
+    503
+   ]
+  },
+  {
+   "y": 545.40234375,
+   "tipo": "p",
+   "html": "A hipótese de R$ 300 deriva da meta anterior; não comprova viabilidade com mídia, IA ou conectores. Custo variável = GB armazenado × tarifa + GB transferido × tarifa + mensagens × tarifa + chamadas IA × tarifa + backup e conectores. Medir pelo piloto e cotar provedores. Alertas candidatos: 70%, 90%, 100% do orçamento, sem desligar acesso essencial.",
+   "linhas": [
+    "A hipótese de R$ 300 deriva da meta anterior; não comprova viabilidade com mídia, IA ou",
+    "conectores. Custo variável = GB armazenado × tarifa + GB transferido × tarifa + mensagens ×",
+    "tarifa + chamadas IA × tarifa + backup e conectores. Medir pelo piloto e cotar provedores.",
+    "Alertas candidatos: 70%, 90%, 100% do orçamento, sem desligar acesso essencial."
+   ]
+  }
+ ],
+ [
+  {
+   "y": 63.162109375,
+   "tipo": "kicker",
+   "html": "<strong>13 / HOMOLOGAÇÃO</strong>",
+   "linhas": [
+    "13 / HOMOLOGAÇÃO"
+   ]
+  },
+  {
+   "y": 86.765625,
+   "tipo": "h1",
+   "html": "Plano extremo e evidências",
+   "linhas": [
+    "Plano extremo e evidências"
+   ]
+  },
+  {
+   "y": 124.40234375,
+   "tipo": "p",
+   "html": "45 testes no CSV abrangem os T01–T45 da V3; o arquivo 12 contém 12 cenários complementares POL01–POL12. Todos não executados no sistema. Cada caso indica cenário e resultado esperado.",
+   "linhas": [
+    "45 testes no CSV abrangem os T01–T45 da V3; o arquivo 12 contém 12 cenários complementares",
+    "POL01–POL12. Todos não executados no sistema. Cada caso indica cenário e resultado esperado."
+   ]
+  },
+  {
+   "y": 159.99996948242188,
+   "tipo": "tabela",
+   "head": [
+    "Teste crítico",
+    "Resultado esperado"
+   ],
+   "rows": [
+    [
+     "T02 Aceite concorrente",
+     "Contrato rascunho único e versão preservada."
+    ],
+    [
+     "T09 Última unidade concorrente",
+     "Uma entrega, sem saldo negativo."
+    ],
+    [
+     "T12/T37 Dinheiro / reembolso",
+     "Caixa, obrigação e alocações conciliados; saída limitada."
+    ],
+    [
+     "T17/T40 Isolamento e revogação",
+     "Negar acesso cruzado em API, arquivo, busca, job e IA."
+    ],
+    [
+     "T26 Recuperação",
+     "Restauração comprovada e metas RPO/RTO medidas."
+    ],
+    [
+     "T38 SLA e feriado",
+     "Relógio útil correto, sem duplicidade."
+    ],
+    [
+     "T42 Outbox após falha",
+     "Retomar efeito sem consumo duplicado."
+    ],
+    [
+     "T44 Aditivo / virada",
+     "Linhagem, transferência pareada e fotografia anterior."
+    ]
+   ],
+   "larg": [
+    0,
+    150,
+    503
+   ]
+  },
+  {
+   "y": 441.1230163574219,
+   "tipo": "h2",
+   "html": "<strong>Roteiro de evidência</strong>",
+   "linhas": [
+    "Roteiro de evidência"
+   ]
+  },
+  {
+   "y": 463.40234375,
+   "tipo": "p",
+   "html": "Por execução preencher build, ambiente, conjunto de dados, ator/escopo, pré-condição, passos, resultado real, expectativa, ID de correlação, screenshot/log/consulta redigida, severidade e reteste. Status: NÃO EXECUTADO, PASSOU, FALHOU, BLOQUEADO. Crítico sempre impede implantação.",
+   "linhas": [
+    "Por execução preencher build, ambiente, conjunto de dados, ator/escopo, pré-condição, passos,",
+    "resultado real, expectativa, ID de correlação, screenshot/log/consulta redigida, severidade e",
+    "reteste. Status: NÃO EXECUTADO, PASSOU, FALHOU, BLOQUEADO. Crítico sempre impede",
+    "implantação."
+   ]
+  },
+  {
+   "y": 535.123046875,
+   "tipo": "h2",
+   "html": "<strong>Testes e validações que faltam</strong>",
+   "linhas": [
+    "Testes e validações que faltam"
+   ]
+  },
+  {
+   "y": 557.40234375,
+   "tipo": "p",
+   "html": "PostgreSQL real (migration, integridade, transação, locks e RLS); validação OpenAPI completa; E2E de navegador e responsividade; integração com provedores autorizados; teste de segurança, carga, restore, recuperação e piloto com 5 situações reais da TK. A execução depende de backend e dados representativos.",
+   "linhas": [
+    "PostgreSQL real (migration, integridade, transação, locks e RLS); validação OpenAPI completa;",
+    "E2E de navegador e responsividade; integração com provedores autorizados; teste de segurança,",
+    "carga, restore, recuperação e piloto com 5 situações reais da TK. A execução depende de",
+    "backend e dados representativos."
+   ]
+  },
+  {
+   "y": 623.0,
+   "tipo": "quadro",
+   "html": "Verificações atuais: parsing YAML, unicidade dos operation IDs, consistência estática de FKs/nomes e CSVs, sintaxe e lógica JavaScript em DOM simulado. Não marcar T01–T45 ou POL01–POL12 como aprovados."
+  }
+ ],
+ [
+  {
+   "y": 63.162109375,
+   "tipo": "kicker",
+   "html": "<strong>14 / GOVERNANÇA</strong>",
+   "linhas": [
+    "14 / GOVERNANÇA"
+   ]
+  },
+  {
+   "y": 86.765625,
+   "tipo": "h1",
+   "html": "Portões de implantação e próximos passos",
+   "linhas": [
+    "Portões de implantação e próximos",
+    "passos"
+   ]
+  },
+  {
+   "y": 150.99996948242188,
+   "tipo": "tabela",
+   "head": [
+    "Gate",
+    "Entrega e condição para avançar"
+   ],
+   "rows": [
+    [
+     "G0 · Especificação",
+     "17 políticas aprovadas. Configurar catálogo, horários e fluxos, validar DDL/API/ACL e UX; revisar backlog. Não autorizar produção com regra crítica indefinida."
+    ],
+    [
+     "G1 · Fundação",
+     "Identidade, catálogo, comercial e contratos; migrations e testes de isolamento aprovados."
+    ],
+    [
+     "G2 · Operação",
+     "Fluxos, ledger, aprovação, agenda/SLA, extras e publicação manual; testes concorrentes."
+    ],
+    [
+     "G3 · Portal/financeiro",
+     "Pagamentos/recebíveis, liberação, arquivos, backups e trilha; conciliar saldos e caixa."
+    ],
+    [
+     "G4 · Piloto",
+     "Importação idempotente, 5 casos reais, clientes autorizados, treinamento, monitoramento e feedback; sem defeito crítico."
+    ],
+    [
+     "G5 · Expansão",
+     "Custos, estratégia, ativos digitais, conectores e IA; autorizações, custo e fallback em prática."
+    ]
+   ],
+   "larg": [
+    0,
+    112,
+    503
+   ]
+  },
+  {
+   "y": 416.1230163574219,
+   "tipo": "h2",
+   "html": "<strong>Próximas configurações e validações</strong>",
+   "linhas": [
+    "Próximas configurações e validações"
+   ]
+  },
+  {
+   "y": 438.4023132324219,
+   "tipo": "p",
+   "html": "1. Administração cadastra serviços, pacotes, preços, calendário e condições por contrato. 2. Atendimento configura responsáveis e alertas com SLA de 30 minutos úteis. 3. Financeiro define evidências, pagadores e custos. 4. Engenharia revisa SQL/API, segurança e testes. 5. Produto valida protótipo. 6. Equipe confirma estimativas, fases e critérios de aceite.",
+   "linhas": [
+    "1. Administração cadastra serviços, pacotes, preços, calendário e condições por contrato. 2.",
+    "Atendimento configura responsáveis e alertas com SLA de 30 minutos úteis. 3. Financeiro define",
+    "evidências, pagadores e custos. 4. Engenharia revisa SQL/API, segurança e testes. 5. Produto",
+    "valida protótipo. 6. Equipe confirma estimativas, fases e critérios de aceite."
+   ]
+  },
+  {
+   "y": 510.123046875,
+   "tipo": "h2",
+   "html": "<strong>Fontes internas e rastreabilidade</strong>",
+   "linhas": [
+    "Fontes internas e rastreabilidade"
+   ]
+  },
+  {
+   "y": 532.40234375,
+   "tipo": "p",
+   "html": "TK Filmes CRM Especificação Técnica V2.0, 31/12/2026, 55 páginas (núcleo funcional, RN01–45, A01–30, M01–24, T01–30). TK Filmes CRM Especificação Executiva V3.0, 31/12/2026, 88 páginas (camada normativa pp. 56–88; RN46–65, A31–38, M25–34, T31–45). V4.0 (15 páginas) e aprovação explícita das 17 políticas nesta conversa em 31/12/2026. V4.1 prevalece nas políticas em conflito com as versões anteriores. Valores, nomes de exemplo e faixas são hipóteses de planejamento.",
+   "linhas": [
+    "TK Filmes CRM Especificação Técnica V2.0, 31/12/2026, 55 páginas (núcleo funcional, RN01–45,",
+    "A01–30, M01–24, T01–30). TK Filmes CRM Especificação Executiva V3.0, 31/12/2026, 88 páginas",
+    "(camada normativa pp. 56–88; RN46–65, A31–38, M25–34, T31–45). V4.0 (15 páginas) e",
+    "aprovação explícita das 17 políticas nesta conversa em 31/12/2026. V4.1 prevalece nas políticas",
+    "em conflito com as versões anteriores. Valores, nomes de exemplo e faixas são hipóteses de",
+    "planejamento."
+   ]
+  },
+  {
+   "y": 628.0,
+   "tipo": "quadro",
+   "html": "<strong>Parecer:</strong> 17 decisões empresariais aprovadas; material estruturado para desenvolvimento e orçamento preliminar. Não declarar prontidão de produção até completar G0–G4 e registrar evidências."
+  }
+ ]
+]

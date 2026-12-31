@@ -23,6 +23,8 @@ __pycache__/
 *.m4a
 *.mp3
 *.aac
+*.mkv
+*.f32
 **/public/*/pessoa/
 **/public/fg*/
 **/cao/

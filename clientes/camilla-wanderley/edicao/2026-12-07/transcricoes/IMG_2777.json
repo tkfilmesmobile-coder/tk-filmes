@@ -1,0 +1,97 @@
+{
+ "arquivo": "IMG_2777",
+ "duracao": 4.71,
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 3.96,
+   "texto": "São apenas duas consultas durante o ano inteiro, que vai garantir a sua saúde.",
+   "palavras": [
+    {
+     "p": "São",
+     "ini": 0.0,
+     "fim": 0.2,
+     "conf": 0.87
+    },
+    {
+     "p": "apenas",
+     "ini": 0.2,
+     "fim": 0.54,
+     "conf": 1.0
+    },
+    {
+     "p": "duas",
+     "ini": 0.54,
+     "fim": 0.84,
+     "conf": 0.93
+    },
+    {
+     "p": "consultas",
+     "ini": 0.84,
+     "fim": 1.46,
+     "conf": 1.0
+    },
+    {
+     "p": "durante",
+     "ini": 1.46,
+     "fim": 1.68,
+     "conf": 0.95
+    },
+    {
+     "p": "o",
+     "ini": 1.68,
+     "fim": 1.92,
+     "conf": 1.0
+    },
+    {
+     "p": "ano",
+     "ini": 1.92,
+     "fim": 2.06,
+     "conf": 1.0
+    },
+    {
+     "p": "inteiro,",
+     "ini": 2.06,
+     "fim": 2.54,
+     "conf": 1.0
+    },
+    {
+     "p": "que",
+     "ini": 2.68,
+     "fim": 2.86,
+     "conf": 0.92
+    },
+    {
+     "p": "vai",
+     "ini": 2.86,
+     "fim": 3.02,
+     "conf": 1.0
+    },
+    {
+     "p": "garantir",
+     "ini": 3.02,
+     "fim": 3.4,
+     "conf": 0.99
+    },
+    {
+     "p": "a",
+     "ini": 3.4,
+     "fim": 3.48,
+     "conf": 0.94
+    },
+    {
+     "p": "sua",
+     "ini": 3.48,
+     "fim": 3.6,
+     "conf": 0.99
+    },
+    {
+     "p": "saúde.",
+     "ini": 3.6,
+     "fim": 3.96,
+     "conf": 0.1
+    }
+   ]
+  }
+ ]
+}

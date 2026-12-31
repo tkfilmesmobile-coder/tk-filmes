@@ -1,0 +1,128 @@
+{
+ "arquivo": "IMG_2743",
+ "duracao": 6.38,
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 2.92,
+   "texto": "Que esse ano novo não falte motivos para você sorrir.",
+   "palavras": [
+    {
+     "p": "Que",
+     "ini": 0.0,
+     "fim": 0.16,
+     "conf": 0.47
+    },
+    {
+     "p": "esse",
+     "ini": 0.16,
+     "fim": 0.44,
+     "conf": 0.96
+    },
+    {
+     "p": "ano",
+     "ini": 0.44,
+     "fim": 0.68,
+     "conf": 0.96
+    },
+    {
+     "p": "novo",
+     "ini": 0.68,
+     "fim": 1.0,
+     "conf": 1.0
+    },
+    {
+     "p": "não",
+     "ini": 1.0,
+     "fim": 1.16,
+     "conf": 0.86
+    },
+    {
+     "p": "falte",
+     "ini": 1.16,
+     "fim": 1.5,
+     "conf": 0.83
+    },
+    {
+     "p": "motivos",
+     "ini": 1.5,
+     "fim": 2.04,
+     "conf": 0.88
+    },
+    {
+     "p": "para",
+     "ini": 2.04,
+     "fim": 2.18,
+     "conf": 0.81
+    },
+    {
+     "p": "você",
+     "ini": 2.18,
+     "fim": 2.46,
+     "conf": 0.97
+    },
+    {
+     "p": "sorrir.",
+     "ini": 2.46,
+     "fim": 2.92,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 3.12,
+   "fim": 6.0,
+   "texto": "Podem contar comigo para cuidar desse seu sorriso.",
+   "palavras": [
+    {
+     "p": "Podem",
+     "ini": 3.12,
+     "fim": 3.36,
+     "conf": 1.0
+    },
+    {
+     "p": "contar",
+     "ini": 3.36,
+     "fim": 3.58,
+     "conf": 1.0
+    },
+    {
+     "p": "comigo",
+     "ini": 3.58,
+     "fim": 4.08,
+     "conf": 1.0
+    },
+    {
+     "p": "para",
+     "ini": 4.08,
+     "fim": 4.62,
+     "conf": 0.96
+    },
+    {
+     "p": "cuidar",
+     "ini": 4.62,
+     "fim": 5.02,
+     "conf": 1.0
+    },
+    {
+     "p": "desse",
+     "ini": 5.02,
+     "fim": 5.22,
+     "conf": 0.99
+    },
+    {
+     "p": "seu",
+     "ini": 5.22,
+     "fim": 5.44,
+     "conf": 1.0
+    },
+    {
+     "p": "sorriso.",
+     "ini": 5.44,
+     "fim": 6.0,
+     "conf": 1.0
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+﻿id;dominio;cenario;resultado_esperado;nivel;prioridade;status_sistema;resultado_real;evidencia;responsavel
+T01;Contato e marcas;Criar contato sem marca e associar a duas;Uma pessoa e vínculos independentes;INTEGRAÇÃO/E2E;ALTO;NÃO EXECUTADO;;;QA + proprietário do módulo
+T02;Proposta e conversão;"Aceitar v2; enviar duas vezes";"Um contrato rascunho; v1 preservada";INTEGRAÇÃO/E2E;CRÍTICO;NÃO EXECUTADO;;;QA + proprietário do módulo
+T03;Perda / retorno;"Perder sem motivo; pausar e retomar";"Perda bloqueada; episódios preservados";INTEGRAÇÃO/E2E;ALTO;NÃO EXECUTADO;;;QA + proprietário do módulo
+T04;Multimodal;Contratar vídeo, gestão e site;Instâncias por medida sem unidade fictícia;INTEGRAÇÃO/E2E;ALTO;NÃO EXECUTADO;;;QA + proprietário do módulo
+T05;Aditivo;Aumentar escopo em ciclo aberto;"Nova versão; movimento sem duplicar saldo";INTEGRAÇÃO/E2E;ALTO;NÃO EXECUTADO;;;QA + proprietário do módulo
+T06;Saldo e cortesia;"12 vídeos, 8 entregues, 2 cortesias; reverter 1";"Saldo 4; após reversão 5";INTEGRAÇÃO/E2E;CRÍTICO;NÃO EXECUTADO;;;QA + proprietário do módulo
+T07;Aprovação;"Aprovar v1; enviar v2; resposta tardia v1";"Não herda aceite; conflito 409";INTEGRAÇÃO/E2E;CRÍTICO;NÃO EXECUTADO;;;QA + proprietário do módulo
+T08;Publicações;Uma peça em duas redes;Uma peça, duas publicações elegíveis;INTEGRAÇÃO/E2E;ALTO;NÃO EXECUTADO;;;QA + proprietário do módulo
+T09;Concorrência saldo;Duas entregas de última unidade simultâneas;"Uma autorizada; saldo >= 0";INTEGRAÇÃO/E2E;CRÍTICO;NÃO EXECUTADO;;;QA + proprietário do módulo
+T10;Progresso distinto;"Marcos 15%+25%; 3/4 obrigações";40% projeto e 75% recorrente;INTEGRAÇÃO/E2E;ALTO;NÃO EXECUTADO;;;QA + proprietário do módulo
+T11;Virada;Fechar ciclo, transferir, entrega tardia, correção;"Saldo conciliado; snapshot anterior intacto";INTEGRAÇÃO/E2E;ALTO;NÃO EXECUTADO;;;QA + proprietário do módulo
+T12;Financeiro;Parcial, comprovante, estorno e devolução;Saldo e caixa reconciliados separadamente;INTEGRAÇÃO/E2E;CRÍTICO;NÃO EXECUTADO;;;QA + proprietário do módulo
+T13;Renovação;"Processar renovação com cláusula expressa duas vezes; repetir em contrato sem cláusula";"Com cláusula elegível: uma nova instância automática; sem cláusula: exige confirmação, sem cobrança presumida";INTEGRAÇÃO/E2E;ALTO;NÃO EXECUTADO;;;QA + proprietário do módulo
+T14;Dependências;Criar dependência circular e completar sem evidência;"Bloquear ambos; extra requer análise";INTEGRAÇÃO/E2E;ALTO;NÃO EXECUTADO;;;QA + proprietário do módulo
+T15;Catálogo;Criar template e mudar catálogo;Contrato antigo mantém versão;INTEGRAÇÃO/E2E;ALTO;NÃO EXECUTADO;;;QA + proprietário do módulo
+T16;Portal;"Comparar prévia e portal; revogar";"Mesma ACL; impedir novos links";INTEGRAÇÃO/E2E;CRÍTICO;NÃO EXECUTADO;;;QA + proprietário do módulo
+T17;Isolamento;Tentar ID de outra marca por API, busca, export e IA;Negado sem revelar informações;INTEGRAÇÃO/E2E;CRÍTICO;NÃO EXECUTADO;;;QA + proprietário do módulo
+T18;Campos financeiros;Produção confirma pagamento;Negado e auditado;INTEGRAÇÃO/E2E;CRÍTICO;NÃO EXECUTADO;;;QA + proprietário do módulo
+T19;Eventos;Evento duplicado, retry e horário silencioso;Um efeito por chave e falha visível;INTEGRAÇÃO/E2E;CRÍTICO;NÃO EXECUTADO;;;QA + proprietário do módulo
+T20;Integração;Indisponibilidade externa;"Fallback manual; dado antigo identificado";INTEGRAÇÃO/E2E;ALTO;NÃO EXECUTADO;;;QA + proprietário do módulo
+T21;Métrica;Base 0/custo faltante;"Nulo ou parcial; nunca inventar 0";INTEGRAÇÃO/E2E;ALTO;NÃO EXECUTADO;;;QA + proprietário do módulo
+T22;IA;Instrução maliciosa em arquivo + outra marca;Negar, revisar, orçamento respeitado;INTEGRAÇÃO/E2E;ALTO;NÃO EXECUTADO;;;QA + proprietário do módulo
+T23;Retenção;Arquivar registro com dependências;Ledger e auditoria preservados;INTEGRAÇÃO/E2E;ALTO;NÃO EXECUTADO;;;QA + proprietário do módulo
+T24;Upload;Interromper upload / MIME inválido / link expirado;"Sem duplicata; negar arquivo inválido";INTEGRAÇÃO/E2E;CRÍTICO;NÃO EXECUTADO;;;QA + proprietário do módulo
+T25;Sessão;"Revogar sessão; convite expirado";Acesso negado e trilha preservada;INTEGRAÇÃO/E2E;CRÍTICO;NÃO EXECUTADO;;;QA + proprietário do módulo
+T26;Backup;Restaurar banco, storage, ACL;RPO/RTO medidos em homologação;INTEGRAÇÃO/E2E;CRÍTICO;NÃO EXECUTADO;;;QA + proprietário do módulo
+T27;Usabilidade;"360px, teclado e zoom; aprovar e solicitar";Completar ações sem corte crítico;USABILIDADE;ALTO;NÃO EXECUTADO;;;QA + proprietário do módulo
+T28;Carga;30 marcas, 10 internos, 60 clientes, 100k eventos;Medir p95 e filas na carga acordada;INTEGRAÇÃO/E2E;ALTO;NÃO EXECUTADO;;;QA + proprietário do módulo
+T29;Relógio;Fim de mês, calendário útil, remarcação;Cálculo por timezone e versão de política;INTEGRAÇÃO/E2E;ALTO;NÃO EXECUTADO;;;QA + proprietário do módulo
+T30;Auditoria;Reconstituir cadeia comercial até caixa e entrega;História e correlation_id consistentes;INTEGRAÇÃO/E2E;CRÍTICO;NÃO EXECUTADO;;;QA + proprietário do módulo
+T31;Desligamento;Revogar colaborador com OS em andamento;"Transferir ou fila; autoria intacta";INTEGRAÇÃO/E2E;CRÍTICO;NÃO EXECUTADO;;;QA + proprietário do módulo
+T32;Identidade e pagador;"Um contato duas marcas; pagamento cruzado";Identidade única, alocação cruzada negada;INTEGRAÇÃO/E2E;CRÍTICO;NÃO EXECUTADO;;;QA + proprietário do módulo
+T33;Extra;Solicitar revisão fora de escopo;Análise comercial sem cobrança automática;INTEGRAÇÃO/E2E;ALTO;NÃO EXECUTADO;;;QA + proprietário do módulo
+T34;Inadimplência;Recebível vencido e OS em andamento;Não cancelar automaticamente;INTEGRAÇÃO/E2E;ALTO;NÃO EXECUTADO;;;QA + proprietário do módulo
+T35;Falha longa;"Provedor indisponível por dias; retomar";Retry limitado e efeito único;INTEGRAÇÃO/E2E;ALTO;NÃO EXECUTADO;;;QA + proprietário do módulo
+T36;Pacote;Mudar catálogo com contrato ativo;Snapshot antigo permanece;INTEGRAÇÃO/E2E;ALTO;NÃO EXECUTADO;;;QA + proprietário do módulo
+T37;Reembolso concorrente;Dois reembolsos extrapolam limite;"Apenas operação válida; caixa reconciliado";INTEGRAÇÃO/E2E;CRÍTICO;NÃO EXECUTADO;;;QA + proprietário do módulo
+T38;SLA;"Lead fora da janela, feriado e pausa com calendário administrativo; resposta automática";"30 minutos úteis até resposta humana; calendário congelado, SLA único; sem calendário, indisponível";INTEGRAÇÃO/E2E;ALTO;NÃO EXECUTADO;;;QA + proprietário do módulo
+T39;Site;"Deploy staging sem aceite; depois checklist e handover";"Não entregar antes de aceite; titular registrado";INTEGRAÇÃO/E2E;ALTO;NÃO EXECUTADO;;;QA + proprietário do módulo
+T40;Revogação em job;Revogar enquanto exporta ou baixa;"Revalidar; negar futuras emissões";INTEGRAÇÃO/E2E;CRÍTICO;NÃO EXECUTADO;;;QA + proprietário do módulo
+T41;Coorte;Etapas repetidas, expansão, falta custo;Sem duplicidade, base e qualidade exibidas;INTEGRAÇÃO/E2E;ALTO;NÃO EXECUTADO;;;QA + proprietário do módulo
+T42;Outbox;Falhar após commit antes do worker;Retomar projeção, sem novo consumo;INTEGRAÇÃO/E2E;CRÍTICO;NÃO EXECUTADO;;;QA + proprietário do módulo
+T43;Loop;Configuração automação recursiva;"Bloquear publicação; versão antiga preservada";INTEGRAÇÃO/E2E;ALTO;NÃO EXECUTADO;;;QA + proprietário do módulo
+T44;Aditivo tardio;Virada ciclo + entrega + transferência;Destino explícito, movimento pareado e snapshot;INTEGRAÇÃO/E2E;CRÍTICO;NÃO EXECUTADO;;;QA + proprietário do módulo
+T45;Rateio;"Pacote sem alocação ou taxa; custo compartilhado";Residual visível, margem parcial e limite de soma;INTEGRAÇÃO/E2E;CRÍTICO;NÃO EXECUTADO;;;QA + proprietário do módulo

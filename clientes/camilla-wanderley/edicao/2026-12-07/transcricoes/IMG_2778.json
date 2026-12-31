@@ -1,0 +1,97 @@
+{
+ "arquivo": "IMG_2778",
+ "duracao": 4.59,
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 4.08,
+   "texto": "São duas consultas durante o ano inteiro que vai garantir a sua saúde bucal.",
+   "palavras": [
+    {
+     "p": "São",
+     "ini": 0.0,
+     "fim": 0.28,
+     "conf": 0.82
+    },
+    {
+     "p": "duas",
+     "ini": 0.28,
+     "fim": 0.5,
+     "conf": 0.98
+    },
+    {
+     "p": "consultas",
+     "ini": 0.5,
+     "fim": 1.12,
+     "conf": 1.0
+    },
+    {
+     "p": "durante",
+     "ini": 1.12,
+     "fim": 1.34,
+     "conf": 0.98
+    },
+    {
+     "p": "o",
+     "ini": 1.34,
+     "fim": 1.58,
+     "conf": 1.0
+    },
+    {
+     "p": "ano",
+     "ini": 1.58,
+     "fim": 1.7,
+     "conf": 1.0
+    },
+    {
+     "p": "inteiro",
+     "ini": 1.7,
+     "fim": 2.22,
+     "conf": 1.0
+    },
+    {
+     "p": "que",
+     "ini": 2.22,
+     "fim": 2.5,
+     "conf": 0.95
+    },
+    {
+     "p": "vai",
+     "ini": 2.5,
+     "fim": 2.64,
+     "conf": 0.84
+    },
+    {
+     "p": "garantir",
+     "ini": 2.64,
+     "fim": 3.1,
+     "conf": 1.0
+    },
+    {
+     "p": "a",
+     "ini": 3.1,
+     "fim": 3.22,
+     "conf": 0.83
+    },
+    {
+     "p": "sua",
+     "ini": 3.22,
+     "fim": 3.3,
+     "conf": 0.99
+    },
+    {
+     "p": "saúde",
+     "ini": 3.3,
+     "fim": 3.62,
+     "conf": 0.99
+    },
+    {
+     "p": "bucal.",
+     "ini": 3.62,
+     "fim": 4.08,
+     "conf": 1.0
+    }
+   ]
+  }
+ ]
+}

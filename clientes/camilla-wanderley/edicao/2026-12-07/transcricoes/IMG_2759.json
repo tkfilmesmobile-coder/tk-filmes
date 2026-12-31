@@ -1,0 +1,110 @@
+{
+ "arquivo": "IMG_2759",
+ "duracao": 7.51,
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 2.92,
+   "texto": "Banada, panetone, brigadeiro, mousse, chocolate.",
+   "palavras": [
+    {
+     "p": "Banada,",
+     "ini": 0.0,
+     "fim": 0.52,
+     "conf": 0.52
+    },
+    {
+     "p": "panetone,",
+     "ini": 0.66,
+     "fim": 1.26,
+     "conf": 0.96
+    },
+    {
+     "p": "brigadeiro,",
+     "ini": 1.42,
+     "fim": 2.04,
+     "conf": 1.0
+    },
+    {
+     "p": "mousse,",
+     "ini": 2.18,
+     "fim": 2.44,
+     "conf": 0.97
+    },
+    {
+     "p": "chocolate.",
+     "ini": 2.52,
+     "fim": 2.92,
+     "conf": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 3.34,
+   "fim": 7.08,
+   "texto": "Chegou Natal e sua mesa fica cheia de delícias açucaradas.",
+   "palavras": [
+    {
+     "p": "Chegou",
+     "ini": 3.34,
+     "fim": 3.76,
+     "conf": 1.0
+    },
+    {
+     "p": "Natal",
+     "ini": 3.76,
+     "fim": 4.22,
+     "conf": 0.75
+    },
+    {
+     "p": "e",
+     "ini": 4.22,
+     "fim": 4.36,
+     "conf": 0.98
+    },
+    {
+     "p": "sua",
+     "ini": 4.36,
+     "fim": 4.48,
+     "conf": 1.0
+    },
+    {
+     "p": "mesa",
+     "ini": 4.48,
+     "fim": 4.72,
+     "conf": 1.0
+    },
+    {
+     "p": "fica",
+     "ini": 4.72,
+     "fim": 4.98,
+     "conf": 1.0
+    },
+    {
+     "p": "cheia",
+     "ini": 4.98,
+     "fim": 5.42,
+     "conf": 1.0
+    },
+    {
+     "p": "de",
+     "ini": 5.42,
+     "fim": 5.56,
+     "conf": 1.0
+    },
+    {
+     "p": "delícias",
+     "ini": 5.56,
+     "fim": 6.12,
+     "conf": 1.0
+    },
+    {
+     "p": "açucaradas.",
+     "ini": 6.12,
+     "fim": 7.08,
+     "conf": 1.0
+    }
+   ]
+  }
+ ]
+}

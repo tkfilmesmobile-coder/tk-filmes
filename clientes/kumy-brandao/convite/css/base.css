@@ -1,0 +1,124 @@
+/* VOZ: carinho formal e delicado, de papelaria fina; pouca cor, muito ar.
+   IDEIA: um convite impresso que chega num envelope perolado amarrado com fita de cetim champanhe.
+   FIGURA: o vídeo do envelope com laço; depois a própria folha marfim, com aquarelas de oliveira.
+   COR e TIPO: tokens do Manual de Direção de Arte v1.0 (marfim, champanhe, sálvia, oliva, cinza
+   amarronzado); Pinyon Script nos nomes, Allura nos títulos manuscritos, Cormorant Garamond nos
+   títulos editoriais e datas, Lora nas informações e botões.
+   LAYOUT: uma folha fixa; o conteúdo troca dentro dela conforme o dedo rola.
+   Este arquivo: cores, tipos e peças comuns ao convite e à lista de presentes. */
+
+:root {
+  color-scheme: light;
+  /* manual · seção 10 */
+  --paper-ivory: #f5f0e6;
+  --paper-light: #faf8f2;
+  --paper-champagne: #e1d5c3;
+  --botanical-sage: #a5ae91;
+  --botanical-olive: #7e8250;
+  --botanical-dark: #4e5539;
+  --text-primary: #605b50;
+  --text-on-dark: #faf8f2;
+  --ease-soft: cubic-bezier(.22, 1, .36, 1);
+  /* fundo do estúdio do vídeo de abertura (topo e base do quadro) */
+  --estudio-topo: #d9d4cd;
+  --estudio-base: #c8c0b7;
+  /* apelidos usados pelo resto do código */
+  --linho: var(--estudio-topo);
+  --oliva: var(--botanical-olive);
+  --oliva-esc: var(--botanical-dark);
+  --oliva-cla: #959968;
+  --salvia: var(--botanical-sage);
+  --marfim: var(--paper-light);
+  --marfim-2: var(--paper-ivory);
+  --tinta: var(--text-primary);
+  --tinta-2: #7a7467;
+  --ouro: #a89a80;              /* fios e detalhes: champanhe escurecido, nunca dourado metálico */
+  --ouro-cla: var(--paper-champagne);
+  --sobre-fundo: var(--text-primary);
+  --serif: "Cormorant Garamond", "Cormorant", Garamond, "Times New Roman", serif;
+  --script: "Pinyon Script", "Snell Roundhand", "Apple Chancery", cursive;
+  --manuscrita: "Allura", "Pinyon Script", "Snell Roundhand", cursive;
+  --lora: "Lora", Georgia, "Times New Roman", serif;
+}
+
+* { box-sizing: border-box; min-width: 0; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--estudio-topo);
+  color: var(--tinta);
+  font: 400 16px/1.6 var(--lora);
+  -webkit-tap-highlight-color: transparent;
+  overflow-x: clip;
+}
+a { color: inherit; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* Fundo de linho: trama fina + grão + vinheta. O grão (--ruido) é gerado no navegador. */
+.linho {
+  background:
+    radial-gradient(120% 90% at 50% 40%, transparent 45%, rgba(50, 42, 24, .22) 100%),
+    var(--ruido, none),
+    repeating-linear-gradient(0deg, rgba(255, 255, 255, .05) 0 1px, transparent 1px 3px),
+    repeating-linear-gradient(90deg, rgba(0, 0, 0, .035) 0 1px, transparent 1px 3px),
+    var(--linho);
+  background-size: auto, 160px, auto, auto, auto;
+}
+
+/* Papel do convite */
+.papel {
+  background: url("../img/papel.webp") 0 0 / 384px repeat, var(--paper-ivory);
+}
+
+/* Ornamentos botânicos (SVG gerado em js/ornamentos.js) */
+.haste { fill: none; stroke: var(--ouro); stroke-width: 1.1; stroke-linecap: round; }
+.fl-l { fill: rgba(86, 96, 63, .13); stroke: var(--oliva); stroke-width: .75; }
+.nerv { stroke: var(--oliva); stroke-width: .45; opacity: .55; }
+.baga { fill: var(--oliva); opacity: .5; }
+
+/* Botões em forma de etiqueta com fio duplo */
+.bt {
+  position: relative;
+  display: flex; align-items: center; justify-content: center; gap: 12px;
+  min-height: 52px; padding: 12px 22px;
+  border: 1px solid var(--ouro); border-radius: 999px;
+  background: rgba(255, 255, 255, .35);
+  color: var(--tinta);
+  font: 400 15px/1.25 var(--lora);
+  letter-spacing: .01em;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color .35s, color .35s, border-color .35s, transform .35s;
+}
+.bt::before {
+  content: ""; position: absolute; inset: 3px;
+  border: .5px solid rgba(168, 135, 90, .55); border-radius: inherit;
+  pointer-events: none;
+}
+.bt svg { width: 20px; height: 20px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.3; stroke-linecap: round; stroke-linejoin: round; }
+.bt.cheio { background: var(--oliva); border-color: var(--oliva); color: var(--marfim); }
+.bt.cheio::before { border-color: rgba(251, 248, 241, .35); }
+.bt:hover, .bt:focus-visible { background: var(--oliva-esc); border-color: var(--oliva-esc); color: var(--marfim); }
+.bt:active { transform: scale(.98); }
+.bt:focus-visible { outline: 2px solid var(--ouro); outline-offset: 3px; }
+.bt[aria-disabled=true] { opacity: .5; pointer-events: none; }
+.bt-txt { display: flex; flex-direction: column; align-items: flex-start; line-height: 1.15; }
+.bt small { font: italic 400 12.5px var(--lora); opacity: .85; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}
+
+/* Botão de som (js/som.js): um só, liga e desliga música e efeitos */
+.som-botao {
+  position: fixed; z-index: 90; top: max(12px, env(safe-area-inset-top)); right: max(12px, env(safe-area-inset-right));
+  width: 44px; height: 44px; padding: 0; border-radius: 50%; cursor: pointer;
+  display: grid; place-items: center;
+  background: rgba(250, 248, 242, .78); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
+  border: .75px solid rgba(78, 85, 57, .45); color: var(--botanical-dark);
+  box-shadow: 0 2px 10px rgba(40, 40, 30, .12);
+}
+.som-botao svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; }
+.som-botao svg path:first-child { fill: currentColor; fill-opacity: .12; }
+.som-botao.mudo { color: var(--tinta-2); }
+.som-botao:focus-visible { outline: 2px solid var(--botanical-olive); outline-offset: 2px; }

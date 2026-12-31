@@ -1,0 +1,115 @@
+{
+ "arquivo": "IMG_2781",
+ "duracao": 5.35,
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 4.76,
+   "texto": "Espero que a sua consulta já esteja agendada. Se não estiver, é só entrar em contato conosco.",
+   "palavras": [
+    {
+     "p": "Espero",
+     "ini": 0.0,
+     "fim": 0.26,
+     "conf": 0.98
+    },
+    {
+     "p": "que",
+     "ini": 0.26,
+     "fim": 0.38,
+     "conf": 1.0
+    },
+    {
+     "p": "a",
+     "ini": 0.38,
+     "fim": 0.48,
+     "conf": 1.0
+    },
+    {
+     "p": "sua",
+     "ini": 0.48,
+     "fim": 0.58,
+     "conf": 1.0
+    },
+    {
+     "p": "consulta",
+     "ini": 0.58,
+     "fim": 1.12,
+     "conf": 1.0
+    },
+    {
+     "p": "já",
+     "ini": 1.12,
+     "fim": 1.24,
+     "conf": 1.0
+    },
+    {
+     "p": "esteja",
+     "ini": 1.24,
+     "fim": 1.62,
+     "conf": 1.0
+    },
+    {
+     "p": "agendada.",
+     "ini": 1.62,
+     "fim": 2.22,
+     "conf": 1.0
+    },
+    {
+     "p": "Se",
+     "ini": 2.34,
+     "fim": 2.58,
+     "conf": 1.0
+    },
+    {
+     "p": "não",
+     "ini": 2.58,
+     "fim": 2.7,
+     "conf": 1.0
+    },
+    {
+     "p": "estiver,",
+     "ini": 2.7,
+     "fim": 3.1,
+     "conf": 1.0
+    },
+    {
+     "p": "é",
+     "ini": 3.4,
+     "fim": 3.5,
+     "conf": 1.0
+    },
+    {
+     "p": "só",
+     "ini": 3.5,
+     "fim": 3.58,
+     "conf": 1.0
+    },
+    {
+     "p": "entrar",
+     "ini": 3.58,
+     "fim": 3.78,
+     "conf": 1.0
+    },
+    {
+     "p": "em",
+     "ini": 3.78,
+     "fim": 3.9,
+     "conf": 1.0
+    },
+    {
+     "p": "contato",
+     "ini": 3.9,
+     "fim": 4.24,
+     "conf": 1.0
+    },
+    {
+     "p": "conosco.",
+     "ini": 4.24,
+     "fim": 4.76,
+     "conf": 1.0
+    }
+   ]
+  }
+ ]
+}

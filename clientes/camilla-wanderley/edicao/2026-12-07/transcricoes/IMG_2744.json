@@ -1,0 +1,115 @@
+{
+ "arquivo": "IMG_2744",
+ "duracao": 7.68,
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 7.28,
+   "texto": "Todo início é a mesma coisa. Nós fazemos metas, planos, temos objetivos para cuidar da nossa saúde.",
+   "palavras": [
+    {
+     "p": "Todo",
+     "ini": 0.0,
+     "fim": 0.52,
+     "conf": 0.43
+    },
+    {
+     "p": "início",
+     "ini": 0.52,
+     "fim": 0.9,
+     "conf": 0.92
+    },
+    {
+     "p": "é",
+     "ini": 0.9,
+     "fim": 1.28,
+     "conf": 0.41
+    },
+    {
+     "p": "a",
+     "ini": 1.28,
+     "fim": 1.36,
+     "conf": 0.97
+    },
+    {
+     "p": "mesma",
+     "ini": 1.36,
+     "fim": 1.64,
+     "conf": 1.0
+    },
+    {
+     "p": "coisa.",
+     "ini": 1.64,
+     "fim": 2.0,
+     "conf": 1.0
+    },
+    {
+     "p": "Nós",
+     "ini": 2.16,
+     "fim": 2.24,
+     "conf": 0.97
+    },
+    {
+     "p": "fazemos",
+     "ini": 2.24,
+     "fim": 2.64,
+     "conf": 1.0
+    },
+    {
+     "p": "metas,",
+     "ini": 2.64,
+     "fim": 3.4,
+     "conf": 1.0
+    },
+    {
+     "p": "planos,",
+     "ini": 3.62,
+     "fim": 4.14,
+     "conf": 1.0
+    },
+    {
+     "p": "temos",
+     "ini": 4.26,
+     "fim": 4.36,
+     "conf": 0.98
+    },
+    {
+     "p": "objetivos",
+     "ini": 4.36,
+     "fim": 5.34,
+     "conf": 1.0
+    },
+    {
+     "p": "para",
+     "ini": 5.34,
+     "fim": 6.0,
+     "conf": 0.71
+    },
+    {
+     "p": "cuidar",
+     "ini": 6.0,
+     "fim": 6.38,
+     "conf": 1.0
+    },
+    {
+     "p": "da",
+     "ini": 6.38,
+     "fim": 6.48,
+     "conf": 1.0
+    },
+    {
+     "p": "nossa",
+     "ini": 6.48,
+     "fim": 6.84,
+     "conf": 1.0
+    },
+    {
+     "p": "saúde.",
+     "ini": 6.84,
+     "fim": 7.28,
+     "conf": 1.0
+    }
+   ]
+  }
+ ]
+}

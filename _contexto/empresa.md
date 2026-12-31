@@ -29,6 +29,7 @@
 - Pingo de Gente (moda infantil): vídeo unitário por R$ 100 (gravação pela TK em 04/11/2026; o vídeo chega cortado e a TK faz os efeitos). Contato, cidade e @ a definir. Ficha em `clientes/pingo-de-gente/`. (2026-11-04)
 - Chácara Flor de Mandacaru (espaço de eventos em União dos Palmares-AL; dona Helena): fotos tratadas e vídeos de decoração de evento. @chacara.flordemandacaru · (82) 99637-6043. Drive: `Meu Drive\HELENA` (letra H:). Valor e plano a definir; ainda sem ficha (só `clientes/chacara-flor-de-mandacaru/edicao/`). (2026-12-06)
 - Marielly Makeup (maquiadora): edição de reels das noivas dela. Valor e contato a definir; ainda sem ficha (só `clientes/marielly-makeup/edicao/`). Drive: `Meu Drive\Marielly Makeup` da conta tkfilmesmobile (letra H: no computador principal), **só os conteúdos finais, soltos na pasta, sem subpastas e sem bruto** (pedido da Talyta). (2026-10-27)
+- Família Kumy Brandão (Talyta e Fernanda): site-convite digital com envelope animado e lista de presentes editorial. Valor, evento e dados a definir. Pasta `clientes/kumy-brandao/` (ainda sem `/cliente`). (2026-12-10)
 
 ## Preço
 Faixa mensal praticada: R$ 550 a R$ 800 (fora da faixa: Tamara Chagas, R$ 2.000, presencial em tempo integral). Diária avulsa de gravação (4h): R$ 300. Diária de cobertura extra pra cliente com contrato: R$ 100. O histórico completo, com escopo e motivo de cada valor, fica em `propostas/precos.md`. Oferta de partida do marketing novo (2026-09-29): Autoridade R$ 1.500/mês e Autoridade+ R$ 2.000/mês, ajustadas a cada cliente (`tk-filmes/contexto.md`).

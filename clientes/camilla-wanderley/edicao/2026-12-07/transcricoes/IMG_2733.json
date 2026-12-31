@@ -1,0 +1,37 @@
+{
+ "arquivo": "IMG_2733",
+ "duracao": 1.39,
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 0.9,
+   "texto": "Hoje em dia, tchau.",
+   "palavras": [
+    {
+     "p": "Hoje",
+     "ini": 0.0,
+     "fim": 0.4,
+     "conf": 0.31
+    },
+    {
+     "p": "em",
+     "ini": 0.4,
+     "fim": 0.46,
+     "conf": 0.53
+    },
+    {
+     "p": "dia,",
+     "ini": 0.46,
+     "fim": 0.64,
+     "conf": 0.99
+    },
+    {
+     "p": "tchau.",
+     "ini": 0.78,
+     "fim": 0.9,
+     "conf": 0.94
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "arquivo": "IMG_2766",
+ "duracao": 6.42,
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 6.18,
+   "texto": "Natal já passou, as festas já passaram, as comilanças já passaram. E aí? Ai, esqueci.",
+   "palavras": [
+    {
+     "p": "Natal",
+     "ini": 0.0,
+     "fim": 0.42,
+     "conf": 0.75
+    },
+    {
+     "p": "já",
+     "ini": 0.42,
+     "fim": 0.52,
+     "conf": 0.97
+    },
+    {
+     "p": "passou,",
+     "ini": 0.52,
+     "fim": 1.02,
+     "conf": 0.99
+    },
+    {
+     "p": "as",
+     "ini": 1.24,
+     "fim": 1.36,
+     "conf": 0.97
+    },
+    {
+     "p": "festas",
+     "ini": 1.36,
+     "fim": 1.68,
+     "conf": 0.91
+    },
+    {
+     "p": "já",
+     "ini": 1.68,
+     "fim": 1.78,
+     "conf": 1.0
+    },
+    {
+     "p": "passaram,",
+     "ini": 1.78,
+     "fim": 2.58,
+     "conf": 1.0
+    },
+    {
+     "p": "as",
+     "ini": 2.76,
+     "fim": 2.84,
+     "conf": 0.97
+    },
+    {
+     "p": "comilanças",
+     "ini": 2.84,
+     "fim": 3.46,
+     "conf": 0.83
+    },
+    {
+     "p": "já",
+     "ini": 3.46,
+     "fim": 3.62,
+     "conf": 1.0
+    },
+    {
+     "p": "passaram.",
+     "ini": 3.62,
+     "fim": 4.24,
+     "conf": 1.0
+    },
+    {
+     "p": "E",
+     "ini": 4.86,
+     "fim": 4.92,
+     "conf": 0.9
+    },
+    {
+     "p": "aí?",
+     "ini": 4.92,
+     "fim": 5.12,
+     "conf": 0.98
+    },
+    {
+     "p": "Ai,",
+     "ini": 5.62,
+     "fim": 5.78,
+     "conf": 0.7
+    },
+    {
+     "p": "esqueci.",
+     "ini": 5.8,
+     "fim": 6.18,
+     "conf": 1.0
+    }
+   ]
+  }
+ ]
+}

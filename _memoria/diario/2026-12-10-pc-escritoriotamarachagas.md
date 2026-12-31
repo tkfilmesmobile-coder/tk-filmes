@@ -1,0 +1,22 @@
+## 13:40 · [pc-escritoriotamarachagas]
+- Família Kumy Brandão (Talyta e Fernanda): site-convite digital v1 em `clientes/kumy-brandao/convite/` — envelope oliva com fita de cetim em SVG que se desfaz, aba 3D, cartão vira a folha, 5 partes pela rolagem (GSAP ScrollTrigger), botões WhatsApp/localização/lista; lista de presentes editorial em `convite/presentes/` (papel rasgado, objetos recortados ilustrados, paleta, 5 ambientes em 2 colunas).
+- Seguido o relatório `Relatorio_Profissional_Site_Convite.pdf` (spec v1.1, Downloads): abertura ~3,3 s, "pular animação", sem contagem/música/confirmação formal, nada de número ou endereço inventado.
+- Testado em 340/375/390 px e desktop; prévia privada: https://claude.ai/artifact/UcQ1rqc67hzRSbELRnSRVJ
+
+## 17:25 · [pc-escritoriotamarachagas]
+- Família Kumy Brandão: convite v2 com a estética do `Manual_Direcao_de_Arte_Site_Convite.pdf` (Downloads). Abertura agora é o vídeo do Gemini que a Talyta mandou (envelope perolado, laço de cetim champanhe), cortado e acelerado pra 3,9 s; o cartão do vídeo vira a folha digital.
+- Folha em papel marfim com fibras, aquarelas próprias (FLUX.1 no Hugging Face; a cota grátis do dia acabou), papel rasgado gerado com fibra, botões circulares, fontes Pinyon/Allura/Cormorant/Lora. Lista de presentes no mesmo padrão.
+- Laço gerado no Canva ficou com cara de ícone e só sai em miniatura pelo conector; descartado. Prévia republicada: https://claude.ai/artifact/UcQ1rqc67hzRSbELRnSRVJ
+- Talyta aprovou a v2 do convite Kumy Brandão (estética e abertura em vídeo). Próximo: dados reais do evento e fotos dos presentes.
+- Kumy Brandão: entrou a introdução em vídeo do casal (castelo → entregam o envelope), 18,4 s, toque pula pro envelope fechado; sem toque termina no envelope, que só abre com novo clique. Prévia republicada.
+- Kumy Brandão: introdução não abria pra Talyta (provável bloqueio de vídeo automático no aparelho/app). Agora, se bloqueado, fica a primeira imagem com "toque para assistir" + "pular introdução"; arquivos com ?v=3 contra cache. Prévia republicada.
+- Kumy Brandão: convite virou Chá de Casa Nova (texto da Talyta) e ganhou o endereço (casa delas, Centro de União dos Palmares, após a AABB, nº 44A). Mapa aponta pra AABB por enquanto. Prévia republicada.
+- Kumy Brandão: data do Chá de Casa Nova = sábado 27/02/2027, 14h. Prévia (agora pública) republicada com evento, endereço e data.
+- Kumy Brandão: introdução sumia ao recarregar (marca 'já abriu' valia pra aba toda). Agora só a volta da lista de presentes pula a introdução, uma vez. Prévia republicada.
+- Kumy Brandão: vídeo não aparecia no celular (no computador sim). Conferido: servidor da prévia entrega em pedaços (206) e codificação é compatível com iPhone (H.264 Main 3.1, moov no início); Android simulado toca. Trocada a máscara CSS das bordas (Safari iOS não desenha vídeo mascarado) por faixas de cor por cima. Falta confirmar no aparelho dela.
+- Kumy Brandão: no iPhone caía direto no envelope. Causa provável: 'Reduzir movimento' do iOS fazia o site pular a introdução e o vídeo do laço (regra da spec v1.1). Agora os vídeos tocam mesmo assim; criado diagnóstico na tela (segurar 2 s em 'pular animação' ou ?diag). Aguardando teste no iPhone dela.
+- Kumy Brandão: som no convite. Música "Chegaste" (arquivos da Talyta): refrão cantado na abertura (27,1 s da versão enviada, 26 s), refrão do karaokê em loop na rolagem e na lista (0:56,5 + 2:16,5, 57 s); volume médio pra baixo gravado nos arquivos (-26 dBFS). Efeitos do laço tirados do som do vídeo do Gemini + toque grave nos botões. Início virou "toque para começar" (celular só libera som após toque). Botão de som no canto. Botão "Confirmar presença" (nome completo) pronto, sem destino ainda: prévia do Claude bloqueia envio externo e o banco dela exige login. Scripts: _fonte/musica.py, _fonte/sons.py.
+- Kumy Brandão: instrumental da rolagem trocado do refrão do karaokê pra parte mais romântica (opção B, 1:27–2:16, segunda estrofe); opções A (0:08–0:44) e C (2:52–3:18) mandadas pra Talyta escolher. Prévia republicada.
+- Kumy Brandão: confirmação de presença será pelo WhatsApp (escolha da Talyta). Ligada no config; falta o número.
+- Kumy Brandão: número do WhatsApp das confirmações recebido e colocado no convite (também ligou o círculo do WhatsApp). Testado: mensagem pronta com o nome. Prévia republicada.
+- /atualizar: LEIA-ME do convite (som, confirmação, áudios, checklist), agora.md (Kumy Brandão: o que já está no convite e o que falta).

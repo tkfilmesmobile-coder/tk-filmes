@@ -1,0 +1,37 @@
+{
+ "arquivo": "IMG_2726",
+ "duracao": 2.81,
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 2.42,
+   "texto": "Principalmente você, com aquele...",
+   "palavras": [
+    {
+     "p": "Principalmente",
+     "ini": 0.0,
+     "fim": 0.42,
+     "conf": 0.84
+    },
+    {
+     "p": "você,",
+     "ini": 0.42,
+     "fim": 0.82,
+     "conf": 0.98
+    },
+    {
+     "p": "com",
+     "ini": 1.22,
+     "fim": 1.34,
+     "conf": 1.0
+    },
+    {
+     "p": "aquele...",
+     "ini": 1.34,
+     "fim": 2.42,
+     "conf": 0.93
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,673 @@
+{
+ "_como": "Gravação de 2026-12-07 (falas dos feriados, 62 clipes curtos, uma frase por tomada). Mesmo formato do cortes.json da diária de 03/12 (ver lá a explicação dos campos). Vídeo de 08/12: Nossa Senhora da Conceição, com as tomadas 2755, 2756 e 2758 (a 2757 é a versão estranha do fecho, 'Agradeço... um feliz feriado').",
+ "correcoes": {
+  "Camila": "Camilla",
+  "conseta": "conceda",
+  "fareado": "feriado",
+  "fieles.": "fiéis.",
+  "fieles": "fiéis",
+  "conserta": "conceda",
+  "fariado": "feriado",
+  "Fariado": "feriado",
+  "Banada,": "Rabanada,",
+  "gelícia": "delícia",
+  "encaminhada": "caminhada",
+  "local": "bucal",
+  "Abanada,": "Rabanada,"
+ },
+ "frases": {
+  "abençoado, feriado": "abençoado feriado",
+  "nossa senhora da conceição": "Nossa Senhora da Conceição",
+  "o cárie": "a cárie",
+  "natal de você": "Natal de vocês",
+  "alguns diquinhos": "algumas dicas",
+  "almoço e chocolate": "mousse, chocolate",
+  "o encare": "a cárie",
+  "chegou o natal e sua": "Chegou Natal e sua",
+  "saúde voltar para": "saúde bucal para",
+  "união dos palmares": "União dos Palmares",
+  "o final do ano": "final do ano"
+ },
+ "videos": [
+  {
+   "id": "nossa-senhora-da-conceicao",
+   "nome": "08/12 · Nossa Senhora da Conceição",
+   "musica": "feedback",
+   "headline": {
+    "caps": "8 DE DEZEMBRO",
+    "serifa": "Nossa Senhora da Conceição",
+    "selo": "fé e família",
+    "ate": 3.2
+   },
+   "destaques": [
+    "famílias",
+    "saúde",
+    "fé",
+    "sabedoria",
+    "abençoado"
+   ],
+   "assinatura": 2.2,
+   "trechos": [
+    {
+     "arq": "IMG_2755",
+     "de": 0.0,
+     "ate": 6.48,
+     "tipo": "voz",
+     "foco": [
+      540,
+      600
+     ],
+     "zoom": 1.0
+    },
+    {
+     "arq": "IMG_2756",
+     "de": 0.0,
+     "ate": 7.81,
+     "tipo": "voz",
+     "foco": [
+      540,
+      600
+     ],
+     "zoom": 1.06
+    },
+    {
+     "arq": "IMG_2758",
+     "de": 0.0,
+     "ate": 7.1,
+     "tipo": "voz",
+     "foco": [
+      540,
+      600
+     ],
+     "zoom": 1.0
+    }
+   ],
+   "zooms": [
+    {
+     "de": "saúde#1",
+     "ate": "^sabedoria#1+0.4",
+     "z": 1.1
+    },
+    {
+     "de": "Nossa#3",
+     "ate": "^Nossa#3+0.4",
+     "z": 1.1
+    }
+   ],
+   "motions": [],
+   "chamadas": [
+    {
+     "de": "ilumine#1",
+     "ate": "^abençoe#1+0.2",
+     "caps": "Ilumine",
+     "serifa": "nossas famílias"
+    }
+   ]
+  },
+  {
+   "id": "ceia-e-os-dentes",
+   "nome": "24/12 · A ceia e os dentes",
+   "musica": "explicativo",
+   "headline": {
+    "caps": "NA CEIA DE NATAL",
+    "serifa": "cuide do sorriso",
+    "selo": "dicas da dra.",
+    "ate": 3.2
+   },
+   "destaques": [
+    "castanha",
+    "fragilizado",
+    "restauração",
+    "higiene",
+    "cansaço",
+    "sorriso"
+   ],
+   "trechos": [
+    {
+     "arq": "IMG_2721",
+     "de": 0.0,
+     "ate": 5.37,
+     "tipo": "voz",
+     "foco": [
+      540,
+      600
+     ],
+     "zoom": 1.0
+    },
+    {
+     "arq": "IMG_2723",
+     "de": 0.0,
+     "ate": 5.42,
+     "tipo": "voz",
+     "foco": [
+      540,
+      600
+     ],
+     "zoom": 1.06
+    },
+    {
+     "arq": "IMG_2728",
+     "de": 0.0,
+     "ate": 11.07,
+     "tipo": "voz",
+     "foco": [
+      540,
+      600
+     ],
+     "zoom": 1.0
+    },
+    {
+     "arq": "IMG_2730",
+     "de": 0.0,
+     "ate": 8.17,
+     "tipo": "voz",
+     "foco": [
+      540,
+      600
+     ],
+     "zoom": 1.06
+    },
+    {
+     "arq": "IMG_2732",
+     "de": 0.0,
+     "ate": 8.34,
+     "tipo": "voz",
+     "foco": [
+      540,
+      600
+     ],
+     "zoom": 1.0
+    }
+   ],
+   "zooms": [
+    {
+     "de": "cansaço#1",
+     "ate": "^vencer#1+0.4",
+     "z": 1.1
+    }
+   ],
+   "motions": [],
+   "chamadas": [
+    {
+     "de": "castanha#1",
+     "ate": "^excessiva#1+0.3",
+     "caps": "Castanha",
+     "serifa": "não se quebra com o dente"
+    },
+    {
+     "de": "Após#1",
+     "ate": "^bucal#1+0.3",
+     "caps": "Depois da ceia",
+     "serifa": "escove os dentes"
+    }
+   ]
+  },
+  {
+   "id": "natal-agradecimento",
+   "nome": "25/12 · Feliz Natal (agradecimento)",
+   "musica": "feedback",
+   "headline": {
+    "caps": "FELIZ NATAL",
+    "serifa": "obrigada por 2026",
+    "selo": "de coração",
+    "ate": 3.2
+   },
+   "destaques": [
+    "amor",
+    "esperança",
+    "união",
+    "pacientes",
+    "sorriso",
+    "Natal"
+   ],
+   "trechos": [
+    {
+     "arq": "IMG_2734",
+     "de": 0.0,
+     "ate": 6.04,
+     "tipo": "voz",
+     "foco": [
+      540,
+      600
+     ],
+     "zoom": 1.0
+    },
+    {
+     "arq": "IMG_2735",
+     "de": 0.0,
+     "ate": 5.33,
+     "tipo": "voz",
+     "foco": [
+      540,
+      600
+     ],
+     "zoom": 1.06
+    },
+    {
+     "arq": "IMG_2736",
+     "de": 0.0,
+     "ate": 6.27,
+     "tipo": "voz",
+     "foco": [
+      540,
+      600
+     ],
+     "zoom": 1.0
+    },
+    {
+     "arq": "IMG_2737",
+     "de": 0.0,
+     "ate": 6.1,
+     "tipo": "voz",
+     "foco": [
+      540,
+      600
+     ],
+     "zoom": 1.06
+    },
+    {
+     "arq": "IMG_2738",
+     "de": 0.0,
+     "ate": 4.78,
+     "tipo": "voz",
+     "foco": [
+      540,
+      600
+     ],
+     "zoom": 1.0
+    }
+   ],
+   "zooms": [
+    {
+     "de": "Cada#1",
+     "ate": "^consulta#1+0.3",
+     "z": 1.1
+    }
+   ],
+   "motions": [],
+   "chamadas": [
+    {
+     "de": "agradecer#1",
+     "ate": "^clínica#1+0.3",
+     "caps": "Obrigada",
+     "serifa": "a cada paciente"
+    }
+   ]
+  },
+  {
+   "id": "doce-de-natal-e-carie",
+   "nome": "Natal · Doce de Natal e cárie",
+   "musica": "explicativo",
+   "headline": {
+    "caps": "DOCE DE NATAL",
+    "serifa": "e a cárie",
+    "selo": "pode comer, com cuidado",
+    "ate": 3.2
+   },
+   "destaques": [
+    "doces",
+    "beliscando",
+    "higienização",
+    "açúcar",
+    "escovação",
+    "redobrado",
+    "cárie",
+    "liberada"
+   ],
+   "trechos": [
+    {
+     "arq": "IMG_2759",
+     "de": 0.0,
+     "ate": 7.51,
+     "tipo": "voz",
+     "foco": [
+      540,
+      600
+     ],
+     "zoom": 1.0
+    },
+    {
+     "arq": "IMG_2760",
+     "de": 0.0,
+     "ate": 4.07,
+     "tipo": "voz",
+     "foco": [
+      540,
+      600
+     ],
+     "zoom": 1.06
+    },
+    {
+     "arq": "IMG_2761",
+     "de": 0.0,
+     "ate": 5.95,
+     "tipo": "voz",
+     "foco": [
+      540,
+      600
+     ],
+     "zoom": 1.0
+    },
+    {
+     "arq": "IMG_2763",
+     "de": 0.0,
+     "ate": 6.85,
+     "tipo": "voz",
+     "foco": [
+      540,
+      600
+     ],
+     "zoom": 1.06
+    },
+    {
+     "arq": "IMG_2764",
+     "de": 0.0,
+     "ate": 5.01,
+     "tipo": "voz",
+     "foco": [
+      540,
+      600
+     ],
+     "zoom": 1.0
+    }
+   ],
+   "zooms": [
+    {
+     "de": "liberada#1",
+     "ate": "^liberada#1+0.5",
+     "z": 1.1
+    }
+   ],
+   "motions": [],
+   "chamadas": [
+    {
+     "de": "beliscando#1",
+     "ate": "^higienização#1+0.3",
+     "caps": "Beliscou o dia todo?",
+     "serifa": "não esqueça da escova"
+    },
+    {
+     "de": "escovação#1",
+     "ate": "^instalar#1+0.3",
+     "caps": "Escovação",
+     "serifa": "em dobro"
+    }
+   ]
+  },
+  {
+   "id": "ano-novo-agradecimento",
+   "nome": "31/12 · Feliz Ano-Novo",
+   "musica": "feedback",
+   "headline": {
+    "caps": "FELIZ 2027",
+    "serifa": "obrigada por cada sorriso",
+    "selo": "Ano-Novo",
+    "ate": 3.2
+   },
+   "destaques": [
+    "gratidão",
+    "2027",
+    "saúde",
+    "paz",
+    "sorrir",
+    "sorriso"
+   ],
+   "trechos": [
+    {
+     "arq": "IMG_2739",
+     "de": 0.0,
+     "ate": 5.37,
+     "tipo": "voz",
+     "foco": [
+      540,
+      600
+     ],
+     "zoom": 1.0
+    },
+    {
+     "arq": "IMG_2740",
+     "de": 0.0,
+     "ate": 10.09,
+     "tipo": "voz",
+     "foco": [
+      540,
+      600
+     ],
+     "zoom": 1.06
+    },
+    {
+     "arq": "IMG_2743",
+     "de": 0.0,
+     "ate": 6.38,
+     "tipo": "voz",
+     "foco": [
+      540,
+      600
+     ],
+     "zoom": 1.0
+    }
+   ],
+   "zooms": [
+    {
+     "de": "Podem#1",
+     "ate": "^sorriso#1+0.4",
+     "z": 1.1
+    }
+   ],
+   "motions": [],
+   "chamadas": [
+    {
+     "de": "Obrigada#1",
+     "ate": "^história#1+0.3",
+     "caps": "Obrigada",
+     "serifa": "por fazer parte da minha história"
+    }
+   ]
+  },
+  {
+   "id": "meta-ir-ao-dentista",
+   "nome": "01/01 · A meta que ninguém escreve",
+   "musica": "explicativo",
+   "headline": {
+    "caps": "METAS DE 2027",
+    "serifa": "e a sua saúde bucal?",
+    "selo": "não espere a dor",
+    "ate": 3.2
+   },
+   "destaques": [
+    "metas",
+    "dentes",
+    "gengiva",
+    "dor",
+    "dentista",
+    "2027",
+    "janeiro"
+   ],
+   "trechos": [
+    {
+     "arq": "IMG_2744",
+     "de": 0.0,
+     "ate": 7.68,
+     "tipo": "voz",
+     "foco": [
+      540,
+      600
+     ],
+     "zoom": 1.0
+    },
+    {
+     "arq": "IMG_2746",
+     "de": 0.0,
+     "ate": 5.55,
+     "tipo": "voz",
+     "foco": [
+      540,
+      600
+     ],
+     "zoom": 1.06
+    },
+    {
+     "arq": "IMG_2748",
+     "de": 0.0,
+     "ate": 5.08,
+     "tipo": "voz",
+     "foco": [
+      540,
+      600
+     ],
+     "zoom": 1.0
+    },
+    {
+     "arq": "IMG_2751",
+     "de": 0.0,
+     "ate": 3.05,
+     "tipo": "voz",
+     "foco": [
+      540,
+      600
+     ],
+     "zoom": 1.0
+    },
+    {
+     "arq": "IMG_2754",
+     "de": 0.0,
+     "ate": 8.62,
+     "tipo": "voz",
+     "foco": [
+      540,
+      600
+     ],
+     "zoom": 1.06
+    }
+   ],
+   "zooms": [
+    {
+     "de": "diferente#1",
+     "ate": "^2027#1+0.4",
+     "z": 1.12
+    }
+   ],
+   "motions": [],
+   "chamadas": [
+    {
+     "de": "Não#1",
+     "ate": "^dentista#1+0.3",
+     "caps": "Não espere",
+     "serifa": "a dor chegar"
+    },
+    {
+     "de": "Estarei#1",
+     "ate": "^janeiro#1",
+     "caps": "De volta em 14/01",
+     "serifa": "na CIP, em União"
+    }
+   ],
+   "_obs": "IMG_2750 fora: ela diz \"quando vê, não é tarde demais\" (o contrário do que quis dizer); confirmado em 3 transcrições.",
+   "assinatura": 2.0
+  },
+  {
+   "id": "primeira-consulta-do-ano",
+   "nome": "Volta do recesso · Primeira consulta do ano",
+   "musica": "explicativo",
+   "headline": {
+    "caps": "PRIMEIRA CONSULTA",
+    "serifa": "do ano",
+    "selo": "já está marcada?",
+    "ate": 3.2
+   },
+   "destaques": [
+    "consulta",
+    "seis",
+    "duas",
+    "agendada",
+    "2027"
+   ],
+   "trechos": [
+    {
+     "arq": "IMG_2768",
+     "de": 0.0,
+     "ate": 5.91,
+     "tipo": "voz",
+     "foco": [
+      540,
+      600
+     ],
+     "zoom": 1.0
+    },
+    {
+     "arq": "IMG_2773",
+     "de": 0.0,
+     "ate": 4.67,
+     "tipo": "voz",
+     "foco": [
+      540,
+      600
+     ],
+     "zoom": 1.06
+    },
+    {
+     "arq": "IMG_2775",
+     "de": 0.0,
+     "ate": 4.07,
+     "tipo": "voz",
+     "foco": [
+      540,
+      600
+     ],
+     "zoom": 1.0
+    },
+    {
+     "arq": "IMG_2776",
+     "de": 0.0,
+     "ate": 5.82,
+     "tipo": "voz",
+     "foco": [
+      540,
+      600
+     ],
+     "zoom": 1.06
+    },
+    {
+     "arq": "IMG_2778",
+     "de": 0.0,
+     "ate": 4.59,
+     "tipo": "voz",
+     "foco": [
+      540,
+      600
+     ],
+     "zoom": 1.0
+    },
+    {
+     "arq": "IMG_2781",
+     "de": 0.0,
+     "ate": 4.85,
+     "tipo": "voz",
+     "foco": [
+      540,
+      600
+     ],
+     "zoom": 1.06,
+     "exato": true,
+     "_obs": "a 2780 começa no meio do 'Espero' (a câmera cortou); a 2781 tem a frase inteira"
+    }
+   ],
+   "zooms": [
+    {
+     "de": "marcada#1",
+     "ate": "^marcada#1+0.5",
+     "z": 1.12
+    }
+   ],
+   "motions": [],
+   "chamadas": [
+    {
+     "de": "seis#1",
+     "ate": "^meses#1+0.3",
+     "caps": "De 6 em 6 meses",
+     "serifa": "duas consultas por ano"
+    }
+   ]
+  }
+ ]
+}

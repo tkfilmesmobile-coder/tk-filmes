@@ -1,0 +1,115 @@
+{
+ "arquivo": "IMG_2739",
+ "duracao": 5.37,
+ "segmentos": [
+  {
+   "ini": 0.02,
+   "fim": 4.98,
+   "texto": "Encerramos mais um ano e a minha gratidão é por cada paciente que esteve comigo esse ano.",
+   "palavras": [
+    {
+     "p": "Encerramos",
+     "ini": 0.02,
+     "fim": 0.92,
+     "conf": 0.98
+    },
+    {
+     "p": "mais",
+     "ini": 0.92,
+     "fim": 1.2,
+     "conf": 1.0
+    },
+    {
+     "p": "um",
+     "ini": 1.2,
+     "fim": 1.42,
+     "conf": 1.0
+    },
+    {
+     "p": "ano",
+     "ini": 1.42,
+     "fim": 1.66,
+     "conf": 1.0
+    },
+    {
+     "p": "e",
+     "ini": 1.66,
+     "fim": 1.84,
+     "conf": 0.87
+    },
+    {
+     "p": "a",
+     "ini": 1.84,
+     "fim": 1.96,
+     "conf": 0.96
+    },
+    {
+     "p": "minha",
+     "ini": 1.96,
+     "fim": 2.04,
+     "conf": 1.0
+    },
+    {
+     "p": "gratidão",
+     "ini": 2.04,
+     "fim": 2.6,
+     "conf": 1.0
+    },
+    {
+     "p": "é",
+     "ini": 2.6,
+     "fim": 2.68,
+     "conf": 0.97
+    },
+    {
+     "p": "por",
+     "ini": 2.68,
+     "fim": 2.86,
+     "conf": 1.0
+    },
+    {
+     "p": "cada",
+     "ini": 2.86,
+     "fim": 3.1,
+     "conf": 1.0
+    },
+    {
+     "p": "paciente",
+     "ini": 3.1,
+     "fim": 3.58,
+     "conf": 1.0
+    },
+    {
+     "p": "que",
+     "ini": 3.58,
+     "fim": 3.72,
+     "conf": 1.0
+    },
+    {
+     "p": "esteve",
+     "ini": 3.72,
+     "fim": 4.06,
+     "conf": 1.0
+    },
+    {
+     "p": "comigo",
+     "ini": 4.06,
+     "fim": 4.4,
+     "conf": 1.0
+    },
+    {
+     "p": "esse",
+     "ini": 4.4,
+     "fim": 4.68,
+     "conf": 0.87
+    },
+    {
+     "p": "ano.",
+     "ini": 4.68,
+     "fim": 4.98,
+     "conf": 1.0
+    }
+   ]
+  }
+ ]
+}

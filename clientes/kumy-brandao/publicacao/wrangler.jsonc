@@ -1,0 +1,14 @@
+// Publicação do convite no Cloudflare (Workers com arquivos estáticos).
+// Enviar:  cd clientes/kumy-brandao/publicacao  e  npx wrangler deploy
+// O site em si vem de ../entregas/site-convite (cópia limpa de ../convite, sem _fonte).
+{
+  "name": "misty-brook-cfab",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "../entregas/site-convite",
+    "binding": "ASSETS",
+    // só vídeo e áudio passam pelo código (entrega em partes, que o iPhone exige); o resto sai direto
+    "run_worker_first": ["/video/*", "/audio/*"]
+  }
+}
