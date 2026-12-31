@@ -2,6 +2,9 @@
 # Agora · onde paramos
 
 ## Onde paramos
+CRM TK Filmes (2026-12-31): app em `tk-filmes/crm/app` (abre pela entrada crm-tk do painel ou `npm run dev`), visual aprovado pela Talyta,
+com dados de exemplo e sem servidor. Kit técnico no timbrado e documentação no Drive em TK FILMES › 01 DOCUMENTAÇÃO (`tk-filmes/andamento.md`).
+
 Em 2026-12-16: portfólio v2 (paredão 3D curvo, portais em carrossel, corredor legível, botões consertados) e Quem somos da bio
 refeito no celular (foto menor à direita, texto todo ao lado, cabe numa tela). Zip novo no Drive (`TK FILMES/SITE/site-tkfilme.zip`),
 enviado e conferido no ar no mesmo dia (`tk-filmes/andamento.md`).
@@ -58,6 +61,8 @@ Família Kumy Brandão (2026-12-10): Chá de Casa Nova em 27/02/2027 14h; site-c
 https://claude.ai/artifact/UcQ1rqc67hzRSbELRnSRVJ); endereço, data e WhatsApp já no convite (`clientes/kumy-brandao/andamento.md`).
 
 ## Pendências
+- **CRM:** próximo passo é o servidor real (login, banco, cofre criptografado das senhas). Até lá, não cadastrar senhas reais na demonstração. (2026-12-31)
+- **Assinatura K + fio + TK FILMES em Montserrat Light** (usada no CRM): decidir se vira arquivo oficial da marca. (2026-12-31)
 - **Dra. Camilla, recesso (14/12 a 14/01):** 14 reels agendados de 11/12 a 12/01 (finais no Drive, `VÍDEOS EDITADOS/2026-12`). **Os de 11/12 (Natal) e 13/12 (extração) saíram com o rosto dela cortado em um trecho; a versão corrigida está pronta, falta a Talyta decidir se apaga pelo app pra repostar.** Nos demais, o PC kumyt precisa estar ligado ou em suspensão às 12h desses dias. Os de 17/12, 28/12, 30/12 e 03/01 só saem com o termo de imagem: com o termo, apagar `aguarda-termo.txt` da pasta do dia. Pôr a legenda no reel de 08/12 (Conceição) pelo app; organizar os 62 brutos soltos na raiz do Drive dela. (2026-12-10)
 - **Família Kumy Brandão:** mandar o pino exato da casa no mapa e a lista real (itens, cores, fotos); imagem de prévia do link; testar no iPhone; definir domínio e hospedagem. Dados vão em `convite/js/config.js`. (2026-12-10)
 - **Dra. Camilla:** aprovar os 7 vídeos v3; depois separar o B-roll das duas diárias e mandar o resto pra lixeira do Drive (com lista). Confirmar com ela: início do recesso e primeira quinta de janeiro, gravação das 5 falas de dentista na quinta 10/12, nome da festa de 02/02. Termos de imagem: paciente de 19/11, colega da foto do trio, responsável pela menina de 03/12 e a auxiliar. (2026-12-07)

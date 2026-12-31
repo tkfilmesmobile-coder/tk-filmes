@@ -1,7 +1,7 @@
 # TK Filmes · andamento
 
-## Onde está (2026-12-16)
-Site no ar em https://tkfilme.com.br desde 12/12 (bio, calculadora e portfólio, montados por `bio/publicar.py`). Em 16/12 saiu o portfólio v2 (paredão 3D curvo, portais em carrossel, corredor legível, botões do fim do corredor consertados) e o Quem somos da bio foi refeito no celular (foto menor à direita, todo o texto ao lado, cabe numa tela). Enviado e conferido no ar no mesmo dia (797 arquivos: capas em pacotes por causa do limite de 1.000 do painel). A publicação da TK segue pela Post for Me (Instagram + TikTok), tabela em `posts/2026-11/agenda/agendados.md`.
+## Onde está (2026-12-31)
+CRM da TK construído em `crm/app` (React, dados de exemplo, sem servidor; abre pela entrada crm-tk ou `npm run dev`), com visual aprovado. Documentação no Drive em TK FILMES › 01 DOCUMENTAÇÃO. Site no ar em https://tkfilme.com.br desde 12/12 (bio, calculadora e portfólio, montados por `bio/publicar.py`). Em 16/12 saiu o portfólio v2 (paredão 3D curvo, portais em carrossel, corredor legível, botões do fim do corredor consertados) e o Quem somos da bio foi refeito no celular (foto menor à direita, todo o texto ao lado, cabe numa tela). Enviado e conferido no ar no mesmo dia (797 arquivos: capas em pacotes por causa do limite de 1.000 do painel). A publicação da TK segue pela Post for Me (Instagram + TikTok), tabela em `posts/2026-11/agenda/agendados.md`.
 
 ## Entregue
 - 2026-09-29 · Instagram da TK conectado ao sistema (`--conta TK_FILMES`), @ trocado pra @tk.filmes, nome e bio novos no app.
@@ -25,8 +25,10 @@ Site no ar em https://tkfilme.com.br desde 12/12 (bio, calculadora e portfólio,
 - 2026-12-16 · Portfólio novo (`portfolio-site/` + `portfolio-acervo/`): 609 entregas do Drive em 10 corredores (geral, artes e 8 nichos), WhatsApp com mensagem por corredor.
 - 2026-12-16 · Portfólio v2: parede curva de telas em 3D com chão espelhado, frase "+600 entregas" em destaque, portais de vidro em carrossel (3 opções → 8 nichos) com entrada no portal; corredor com título e legenda no alto em placa escura; fechar e WhatsApp do fim consertados.
 - 2026-12-16 · Bio, Quem somos v3 no celular: foto menor à direita com a moldura dourada, todo o texto ao lado, cabe numa tela (tamanhos pela altura da tela); só a frase grande encosta no cabelo.
+- 2026-12-31 · CRM: Kit Técnico V4.1 no papel timbrado, protótipo com a marca, pacote .txt pro Google AI Studio (`crm/ai-studio/`), Drive 01 DOCUMENTAÇÃO organizado e o app em `crm/app` (todas as áreas + portal do cliente, 16 testes de regra).
 
 ## Em aberto
+- CRM: servidor real (login, banco, cofre criptografado das senhas); até lá, sem senhas reais na demonstração. (2026-12-31)
 - Site (no ar em https://tkfilme.com.br): link do TikTok no rodapé; www, desligar o workers.dev, Always Use HTTPS; testar num celular de verdade; ligar (só com o sim dela) a verificação diária do Drive com aviso a cada 10 entregas (`portfolio-acervo/LEIA-ME.md`); confirmar as pessoas em dúvida no portfólio (corredor nº 117, mulher de blusa lilás, vendedora de gorro de Natal) e se o nicho fica "Marca pessoal"; confirmar os 3 preços provisórios da calculadora. (2026-12-16)
 - Republicar o reels "Voltei" (sugestão: sex 16/10, 14h).
 - Gravar os 6 vídeos: 13, 15, 20, 22, 27 e 29/10 (roteiros de 15 a 29 ainda sem o "ok").
